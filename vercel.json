@@ -6,7 +6,17 @@
       "permanent": true
     },
     {
+      "source": "/part-1/1-4-words-and-expressions/",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
       "source": "/part-1/1-5-referenced-documents-and-organizations",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
+      "source": "/part-1/1-5-referenced-documents-and-organizations/",
       "destination": "/part-1/",
       "permanent": true
     },
@@ -16,7 +26,17 @@
       "permanent": true
     },
     {
+      "source": "/part-1/1-6-prescribed-person/",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
       "source": "/part-1/1-7-enforcement-of-the-provisions-of-the-act-and-this-code-related-to-sewage-sys",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
+      "source": "/part-1/1-7-enforcement-of-the-provisions-of-the-act-and-this-code-related-to-sewage-sys/",
       "destination": "/part-1/",
       "permanent": true
     },
@@ -26,7 +46,17 @@
       "permanent": true
     },
     {
+      "source": "/part-1/1-8-language/",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
       "source": "/part-1/1-9-fees",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
+      "source": "/part-1/1-9-fees/",
       "destination": "/part-1/",
       "permanent": true
     },
@@ -36,7 +66,17 @@
       "permanent": true
     },
     {
+      "source": "/part-1/1-10-sewage-system-maintenance-inspection-programs/",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
       "source": "/part-1/1-11-tiny-houses",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
+      "source": "/part-1/1-11-tiny-houses/",
       "destination": "/part-1/",
       "permanent": true
     },
@@ -46,7 +86,17 @@
       "permanent": true
     },
     {
+      "source": "/part-1/1-12-off-site-construction-of-buildings/",
+      "destination": "/part-1/",
+      "permanent": true
+    },
+    {
       "source": "/part-2/2-1-application",
+      "destination": "/part-2/2-1-general/",
+      "permanent": true
+    },
+    {
+      "source": "/part-2/2-1-application/",
       "destination": "/part-2/2-1-general/",
       "permanent": true
     },
@@ -56,7 +106,17 @@
       "permanent": true
     },
     {
+      "source": "/part-2/2-2-objectives/",
+      "destination": "/part-2/2-2-fire-protection-and-occupant-safety/",
+      "permanent": true
+    },
+    {
       "source": "/part-2/2-0-application",
+      "destination": "/part-2/",
+      "permanent": true
+    },
+    {
+      "source": "/part-2/2-0-application/",
       "destination": "/part-2/",
       "permanent": true
     },
@@ -66,7 +126,17 @@
       "permanent": true
     },
     {
+      "source": "/part-3/3-1-application/",
+      "destination": "/part-3/3-1-general/",
+      "permanent": true
+    },
+    {
       "source": "/part-3/3-2-functional-statements",
+      "destination": "/part-3/3-2-building-fire-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/part-3/3-2-functional-statements/",
       "destination": "/part-3/3-2-building-fire-safety/",
       "permanent": true
     },
@@ -76,7 +146,17 @@
       "permanent": true
     },
     {
+      "source": "/part-3/3-9-special-requirements-for-existing-buildings-and-portable-classrooms/",
+      "destination": "/part-3/3-9-portable-classrooms/",
+      "permanent": true
+    },
+    {
       "source": "/part-3/3-4-3-registration-of-code-agencies",
+      "destination": "/part-3/",
+      "permanent": true
+    },
+    {
+      "source": "/part-3/3-4-3-registration-of-code-agencies/",
       "destination": "/part-3/",
       "permanent": true
     },
@@ -86,7 +166,17 @@
       "permanent": true
     },
     {
+      "source": "/part-3/3-4-4-public-register/",
+      "destination": "/part-3/",
+      "permanent": true
+    },
+    {
       "source": "/part-3/3-4-5-classes-of-registration-and-categories-of-qualifications",
+      "destination": "/part-3/",
+      "permanent": true
+    },
+    {
+      "source": "/part-3/3-4-5-classes-of-registration-and-categories-of-qualifications/",
       "destination": "/part-3/",
       "permanent": true
     }

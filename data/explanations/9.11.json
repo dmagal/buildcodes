@@ -1,0 +1,58 @@
+{
+ "9.11.1.1": {
+  "summary": "A dwelling unit must be separated from other noisy spaces by assemblies rated ASTC 47 overall, or STC 50 walls and floors with compliant adjoining construction. Walls next to elevator shafts or refuse chutes need STC 55.",
+  "details": "This article sets the sound-insulation target between a dwelling unit (or hotel suite) and any other space where noise may be generated, such as a neighbouring unit or a shared corridor. You can meet it in two ways. Either the separating assembly plus the adjoining constructions together reach an apparent sound transmission class (ASTC) of at least 47, or the separating assembly itself is rated STC 50 or more and the adjoining constructions follow Article 9.11.1.4. Construction beside an elevator shaft or refuse chute is stricter: STC 55 minimum. For example, in a basement apartment under a house, the ceiling/floor between the two units has to hit one of these ratings.",
+  "commonScenarios": [
+   "Adding a second unit in a basement and soundproofing the ceiling between it and the main floor.",
+   "Building a duplex or semi where the party wall must meet a rated assembly.",
+   "Placing a bedroom against a shared refuse chute or elevator shaft in a small multi-unit building."
+  ],
+  "tips": [
+   "Pick the compliance route (ASTC 47 or STC 50 plus flanking rules) before framing, since the adjoining walls and floors matter too.",
+   "Use an assembly listed in the referenced SB-3 tables rather than guessing at its rating."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.11.1.2": {
+  "summary": "STC ratings come from laboratory tests under ASTM E90 and E413. ASTC ratings come from field measurements under ASTM E336 and E413, or from calculation under Article 5.8.1.4 or 5.8.1.5.",
+  "details": "This article does not set a rating. It says how a rating is determined so everyone measures the same way. An STC (sound transmission class) rating is worked out under ASTM E413 from laboratory results measured under ASTM E90, which tests a wall or floor assembly by itself. An ASTC (apparent sound transmission class) rating includes sound that flanks around the assembly through connected walls and floors, so it reflects the finished building. It is either measured on site under ASTM E336 with the ASTM E413 method, or calculated using the methods in Article 5.8.1.4 or 5.8.1.5. In practice, a builder or designer who wants to prove a unit's sound separation will hire an acoustical consultant to measure or calculate it.",
+  "commonScenarios": [
+   "A designer needs an acoustical consultant's calculation to show a non-standard party wall meets ASTC 47.",
+   "An inspector asks for field test results on a finished duplex wall.",
+   "A manufacturer's lab STC test report is offered as proof for a wall assembly."
+  ],
+  "tips": [
+   "Ask any test report you rely on to name the ASTM standard used, as lab STC and field ASTC numbers are not interchangeable.",
+   "Get an acoustical consultant involved early if you are not using a standard listed assembly."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.11.1.3": {
+  "summary": "You show sound-rating compliance by test measurements, or by building separating assemblies from Table 1 or 2 of Supplementary Standard SB-3. For ASTC, those assemblies must be STC 50 or better with compliant flanking construction.",
+  "details": "For a required STC rating, you can either have the assembly measured under Sentence 9.11.1.2.(1), or simply build an assembly shown in Table 1 or Table 2 of Supplementary Standard SB-3 (Fire and Sound Resistance Tables). For a required ASTC rating, you can have it measured or calculated as set out in Sentence 9.11.1.2.(2). The other route is to use an SB-3 Table 1 or 2 assembly rated STC 50 or more, together with flanking walls and floors built as described in Article 9.11.1.4. The values in the SB-3 tables are not reproduced in the input here. In practice most small projects use the listed-assembly route, because no testing is needed.",
+  "commonScenarios": [
+   "A homeowner building a basement suite picks a floor/ceiling assembly from SB-3 instead of paying for testing.",
+   "A builder of a semi-detached house uses an SB-3 party wall rated STC 50 or more.",
+   "A designer proposes a custom assembly and supports it with measurements."
+  ],
+  "tips": [
+   "Keep a copy of the SB-3 table entry you used for your permit drawings.",
+   "If using the ASTC route with SB-3, check the adjoining wall and floor details in 9.11.1.4 too."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.11.1.4": {
+  "summary": "Where you rely on an STC 50 assembly, walls, ceilings and floors that connect to it must be heavy concrete or masonry, or gypsum board that stops at the separating assembly. Flanking floors have extra requirements.",
+  "details": "This article controls sound travelling around a separating assembly. Walls meeting a separating floor or ceiling must be concrete or block over 200 kg/m2, or gypsum board on framing that stops where it meets the separating assembly's structure. Walls and ceilings meeting a separating wall need masonry over 300 kg/m2, or gypsum board that stops at the separating wall (or at the gap in a double-stud wall). Floors meeting a separating wall must be concrete over 300 kg/m2, built to Section 9.16, or on joists or trusses that are not continuous across the junction, with floor treatments from Table 9.11.1.4. For example, in a side-by-side duplex the joists must break at the party wall and the subfloor gets an added layer.",
+  "commonScenarios": [
+   "Framing a duplex where floor joists must not run continuously under the party wall.",
+   "Hanging drywall in a basement suite so it breaks at the separating floor structure.",
+   "Choosing a floor topping next to a staggered-stud party wall using Table 9.11.1.4."
+  ],
+  "tips": [
+   "Match the floor treatment to the wall type (W or B number) in Table 9.11.1.4.",
+   "Plan drywall joints at the separating assembly before the board goes up, as retrofitting breaks is costly."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

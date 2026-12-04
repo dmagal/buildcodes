@@ -1,0 +1,744 @@
+{
+ "9.27.1.1": {
+  "summary": "Cladding on wood-frame or above-ground flat ICF walls must follow Subsections 9.27.2 to 9.27.13, or Part 5. Stucco, masonry, asphalt shingles and EIFS each have their own list of Subsections, and unlisted products or substrates need Part 5.",
+  "details": "This article tells you which rules apply to your cladding. Lumber, wood shingles and shakes, fibre-cement, plywood, OSB, hardboard, vinyl, polypropylene, aluminum or steel on wood-frame walls follow 9.27.2 to 9.27.13. Stucco follows 9.27.2 to 9.27.5 plus Section 9.28. Masonry follows 9.27.2 to 9.27.4 plus Section 9.20. Asphalt shingles on walls follow 9.26.7 and 9.27.2 to 9.27.4. EIFS follows 9.25.5, 9.27.2 to 9.27.4 and 9.27.14. Any other product, or one installed on a substrate not named, must comply with Part 5. For example, vinyl siding on a wood-frame house follows 9.27.2 to 9.27.13.",
+  "commonScenarios": [
+   "Choosing siding for a wood-frame house.",
+   "Installing stucco over a wood-frame wall.",
+   "Using a cladding product not named in the Code."
+  ],
+  "tips": [
+   "Find your cladding type here first to see which Subsections apply.",
+   "Expect Part 5 design for unlisted products or unusual substrates."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.2.1": {
+  "summary": "Exterior walls must minimize precipitation getting into the assembly and prevent it reaching interior space. They must also resist damage mechanisms like impact and UV, unless protected from them.",
+  "details": "Exterior walls have to keep rain and snow out of the wall assembly as much as possible and entirely out of the living space. The exception is walls protected from precipitation, or where any ingress can be shown not to harm occupant health or safety. Walls must also be built so their performance is not reduced to an unacceptable level by things like mechanical impact and ultraviolet radiation, unless the wall is protected from those. For example, a wall near a driveway might need tougher cladding, and a sun-exposed wall needs UV-stable materials.",
+  "commonScenarios": [
+   "Choosing cladding for a wall exposed to the weather.",
+   "Cladding a wall beside a driveway.",
+   "Covered porch walls protected from rain."
+  ],
+  "tips": [
+   "Think about water entry at every opening and joint.",
+   "Pick UV-stable and impact-resistant materials where exposed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.2.2": {
+  "summary": "Exterior walls exposed to precipitation that enclose residential space, or space serving it, must have a cladding assembly with a first plane and a second plane of protection.",
+  "details": "For homes, the wall must have two lines of defence against rain and snow: the cladding itself (first plane) and a drainage plane behind it (second plane). This applies to walls exposed to precipitation that enclose residential occupancy or spaces directly serving it, such as an attached garage serving the house. A single barrier is not enough. For example, vinyl siding (first plane) over sheathing membrane or house wrap with proper flashing (second plane) is the usual arrangement. The details of each plane are in the following articles.",
+  "commonScenarios": [
+   "Building a new house wall.",
+   "Re-cladding a house.",
+   "Building an addition."
+  ],
+  "tips": [
+   "Plan both planes before cladding goes on.",
+   "See 9.27.2.3 and 9.27.3 for what each plane involves."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.2.3": {
+  "summary": "The first plane (cladding with trim and fasteners) minimizes rain and snow entry. The second plane intercepts what gets past and drains it outside. Both must be maintained at penetrations and where wall assemblies meet.",
+  "details": "The first plane is the cladding, with trim, accessories and fasteners, built to limit water entry by minimizing holes and handling the forces that drive water in, including raindrop energy, surface tension, capillarity, gravity and air pressure differences. The second plane must catch all rain and snow that gets past the first plane and drain it to the exterior. Both planes must be continuous at penetrations such as windows, doors, ducts, pipes, wiring and outlets, and where different wall assemblies meet. For example, a vent pipe through siding needs sealing and flashing at both layers.",
+  "commonScenarios": [
+   "Installing a dryer vent through siding.",
+   "Installing windows in a wall.",
+   "Joining a new addition wall to an old one."
+  ],
+  "tips": [
+   "Detail every penetration at both planes.",
+   "Seal and flash around vents, lights and outlets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.2.4": {
+  "summary": "Cladding damaged by moisture, such as untreated wood, plywood, OSB, waferboard and hardboard, needs at least 200 mm clearance above finished ground and 50 mm above a roof surface.",
+  "details": "Keep moisture-sensitive cladding well off the ground and roofs. At least 200 mm (about 8 in) between finished ground and the cladding, and at least 50 mm (about 2 in) between a roof surface and the cladding. This stops splashing, snow and standing water from soaking the bottom edge. For example, when wood siding meets a lower roof at an addition, hold the siding bottom at least 50 mm above the shingles with flashing behind. Raising grade or adding a deck can accidentally reduce the 200 mm clearance.",
+  "commonScenarios": [
+   "Wood siding near a patio or garden bed.",
+   "Siding meeting a lower roof.",
+   "Raising landscaping against the wall."
+  ],
+  "tips": [
+   "Measure from finished grade, including mulch and gravel.",
+   "Keep roof-to-siding gap at least 50 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.1": {
+  "summary": "The second plane of protection is a drainage plane with an appropriate inner boundary and flashing that dissipates rainwater to the exterior, kept continuous at penetrations and interfaces.",
+  "details": "The drainage plane behind cladding must have a suitable inner boundary, usually sheathing membrane, and flashing, so water that gets behind cladding runs out to the exterior. Except for EIFS under 9.27.14, the inner boundary must meet 9.27.3.2 to 9.27.3.6. The protection must be maintained at wall penetrations such as windows, doors, ducts, pipes, wiring and outlets, and where it meets other wall assemblies. Flashing follows 9.27.3.7 and 9.27.3.8. For example, a window needs flashing and membrane lapped so water runs onto the face of the cladding.",
+  "commonScenarios": [
+   "Installing house wrap before siding.",
+   "Flashing around a window.",
+   "Where a new wall meets an old one."
+  ],
+  "tips": [
+   "Lap membranes shingle-style so water drains out.",
+   "Treat every wall opening as a leak risk."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.2": {
+  "summary": "Sheathing membranes must meet the performance requirements of CAN/CGSB-51.32-M, the breather type standard.",
+  "details": "The sheathing membrane behind cladding, commonly called building paper or house wrap, must conform to CAN/CGSB-51.32-M. It is the breather type, which allows water vapour out while blocking liquid water. Check the product packaging or data sheet for the standard before buying. For example, a plastic sheet that does not breathe, like polyethylene, is not suitable as the sheathing membrane behind cladding. Using a non-breathing layer outside the wall can trap moisture and cause rot.",
+  "commonScenarios": [
+   "Buying house wrap.",
+   "Using building paper behind siding.",
+   "Checking a product label."
+  ],
+  "tips": [
+   "Look for CAN/CGSB-51.32-M on the packaging.",
+   "Do not use poly sheet as the exterior membrane."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.3": {
+  "summary": "At least one layer of sheathing membrane goes beneath siding, stucco or masonry veneer, with joints lapped at least 100 mm and upper sheets over lower sheets when horizontal.",
+  "details": "Unless one of the exceptions in 9.27.3.4 to 9.27.3.6 applies, apply at least one layer of sheathing membrane under siding, stucco or masonry veneer. Joints must lap at least 100 mm (4 in). Where it is applied horizontally, upper sheets overlap lower sheets, like shingles, so water runs down over the laps rather than behind them. For example, when wrapping a house, start at the bottom and work upward so each higher course laps over the one below, and overlap vertical seams by at least 100 mm.",
+  "commonScenarios": [
+   "Wrapping a house before siding.",
+   "Re-siding a house.",
+   "Wrapping an addition."
+  ],
+  "tips": [
+   "Start at the bottom and work up.",
+   "Lap vertical seams at least 100 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.4": {
+  "summary": "A separate sheathing membrane is not needed with non-wood-based rigid insulating sheathing or sheathing with an integral membrane, provided the joints are sealed or detailed to drain.",
+  "details": "When non-wood-based rigid exterior insulating sheathing, or insulating sheathing with a built-in membrane, is used, you can skip the separate sheathing membrane. Sheathing panels that can deteriorate with moisture must be sealed at all joints. Panels that are not subject to moisture deterioration must have joints sealed, or lapped or tongue and groove, and detailed so water drains to the outside. For example, foam board with taped seams can serve as the drainage plane, but untreated joints would not.",
+  "commonScenarios": [
+   "Adding foam board outside the wall.",
+   "Using insulated sheathing with integral membrane.",
+   "Taping foam board seams."
+  ],
+  "tips": [
+   "Tape or seal every joint as the product instructs.",
+   "Check if the sheathing is moisture sensitive."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.5": {
+  "summary": "Where no sheathing is used, at least 2 layers of sheathing membrane go under the cladding, with joints over framing and fasteners at no more than 150 mm along the edges of the outer layer.",
+  "details": "Without wall sheathing, use at least two layers of sheathing membrane beneath the cladding. All joints must land over framing, and the membrane is fastened to the framing with roofing nails or staples spaced at most 150 mm (6 in) along the edges of the outer layer. Wall sheathing can replace one of the two layers, and its thickness need not meet Table 9.23.17.2.-A. For example, a framed shed wall with no sheathing could use two layers of building paper stapled at 150 mm along the edges. Face-sealed cladding in 9.27.3.6 is an exception.",
+  "commonScenarios": [
+   "Unsheathed garage or shed wall.",
+   "Cladding over open framing.",
+   "Using thin sheathing plus one membrane layer."
+  ],
+  "tips": [
+   "Place every joint over a stud.",
+   "Staple edges at 150 mm or closer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.6": {
+  "summary": "Sheathing membrane may be omitted behind face-sealed cladding. Panel cladding qualifies if edges are supported and joints sealed, and metal siding qualifies with locked-seam joints.",
+  "details": "You can omit the membrane when cladding joints themselves keep wind and rain out. For sheets of plywood, hardboard, OSB, waferboard or fibre cement: all edges directly on framing, vertical joints sealed and covered with battens, shiplapped or otherwise matched to be weathertight, and horizontal joints sealed and shiplapped or otherwise matched. Metal siding in sheets qualifies when the joints are locked-seam type. For example, plywood panels with battens over sealed vertical joints and shiplapped horizontal joints can go on without house wrap. Poorly sealed joints would defeat this.",
+  "commonScenarios": [
+   "Plywood panel siding with battens.",
+   "Metal sheet siding with locked seams.",
+   "Fibre-cement panels on a shed."
+  ],
+  "tips": [
+   "Seal all panel joints and support every edge.",
+   "Use a membrane if you cannot meet the joint details."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.7": {
+  "summary": "Flashing must be at least 1.73 mm lead, 0.33 mm galvanized steel, 0.46 mm copper, 0.46 mm zinc, 0.48 mm aluminum or 1.02 mm vinyl.",
+  "details": "Minimum thicknesses for wall flashing are 1.73 mm sheet lead, 0.33 mm (about 0.013 in) galvanized steel, 0.46 mm (about 0.018 in) copper, 0.46 mm zinc, 0.48 mm (about 0.019 in) aluminum or 1.02 mm (about 0.040 in) vinyl. These differ from the roof flashing thicknesses in 9.26.4.2, where copper is allowed at 0.33 mm. For example, 0.33 mm copper is too thin for wall flashing under this article. Check the thickness on the product data sheet before buying.",
+  "commonScenarios": [
+   "Buying window head flashing.",
+   "Making custom Z-flashing.",
+   "Choosing vinyl flashing."
+  ],
+  "tips": [
+   "Check metal thickness on the data sheet.",
+   "Do not apply the roof flashing values to wall flashing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.3.8": {
+  "summary": "Flashing is needed at horizontal cladding joints, offsets and substrate changes, and over openings under wide eaves, with at least 50 mm upturn, 6% slope, end dams, 10 mm lap and a 5 mm drip. Exceptions include 25 mm cladding overlap.",
+  "details": "Install flashing at every horizontal junction between cladding elements, horizontal offset, and horizontal line where substrates change in ways that concentrate stress or compromise drainage. It is not needed where upper cladding overlaps lower by at least 25 mm, in some vented air space details, or at stucco joints with expansion strips over a drained and vented space. Also flash over openings where the distance from eave bottom to trim top exceeds one-quarter of the eave overhang, and under non-self-flashing sills. Flashing extends at least 50 mm up behind the membrane, slopes at least 6% outward, has end dams, laps at least 10 mm over the element below and ends in a drip of at least 5 mm. For example, a window head under a small overhang needs flashing.",
+  "commonScenarios": [
+   "Flashing above windows and doors.",
+   "Siding transition between materials.",
+   "Stucco over a different base wall."
+  ],
+  "tips": [
+   "Slope flashing outward and include end dams.",
+   "Check the eave overhang rule over openings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.4.1": {
+  "summary": "Sealant is required where needed to stop water entering, between masonry, siding or stucco and door and window frames or trim, and at vertical joints between different cladding materials unless lapped or flashed.",
+  "details": "Seal wherever water could enter the structure. Specifically, put sealant between masonry, siding or stucco and the adjacent door and window frames or trim, including sills, unless those locations are completely protected from rain. Also seal vertical joints between different cladding materials unless the joint is suitably lapped or flashed. For example, where vinyl siding butts against a brick section, a lapped or flashed joint can do the job, otherwise caulk it. Sealant is a backup and should not be the only defence in exposed locations.",
+  "commonScenarios": [
+   "Caulking around windows.",
+   "Joint between siding and brick.",
+   "Trim at door frames."
+  ],
+  "tips": [
+   "Inspect sealant yearly and renew it as needed.",
+   "Flash or lap joints where you can."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.4.2": {
+  "summary": "Sealants must be non-hardening, exterior-grade, weather resistant and compatible with the surface, and conform to ASTM C834, C920, C1184 or C1311. Backer rod must meet ASTM C1330.",
+  "details": "Use a sealant that does not harden, is suited to exterior use, resists weathering and sticks to and is compatible with the surfaces it touches. It must meet one of ASTM C834 (latex), C920 (elastomeric), C1184 (structural silicone) or C1311 (solvent release). Backer rod, the foam cord in deep joints, must conform to ASTM C1330. For example, an interior-grade painter's caulk would not be suitable around exterior window trim. Check the cartridge for the standard and for compatibility with vinyl, wood or masonry before using it.",
+  "commonScenarios": [
+   "Buying exterior caulk.",
+   "Sealing deep joints with backer rod.",
+   "Re-caulking window trim."
+  ],
+  "tips": [
+   "Check the cartridge for the ASTM designation.",
+   "Use backer rod in deep joints."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.1": {
+  "summary": "Cladding is fastened to framing, furring or blocking. Some products may attach to sheathing only if it is thick enough, for example 12.5 mm plywood or OSB for vertical lumber or vinyl, or 7.5 mm for vertical metal siding and wood shingles.",
+  "details": "Cladding normally goes onto studs, furring or blocking between studs. Vertical lumber, stucco lath, vertical vinyl and insulated vinyl, and polypropylene siding can attach to sheathing only if it is at least 14.3 mm lumber, 12.5 mm plywood or 12.5 mm OSB or waferboard. Vertical metal siding and wood shingles or shakes can attach to sheathing that is at least 14.3 mm lumber, 7.5 mm plywood or 7.5 mm OSB or waferboard. Wood shingles on unsuitable sheathing can go on a wood lath at least 38 × 9.5 mm. Cladding can screw to ICF web strips per 9.27.5.4(2).",
+  "commonScenarios": [
+   "Vertical vinyl siding over sheathing.",
+   "Cedar shingles over thin sheathing.",
+   "Cladding on an ICF wall."
+  ],
+  "tips": [
+   "Check sheathing thickness before nailing to it alone.",
+   "Add furring or lath when sheathing is too thin."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.2": {
+  "summary": "Blocking for attaching cladding must be at least 38 × 38 mm lumber, securely nailed to framing and spaced no more than 600 mm o.c.",
+  "details": "When cladding is fastened to blocking between studs, the blocking must be lumber of at least 38 × 38 mm (about 1½ × 1½ in), securely nailed to the framing, with spacing of no more than 600 mm (about 24 in) on centre. For example, if you need a nailing surface for siding at a spot with no stud, such as a gable end or a wide opening, install 2x2 blocking at 600 mm or less. Thinner or more widely spaced blocking leaves siding unsupported and may allow it to flex or loosen.",
+  "commonScenarios": [
+   "Adding backing at a gable.",
+   "Backing for trim.",
+   "Siding on a framed bump-out."
+  ],
+  "tips": [
+   "Use at least 38 × 38 mm lumber.",
+   "Space blocking at 600 mm or less."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.3": {
+  "summary": "Furring over sheathing is at least 19 × 38 mm lumber, spaced no more than 600 mm o.c. and securely fastened. Without sheathing it must be 19 × 64 mm on supports at 400 mm, or 19 × 89 mm on supports at 600 mm.",
+  "details": "Furring over sheathing must be at least 19 × 38 mm (about ¾ × 1½ in) lumber, securely fastened to the framing and spaced at most 600 mm o.c. Without sheathing, it must be at least 19 × 64 mm (about ¾ × 2½ in) lumber on supports no more than 400 mm (16 in) apart, or 19 × 89 mm (about ¾ × 3½ in) on supports no more than 600 mm apart. An exception exists for wood shingles on lath in 9.27.5.1(4). For example, vertical strapping for a rain screen over sheathing would be 19 × 38 mm at 600 mm or less.",
+  "commonScenarios": [
+   "Strapping for vertical siding.",
+   "Rain screen furring.",
+   "Furring on unsheathed framing."
+  ],
+  "tips": [
+   "Match furring size to support spacing when no sheathing is used.",
+   "Fasten into framing, not just sheathing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.4": {
+  "summary": "Nail or staple size and spacing for cladding and trim follow Table 9.27.5.4.-A. For ICF walls with 1-in-50 hourly wind pressure of 0.60 kPa or less, screw size and spacing follow Table 9.27.5.4.-B.",
+  "details": "Table A sets fastener length, number and spacing by cladding type for wood framing, furring or blocking. The source table is largely blank, so check the printed table for most values. Legible entries include maximum spacing of 400 mm (16 in) for horizontal vinyl siding and polypropylene siding, and 150 mm along edges and 300 mm along intermediate supports for panel cladding up to 7 mm thick. Table B covers screws into ICF web strips, such as 3.5 mm or 4.2 mm diameter screws at 400 or 450 mm horizontally for wood trim, siding and masonry ties. Table B applies only where the hourly wind pressure is 0.60 kPa or less.",
+  "commonScenarios": [
+   "Nailing vinyl siding.",
+   "Fastening panel siding.",
+   "Attaching cladding to an ICF wall."
+  ],
+  "tips": [
+   "Read your cladding row in the printed table.",
+   "Check your site's wind pressure before using Table B."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.5": {
+  "summary": "Nails or staples for cladding and wood trim must be corrosion-resistant and compatible with the cladding material.",
+  "details": "Fasteners for cladding and wood trim must resist corrosion and be compatible with the cladding, so they do not rust, stain or react with it. For example, plain steel nails in cedar cladding will rust and leave black streaks, so use stainless steel or hot-dipped galvanized instead. For aluminum cladding, avoid fasteners that cause galvanic corrosion. The article gives no numbers, so check the cladding manufacturer's recommended fastener type, which is often stainless steel or hot-dipped galvanized.",
+  "commonScenarios": [
+   "Nailing cedar siding.",
+   "Fastening aluminum or vinyl siding.",
+   "Replacing rusted fasteners."
+  ],
+  "tips": [
+   "Follow the cladding manufacturer's fastener recommendation.",
+   "Use stainless or hot-dipped galvanized for cedar."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.6": {
+  "summary": "Metal cladding fasteners must allow expansion and contraction. Vinyl, insulated vinyl and polypropylene siding fasteners go in the centre of the nail hem slots.",
+  "details": "Metal cladding expands and contracts with temperature, so fasteners must be positioned to let it move. For vinyl, insulated vinyl and polypropylene siding, install fasteners in the centre of the slots in the nail hem, so the siding can slide as temperatures change. For example, drive nails loosely in the middle of the slots, leaving a small gap under the head rather than nailing tight. Siding fastened tightly can buckle in summer heat or crack in cold weather.",
+  "commonScenarios": [
+   "Installing vinyl siding.",
+   "Fastening metal siding.",
+   "Fixing wavy siding."
+  ],
+  "tips": [
+   "Leave a small gap under nail heads on vinyl.",
+   "Centre each nail in the slot."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.5.7": {
+  "summary": "Fasteners must penetrate through the nail-holding base or at least 19 mm into framing for shakes and shingles, 32 mm for vinyl and polypropylene, and 25 mm for other cladding.",
+  "details": "Fasteners must go through the nail-holding base (such as sheathing), or into the framing by at least a minimum depth: 19 mm (about ¾ in) for shakes and shingles, 32 mm (about 1¼ in) for vinyl, insulated vinyl and polypropylene cladding, and 25 mm (1 in) for other cladding. For example, vinyl siding over 12.5 mm sheathing and foam would need nails long enough to reach 32 mm into the studs, unless the sheathing is itself a nail-holding base the nail passes through.",
+  "commonScenarios": [
+   "Nailing vinyl over foam sheathing.",
+   "Fastening cedar shingles.",
+   "Choosing nail length."
+  ],
+  "tips": [
+   "Add the thickness of all layers when choosing nail length.",
+   "Use longer nails over insulated sheathing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.6.1": {
+  "summary": "Lumber siding must be sound and free of knot holes, loose knots, through checks and splits.",
+  "details": "Siding lumber must be in good condition. Knot holes, loose knots and through checks or splits are not allowed because water can get through or the piece can fail. Tight, sound knots are acceptable. For example, when a delivery of cedar or pine siding arrives, sort out boards with holes where knots have fallen out or cracks running through the thickness. Cull them or use them only where cut away. A bundle with many defects may not be suitable for exterior use.",
+  "commonScenarios": [
+   "Ordering wood siding.",
+   "Inspecting a delivery.",
+   "Sorting boards on site."
+  ],
+  "tips": [
+   "Cull defective boards before installation.",
+   "Check the grade when ordering."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.6.2": {
+  "summary": "Drop, rustic, novelty, lapped and vertical wood siding must be at least 14.3 mm thick and no wider than 286 mm. Bevel siding needs at least 5 mm at the top and 12 mm or 14.3 mm at the butt.",
+  "details": "Drop, rustic, novelty, lapped board and vertical siding must be at least 14.3 mm (about 9/16 in) thick and at most 286 mm (about 11¼ in) wide. Bevel siding must be at least 5 mm (about 3/16 in) thick at the top, at least 12 mm (about ½ in) at the butt if 184 mm (about 7¼ in) wide or less, and at least 14.3 mm at the butt if wider than 184 mm, with a maximum width of 286 mm. For example, 6 in bevel siding with a 12 mm butt meets the requirement.",
+  "commonScenarios": [
+   "Choosing cedar bevel siding.",
+   "Ordering board-and-batten boards.",
+   "Checking siding thickness."
+  ],
+  "tips": [
+   "Check butt thickness for wide bevel siding.",
+   "Keep boards under 286 mm wide."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.6.3": {
+  "summary": "Lumber siding must keep water out at joints using laps, matched joints or vertical battens, with overlap of at least 1 mm per 16 mm of board width and at least 9.5 mm (matched), 25 mm (lapped bevel) or 12 mm (battens).",
+  "details": "Joints in lumber siding must stop water entry through lapped or matched edges or vertical battens. Overlap must be at least 1 mm for every 16 mm of board width, but never less than 9.5 mm (about 3/8 in) for matched siding, 25 mm (1 in) for lapped bevel siding, or 12 mm (about ½ in) for vertical battens. For example, a 184 mm wide lapped bevel board gets about 11.5 mm by the width rule, but the 25 mm minimum controls, so it must lap 25 mm.",
+  "commonScenarios": [
+   "Laying out bevel siding courses.",
+   "Board-and-batten walls.",
+   "Checking lap on tongue and groove."
+  ],
+  "tips": [
+   "Use the larger of the width-based and minimum overlap.",
+   "Mark lap lines before nailing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.7.1": {
+  "summary": "Wood shingles and shakes must meet CSA O118.1 (western red cedar) or O118.2 (eastern white cedar), with minimum grades: western shakes No. 1 or Handsplit, western shingles No. 2, eastern white cedar B (clear).",
+  "details": "Wall shingles and shakes must conform to CSA O118.1 for western red cedar or CSA O118.2 for eastern white cedar. Western cedar shakes must be at least No. 1 or Handsplit grade, western shingles at least No. 2, except No. 3 may be used for undercoursing (the hidden under layer). Eastern white cedar shingles must be at least B (clear) grade, except C grade may be used for undercoursing. For example, a cedar shingle wall can use cheaper C-grade shingles for the hidden under course only.",
+  "commonScenarios": [
+   "Ordering cedar shingles for a wall.",
+   "Double-coursing with a cheaper under layer.",
+   "Checking grade stamps."
+  ],
+  "tips": [
+   "Check the species and grade stamp on bundles.",
+   "Use lower grades only for the hidden undercourse."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.7.2": {
+  "summary": "Wall shingles and shakes must be at least 65 mm and no more than 350 mm wide.",
+  "details": "Individual shingles and shakes used as cladding must be between 65 mm (about 2½ in) and 350 mm (about 14 in) wide. Narrower pieces are weak, and wider ones tend to split or cup. For example, when sorting a bundle, set aside pieces under 65 mm or over 350 mm. Roofing shingle widths are set separately in Section 9.26, so use the figures here for walls. Keeping width within this range helps joints stay tight and the surface stay flat.",
+  "commonScenarios": [
+   "Sorting cedar shingles.",
+   "Ordering shakes.",
+   "Cutting shingles to fit."
+  ],
+  "tips": [
+   "Cull overly wide or narrow pieces.",
+   "Check the width of every bundle delivered."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.7.3": {
+  "summary": "Shingles and shakes are nailed about 20 mm from each edge and at least 25 mm above the exposure line for single coursing, or about 50 mm above the butt for double coursing.",
+  "details": "Place nails approximately 20 mm (¾ in) from each edge. In single-course work, nails go at least 25 mm (1 in) above the exposure line, so the next course covers them. In double-course work, they go approximately 50 mm (2 in) above the butt. For example, with single coursing, each shingle gets two nails near its sides and just above the line where the next course will start. Placing nails too low leaves heads exposed to rain and can split the wood.",
+  "commonScenarios": [
+   "Nailing single-course shingles.",
+   "Double-coursing shakes.",
+   "Fixing exposed nail heads."
+  ],
+  "tips": [
+   "Use a gauge for nail height.",
+   "Keep nails about 20 mm from the edges."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.7.4": {
+  "summary": "In single coursing, joints in succeeding courses are offset at least 40 mm so joints in any 2 of 3 consecutive courses are staggered. In double coursing, outer joints are offset at least 40 mm from under-course joints and succeeding courses.",
+  "details": "Joints must be staggered so water cannot run straight through. For single coursing, offset joints in succeeding courses at least 40 mm (about 1½ in), so that joints in any two of three consecutive courses are staggered. For double coursing, outer course joints are offset at least 40 mm from the under-course joints, and succeeding courses are also offset at least 40 mm. For example, when starting a new course, check that no joint lines up within 40 mm of the joint in the course just below it.",
+  "commonScenarios": [
+   "Laying shingle courses.",
+   "Double-coursing a wall.",
+   "Checking an installed wall."
+  ],
+  "tips": [
+   "Check each joint offset before nailing.",
+   "Plan the cut pieces to avoid aligned joints."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.7.5": {
+  "summary": "When wood lath is used for double-course application, it is spaced to the exposure and fastened to framing, with under-course butts resting on the lath top and outer-course butts projecting at least 12 mm below the lath bottom.",
+  "details": "With lath, space the lath according to the exposure and fasten it securely to the framing. The butts of the under-course rest on the top edge of the lath. The outer course is nailed to the lath with nails long enough to penetrate through it. The butts of the shingles or shakes project at least 12 mm (about ½ in) below the bottom edge of the lath. Without lath, the under-course butts sit 12 mm above the outer-course butts. For example, a lath strip behind each course gives a nailing base and a shadow line.",
+  "commonScenarios": [
+   "Double-coursing cedar on thin sheathing.",
+   "Using lath to shingle over a rough wall.",
+   "Setting course lines."
+  ],
+  "tips": [
+   "Space lath to match the exposure.",
+   "Use nails long enough to go through the lath."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.7.6": {
+  "summary": "Exposure and butt thickness of wall shingles and shakes must conform to Table 9.27.7.6.",
+  "details": "The table sets the maximum exposure and minimum butt thickness by shingle or shake length, with separate figures for single and double coursing. The source table has no values, so the actual numbers cannot be quoted here. Check the printed Code table for your shingle length. Generally longer shingles can be laid at a larger exposure. For example, you pick your shingle length, look up the maximum exposure for single or double coursing, and snap lines at that spacing. Keep within the maximum exposure so enough of each shingle is covered.",
+  "commonScenarios": [
+   "Laying out shingle courses.",
+   "Choosing shingle length.",
+   "Double-coursing a wall."
+  ],
+  "tips": [
+   "Read the exposure from the official table.",
+   "Snap chalk lines for each course."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.8.1": {
+  "summary": "Plywood cladding must be exterior type conforming to ANSI/HPVA HP-1, CSA O121 (Douglas fir), CSA O151 (Canadian softwood) or CSA O153 (poplar).",
+  "details": "Plywood used as cladding must be exterior grade and meet one of the listed standards: ANSI/HPVA HP-1 for hardwood and decorative plywood, CSA O121 for Douglas fir, CSA O151 for Canadian softwood or CSA O153 for poplar. Interior plywood will delaminate when wet. For example, if you want plywood panel siding on a shed or garage, buy sheets stamped with one of these standards and marked for exterior use. Check the stamp on the sheet before cutting.",
+  "commonScenarios": [
+   "Plywood siding on a shed.",
+   "Panel siding on a garage.",
+   "Buying exterior plywood."
+  ],
+  "tips": [
+   "Check the stamp for an exterior rating and the standard.",
+   "Never use interior plywood outside."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.8.2": {
+  "summary": "Plywood cladding must be at least 6 mm thick when applied directly to sheathing. Directly on framing or furring, thickness follows Table 9.27.8.2. Measure grooved plywood at its thinnest point.",
+  "details": "Over sheathing, plywood cladding must be at least 6 mm (about ¼ in) thick. Applied directly to framing or over furring strips, the minimum thickness depends on support spacing and grain direction in Table 9.27.8.2. The source table has no values, so check the printed table. For grooved or textured plywood, thickness is measured at the point of least thickness, which means the bottom of a groove. For example, a 9.5 mm panel with 3 mm deep grooves is only 6.5 mm thick for code purposes.",
+  "commonScenarios": [
+   "Textured plywood siding.",
+   "Plywood on studs without sheathing.",
+   "Plywood over sheathing."
+  ],
+  "tips": [
+   "Measure thickness at the groove bottom.",
+   "Look up your support spacing in the printed table."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.8.3": {
+  "summary": "The edges of plywood cladding must be treated with a suitable paint or sealer.",
+  "details": "Plywood edges soak up water much faster than faces, so every cut and factory edge must be sealed with a suitable paint or sealer. Do this before installing, since edges become hard to reach once panels are up. For example, brush primer or sealer onto the bottom edge and any field-cut edges of each panel before fastening it. Untreated edges can swell, delaminate and let moisture into the wall. Re-seal any edge you cut on site.",
+  "commonScenarios": [
+   "Installing plywood panel siding.",
+   "Cutting panels on site.",
+   "Repainting plywood siding."
+  ],
+  "tips": [
+   "Seal all edges before installation.",
+   "Touch up every field cut."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.8.4": {
+  "summary": "Plywood panel cladding needs all edges supported, at least a 2 mm gap between panels, vertical joints protected by battens or sealant if not matched, and horizontal joints lapped 25 mm or flashed.",
+  "details": "Support every panel edge with framing or blocking. Leave at least 2 mm (about 1/16 in) between panels for expansion. Where vertical joints are not matched, such as shiplapped, protect them with batten strips or sealant. Horizontal joints must be lapped at least 25 mm (1 in) or suitably flashed. For example, a plywood panel wall with square-edge sheets would get battens over the vertical joints and Z-flashing at the horizontal joints between stacked sheets.",
+  "commonScenarios": [
+   "Plywood panel siding.",
+   "Joints between stacked panels.",
+   "Shed or garage cladding."
+  ],
+  "tips": [
+   "Use a spacer to hold the 2 mm gap.",
+   "Flash horizontal joints or lap them 25 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.8.5": {
+  "summary": "Plywood in horizontal lapped strips needs at least a 2 mm gap at butted ends (caulked), horizontal joints lapped at least 25 mm, and wedges under vertical butt joints and corners if applied without sheathing.",
+  "details": "Horizontal plywood strips must have at least a 2 mm (about 1/16 in) gap at butted ends, which is then caulked. Horizontal joints lap at least 25 mm (1 in). When applied without sheathing, insert wedges under all vertical butt joints and at all corners so the strips sit at the correct angle. For example, plywood lap siding on a framed wall would have strips overlapped like clapboard with caulked end joints. Without wedges, the strips would sit flat against the wall and lose the drip gap.",
+  "commonScenarios": [
+   "Plywood lap siding.",
+   "Siding without sheathing.",
+   "Caulking butt joints."
+  ],
+  "tips": [
+   "Caulk butt joints after setting the gap.",
+   "Use wedges at corners and vertical joints when unsheathed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.9.1": {
+  "summary": "Hardboard cladding must conform to ANSI A135.6, Engineered Wood Siding.",
+  "details": "Hardboard siding has to be made to ANSI A135.6. Check the packaging or data sheet for the standard before buying. Hardboard is a pressed-fibre board, and its quality varies widely between products. For example, a product sold as hardboard panel for interior use is not a substitute for exterior siding. Look for the standard marking, and follow the manufacturer's finishing and installation instructions, since hardboard siding usually needs primed or painted edges.",
+  "commonScenarios": [
+   "Buying hardboard siding.",
+   "Replacing old hardboard siding.",
+   "Checking product labels."
+  ],
+  "tips": [
+   "Check for ANSI A135.6 on the label.",
+   "Follow the manufacturer's finishing instructions."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.9.2": {
+  "summary": "Hardboard cladding must be at least 9.5 mm thick over continuous sheathing or supports no more than 400 mm o.c., or 11.1 mm thick over supports no more than 600 mm o.c. Grooves may not go deeper than 1.5 mm into the minimum thickness.",
+  "details": "Minimum thickness depends on support. Use at least 9.5 mm (about 3/8 in) over sheathing that gives continuous support, or over furring or framing at 400 mm (16 in) o.c. or less. Use at least 11.1 mm (about 7/16 in) over furring or framing spaced up to 600 mm (24 in). If the board is grooved, grooves cannot extend more than 1.5 mm into the required minimum thickness. For example, 11.1 mm hardboard on studs at 600 mm can have grooves only if the remaining thickness stays at 11.1 mm or more, within the 1.5 mm limit.",
+  "commonScenarios": [
+   "Hardboard on studs at 16 in.",
+   "Hardboard on studs at 24 in.",
+   "Grooved hardboard siding."
+  ],
+  "tips": [
+   "Pick thickness based on support spacing.",
+   "Check groove depth."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.9.3": {
+  "summary": "Hardboard panel cladding needs all edges supported with at least 5 mm gaps between sheets, battens or sealant over unmatched vertical joints, and horizontal joints lapped 25 mm or flashed.",
+  "details": "All panel edges must be supported, with at least 5 mm (about 3/16 in) between sheets for expansion. Vertical joints that are not matched need batten strips or sealant. Horizontal joints must be lapped at least 25 mm (1 in) or suitably flashed. The gap is larger than for plywood (2 mm) and OSB (3 mm) because hardboard swells more. For example, hang each sheet with a 5 mm spacer between neighbours, then cover the vertical joint with a batten.",
+  "commonScenarios": [
+   "Hardboard panel siding.",
+   "Joints between sheets.",
+   "Re-siding with hardboard panels."
+  ],
+  "tips": [
+   "Use a 5 mm spacer between sheets.",
+   "Cover vertical joints with battens or sealant."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.9.4": {
+  "summary": "Hardboard lapped strips need at least a 5 mm gap at butted ends (sealed or moulded), with overlap of at least 1 mm per 16 mm of board width but not less than 9.5 mm (matched) or 25 mm (lapped).",
+  "details": "Leave at least 5 mm (about 3/16 in) at butted ends, sealed or covered with suitable mouldings. Horizontal joints overlap at least 1 mm per 16 mm of board width, with a minimum of 9.5 mm (about 3/8 in) for matched joints or 25 mm (1 in) for lapped siding. For example, a 200 mm lapped board needs about 12.5 mm by the width formula, so the 25 mm minimum for lapped siding controls. Seal end gaps so water cannot reach the board's exposed ends.",
+  "commonScenarios": [
+   "Hardboard lap siding.",
+   "End joints between boards.",
+   "Laying out courses."
+  ],
+  "tips": [
+   "Use the larger of the width-based and minimum overlap.",
+   "Seal butted ends."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.9.5": {
+  "summary": "At least 3 mm clearance must be left between hardboard cladding and door or window frames.",
+  "details": "Hardboard swells and shrinks with moisture, so keep at least 3 mm (about 1/8 in) between the cladding and the door or window frame. The gap is then filled with sealant per 9.27.4. Without clearance, swelling boards can press against the frame and crack the finish or push trim out. For example, when siding up to a window, hold the cut edge 3 mm off the frame and seal the gap with exterior caulk.",
+  "commonScenarios": [
+   "Siding around windows.",
+   "Cutting siding at doors.",
+   "Re-siding next to existing frames."
+  ],
+  "tips": [
+   "Use a 3 mm spacer when cutting.",
+   "Seal the gap after installing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.10.1": {
+  "summary": "OSB and waferboard cladding must conform to CSA O437.0, OSB and Waferboard.",
+  "details": "OSB and waferboard used as cladding must meet CSA O437.0. Check the panel stamp for the standard. Ordinary sheathing-grade OSB is not necessarily made or primed for exposure as cladding, so look for products sold as siding. For example, if a supplier offers OSB siding panels, confirm the CSA O437.0 stamp and the grade, since later articles set the minimum thickness by grade (O-2, O-1 and R-1). Follow the manufacturer's finishing instructions as well.",
+  "commonScenarios": [
+   "OSB panel siding on a shed.",
+   "Buying OSB for cladding.",
+   "Checking panel stamps."
+  ],
+  "tips": [
+   "Check the grade stamp.",
+   "Use a product intended for siding."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.10.2": {
+  "summary": "O-2 OSB must be at least 6.0 mm thick directly on sheathing. O-1 OSB and R-1 waferboard must be at least 7.9 mm directly on sheathing, or 9.5 mm at 400 mm supports and 12.7 mm at 600 mm supports on framing or furring.",
+  "details": "Thickness depends on grade and support. O-2 grade OSB: at least 6.0 mm (about ¼ in) on sheathing, and on framing or furring follow the plywood Table 9.27.8.2. O-1 OSB and R-1 waferboard: at least 7.9 mm (about 5/16 in) on sheathing. Directly on framing or furring, they need at least 9.5 mm (about 3/8 in) with supports at 400 mm (16 in) o.c. or less, and 12.7 mm (½ in) with supports at 600 mm (24 in) or less. For example, O-1 OSB on studs at 600 mm needs 12.7 mm panels.",
+  "commonScenarios": [
+   "OSB siding on studs.",
+   "OSB over sheathing.",
+   "Choosing panel thickness."
+  ],
+  "tips": [
+   "Check the panel's grade first.",
+   "Match thickness to support spacing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.10.3": {
+  "summary": "OSB and waferboard panel cladding needs all edges supported and primed or sealed, at least 3 mm gaps between sheets, battens or sealant over unmatched vertical joints, and horizontal joints lapped 25 mm or flashed.",
+  "details": "Support all panel edges and treat them with primer or sealer. Leave at least 3 mm (about 1/8 in) between sheets. Protect unmatched vertical joints with batten strips or sealant. Lap horizontal joints at least 25 mm (1 in) or flash them. OSB edges soak up water readily, so edge sealing before installation matters. For example, prime every cut edge before fastening the panel, set a 3 mm spacer between sheets, and cover vertical joints with battens.",
+  "commonScenarios": [
+   "OSB panel siding.",
+   "Sealing cut edges.",
+   "Joints between sheets."
+  ],
+  "tips": [
+   "Prime all edges before installing.",
+   "Use a 3 mm spacer between panels."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.10.4": {
+  "summary": "At least 3 mm clearance must be left between OSB or waferboard cladding and door or window frames.",
+  "details": "Leave at least 3 mm (about 1/8 in) between OSB or waferboard cladding and door or window frames, so swelling does not push on the frame and moisture does not wick across. The gap is normally sealed with exterior sealant per 9.27.4. For example, when cutting a panel around a window, hold it 3 mm off the frame and then caulk the gap. A tight fit without clearance can crack paint and leave an open path for water if the board swells.",
+  "commonScenarios": [
+   "OSB siding around windows.",
+   "Fitting siding at doors.",
+   "Re-siding next to frames."
+  ],
+  "tips": [
+   "Use a 3 mm spacer.",
+   "Seal the gap after fitting."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.11.1": {
+  "summary": "Steel sheet cladding, including strip siding, flashing and trim, must be at least 0.33 mm thick and meet CSSBI 23M. Aluminum strip siding must meet CAN/CGSB-93.2-M, and aluminum sheet 93.1-M at 0.58 mm (0.46 mm if backed).",
+  "details": "Steel cladding, including horizontal and vertical strip siding, flashing and trim, must be at least 0.33 mm (about 0.013 in) thick and conform to CSSBI 23M. Aluminum strip siding with its flashing and trim must conform to CAN/CGSB-93.2-M. Aluminum sheet cladding must conform to CAN/CGSB-93.1-M and be at least 0.58 mm (about 0.023 in) thick, or 0.46 mm (about 0.018 in) where the siding is supported by backing or sheathing. For example, unbacked aluminum sheet on a shed needs 0.58 mm, while the same product over sheathing can be 0.46 mm.",
+  "commonScenarios": [
+   "Steel siding on a house.",
+   "Aluminum sheet on a shed.",
+   "Replacing aluminum siding."
+  ],
+  "tips": [
+   "Check the product's standard and thickness.",
+   "Allow thicker metal where it is unsupported."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.12.1": {
+  "summary": "Vinyl siding must meet ASTM D3679, insulated vinyl siding ASTM D7793, and rigid vinyl soffits ASTM D4477. Any required flame-spread rating is determined under CAN/ULC-S102.2.",
+  "details": "Vinyl siding must conform to ASTM D3679, insulated vinyl siding to ASTM D7793 and rigid vinyl soffits to ASTM D4477. Where a flame-spread rating is required, such as near a property line, it is measured by CAN/ULC-S102.2. This article does not say when a rating is required, since that comes from other parts of the Code. For example, check the packaging for the ASTM number, and for any wall near a property line ask the manufacturer for the flame-spread rating data.",
+  "commonScenarios": [
+   "Buying vinyl siding.",
+   "Vinyl soffit and fascia.",
+   "Siding near a property line."
+  ],
+  "tips": [
+   "Check the ASTM designation on the box.",
+   "Ask for flame-spread data if the wall needs it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.12.2": {
+  "summary": "Vinyl and insulated vinyl siding must be attached in accordance with Subsection 9.27.5.",
+  "details": "This article sends you to 9.27.5 for fastening vinyl siding. That Subsection covers fastening to framing or sheathing, fastener spacing, the 32 mm minimum penetration into framing (or through the nail-holding base), and placing nails in the centre of the nail hem slots so the siding can expand and contract. It gives no new numbers of its own. For example, a vinyl siding installer should drive nails in the slot centres, not tight, and use nails long enough to reach the framing by at least 32 mm.",
+  "commonScenarios": [
+   "Installing vinyl siding.",
+   "Fixing buckled siding.",
+   "Checking nail length over foam."
+  ],
+  "tips": [
+   "Use nails long enough for 32 mm framing penetration.",
+   "Leave nails slightly loose in the slots."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.13.1": {
+  "summary": "Polypropylene siding must conform to ASTM D7254. Any required flame-spread rating is determined under CAN/ULC-S102.2.",
+  "details": "Polypropylene siding must conform to ASTM D7254. Where a flame-spread rating is required, it is determined in accordance with CAN/ULC-S102.2. The article does not say when a rating is needed, which comes from other parts of the Code. For example, check the packaging for the ASTM number before buying, and ask the manufacturer for the flame-spread rating if the wall is near a property line or otherwise requires a rating.",
+  "commonScenarios": [
+   "Buying polypropylene siding.",
+   "Siding near a property line.",
+   "Checking product labels."
+  ],
+  "tips": [
+   "Check the ASTM D7254 designation.",
+   "Request flame-spread data when needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.13.2": {
+  "summary": "Polypropylene siding must be attached in accordance with Subsection 9.27.5.",
+  "details": "This article refers to 9.27.5 for fastening polypropylene siding. That Subsection covers fastener spacing (for example a 400 mm maximum for polypropylene in Table 9.27.5.4.-A), fasteners placed in the centre of the nail hem slots and penetration of at least 32 mm into the framing or through the nail-holding base. For example, nail in the centre of each slot, leave the nails slightly loose and check the spacing against the table.",
+  "commonScenarios": [
+   "Installing polypropylene siding.",
+   "Checking nail spacing.",
+   "Replacing damaged siding."
+  ],
+  "tips": [
+   "Space fasteners at no more than 400 mm.",
+   "Centre nails in the slots."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.14.1": {
+  "summary": "Subsection 9.27.14 covers EIFS within CAN/ULC-S716.1 that have a drainage cavity at least 6 mm deep with an open area of at least 13% of a full-size panel. Other EIFS must comply with Part 5.",
+  "details": "These prescriptive rules for exterior insulation finish systems (EIFS, sometimes called synthetic stucco) only apply where the system is within the scope of CAN/ULC-S716.1 and has a geometrically defined drainage cavity at least 6 mm (about ¼ in) deep, with open area at least 13% of the area of a full-size EIFS panel. EIFS that do not meet both conditions, such as those without a drainage cavity, must comply with Part 5. For example, a barrier-type EIFS with no drainage cavity falls outside this Subsection.",
+  "commonScenarios": [
+   "Choosing an EIFS for a house.",
+   "Checking whether a system has a drainage cavity.",
+   "Re-cladding with EIFS."
+  ],
+  "tips": [
+   "Ask the manufacturer for the cavity depth and open area.",
+   "Plan for Part 5 design if the system lacks a drainage cavity."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.14.2": {
+  "summary": "EIFS materials must conform to CAN/ULC-S716.1. The substrate must be compatible with the system and meet the Section 9.23 structural requirements for sheathing.",
+  "details": "All components of the EIFS must conform to CAN/ULC-S716.1. The substrate it is installed on must be compatible with that particular system and must meet the structural requirements for sheathing materials in Section 9.23. For example, an EIFS manufacturer may specify certain exterior gypsum sheathing or approved panels, and using a different substrate may not be compatible. Check the manufacturer's specifications for the allowed substrates and confirm the sheathing satisfies Section 9.23.",
+  "commonScenarios": [
+   "Choosing sheathing for EIFS.",
+   "Re-cladding over an existing wall.",
+   "Checking product certification."
+  ],
+  "tips": [
+   "Use only the substrates the manufacturer lists.",
+   "Keep certification documents on site."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.27.14.3": {
+  "summary": "EIFS design must comply with CAN/ULC-S716.3 and installation with CAN/ULC-S716.2.",
+  "details": "Design of the EIFS must follow CAN/ULC-S716.3, the standard for design and application, and installation must follow CAN/ULC-S716.2, which covers installing EIFS components and the water-resistive barrier. In practice EIFS is a specialty system installed by trained applicators who follow these standards and the manufacturer's details at windows, doors and other penetrations. For example, a homeowner planning EIFS should hire a contractor who works to S716.2 and ask for the manufacturer's detail drawings for openings.",
+  "commonScenarios": [
+   "Hiring an EIFS contractor.",
+   "Detailing windows in EIFS.",
+   "Checking an installation."
+  ],
+  "tips": [
+   "Hire an installer familiar with CAN/ULC-S716.2.",
+   "Get the manufacturer's detail drawings."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

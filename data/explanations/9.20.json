@@ -1,0 +1,996 @@
+{
+  "9.20.1.1": {
+    "summary": "This Section covers unreinforced masonry and masonry veneer walls above ground up to 11 m (about 36 ft) high, and flat insulating concrete form walls up to 2 storeys and 3 m floor-to-floor. Taller or larger walls need engineered design.",
+    "details": "Section 9.20 is the prescriptive route for above-ground masonry. It applies to unreinforced masonry and veneer walls built on the foundation up to 11 m (about 36 ft) high, as long as the roof or floor above the first storey is not concrete. It also applies to flat ICF walls with floor-to-floor height up to 3 m (about 9 ft 10 in), in buildings of no more than 2 storeys, where the seismic value Sa(0.2) is not over 0.4. A wall outside those limits, or one engineered for specified loads, falls under Subsection 4.3.2 instead. A typical 2-storey brick-veneer house fits easily inside the first limit.",
+    "commonScenarios": [
+      "A 2-storey house with brick veneer over wood framing.",
+      "A 2-storey ICF house with 2.7 m floor-to-floor walls in a low-seismic area.",
+      "A three-storey block building with concrete floors that needs an engineered design."
+    ],
+    "tips": [
+      "Check the seismic Sa(0.2) value for your site before choosing ICF walls.",
+      "If any limit is exceeded, get a designer to work to Subsection 4.3.2."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.1.2": {
+    "summary": "In higher seismic areas, loadbearing masonry must be reinforced. It applies where Sa(0.2) is over 0.55 for masonry buildings over 1 storey, and where it is over 0.35 up to 0.55 for 3-storey masonry buildings.",
+    "details": "In areas with stronger expected earthquake shaking, unreinforced loadbearing masonry is not enough. Where Sa(0.2) is greater than 0.55, loadbearing masonry elements in buildings taller than 1 storey must have at least the minimum reinforcement set by Subsection 9.20.15. Where Sa(0.2) is over 0.35 but not over 0.55, the same applies to 3-storey masonry buildings. The rule is based on the seismic value for the building's location, which your municipality or designer can confirm. A 2-storey block house in a lower-seismic area is not caught by the second condition.",
+    "commonScenarios": [
+      "A 2-storey loadbearing block house in a high seismic location.",
+      "A 3-storey masonry building where Sa(0.2) is 0.4.",
+      "A single-storey masonry garage in any location."
+    ],
+    "tips": [
+      "Look up Sa(0.2) for your municipality early, before the wall design is set.",
+      "Use Subsection 9.20.15 to size the reinforcement."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.1": {
+    "summary": "Masonry units must meet one of the listed standards: ASTM C73, C126 or C212, CAN/CSA-A82, or CSA A165.1, A165.2 or A165.3 for concrete block, brick and prefaced units.",
+    "details": "Brick, block and tile used in walls must be made to one of the listed standards. These cover calcium silicate (sand-lime) brick, glazed structural clay facing tile and brick, structural clay facing tile, fired clay or shale brick, concrete block, concrete brick and prefaced concrete units. In practice this means buying units from a supplier who can show the product is made to the relevant standard, usually printed on the delivery sheet or packaging. Decorative or imported units with no standard marking are a risk at inspection.",
+    "commonScenarios": [
+      "Ordering concrete block for a garage or addition.",
+      "Buying clay brick for a veneer wall.",
+      "Using imported decorative brick without a standard label."
+    ],
+    "tips": [
+      "Keep the supplier's spec sheet showing the standard for each unit type.",
+      "Ask for the standard by name when ordering."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.2": {
+    "summary": "Reused bricks must be clean of old mortar, soot and other coatings, and must still meet the same masonry unit standards as new brick.",
+    "details": "Salvaged brick can be used, but it has to be cleaned down to the bare brick. Old mortar, soot or any surface coating must be removed, because they stop new mortar from bonding. The brick must also conform to the unit standards in Article 9.20.2.1, so antique brick of unknown quality may not qualify without evidence. For example, bricks from a demolished chimney need the old mortar chipped off and the soot removed before they go into a new wall.",
+    "commonScenarios": [
+      "Reusing bricks from a demolished wall in an addition.",
+      "Matching old brick on a house repair.",
+      "Using soot-covered chimney brick for a garden wall attached to the house."
+    ],
+    "tips": [
+      "Clean bricks well before laying; mortar will not stick to dirty surfaces.",
+      "Check that salvaged brick can be shown to meet a listed standard."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.3": {
+    "summary": "Glass blocks cannot carry loads and cannot be used in fireplaces or chimneys.",
+    "details": "Glass block is only allowed as non-structural infill. It must not be used as loadbearing units, so it cannot hold up beams, floors or masonry above. It also cannot be used in the construction of a fireplace or chimney. A glass block window panel in a wall is fine if a lintel or other framing carries the load around it. Reinforcement and mortar rules for glass block are given in Articles 9.20.9.6 and 9.20.3.2.",
+    "commonScenarios": [
+      "Installing a glass block window in a basement or bathroom wall.",
+      "Building a glass block wall section between rooms.",
+      "Proposing glass block as a decorative part of a fireplace surround."
+    ],
+    "tips": [
+      "Make sure a lintel carries the load over any glass block panel.",
+      "Keep glass block out of fireplace and chimney construction."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.4": {
+    "summary": "Masonry made with cellular concrete must not be used in contact with soil or exposed to the weather.",
+    "details": "Cellular (lightweight aerated) concrete is not allowed to be in contact with the soil or exposed to the weather, so it cannot be used for foundations, below-grade walls or as an exposed exterior surface. Table 9.20.2.7 reinforces this by marking cellular blocks as not permitted where exposed to weather. In practice, cellular block is limited to protected locations such as interior partitions. If you are unsure whether a wall will be exposed or in contact with soil, choose regular concrete block instead.",
+    "commonScenarios": [
+      "Using cellular block for interior partition walls.",
+      "Proposing cellular block for a foundation or retaining wall.",
+      "Leaving cellular block as the finished exterior surface."
+    ],
+    "tips": [
+      "Keep cellular block out of soil contact and out of the weather.",
+      "Use regular concrete block if exposure is uncertain."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.5": {
+    "summary": "Stone used in masonry must be sound and durable.",
+    "details": "The code sets no numeric test for stone here. It only requires that it be sound and durable, meaning it should not crumble, split or break down with weather and freeze-thaw. In practice the inspector will look at its condition. Soft, flaking or heavily cracked stone is a problem. Local fieldstone or quarried stone with a good track record in Ontario winters is normally what is meant.",
+    "commonScenarios": [
+      "Building a fieldstone veneer on an addition.",
+      "Reusing old stone from a demolished wall.",
+      "Buying quarried stone for a front entry feature."
+    ],
+    "tips": [
+      "Reject stone that is flaking, crumbling or cracked.",
+      "Ask the supplier about its freeze-thaw performance."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.6": {
+    "summary": "Concrete blocks exposed to the weather must meet the density and water absorption of concrete types A, B, C or D in CSA A165.1.",
+    "details": "Blocks used outside need to be made for it. The article requires their density and water absorption to match types A, B, C or D in CSA A165.1. The actual limits are in that standard and not in this article. For a homeowner this means asking the supplier for blocks rated for exterior exposure, rather than the cheapest interior-grade block. Strength minimums for exposed block are in Table 9.20.2.7.",
+    "commonScenarios": [
+      "Using block for an exposed garage or retaining-style wall.",
+      "Building a block wall for a garden structure attached to the house.",
+      "Choosing between interior and exterior block at a supply yard."
+    ],
+    "tips": [
+      "Ask your supplier for block that meets CSA A165.1 type A, B, C or D.",
+      "Keep delivery documents showing the block type."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.2.7": {
+    "summary": "Concrete blocks must reach minimum compressive strength: 15 MPa if exposed to weather, 10 MPa if not. Cellular blocks are not permitted outside, and need 4 MPa (loadbearing) or 2 MPa (non-loadbearing) indoors.",
+    "details": "Table 9.20.2.7 sets the minimum strength over the net area. Solid or hollow concrete blocks need 15 MPa (about 2,200 psi) exposed to weather and 10 MPa (about 1,450 psi) when not exposed. Solid loadbearing cellular blocks need 4 MPa and non-loadbearing cellular blocks 2 MPa, and neither is permitted where exposed to weather. For example, a block wall that forms the visible exterior of a garage needs 15 MPa block, while an interior block wall can use 10 MPa block.",
+    "commonScenarios": [
+      "Choosing block for an exposed exterior wall.",
+      "Building an interior loadbearing block wall.",
+      "Using lightweight cellular block for interior partitions."
+    ],
+    "tips": [
+      "Check the strength rating printed on the block pallet or spec sheet.",
+      "Do not use cellular block on any exposed surface."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.3.1": {
+    "summary": "Mortar and grout materials must meet CAN/CSA-A179. Water and sand must be clean, lime must be hydrated, and lime putty must be slaked at least 24 h (quicklime) or soaked 12 h (hydrated lime).",
+    "details": "Cement and aggregates for mortar and grout must comply with CAN/CSA-A179. Water and sand have to be clean and free of significant amounts of harmful material such as clay, silt or organic matter. Lime must be hydrated, not quicklime used directly. If you make lime putty, quicklime must slake in water for at least 24 hours, or hydrated lime must soak for at least 12 hours. Bagged, pre-blended mortar is the easy way to meet this.",
+    "commonScenarios": [
+      "Mixing mortar on site for a block wall.",
+      "Using bagged pre-blended mortar mix.",
+      "Making lime putty for heritage repointing."
+    ],
+    "tips": [
+      "Use bagged mortar that states CSA A179 compliance.",
+      "Use clean, washed sand and potable water."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.3.2": {
+    "summary": "Mortar type is set by Table 9.20.3.2.-A (for example Type S for loadbearing exterior walls, Type N for interior walls). Mix proportions are in Tables B and C. Mortar must be placed within 1.5 h at 25°C or higher, or 2.5 h below 25°C.",
+    "details": "Pick the mortar type from Table 9.20.3.2.-A: Type S for exterior loadbearing walls and for foundation walls and chimneys at or below ground, Type N or S for exterior non-loadbearing walls, parapets, chimneys and veneer above ground, and Type N for interior walls. Glass block uses Type S Portland cement-lime outside, or Type S or N when protected. Mix within the proportions in Tables B and C. Mortar must be used within 1.5 hours of mixing at 25°C (77°F) or higher, or within 2.5 hours below that. Mortar with set-control admixtures must be made at a batching plant.",
+    "commonScenarios": [
+      "Mixing mortar for a brick veneer wall on a hot summer day.",
+      "Choosing mortar for a loadbearing exterior block wall.",
+      "Setting glass blocks in an exterior wall."
+    ],
+    "tips": [
+      "Discard mortar that is past its time limit.",
+      "Check Table 9.20.3.2.-A for the element you are building."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.4.1": {
+    "summary": "Mortar joints in clay brick and concrete block must be 10 mm (about 3/8 in) thick, with tolerance of -5 mm to +10 mm.",
+    "details": "The standard joint thickness is 10 mm (about 3/8 in) for burned clay brick and concrete masonry units. Head and bed joints may vary from 5 mm thinner to 10 mm thicker than that, so the allowed range is 5 mm to 20 mm. Joints that are consistently thicker or thinner suggest poor layout or unit sizes that do not match. For example, a mason fitting a course to a window sill can adjust joint thickness within that range, but not beyond it.",
+    "commonScenarios": [
+      "Laying a block wall to a set course height.",
+      "Fitting brick courses to a window sill height.",
+      "Inspecting a finished veneer wall with uneven joints."
+    ],
+    "tips": [
+      "Use a story pole to keep joint thickness consistent.",
+      "Plan course heights around openings to avoid oversized joints."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.4.2": {
+    "summary": "Hollow masonry units need mortar on both inner and outer face shells. Solid units need full head and bed joints, except open head joints left for weep holes and ventilation.",
+    "details": "For hollow block, mortar goes on the head and bed joints of both the inside and outside face shells. Vertical webs must sit in a full bed of mortar at the starting course, in all courses of columns, and wherever they are next to cells or cavities to be grout-filled. Solid brick or block needs full mortar on head and bed joints, except for head joints deliberately left open as weep holes or ventilation. Skipping mortar (furrowing) weakens the wall and lets water in.",
+    "commonScenarios": [
+      "Starting the first course of a block wall.",
+      "Laying a grouted block wall with filled cells.",
+      "Laying brick veneer with weep holes."
+    ],
+    "tips": [
+      "Use a full mortar bed under the starting course and under grouted cells.",
+      "Do not furrow the bed joint; it lets water through."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.5.1": {
+    "summary": "Masonry must sit on masonry, concrete or steel. Masonry veneer may also sit on a wood-frame foundation built to Sentence 9.15.2.4.(1). A masonry wall must be at least as thick as the wall it supports.",
+    "details": "Masonry cannot be supported on ordinary wood framing. It must bear on masonry, concrete or steel. The one exception is masonry veneer, which may be supported on wood-frame foundations built to Sentence 9.15.2.4.(1). Also, each masonry wall must be at least as thick as the wall it supports, except for the corbelling allowance for cavity walls in Article 9.20.12.2. For example, a 190 mm block wall cannot sit on a thinner 140 mm foundation wall without a permitted detail.",
+    "commonScenarios": [
+      "Placing brick veneer on a concrete foundation wall.",
+      "Adding a masonry fireplace base.",
+      "Putting a masonry wall on a steel beam."
+    ],
+    "tips": [
+      "Check the foundation width before ordering masonry units.",
+      "Use steel or concrete support for any masonry not on a foundation."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.5.2": {
+    "summary": "Masonry above openings must be carried by steel or reinforced concrete lintels, or masonry arches, designed for the load. Steel angle lintel sizes come from Table 9.20.5.2.-A (masonry) or -B (veneer).",
+    "details": "Anything over a door or window opening needs support: a steel lintel, reinforced concrete lintel or masonry arch designed for the loads above. Where steel angles are used, Table 9.20.5.2.-A gives angle sizes based on clear span, wall thickness and floor load, and Table 9.20.5.2.-B applies to masonry veneer. The tables in the source are partly garbled, so use the published table for sizes. For example, a brick veneer over a 1.5 m (about 5 ft) window needs a lintel chosen from Table B.",
+    "commonScenarios": [
+      "Choosing a lintel for a window in a brick veneer wall.",
+      "Opening up a masonry wall for a new door.",
+      "Building a masonry arch over a doorway."
+    ],
+    "tips": [
+      "Select the lintel from the official table using span and load.",
+      "Make sure lintel ends have enough bearing on the wall."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.6.1": {
+    "summary": "Solid masonry exterior walls must be at least 140 mm (about 5½ in) thick at the top storey or in 1-storey buildings (up to 2.8 m at eaves, 4.6 m at gable peaks). Lower storeys of 2- and 3-storey buildings need at least 190 mm (7½ in).",
+    "details": "For non-cavity masonry walls, the top storey (or a 1-storey building) needs at least 140 mm (about 5½ in), provided walls are no higher than 2.8 m (about 9 ft 2 in) at the eaves and 4.6 m (about 15 ft) at gable peaks. The bottom storey of a 2-storey building, and bottom 2 storeys of a 3-storey building, need at least 190 mm (about 7½ in). Walls made of more than one wythe need each wythe to be at least 90 mm (about 3½ in) thick. Example: a 2-storey block house needs 190 mm block on the main floor.",
+    "commonScenarios": [
+      "Building a 2-storey house with block walls.",
+      "Building a single-storey masonry garage.",
+      "Building a double-wythe brick wall."
+    ],
+    "tips": [
+      "Use 190 mm block for the ground storey of a 2-storey masonry house.",
+      "Check eave and gable heights when using 140 mm walls."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.6.2": {
+    "summary": "Cavity walls need units at least 90 mm wide (raked joints) or 75 mm (unraked), a cavity 50 to 150 mm wide, and a minimum overall thickness of 230 mm for the top 7.6 m and 330 mm below that.",
+    "details": "Each leaf of a cavity wall must be at least 90 mm (about 3½ in) wide when joints are raked, or 75 mm (about 3 in) when not raked. The cavity itself must be between 50 mm (2 in) and 150 mm (6 in) wide. Overall wall thickness above the supporting base must be at least 230 mm (about 9 in) for the top 7.6 m (about 25 ft) and 330 mm (about 13 in) below that. If 75 mm units are used, the wall above the foundation cannot exceed 6 m (about 19 ft 8 in) high.",
+    "commonScenarios": [
+      "Designing a brick-and-block cavity wall.",
+      "Using thin 75 mm brick leaves.",
+      "Building a tall 2-storey cavity wall."
+    ],
+    "tips": [
+      "Measure the cavity width at the design stage.",
+      "Keep the cavity clear of mortar so it can drain."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.6.3": {
+    "summary": "Interior masonry wall thickness depends on the maximum support spacing in Sentences 9.20.10.1.(2) and (3). Non-loadbearing interior masonry walls must also be at least 65 mm (about 2½ in) thick.",
+    "details": "The thickness of a loadbearing interior masonry wall is set by how far apart its lateral supports are. For example, the spacing limits are in Article 9.20.10.1: 20 times the wall thickness for loadbearing walls and 36 times for interior non-loadbearing walls. Non-loadbearing interior walls must also be at least 65 mm (about 2½ in) thick, regardless of the spacing calculation. A longer unsupported wall needs more thickness.",
+    "commonScenarios": [
+      "Building a block partition in a basement or garage.",
+      "Building an interior loadbearing masonry wall.",
+      "Choosing block width for a tall interior wall."
+    ],
+    "tips": [
+      "Work out support spacing first, then pick the thickness.",
+      "Never go below 65 mm for non-loadbearing walls."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.6.4": {
+    "summary": "Masonry veneer must be solid units at least 70 mm (about 2¾ in) thick, with at least a 25 mm (1 in) air space over wood frame. Veneer under 90 mm thick must have unraked joints.",
+    "details": "Unless each unit is individually supported by the backing, masonry veneer must be solid units at least 70 mm (about 2¾ in) thick. Over wood-frame walls it needs at least a 25 mm (1 in) air space behind it. Veneer thinner than 90 mm (about 3½ in) must have unraked (flush or tooled, not recessed) joints. Veneer where each unit is individually supported by the backing, such as thin stone or brick slips, must be designed under Subsection 4.3.2.",
+    "commonScenarios": [
+      "Adding standard brick veneer to a wood-frame house.",
+      "Installing thin brick or stone veneer fastened to backing.",
+      "Finishing 70 mm brick with raked joints."
+    ],
+    "tips": [
+      "Keep a 25 mm gap behind veneer for drainage.",
+      "Do not rake joints on thin veneer."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.6.5": {
+    "summary": "A parapet must be no taller than 3 times its thickness above the roof, be solid masonry from the top down to at least 300 mm (12 in) below the roof, and have hollow-unit cells filled.",
+    "details": "The height of a parapet wall above the roof must not exceed 3 times its thickness. For a 190 mm (7½ in) parapet, that is about 570 mm (22½ in). The parapet must be solid masonry from the top down to at least 300 mm (about 12 in) below the adjacent roof. If semi-solid or hollow units are used, the cells must be filled with mortar, grout or concrete. Parapets also need flashing over the back and top (Article 9.20.13.3).",
+    "commonScenarios": [
+      "Building a parapet on a flat-roof garage.",
+      "Raising an existing parapet.",
+      "Using hollow block for a parapet wall."
+    ],
+    "tips": [
+      "Check the height-to-thickness ratio before building up a parapet.",
+      "Fill block cells in the parapet solid."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.6.6": {
+    "summary": "Precast concrete and natural or artificial stone slab and panel facings must meet Subsection 4.3.2.",
+    "details": "This article does not give simple prescriptive rules for slab or panel facings. It sends you to Subsection 4.3.2, which covers structural design. In practice, stone or precast panels fixed to a wall as facing need an engineered or manufacturer-supported design for their attachment and loads. A stone slab on a house front is an example.",
+    "commonScenarios": [
+      "Fastening stone slabs to the front of a house.",
+      "Using precast concrete panels as cladding.",
+      "Adding large-format stone facing."
+    ],
+    "tips": [
+      "Get the supplier's or an engineer's attachment design.",
+      "Expect the designer to work from Subsection 4.3.2."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.7.1": {
+    "summary": "A chase or recess in a masonry wall can be no deeper than one-third of the wall thickness and no wider than 500 mm (about 20 in), unless an exception applies.",
+    "details": "A chase is a groove for pipes or wires, and a recess is a niche cut or built into the wall. Normally the depth must not exceed one-third of the wall thickness and the width must not exceed 500 mm (about 20 in). Exceptions are in Sentence 9.20.7.2.(2) and Article 9.20.7.4. For example, a 190 mm (7½ in) wall can have a chase no deeper than about 63 mm (2½ in).",
+    "commonScenarios": [
+      "Running a plumbing pipe in a block wall.",
+      "Creating a niche for a built-in cabinet.",
+      "Chasing a wide channel for electrical conduit."
+    ],
+    "tips": [
+      "Plan service routes before the wall is built.",
+      "Keep chases shallow and narrow."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.7.2": {
+    "summary": "No chases or recesses are allowed in masonry walls 190 mm (7½ in) thick or less, except recesses up to 100 mm deep, 750 mm high and 500 mm wide.",
+    "details": "Walls 190 mm (about 7½ in) thick or less cannot have chases or recesses, unless Article 9.20.7.4 applies. The exception: recesses are allowed in 190 mm walls if they are no more than 100 mm (about 4 in) deep, 750 mm (about 30 in) high and 500 mm (about 20 in) wide. This is to keep thin walls strong. A typical standard block wall is 190 mm, so chasing for pipes is generally not allowed.",
+    "commonScenarios": [
+      "Cutting a pipe chase into a 190 mm block wall.",
+      "Building a small niche in a block wall.",
+      "Running wire inside a thin masonry wall."
+    ],
+    "tips": [
+      "Run services in a separate furred wall instead of chasing thin masonry.",
+      "Keep recesses under the stated sizes."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.7.3": {
+    "summary": "Chases and recesses must be at least 4 times the wall thickness apart and at least 600 mm (about 24 in) from any pilaster, cross wall, buttress or other lateral support.",
+    "details": "Chases and recesses must be spaced at least 4 times the wall thickness from each other, so a 190 mm wall needs 760 mm (about 30 in) between them. They must also be at least 600 mm (about 24 in) away from any pilaster, cross wall, buttress or other vertical element giving the wall lateral support. This prevents weak zones from lining up. Example: two niches in a 190 mm wall must be at least 760 mm apart.",
+    "commonScenarios": [
+      "Placing two recesses along a block wall.",
+      "Locating a pipe chase near a cross wall.",
+      "Planning niches near a pilaster."
+    ],
+    "tips": [
+      "Mark chase locations on the plan and check spacing.",
+      "Stay 600 mm from supporting elements."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.7.4": {
+    "summary": "A chase or recess that exceeds the size and spacing limits is treated as an opening, and masonry above it must be supported by a lintel or arch.",
+    "details": "If a chase or recess is too large or too close together under Articles 9.20.7.1 to 9.20.7.3, the code treats it as an opening. Any masonry above must then be supported by a lintel or arch as in Article 9.20.5.2. This lets you build a large niche or channel, but only with proper support above it. For example, a 900 mm wide recess in a block wall would need a lintel.",
+    "commonScenarios": [
+      "Building a wide recess in a block wall.",
+      "Making a large service channel in masonry.",
+      "Cutting a deep niche for a fireplace insert."
+    ],
+    "tips": [
+      "Treat oversized recesses as openings and size lintels for them.",
+      "Include the lintel in the plans."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.7.5": {
+    "summary": "Do not cut chases or recesses into walls made with hollow masonry units once the units are in place. Build them in as you go.",
+    "details": "Cutting or chasing completed hollow block or brick weakens the face shells. Any needed chase or recess must be planned and built in during construction, rather than saw-cut afterwards. This is an easy one to break when a plumber or electrician needs a route after the wall is built. Plan services first, or run them in a furred-out wall.",
+    "commonScenarios": [
+      "An electrician wanting to chase a finished block wall.",
+      "A plumber cutting a groove for a pipe.",
+      "Retrofitting a recess in an existing hollow block wall."
+    ],
+    "tips": [
+      "Plan services with the trades before laying block.",
+      "Use surface-mounted or furred routes for later changes."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.8.1": {
+    "summary": "Loadbearing hollow masonry walls supporting roof or floor framing must be capped with at least 50 mm (2 in) of solid masonry or a concrete-filled top course. This can be skipped if framing sits on a wood plate at least 38 by 89 mm.",
+    "details": "Hollow block walls that carry roof or floor framing must have a solid top: at least 50 mm (about 2 in) of solid masonry, or a top course filled with concrete. The cap can be omitted where the roof framing sits on a wood plate at least 38 mm by 89 mm (about 1½ by 3½ in, a 2×4), which spreads the load. A typical garage with a trussed roof on a plate bolted to the wall meets the exception.",
+    "commonScenarios": [
+      "Block garage supporting roof trusses.",
+      "Hollow block wall carrying floor joists.",
+      "Block wall with a bolted wood top plate."
+    ],
+    "tips": [
+      "Fill the top course with concrete or add a solid cap block.",
+      "Use a plate of at least 38 × 89 mm to skip the cap."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.8.2": {
+    "summary": "Joists on cavity walls must bear on solid units at least 57 mm (about 2¼ in) high and not project into the cavity. Roof and ceiling members need solid units that bridge the full wall, or a wood plate at least 38 mm thick bearing 50 mm on each wythe.",
+    "details": "On a cavity wall, floor joists must bear on solid masonry units at least 57 mm (about 2¼ in) high, and must not stick into the cavity. Roof and ceiling framing must bear on either solid units at least 57 mm high that bridge the full wall thickness, or on a wood plate at least 38 mm (about 1½ in) thick that bears at least 50 mm (2 in) on each wythe. Joists poking into the cavity can carry moisture across it.",
+    "commonScenarios": [
+      "Resting floor joists on a brick-and-block cavity wall.",
+      "Resting roof trusses on a cavity wall.",
+      "Using a wood plate across a cavity."
+    ],
+    "tips": [
+      "Keep joists flush with the inner leaf, out of the cavity.",
+      "Use solid units, not hollow, under framing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.8.3": {
+    "summary": "Bearing under beams and joists must be enough to carry the load. Minimum end bearing on masonry is 90 mm (about 3½ in) for beams and 40 mm (about 1½ in) for floor, roof or ceiling joists.",
+    "details": "The bearing area under a beam or joist must be large enough for the load. Beams on masonry need at least 90 mm (about 3½ in) of end bearing, and joists need at least 40 mm (about 1½ in). Those are minimums only, and a heavily loaded beam may need more. Example: a steel or wood beam carrying a floor on a block wall should sit at least 90 mm onto the wall, with a bearing plate if required by the design.",
+    "commonScenarios": [
+      "Setting a beam into a block wall pocket.",
+      "Resting joists on a masonry wall.",
+      "Installing a flush beam on a masonry foundation."
+    ],
+    "tips": [
+      "Make the pocket deep enough for 90 mm bearing.",
+      "Use a bearing plate for heavier loads."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.8.4": {
+    "summary": "Beams and columns on masonry walls or wythes thinner than 190 mm need pilasters, with at least 190 mm of solid masonry or concrete beneath. Concrete pilasters are at least 50 × 300 mm; unit masonry pilasters at least 100 × 290 mm.",
+    "details": "Where a masonry wall or wythe is less than 190 mm (about 7½ in) thick, beams and columns must sit on pilasters. There must be at least 190 mm depth of solid masonry or concrete under the beam or column, and the pilaster must be bonded or tied to the wall. Concrete pilasters must be at least 50 mm by 300 mm (about 2 × 12 in), and unit masonry pilasters at least 100 mm by 290 mm (about 4 × 11½ in). An example is a beam carrying a floor on a 140 mm block wall.",
+    "commonScenarios": [
+      "Setting a beam on a 140 mm block wall.",
+      "Placing a column on a thin masonry wall.",
+      "Building a masonry pilaster."
+    ],
+    "tips": [
+      "Add pilasters where beams land on thin walls.",
+      "Tie pilasters into the wall."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.8.5": {
+    "summary": "Solid masonry veneer resting on a bearing support may overhang no more than one-third of its thickness. For rough stone, use average projection and average thickness.",
+    "details": "Veneer sitting on a ledge or support may not project beyond it by more than one-third of the veneer thickness. For 90 mm (3½ in) brick, that is 30 mm (about 1¼ in). For rough stone, measure the average projection of the units and the average thickness of the veneer. This prevents the veneer from tipping off its support. Note that Article 9.20.12.3 sets separate corbel limits for veneer on a bearing support.",
+    "commonScenarios": [
+      "Brick veneer on a foundation ledge.",
+      "Rough stone veneer on a support.",
+      "Veneer on a steel shelf angle."
+    ],
+    "tips": [
+      "Make sure the ledge is wide enough for the veneer.",
+      "Use average measurements for rough stone."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.9.1": {
+    "summary": "Vertical joints in adjacent courses must be offset, or each wythe must have horizontal joint reinforcement of at least two corrosion-resistant 3.76 mm bars at vertical intervals of at most 460 mm (about 18 in), lapped 150 mm (6 in).",
+    "details": "Masonry is normally laid in a running bond, with vertical joints offset from one course to the next. If instead the joints stack in line (stack bond), each wythe must have horizontal reinforcement of at least two corrosion-resistant steel bars of 3.76 mm diameter in the horizontal joints, spaced no more than 460 mm (about 18 in) vertically. Where reinforcement is spliced, bars must lap at least 150 mm (6 in). Example: a decorative stack-bond brick wall needs this steel in the joints at least every 460 mm of height.",
+    "commonScenarios": [
+      "Laying brick in a decorative stack bond.",
+      "Building a stack-bond block wall.",
+      "Splicing joint reinforcement."
+    ],
+    "tips": [
+      "Use running bond to avoid the extra reinforcement.",
+      "Lap joint reinforcement at least 150 mm."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.9.2": {
+    "summary": "Masonry walls of two or more wythes must have the wythes bonded with masonry units (Article 9.20.9.3) or tied with metal ties (Article 9.20.9.4). Veneer has its own rules in Article 9.20.9.5.",
+    "details": "If a masonry wall is built with two or more layers (wythes), the layers must be held together so they work as one. You can do that with masonry bonding units as described in Article 9.20.9.3 or with metal ties as described in Article 9.20.9.4. Masonry veneer is excluded and follows Article 9.20.9.5. Example: a brick-and-block double wall needs either header bricks or rod ties.",
+    "commonScenarios": [
+      "Building a double-wythe brick wall.",
+      "Building a block and brick wall.",
+      "Choosing between header units and metal ties."
+    ],
+    "tips": [
+      "Pick bonding units or ties early in the design.",
+      "Do not mix up veneer ties and wythe ties."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.9.3": {
+    "summary": "Bonding units must cover at least 4% of the wall surface, be spaced no more than 600 mm for brick or 900 mm o.c. for block or tile, and extend at least 90 mm into adjacent wythes.",
+    "details": "When wythes are joined with masonry bonding units (headers), those units must make up at least 4% of the wall surface area. Spacing must be no more than 600 mm (about 24 in) vertically and horizontally for brick, and 900 mm (about 35½ in) o.c. for block or tile. Each unit must reach at least 90 mm (about 3½ in) into the adjacent wythe. A typical example is header bricks turned crosswise at regular intervals.",
+    "commonScenarios": [
+      "Building a double brick wall with header courses.",
+      "Bonding block to brick.",
+      "Checking header spacing on a wall."
+    ],
+    "tips": [
+      "Mark header positions on the layout.",
+      "Ensure each header reaches 90 mm into the next wythe."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.9.4": {
+    "summary": "Rod-type wythe ties must be corrosion-resistant, at least 17.8 mm², with 50 mm bent ends. Cavity wall wire ties go at most 900 mm apart horizontally and 400 mm vertically, with closer spacing near openings and floor lines.",
+    "details": "Rod ties must be corrosion-resistant, at least 17.8 mm² in section, with at least 50 mm (2 in) bent at right angles at each end, reaching within 25 mm (1 in) of each face, staggered course to course. In non-cavity walls, the space between wythes is mortar-filled, with ties at most 900 mm (about 35½ in) apart horizontally and 460 mm (about 18 in) vertically, closer around openings. In cavity walls, wire ties go no more than 900 mm horizontally and 400 mm (about 16 in) vertically, no more than 600 mm apart within 100 mm of the bottom of floor or roof assemblies, and no more than 900 mm apart within 300 mm of openings.",
+    "commonScenarios": [
+      "Tying the two leaves of a cavity wall.",
+      "Tying wythes of a solid double wall.",
+      "Adding ties near a window opening."
+    ],
+    "tips": [
+      "Place extra ties near openings and at floor lines.",
+      "Use galvanized ties that meet Table 9.20.16.1."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.9.5": {
+    "summary": "Veneer 70 mm (about 2¾ in) or thicker on a bearing support needs ties spaced at most 600 mm vertically and 800 mm horizontally. Straps must be corrosion-resistant, at least 0.76 mm thick and 22 mm wide, and fastened with screws or spiral nails of specified size.",
+    "details": "Veneer ties must be corrosion-resistant straps at least 0.76 mm thick and 22 mm (about 7/8 in) wide, shaped to key into mortar and pre-bent to a right angle within 6 mm of the fastener hole. Fasteners are either No. 8 (4.16 mm) corrosion-resistant wood screws with at least 38 mm (about 1½ in) penetration, or spiral nails at least 76 mm (3 in) long with at least 63 mm (about 2½ in) penetration. Spacing from Table 9.20.9.5 is at most 600 mm (24 in) vertically and 800 mm (about 31½ in) horizontally. Hot-dip galvanized straps must be pre-bent and pre-drilled before galvanizing. Ties may be placed against sheathing if they touch the outer surface and the sheathing is not compressed. Individually-supported veneer follows Subsection 4.3.2.",
+    "commonScenarios": [
+      "Tying brick veneer to a wood stud wall.",
+      "Fastening ties over rigid insulating sheathing.",
+      "Using galvanized straps on veneer."
+    ],
+    "tips": [
+      "Mark the 600 by 800 mm tie grid on the wall.",
+      "Do not over-tighten fasteners into sheathing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.9.6": {
+    "summary": "Glass block needs horizontal reinforcement of two corrosion-resistant 3.76 mm bars or expanded metal strips at least 75 mm wide, at most 600 mm apart vertically for units up to 190 mm high, and in every horizontal joint for taller units. Laps are at least 150 mm.",
+    "details": "Glass block panels need joint reinforcement: two corrosion-resistant bars of at least 3.76 mm diameter, or expanded metal strips at least 75 mm (3 in) wide. For units 190 mm (7½ in) or less in height, reinforcement spacing is at most 600 mm (about 24 in) vertically, and for taller units it goes in every horizontal joint. Reinforcement must lap at least 150 mm (6 in). Example: a panel of 200 mm blocks needs reinforcement in each joint.",
+    "commonScenarios": [
+      "Building a glass block window panel.",
+      "Installing a tall glass block wall.",
+      "Splicing joint reinforcement in a panel."
+    ],
+    "tips": [
+      "Check block height to decide reinforcement spacing.",
+      "Use reinforcement made for glass block."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.10.1": {
+    "summary": "Masonry walls must have lateral support from floors, roofs, intersecting walls or buttresses. Maximum support spacing is 20 times wall thickness for loadbearing and exterior non-loadbearing walls, and 36 times for interior non-loadbearing walls.",
+    "details": "Supports must be at most 20 times the wall thickness apart for all loadbearing walls and exterior non-loadbearing walls. For interior non-loadbearing walls, it is 36 times. For example, a 190 mm (7½ in) loadbearing wall can span 3.8 m (about 12½ ft) between supports. For cavity walls, the thickness counts as the greater of two-thirds of the combined wythe thicknesses or the thicker wythe. Floors and roofs acting as supports must transfer lateral loads to walls approximately at right angles.",
+    "commonScenarios": [
+      "Checking a long garage block wall.",
+      "Sizing a cavity wall for support spacing.",
+      "Using a floor as lateral support."
+    ],
+    "tips": [
+      "Add a cross wall or pilaster if spacing is exceeded.",
+      "Use the cavity wall thickness rule for cavity walls."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.11.1": {
+    "summary": "Where masonry needs lateral support, anchor it to each floor or roof assembly at most 2 m (about 6½ ft) apart using corrosion-resistant anchors at least equal to 40 × 4.76 mm steel straps. Anchors to joists not over 1 m above grade may be omitted.",
+    "details": "Masonry walls requiring lateral support must be anchored to every floor or roof assembly at no more than 2 m (about 6½ ft) intervals. Anchors must be corrosion-resistant, at least the equivalent of 40 mm by 4.76 mm (about 1½ by 3/16 in) steel straps, keyed into the masonry and fastened securely. When joists run parallel to the wall, anchors must extend across at least 3 joists. Anchoring to floor joists not more than 1 m (about 3¼ ft) above grade may be omitted.",
+    "commonScenarios": [
+      "Anchoring a masonry wall to floor joists.",
+      "Anchoring to parallel joists.",
+      "Tying a block wall to a roof."
+    ],
+    "tips": [
+      "Cross at least 3 joists with each anchor for parallel framing.",
+      "Use galvanized anchors."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.11.2": {
+    "summary": "Intersecting walls providing lateral support must be bonded or tied. Bonding needs 50% of adjacent units embedded; ties must be corrosion-resistant steel at least 4.76 × 40 mm, spaced at most 800 mm vertically.",
+    "details": "Walls that meet each other and provide support must be bonded or tied. For bonding, 50% of the adjacent masonry units in the intersecting wall, spread evenly over the height, must be embedded in the supported wall. For ties, use corrosion-resistant metal strapping equal to at least 4.76 mm by 40 mm (about 3/16 by 1½ in), spaced at most 800 mm (about 31½ in) o.c. vertically, and shaped at both ends to key into the masonry. Example: a block cross wall tied to an exterior wall with strap ties every 800 mm.",
+    "commonScenarios": [
+      "Joining two block walls at a corner.",
+      "Tying a partition wall into an exterior wall.",
+      "Bonding an intersecting masonry wall."
+    ],
+    "tips": [
+      "Install the ties as the wall goes up.",
+      "Use galvanized ties."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.11.3": {
+    "summary": "Wood-frame walls meeting masonry must be tied with corrosion-resistant steel rods of at least 4.76 mm diameter, spaced at most 900 mm (about 35½ in) o.c. vertically, anchored to the framing and keyed into the masonry.",
+    "details": "Where a wood-frame wall meets a masonry wall, tie them with rods of at least 4.76 mm (about 3/16 in) diameter that are corrosion-resistant. Spacing is at most 900 mm (about 35½ in) vertically. Each tie is fastened to the wood framing at one end and shaped to key into the masonry at the other. Example: a wood-frame partition joining a block exterior wall in an addition.",
+    "commonScenarios": [
+      "Framing a wall against a block wall.",
+      "Joining a wood-frame addition to a masonry house.",
+      "Tying an interior partition to masonry."
+    ],
+    "tips": [
+      "Place rods into mortar joints as the masonry is built.",
+      "Use corrosion-resistant rods."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.11.4": {
+    "summary": "Wood-frame roofs on exterior masonry walls need anchor bolts at least 12.7 mm (½ in) diameter, at most 2.4 m (8 ft) apart, embedded 90 mm, into a rafter plate at least 38 mm thick. Nailing wall furring to the plate is an alternative.",
+    "details": "Roof systems on exterior masonry walls must be tied down with anchor bolts at least 12.7 mm (½ in) diameter, spaced at most 2.4 m (about 8 ft) apart, embedded at least 90 mm (about 3½ in) into the masonry, and fastened to a rafter plate of lumber at least 38 mm (about 1½ in) thick. Alternatively, the roof can be anchored by nailing the wall furring strips to the side of the rafter plate. Example: a block garage with a trussed roof uses ½ in anchor bolts every 2.4 m.",
+    "commonScenarios": [
+      "Anchoring a truss roof to a block garage.",
+      "Securing rafter plates to a masonry wall.",
+      "Using furring strips nailed to the plate."
+    ],
+    "tips": [
+      "Check bolt spacing and embedment before the roof goes on.",
+      "Use a rafter plate at least 38 mm thick."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.11.5": {
+    "summary": "Masonry cornices, sills and trim that project beyond the wall face must have at least 65% of their mass and at least 90 mm inside the wall, or be anchored with corrosion-resistant anchors.",
+    "details": "Projecting masonry features need enough embedment to stay put. At least 65% of the mass and at least 90 mm (about 3½ in) of the piece must lie within the wall. Otherwise it must be adequately anchored with corrosion-resistant anchors. Example: a stone window sill that projects well out of the wall should have most of its mass inside the wall, or be anchored.",
+    "commonScenarios": [
+      "Installing a stone window sill.",
+      "Adding a masonry cornice.",
+      "Fitting projecting trim stones."
+    ],
+    "tips": [
+      "Check embedment before setting the sill.",
+      "Use galvanized or stainless anchors if the 65% rule cannot be met."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.11.6": {
+    "summary": "Anchor bolts in the top of a masonry pier require the pier to meet Sentence 9.15.2.3.(4) and be capped with at least 200 mm (about 8 in) of concrete or reinforced masonry.",
+    "details": "If you place anchor bolts in the top of a masonry pier, the pier must meet Sentence 9.15.2.3.(4) and be capped with concrete or reinforced masonry at least 200 mm (about 8 in) thick. The cap holds the bolts in place and spreads the load. Example: a block pier on a porch or deck supporting a bolted post base.",
+    "commonScenarios": [
+      "Bolting a post to a masonry pier.",
+      "Anchoring a deck post base to a block pier.",
+      "Capping a block pier."
+    ],
+    "tips": [
+      "Pour the concrete cap at least 200 mm thick.",
+      "Set bolts when the cap is placed."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.12.1": {
+    "summary": "Corbelling must use solid masonry units, each projecting no more than 25 mm (1 in), with a total projection of no more than one-third of the wall thickness.",
+    "details": "Corbelling means stepping masonry out course by course. It must use solid units. Each unit can project at most 25 mm (1 in) beyond the one below, and the total projection cannot exceed one-third of the wall thickness. In a 190 mm (7½ in) wall, that is about 63 mm (2½ in) in total. Example: a decorative brick band that steps out from the wall.",
+    "commonScenarios": [
+      "Building a decorative brick band.",
+      "Corbelling out a chimney base.",
+      "Making a small ledge in a masonry wall."
+    ],
+    "tips": [
+      "Use solid units only for corbels.",
+      "Limit each step to 25 mm."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.12.2": {
+    "summary": "A cavity wall thicker than its foundation must not be corbelled, but may overhang the foundation's outer face by 25 mm (1 in). A unit masonry foundation may be corbelled to meet the inner face, within stated limits.",
+    "details": "A cavity wall wider than the foundation wall below cannot be corbelled, but it may project 25 mm (1 in) past the foundation's outer face, ignoring parging. If the foundation is unit masonry, it may be corbelled to be flush with the inner face of the cavity wall, provided each course projects no more than half the unit height or one-third its thickness, and the total corbel does not exceed one-third of the foundation wall thickness.",
+    "commonScenarios": [
+      "Brick cavity wall on a narrower foundation.",
+      "Corbelling a block foundation to meet the cavity wall.",
+      "Projecting brick past the foundation."
+    ],
+    "tips": [
+      "Choose foundation width to avoid corbelling.",
+      "Stay within the 25 mm overhang."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.12.3": {
+    "summary": "Veneer on a bearing support may project at most 25 mm (1 in) past its base if 90 mm (3½ in) or thicker, and 12 mm (½ in) if thinner. Rough stone may project up to one-third of its bed width, measured as average.",
+    "details": "Veneer resting on a bearing support may extend beyond it by up to 25 mm (1 in) if the veneer is at least 90 mm (about 3½ in) thick, or up to 12 mm (about ½ in) if it is thinner. For rough stone, the average projection of the units can be up to one-third of the bed width beyond the base. Example: standard 90 mm brick veneer may overhang its foundation ledge by 25 mm.",
+    "commonScenarios": [
+      "Brick veneer overhanging a foundation ledge.",
+      "Thin veneer on a narrow ledge.",
+      "Rough stone veneer with uneven projection."
+    ],
+    "tips": [
+      "Keep the overhang to 25 mm for brick and 12 mm for thinner veneer.",
+      "Measure stone projection as an average."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.1": {
+    "summary": "Flashing materials must meet the minimum thicknesses in Table 9.20.13.1 (for example, 0.48 mm aluminum or 0.33 mm galvanized steel exposed). Aluminum touching masonry or concrete must be coated or separated by an impervious membrane.",
+    "details": "Table 9.20.13.1 lists flashing materials and minimum thickness. Exposed: aluminum 0.48 mm, copper 0.46 mm, galvanized steel 0.33 mm, lead 1.73 mm, zinc 0.46 mm. Concealed: copper 0.46 mm, galvanized steel 0.33 mm, lead 1.73 mm, zinc 0.46 mm, polyethylene 0.50 mm, laminated copper or aluminum 0.05 mm, and Type S roll roofing. Aluminum is not listed for concealed use. Aluminum in contact with masonry or concrete must be coated or separated by an impervious membrane.",
+    "commonScenarios": [
+      "Choosing flashing for a brick veneer wall.",
+      "Using aluminum flashing near mortar.",
+      "Selecting concealed flashing behind veneer."
+    ],
+    "tips": [
+      "Coat or isolate aluminum from mortar.",
+      "Check the thickness on the flashing label."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.2": {
+    "summary": "Flashing fasteners must be corrosion-resistant and, for metal flashing, compatible with the flashing metal to avoid galvanic corrosion.",
+    "details": "Nails, screws or clips holding flashing must resist corrosion. When the flashing is metal, the fasteners must also be compatible with it so that the two metals do not corrode each other. For example, use galvanized or stainless fasteners with galvanized flashing, and avoid dissimilar metals. Failures here are slow and often hidden. The article does not name specific fastener types, so check with the flashing supplier.",
+    "commonScenarios": [
+      "Fastening copper flashing.",
+      "Fastening galvanized flashing.",
+      "Selecting nails for aluminum flashing."
+    ],
+    "tips": [
+      "Match fastener metal to flashing metal.",
+      "Avoid plain steel fasteners."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.3": {
+    "summary": "Flashing is required beneath jointed masonry sills, over parapet backs and tops, over glass block panel heads, beneath weep holes, and over window and door heads where the frame top is lower than the eave edge by more than one-quarter of the overhang. Veneer walls need throughwall flashing.",
+    "details": "Install flashing under jointed masonry window sills, over the back and top of parapets, over the head of glass block panels, beneath weep holes, and above window and door openings in exterior walls when the vertical distance from the top of the frame to the bottom of the eave exceeds one-quarter of the horizontal eave overhang. Veneer walls need throughwall flashing so water in the air space goes to the outside. Example: a window under a 600 mm eave overhang with the head more than 150 mm below the eave needs head flashing.",
+    "commonScenarios": [
+      "Flashing a brick veneer window head.",
+      "Flashing a masonry sill.",
+      "Flashing a parapet."
+    ],
+    "tips": [
+      "Run flashing out through the wall face.",
+      "Check eave distance when deciding about head flashing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.4": {
+    "summary": "Flashing under jointed masonry sills and copings, or over openings, must run from the front edge of the masonry up behind the sill or lintel. It may be omitted where an impervious non-jointed coping is used.",
+    "details": "Flashing must extend from the front edge of the masonry and up behind the sill or lintel so that water gets directed outward. Flashing may be omitted where the masonry at a sill or wall top is protected by an impervious non-jointed masonry coping that conforms to Article 9.20.13.12. Example: a single-piece stone sill with drip may not need flashing underneath.",
+    "commonScenarios": [
+      "Flashing under a brick sill.",
+      "Flashing above a lintel.",
+      "Capping a wall with a one-piece stone coping."
+    ],
+    "tips": [
+      "Turn the back edge up behind the wall.",
+      "Use one-piece sills only if they meet Article 9.20.13.12."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.5": {
+    "summary": "Flashing beneath weep holes in cavity walls and veneer over masonry must be bedded at least 25 mm (1 in) in the inside wythe, extend at least 5 mm beyond the outer face of the element below, and slope toward the outside.",
+    "details": "Flashing under weep holes in cavity walls and masonry veneer over masonry backing must be bedded at least 25 mm (1 in) into the inner wythe, extend at least 5 mm (about 3/16 in) beyond the outer face of the building element below it, and slope nominally horizontally toward the outside wythe so water drains out. Example: flashing at the base of a brick cavity wall above the foundation.",
+    "commonScenarios": [
+      "Flashing at the base of a cavity wall.",
+      "Flashing at veneer over block.",
+      "Installing flashing above a shelf angle."
+    ],
+    "tips": [
+      "Slope flashing slightly to the outside.",
+      "Lap flashing into the inner wythe."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.6": {
+    "summary": "Flashing under weep holes in veneer over wood frame must extend from at least 5 mm beyond the outer face below to 150 mm (6 in) up the frame wall, behind any sheathing membrane or insulating sheathing. Veneer over masonry backing follows Article 9.20.13.5.",
+    "details": "For veneer over wood-frame walls, flashing under weep holes must extend from at least 5 mm (about 3/16 in) beyond the outer face of the element below to 150 mm (6 in) up the frame wall. When there is a sheathing membrane or rigid or semi-rigid insulating sheathing with integral membrane, the flashing goes behind it. Concealed flashing thicknesses in Table 9.20.13.1 are allowed. Veneer over masonry backing follows Article 9.20.13.5.",
+    "commonScenarios": [
+      "Flashing at the base of brick veneer on a wood-frame house.",
+      "Flashing with insulating sheathing.",
+      "Flashing over a foundation ledge."
+    ],
+    "tips": [
+      "Lap the membrane over the flashing in shingle fashion.",
+      "Run flashing 150 mm up the wall."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.7": {
+    "summary": "Joints in flashing must be made watertight.",
+    "details": "Any splice or joint in flashing must be watertight, typically by lapping, sealing or soldering depending on material. A leaky flashing joint lets water into the wall at the exact spot it is meant to protect. Check joints especially at corners and ends where flashing sections meet. The code does not say how to make the joint, so follow the flashing manufacturer's method, such as lapping and sealing.",
+    "commonScenarios": [
+      "Joining two lengths of flashing.",
+      "Making corners in flashing.",
+      "Splicing flashing at wall ends."
+    ],
+    "tips": [
+      "Lap and seal flashing joints with a compatible sealant.",
+      "Inspect joints before covering."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.8": {
+    "summary": "Weep holes spaced at most 800 mm (about 31½ in) apart are required at the bottom of cavities in cavity walls and air spaces in veneer walls, including above lintels, and must drain to the exterior.",
+    "details": "Weep holes must be provided at the bottom of cavities in cavity walls and the cavities or air spaces in veneer walls, spaced at most 800 mm (about 31½ in) apart. This includes the space above lintels over windows and doors that must be flashed. They must be located so water collecting in the cavity flows outside. Typically, weep holes are open head joints, or vents or tubes placed in the mortar joints just above the flashing.",
+    "commonScenarios": [
+      "Weep holes at the base of brick veneer.",
+      "Weep holes above window lintels.",
+      "Weep holes in a cavity wall."
+    ],
+    "tips": [
+      "Place weep holes directly above the flashing.",
+      "Do not fill them with mortar or caulk."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.9": {
+    "summary": "Where the interior finish can be damaged by moisture, exterior masonry walls other than cavity walls (and walls under a full-height carport or porch roof) must be parged inside and covered with No. 15 breather-type paper lapped at least 100 mm. Insulation bonded directly to masonry may replace the paper.",
+    "details": "Where interior finishes could be damaged by moisture, exterior solid masonry walls must have their interior surface parged and then covered with No. 15 breather-type asphalt-saturated paper, lapped at least 100 mm (4 in) at joints. Cavity walls and walls protected for their full height by a carport or porch roof are excluded. Flashing must be provided where water collects. The paper can be omitted where insulation that limits water vapour is bonded to the masonry by waterproof adhesive or mortar.",
+    "commonScenarios": [
+      "Finishing the inside of a solid masonry wall.",
+      "Installing furring and drywall on masonry.",
+      "Applying insulation directly to masonry."
+    ],
+    "tips": [
+      "Parge before applying paper.",
+      "Lap paper at least 100 mm."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.10": {
+    "summary": "Cavity walls must be built so mortar droppings cannot bridge the cavity and let rain cross.",
+    "details": "During construction, mortar falls into the cavity and can pile up to form a bridge for water. The wall must be built so that this does not happen. Typical methods include keeping the cavity clean as the wall goes up, using a board or removable strip in the cavity, and keeping weep hole paths open. A blocked cavity is a common cause of damp interior walls.",
+    "commonScenarios": [
+      "Laying the outer brick leaf.",
+      "Cleaning the cavity before closing the wall.",
+      "Using a cavity board while building."
+    ],
+    "tips": [
+      "Clean the cavity as you build.",
+      "Check weep holes are not blocked by mortar."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.11": {
+    "summary": "Caulk the junction of door and window frames with masonry in conformance with Subsection 9.27.4.",
+    "details": "Where frames meet masonry, the joint must be caulked according to Subsection 9.27.4. This keeps rain and air out of the gap between the frame and the masonry opening. The caulking specifics are in that Subsection and not in this article. Example: sealing around a new window installed in a brick wall. Check the joint for gaps before you start.",
+    "commonScenarios": [
+      "Replacing a window in a brick house.",
+      "Installing a door in a masonry opening.",
+      "Resealing old window caulking."
+    ],
+    "tips": [
+      "Use a sealant suited to masonry.",
+      "Re-caulk when old sealant cracks or pulls away."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.13.12": {
+    "summary": "Window and door sills without concealed flashing need an outward slope and a drip at least 25 mm (1 in) from the wall. Openings less than 150 mm (6 in) above ground are exempt.",
+    "details": "If there is no concealed flashing under a window or door sill, the sill must slope outward and have a drip at least 25 mm (1 in) out from the wall surface so water drops clear. The exception is for wall openings located less than 150 mm (about 6 in) above ground level. Example: a masonry sill with a drip groove on its underside.",
+    "commonScenarios": [
+      "Setting a stone sill without flashing.",
+      "Installing a precast concrete sill.",
+      "Detailing a sill with a drip."
+    ],
+    "tips": [
+      "Slope the sill away from the wall.",
+      "Check the drip is cut at least 25 mm from the face."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.14.1": {
+    "summary": "Mortar and masonry must stay at 5°C (41°F) or warmer during installation and for at least 48 h afterward. Frozen materials must not be used in mortar.",
+    "details": "Masonry work needs protection in cold weather. Keep mortar and masonry at no less than 5°C (41°F) while laying, and for at least 48 hours afterward. Do not use frozen materials, such as frozen sand, in the mix. Example: during a late-fall job, heat the work area or use enclosures and blankets to keep the new wall above 5°C for two days.",
+    "commonScenarios": [
+      "Laying brick in November.",
+      "Building a block wall in a cold snap.",
+      "Using sand stored outdoors in winter."
+    ],
+    "tips": [
+      "Cover or enclose new masonry in cold weather.",
+      "Keep sand and water from freezing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.14.2": {
+    "summary": "The top of unfinished masonry exposed to the weather must be covered with waterproofing whenever work is not in progress.",
+    "details": "At the end of the day, or any time work stops, the top of an unfinished wall must be completely covered with waterproofing material, such as a plastic sheet or tarp. This keeps rain from washing mortar out and soaking the wall interior. Example: covering a half-built wall overnight. Open mortar joints and hollow cells left uncovered can fill with water and freeze.",
+    "commonScenarios": [
+      "Stopping work overnight.",
+      "Leaving a masonry wall unfinished over a weekend.",
+      "Waiting for roof framing after building walls."
+    ],
+    "tips": [
+      "Weight down covers so they do not blow away.",
+      "Cover every night, not just when rain is forecast."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.15.1": {
+    "summary": "Where reinforcement is required, use steel with total area at least 0.002 times the wall's horizontal cross-section, with at least one-third placed in each direction (horizontal and vertical).",
+    "details": "When this Section requires reinforcement, the total steel area must be at least 0.002 times the horizontal cross-sectional area of the wall. At least one-third of that steel must run horizontally and at least one-third vertically, with the rest placed in either direction. This is a minimum prescriptive amount, not a structural design. Use it for seismic reinforcement required by Article 9.20.1.2.",
+    "commonScenarios": [
+      "Reinforcing a block wall in a seismic area.",
+      "Sizing steel for a 3-storey masonry building.",
+      "Planning reinforcing for loadbearing walls."
+    ],
+    "tips": [
+      "Work out the wall's cross-sectional area first.",
+      "Split steel between horizontal and vertical directions."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.15.2": {
+    "summary": "Required masonry reinforcement must be installed per the reinforced masonry requirements of CAN/CSA-A371.",
+    "details": "This article sends installers to CAN/CSA-A371 for how reinforcement is placed, covered and grouted. The detailed requirements are in that standard and not in this article. Example: where reinforcement is required in a block wall, the mason follows A371 for bar placement and grouting. This applies only where this Section requires reinforcement, such as in the higher seismic areas described in Article 9.20.1.2. Ask your mason or designer to have the standard on site.",
+    "commonScenarios": [
+      "Placing vertical bars in block cells.",
+      "Grouting reinforced block.",
+      "Installing horizontal reinforcement."
+    ],
+    "tips": [
+      "Have the A371 requirements on site.",
+      "Use the standard for cover and lap details."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.16.1": {
+    "summary": "Carbon steel connectors that must be corrosion-resistant must be galvanized to at least the standards in Table 9.20.16.1, such as Class B2 or 458 g/m² for wire ties, and 610 g/m² for thicker bars and plates.",
+    "details": "Table 9.20.16.1 gives minimum galvanizing: hot-dipped wire ties and continuous reinforcing to ASTM A153 Class B2 or 458 g/m²; hardware and bolts to ASTM A153; strip, plate, bars and rolled sections at least 3.18 mm thick to ASTM A123 at 610 g/m²; and sheet under 3.18 mm to ASTM A123 at 460 g/m² on 0.76 mm material. Buy ties and anchors with the galvanizing marked or documented. Plain electro-galvanized hardware-store ties often do not meet this.",
+    "commonScenarios": [
+      "Buying wire ties for a cavity wall.",
+      "Choosing steel strap anchors.",
+      "Buying anchor bolts for masonry."
+    ],
+    "tips": [
+      "Ask the supplier for hot-dip galvanized to ASTM A153.",
+      "Keep the product data sheet."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.1": {
+    "summary": "Concrete in above-ground flat ICF walls must be at least 140 mm (about 5½ in) thick and the same thickness for the full height of the wall.",
+    "details": "The concrete core in a flat insulating concrete form wall, not counting the foam, must be at least 140 mm (about 5½ in) thick. It must also stay constant from bottom to top of the wall. This limits the use of forms that taper or change thickness. Example: a form with a 150 mm (6 in) concrete core meets the 140 mm minimum, but one with a 100 mm (4 in) core does not.",
+    "commonScenarios": [
+      "Choosing ICF forms for an above-ground wall.",
+      "Ordering a 4 in core form.",
+      "Building a 2-storey ICF house."
+    ],
+    "tips": [
+      "Check the core thickness, not total form thickness.",
+      "Use forms with a uniform core."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.2": {
+    "summary": "Above-grade flat ICF walls need 10M horizontal bars at most 600 mm (24 in) apart, with one within 300 mm of the top, and 10M vertical bars at most 400 mm (16 in) apart, all in the middle third of the wall.",
+    "details": "Horizontal reinforcement is 10M bars with one within 300 mm (12 in) of the wall top and the rest at most 600 mm (about 24 in) o.c. Vertical reinforcement is 10M bars at most 400 mm (about 16 in) o.c. Both are placed in the middle third of the wall thickness. Vertical bars interrupted by an opening must be placed no more than 600 mm from each side of the opening. For example, vertical bars at 400 mm spacing along a 3.6 m (about 12 ft) wall means a bar roughly every 16 in.",
+    "commonScenarios": [
+      "Placing rebar in an ICF wall.",
+      "Reinforcing around a window opening.",
+      "Setting bars in the middle of the core."
+    ],
+    "tips": [
+      "Use rebar chairs or clips to hold bars in the middle third.",
+      "Check spacing before the pour."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.3": {
+    "summary": "Non-loadbearing flat ICF walls: no openings within 1 200 mm (about 47 in) of corners, at least 200 mm concrete over openings, extra 10M bars around wider openings, and total opening width no more than 70% of wall length.",
+    "details": "In non-loadbearing flat ICF walls, no opening may be within 1 200 mm (about 47 in) of inside or outside corners. Concrete over openings must be at least 200 mm (about 8 in) deep. Openings over 600 mm up to 3 000 mm wide need one 10M bar at top and bottom; wider than 3 000 mm need two 10M bars on all four sides. Bars extend 600 mm beyond the opening. The cumulative opening width must not exceed 70% of the length of any wall.",
+    "commonScenarios": [
+      "Locating a window near a corner.",
+      "Framing a wide garage door opening.",
+      "Planning window placement in an ICF wall."
+    ],
+    "tips": [
+      "Keep openings at least 1.2 m from corners.",
+      "Add the extra bars before the pour."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.4": {
+    "summary": "Loadbearing flat ICF walls: no openings within 1 200 mm (about 47 in) of corners, and lintels required over openings wider than 900 mm (about 35½ in), built per Span Table 9.20.17.4.-A, B or C. Lintels over 1 200 mm openings need 10M stirrups.",
+    "details": "In loadbearing flat ICF walls, no opening may be within 1 200 mm (about 47 in) of corners. Lintels are required over all openings wider than 900 mm (about 35½ in), built using Span Table 9.20.17.4.-A, B or C, which are not included in the provided text. Lintels over openings wider than 1 200 mm need 10M stirrups at a maximum spacing of half the distance from the bottom bar to the top of the lintel. Use the span tables for the lintel depth and bar sizes.",
+    "commonScenarios": [
+      "Framing a wide window in an ICF wall.",
+      "Placing a lintel over a patio door.",
+      "Checking an opening near a corner."
+    ],
+    "tips": [
+      "Use the published span table for lintel size.",
+      "Place stirrups on any lintel over 1 200 mm."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.5": {
+    "summary": "Floor joists on the side of flat ICF walls need joist hangers on wood ledgers at least 38 mm thick and as deep as the joists, bolted with anchor bolts embedded at least 100 mm (4 in) at spacing from Table 9.20.17.5. On top of the wall, follow Article 9.23.6.1.",
+    "details": "A floor supported on the side of an ICF wall hangs from a wood ledger, using joist hangers. The ledger must be at least 38 mm (about 1½ in) thick and as deep as the joists. Anchor bolts hold the ledger and must embed at least 100 mm (about 4 in) in the wall, spaced per Table 9.20.17.5. The source table is garbled, so use the published table for spacing. Joists or frames on top of the wall are anchored per Article 9.23.6.1.",
+    "commonScenarios": [
+      "Hanging floor joists from an ICF wall.",
+      "Fastening a ledger board to an ICF wall.",
+      "Setting framing on top of ICF walls."
+    ],
+    "tips": [
+      "Use the published spacing table for bolt size and spacing.",
+      "Use hangers sized for the joists."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.6": {
+    "summary": "Roof framing on ICF walls must attach to top plates anchored with bolts at least 12.7 mm (½ in) diameter, at most 1 200 mm (about 47 in) o.c., centred in the wall and embedded at least 100 mm (4 in).",
+    "details": "Roof framing must attach to wood top plates, and those plates must be anchored to the wall using bolts of at least 12.7 mm (½ in) diameter spaced no more than 1 200 mm (about 47 in) o.c. Bolts go in the centre of the ICF wall and embed at least 100 mm (4 in) into the concrete. How roof framing attaches to the top plates follows Table 9.23.3.4. Example: set the bolts during the pour or install them in the wet concrete.",
+    "commonScenarios": [
+      "Anchoring roof trusses on an ICF house.",
+      "Setting top plate bolts during the pour.",
+      "Fastening rafters to a wood top plate."
+    ],
+    "tips": [
+      "Locate bolts accurately before concrete sets.",
+      "Check Table 9.23.3.4 for roof framing nailing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.20.17.7": {
+    "summary": "Above-ground flat ICF walls must be protected from precipitation and damage as required by Section 9.27.",
+    "details": "ICF foam and the wall's finishes need to be covered once the wall is up. This article sends you to Section 9.27 on cladding, which covers weather protection. Exposed foam can be damaged by sun, impact and moisture, so the wall needs a code-compliant exterior finish. Example: stucco, siding or veneer over the foam as permitted by Section 9.27.",
+    "commonScenarios": [
+      "Finishing an ICF house.",
+      "Choosing cladding for ICF walls.",
+      "Leaving foam exposed over winter."
+    ],
+    "tips": [
+      "Plan cladding early since foam should not stay exposed.",
+      "Check Section 9.27 for cladding options."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

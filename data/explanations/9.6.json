@@ -1,0 +1,58 @@
+{
+ "9.6.1.1": {
+  "summary": "Section 9.6 covers glass in interior doors and windows, sidelights, closets, site-built exterior windows, doors and skylights, shower and tub enclosures, glazed panels and partitions, plus protection of glass.",
+  "details": "This Section's glass rules apply to glass in interior doors and windows (and their sidelights), clothes closets, site-built exterior windows, doors and skylights, shower or bathtub enclosures, and glazed panels and partitions. They also cover protecting glass. For example, a homeowner building a custom window opening on site, or fitting a glass shower enclosure, falls under these rules. Factory-built windows are handled in other parts of the Code, since this article refers to site-built exterior units.",
+  "commonScenarios": [
+   "Installing a glass shower enclosure.",
+   "Building a site-made window or skylight.",
+   "Adding a glass interior partition."
+  ],
+  "tips": [
+   "Check which Section 9.6 article matches the type of glass you use.",
+   "Keep labels or documents showing the glass type."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.6.1.2": {
+  "summary": "Glass must meet one of the listed CGSB or ASTM standards. Mirrored glass doors are allowed only at clothes closet entrances and must meet CAN/CGSB-82.6-M.",
+  "details": "Glass must conform to one of the listed standards, including CAN/CGSB-12.1 safety glazing, 12.2-M and 12.3-M clear sheet and float glass, 12.8 insulating glass units, 12.11-M wired safety glass, or ASTM E2190 for insulating glass. Mirrored glass doors may only be used at the entrance to clothes closets and must meet CAN/CGSB-82.6-M. Mirrored doors reinforced with film backing must meet the impact resistance in CAN/CGSB-12.5-M. For example, a mirrored sliding door is fine on a bedroom closet but not as an entrance to a room.",
+  "commonScenarios": [
+   "Installing mirrored closet doors.",
+   "Buying glass for a custom window.",
+   "Checking glass labels at inspection."
+  ],
+  "tips": [
+   "Look for the standard reference on the glass label.",
+   "Do not use mirrored glass doors anywhere other than closets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.6.1.3": {
+  "summary": "Glass is designed per Article 4.3.6.1, or in simple cases pane sizes follow the maximum areas in Tables 9.6.1.3.-A to -F for windows and -G for doors.",
+  "details": "Glass must be designed under Article 4.3.6.1, with an exception: for buildings with no large openings, not in an exceptionally exposed location such as a hilltop, the maximum pane area for windows comes from tables. Tables A to C apply where the building is 12 m (about 39 ft) high or less and in a built-up area at least 120 m (about 394 ft) from open terrain. Tables D to F apply otherwise. The tables depend on glass type, thickness and the local wind pressure (below 0.55, 0.75 or 1.00 kPa). Door glass follows Table G. For example, a large picture window needs checking against these tables.",
+  "commonScenarios": [
+   "Planning a large picture window.",
+   "Choosing glass thickness for a site-built window.",
+   "Sizing a glass panel in a door."
+  ],
+  "tips": [
+   "Find your 1-in-50 hourly wind pressure first.",
+   "Check the tables for the glass type and thickness you plan to use."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.6.1.4": {
+  "summary": "Safety glazing or wired glass is required for wide sidelights, storm and sliding doors, entrance door glass over 0.5 m2 reaching below 900 mm, and shower or tub enclosures (Class A).",
+  "details": "Sidelights wider than 500 mm (about 19\u00be in) that could be mistaken for doors, storm door glass and sliding door glass at dwelling entrances and in public areas must be tempered or laminated safety glazing (CAN/CGSB-12.1) or wired glass. Other entrance door glass over 0.5 m2 (about 5.4 sq ft) that extends below 900 mm (about 35\u00bd in) from the bottom of the door must be the same. Transparent panels that could be mistaken for exits need barriers or railings. Public glass doors must be visibly marked. Shower and bathtub glass must be Class A safety glazing. Sliding partitions open in working hours need marking instead.",
+  "commonScenarios": [
+   "Installing a patio sliding door.",
+   "Fitting a front door with a large glass panel.",
+   "Building a glass shower enclosure."
+  ],
+  "tips": [
+   "Check for a safety glazing label on the glass.",
+   "Use Class A glazing for any shower or tub enclosure."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

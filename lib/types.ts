@@ -51,8 +51,8 @@ export interface Explanation {
   details: string;
   commonScenarios: string[];
   tips: string[];
-  disclaimer: string;
-  lastReviewed: string;
+  disclaimer?: string;   // optional — the fixed disclaimer is rendered from code
+  lastReviewed: string;  // "YYYY-MM-DD"
 }
 
 // Flattened article used for search results and listings

@@ -1,0 +1,150 @@
+{
+ "9.4.1.1": {
+  "summary": "Structural members and connections must follow Part 9 rules, or be designed using good engineering practice (e.g. the CWC 2014 guide), or per Part 4. Floors designed by these routes are limited to a 2.4 kPa live load.",
+  "details": "Structural parts of a Part 9 building can be done three ways: follow the prescriptive requirements elsewhere in Part 9, use good engineering practice such as the CWC 2014 Engineering Guide for Wood Frame Construction, or design to Part 4. If you design the floor framing by the engineering or Part 4 route while walls and footings follow Part 9, the floor's live load (per Table 4.1.5.3) can't exceed 2.4 kPa (about 50 psf). Snow, wind and seismic values come from Supplementary Standard SB-1. For example, a floor with a heavy use, such as a library storage area, may exceed the limit and need full Part 4 design.",
+  "commonScenarios": [
+   "Using standard joist span tables for a new floor.",
+   "Having an engineer size a long-span beam.",
+   "Looking up snow and wind loads for your town."
+  ],
+  "tips": [
+   "Get location loads from SB-1, not from another town or older code.",
+   "If the floor load will exceed 2.4 kPa, plan on a full Part 4 design."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.2.1": {
+  "summary": "The Part 9 light-frame rules apply when members are spaced 600 mm or less, clear spans are 12.2 m or less, and total roof area is 4,550 m2 or less, with other conditions listed here.",
+  "details": "The light-frame rules apply to buildings framed with small repetitive members, where roof and wall planes are clad, sheathed or braced on at least one side. Members must be spaced no more than 600 mm (about 24 in) on centre, with no clear span over 12.2 m (about 40 ft) and total roof area no more than 4,550 m2 (about 49,000 sq ft). Roof deflection must meet Article 9.4.3.1. On flat roofs, obstructions such as parapets must not be closer than the distance from the formula in the article. For example, a house with 400 mm joist spacing and a 6 m span fits these limits, while a 14 m clear-span roof truss does not.",
+  "commonScenarios": [
+   "Checking whether a house design qualifies for prescriptive rules.",
+   "Designing a flat-roof addition with a parapet.",
+   "Planning a larger shop or warehouse."
+  ],
+  "tips": [
+   "Check span and spacing limits first; they decide whether Part 9 or Part 4 applies.",
+   "For flat roofs with parapets, ask your designer to check the obstruction spacing formula."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.2.2": {
+  "summary": "Design snow load is S = Cb x Ss + Sr, with Cb 0.45 for roofs up to 4.3 m wide and 0.55 otherwise, and never less than 1 kPa. Ss and Sr come from SB-1.",
+  "details": "Design snow load is S = Cb x Ss + Sr. Ss is the 1-in-50 year ground snow load and Sr is the related rain load, both from SB-1. Cb is 0.45 where the entire roof width is no more than 4.3 m (about 14 ft) and 0.55 otherwise. The result can't be less than 1 kPa (about 21 psf). Bow string, arch or semi-circular trusses spanning over 6 m (about 20 ft) must meet Subsection 4.1.6. Where a lower roof sits more than 2 m (about 6\u00bd ft) below an upper roof that is flatter than 1 in 6 and over 600 m2 (about 6,460 sq ft), drifting snow raises the load, up to 1.5 times S near the step. The drift length formula is not in the input.",
+  "commonScenarios": [
+   "Sizing rafters for a house roof.",
+   "Designing a low roof beside a tall, large flat roof.",
+   "Using a curved truss over a large span."
+  ],
+  "tips": [
+   "Look up Ss and Sr for your exact municipality in SB-1.",
+   "Check for drifting snow wherever a low roof sits next to a large high roof."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.2.3": {
+  "summary": "Balconies, decks and accessible platforms serving one dwelling unit must carry the roof snow load or 1.9 kPa, whichever is greater.",
+  "details": "A balcony, deck or other accessible exterior platform that has people on it and is exposed to snow must be designed for either the specified roof snow load or 1.9 kPa (about 40 psf), whichever is bigger. This applies when the platform, or each separate area of it, serves a single dwelling unit. For example, a back deck on a detached house in a low-snow area still needs to be designed for at least 1.9 kPa. The article does not say what applies to platforms serving more than one unit.",
+  "commonScenarios": [
+   "Building a rear deck on a house.",
+   "Adding a second-floor balcony to a single-family home."
+  ],
+  "tips": [
+   "Use the greater of snow load or 1.9 kPa when sizing joists.",
+   "Check the lower deflection limit in Table 9.4.3.1 for decks."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.2.4": {
+  "summary": "Ceiling joists or truss bottom chords in residential attics with limited access must be designed for at least 0.35 kPa total load, dead plus live.",
+  "details": "In residential attics or roof spaces where access is limited enough that you can't store equipment or materials, ceiling joists or truss bottom chords must be designed for a total load of at least 0.35 kPa (about 7 psf). That total is the dead load plus the live load of the ceiling. For example, a trussed roof over a house with a small access hatch and low-slope space can use this lighter load, but a roomy attic where people could store boxes would not qualify.",
+  "commonScenarios": [
+   "Designing roof trusses for a typical house with a small attic hatch.",
+   "Checking ceiling joists in a low-slope roof space."
+  ],
+  "tips": [
+   "Do not use this lighter load if the attic could be used for storage.",
+   "Confirm the load with the truss designer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.3.1": {
+  "summary": "Maximum deflection is a fraction of the clear span: 1/360 for floors and for members under plaster or gypsum board ceilings, 1/240 for decks serving one dwelling, and 1/180 for roofs with no ceiling.",
+  "details": "Table 9.4.3.1 limits how much framing can sag, as a ratio of the clear span. Floor beams, joists and decking: 1/360. Roof rafters, joists or beams: 1/180 with no ceiling, 1/240 with a ceiling other than plaster or gypsum board, and 1/360 with plaster or gypsum board. Ceiling joists: 1/240 or 1/360 under plaster or gypsum board. Decks and balconies serving one dwelling: 1/240, otherwise 1/360. Dead loads are left out of the calculation. For example, a floor joist spanning 3.6 m (about 12 ft) can sag at most 10 mm (about 3/8 in) under live load.",
+  "commonScenarios": [
+   "Choosing joist size for a floor.",
+   "Sizing rafters under a drywall ceiling.",
+   "Designing a deck for a single-family house."
+  ],
+  "tips": [
+   "Divide the clear span by the ratio to get the allowable sag.",
+   "Use the strictest row if the member serves more than one function."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.4.1": {
+  "summary": "Footing sizes for shallow foundations come from Section 9.15, or from Section 4.2 design using Table 9.4.4.1 or a soil investigation. Section 4.2 must be used for deep foundations, peat, fill or sensitive clay.",
+  "details": "Footings for shallow foundations can be sized using Section 9.15 or designed to Section 4.2 using Table 9.4.4.1 bearing pressures or values from a subsurface investigation. Section 4.2 may always be used instead. It must be used for deep foundations, footings outside the scope of this Section, or foundations on peat, filled ground or sensitive clays described in Article 9.15.1.1. For example, a house on engineered fill needs a Section 4.2 design. The bearing pressure values in Table 9.4.4.1 are blank in the source text, so none are quoted here.",
+  "commonScenarios": [
+   "Sizing footings for a standard house on firm soil.",
+   "Building on filled ground or soft clay.",
+   "Using a geotechnical report to set bearing pressure."
+  ],
+  "tips": [
+   "If the soil is fill, peat or sensitive clay, get an engineer.",
+   "Use the table in the current Code, as the values were missing in the source."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.4.2": {
+  "summary": "If weaker soil or rock lies within twice the footing width below the bearing surface, footing capacity is limited by that weaker layer, with loads spread at 60 degrees.",
+  "details": "If there is a weaker layer of soil or rock within a depth equal to twice the footing width under the bearing surface, the foundation can't load it beyond its own allowable bearing pressure. When checking, assume the footing load spreads evenly over a horizontal plane inside a frustum (a cone shape) going down at 60 degrees from horizontal. For example, a 600 mm (about 2 ft) wide footing on good gravel with soft clay 1 m (about 3\u00bc ft) below needs the clay to be checked, since 1 m is within 1.2 m.",
+  "commonScenarios": [
+   "Footing on a thin layer of good soil above soft clay.",
+   "Reviewing a geotechnical report with layered soils."
+  ],
+  "tips": [
+   "Check the soil profile to at least twice the footing width.",
+   "Ask the geotechnical engineer to confirm layered soil capacity."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.4.3": {
+  "summary": "If a foundation bears on gravel, sand or silt and the water table is within one foundation width below the bearing surface, allowable bearing pressure is cut to 50%.",
+  "details": "When a foundation sits on gravel, sand or silt and the water table is within a distance below the bearing surface equal to the foundation width, the allowable bearing pressure is only 50% of the value found under Article 9.4.4.1. For example, a 600 mm (about 2 ft) wide footing on sand with groundwater 500 mm (about 20 in) below would be limited to half the normal bearing pressure, which may call for a wider footing.",
+  "commonScenarios": [
+   "Building on sandy soil near a river or lake.",
+   "Footings in an area with a seasonally high water table."
+  ],
+  "tips": [
+   "Check the water table at the wettest time of year.",
+   "Plan for a wider footing where the water table is high."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.4.4": {
+  "summary": "Where soil movement from moisture changes, freezing, or chemical-microbiological oxidation is known to damage buildings, you must prevent the movement or reduce its effects.",
+  "details": "If your area has known soil movement, from moisture changes, freezing or chemical-microbiological oxidation, large enough to damage a building, the foundation must be designed to stop it or limit its effects. The goal is that the building stays stable and its assemblies keep working. For example, in an area with shrinking and swelling clay, you might deepen footings, control drainage or use a design that tolerates movement. The article names no specific methods or numbers.",
+  "commonScenarios": [
+   "Building on shrink-swell clay.",
+   "Foundation in an area known for frost heave."
+  ],
+  "tips": [
+   "Ask local building officials about known soil problems.",
+   "Get a soils report if the lot has history of movement."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.4.4.6": {
+  "summary": "Walls supporting drained earth must be designed for fluid pressure of at least 480 kg/m3 times the retained depth, unless built per Section 9.15 or designed per Section 4.2. Undrained earth adds surcharge pressure.",
+  "details": "Walls holding back drained earth, such as basement walls with proper drainage, must be designed for pressure like a fluid of at least 480 kg/m3 (about 30 lb/ft3) at the full depth of the retained earth. Alternatively, design per Section 4.2. Walls built to Section 9.15 are exempt from this. If the wall holds back anything other than drained earth, the same pressure applies plus the fluid pressure of the surcharge, or Section 4.2 design. For example, a freestanding retaining wall in a yard needs this check unless it follows Section 9.15.",
+  "commonScenarios": [
+   "Designing a retaining wall in a yard.",
+   "Checking a basement wall not covered by Section 9.15."
+  ],
+  "tips": [
+   "Make sure the soil behind the wall is actually drained.",
+   "Have an engineer design walls that retain undrained soil or surcharges."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

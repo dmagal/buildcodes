@@ -1,35 +1,32 @@
 import Link from 'next/link';
-import { getPartsList, PartSummary } from '@/lib/data';
+import type { Metadata } from 'next';
+import { PART_DESCRIPTIONS } from '@/lib/parts';
+import { pageMetadata } from '@/lib/site';
+import { getPartsList, resolveRef, PartSummary } from '@/lib/data';
 import SearchBar from '@/components/SearchBar';
-
-const PART_DESCRIPTIONS: Record<string, string> = {
-  '1':  'General compliance, definitions, and referenced documents',
-  '2':  'Objectives of the building code',
-  '3':  'Functional statements for all building types',
-  '4':  'Structural loads, foundations, and engineering requirements',
-  '5':  'Walls, roofs, and moisture management',
-  '6':  'Heating, ventilation, and air conditioning (HVAC)',
-  '7':  'Plumbing systems, fixtures, and drainage',
-  '8':  'Sewage systems and septic design',
-  '9':  'Houses, additions, cottages, and small buildings',
-  '10': 'Change of use and occupancy requirements',
-  '11': 'Renovation and heritage building requirements',
-  '12': 'Energy efficiency and resource conservation',
-};
 
 // Popular topics, linked straight to the relevant code provision so they pass
 // crawlable, keyword-rich internal links (search fallback only when no single
 // provision fits the topic).
-const SUGGESTIONS: { label: string; href: string; search?: boolean }[] = [
-  { label: 'deck railing height', href: '/part-9/9-8-stairs-ramps-handrails-and-guards/#9-8-8-3' },
-  { label: 'basement ceiling height', href: '/part-9/9-5-design-of-areas-spaces-and-doorways/#9-5-3-1' },
-  { label: 'egress window', href: '/part-9/9-9-means-of-egress/#9-9-10-1' },
-  { label: 'fire separation', href: '/part-9/9-10-fire-protection/#sub-9-10-9' },
-  { label: 'stair rise and run', href: '/part-9/9-8-stairs-ramps-handrails-and-guards/#sub-9-8-4' },
-  { label: 'smoke alarm', href: '/part-9/9-10-fire-protection/#9-10-19-1' },
+// Targets are article/subsection ids, resolved at build time so links always
+// follow the current slugs and point at the article page when one exists.
+const SUGGESTIONS: { label: string; refId?: string; href?: string; search?: boolean }[] = [
+  { label: 'deck railing height', refId: '9.8.8.3' },
+  { label: 'basement ceiling height', refId: '9.5.3.1' },
+  { label: 'egress window', refId: '9.9.10.1' },
+  { label: 'fire separation', refId: '9.10.9' },
+  { label: 'stair rise and run', refId: '9.8.4' },
+  { label: 'smoke alarm', refId: '9.10.19.1' },
   { label: 'secondary suite', href: '/search?q=secondary%20suite', search: true },
-  { label: 'fire alarm requirements', href: '/part-9/9-10-fire-protection/#sub-9-10-18' },
+  { label: 'fire alarm requirements', refId: '9.10.18' },
 ];
+
+export const metadata: Metadata = pageMetadata({
+  title: 'Ontario Building Code 2024 in Plain English',
+  description:
+    'A fast, searchable, plain-English guide to the 2024 Ontario Building Code. Find any requirement by section number, topic, or keyword.',
+  path: '/',
+});
 
 export default function HomePage() {
   const parts = getPartsList();
@@ -53,7 +50,10 @@ export default function HomePage() {
           <SearchBar />
 
           <div className="mt-4 flex flex-wrap justify-center gap-2">
-            {SUGGESTIONS.map((s) => (
+            {SUGGESTIONS.map((s) => ({
+              ...s,
+              href: s.href ?? (s.refId ? resolveRef(s.refId)?.url : undefined),
+            })).filter((s): s is typeof s & { href: string } => !!s.href).map((s) => (
               <Link
                 key={s.label}
                 href={s.href}
@@ -90,7 +90,7 @@ export default function HomePage() {
                   {p.partTitle}
                 </h3>
                 <p className="text-sm text-slate-500 mt-1 leading-snug">
-                  {PART_DESCRIPTIONS[p.part] ?? ''}
+                  {PART_DESCRIPTIONS[p.part]?.short ?? ''}
                 </p>
               </Link>
             );

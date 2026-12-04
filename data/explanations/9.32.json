@@ -1,0 +1,310 @@
+{
+ "9.32.1.1": {
+  "summary": "Section 9.32 covers ventilation of rooms and spaces in residential occupancies. Other occupancies follow Part 6. A storage garage for up to 4 vehicles serving a residence can be treated as part of the residence.",
+  "details": "If you are building or renovating a house, apartment or other residential space, this is the ventilation Section that applies. Commercial, industrial and other non-residential buildings use Part 6 instead. A garage that holds up to 4 vehicles and serves a residential occupancy can be considered part of that residence, so it falls under these rules rather than Part 6. For example, an attached two-car garage on a house is treated as part of the house for ventilation purposes. A larger garage serving the same house would not get that treatment.",
+  "commonScenarios": [
+   "Ventilation design for a new house.",
+   "Attached two-car garage.",
+   "Shop or office with an apartment above."
+  ],
+  "tips": [
+   "Count garage vehicle spaces to see if the 4-vehicle limit applies.",
+   "Use Part 6 for the non-residential portion."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.1.2": {
+  "summary": "Every residential occupancy needs non-heating-season ventilation under Subsection 9.32.2 and, if it has power and heating, heating-season ventilation under Part 6 (or Subsection 9.32.3 for self-contained systems). Secondary-suite houses have exemptions for exits, public corridors and ancillary spaces.",
+  "details": "Every home must provide ventilation for summer (non-heating season) under 9.32.2. If the home has electrical power and a heating system, it also needs heating-season ventilation per Part 6. A self-contained heating-season system serving a single dwelling unit must follow Subsection 9.32.3. In a house with a secondary suite, heating-season ventilation is not required for exits, public corridors or ancillary spaces outside the dwelling units. But if those ancillary spaces contain exhaust devices, they need make-up air under 9.32.3.8. For example, a shared laundry room in a house with a basement suite that has a dryer may need make-up air.",
+  "commonScenarios": [
+   "New house with a furnace.",
+   "House with a basement secondary suite.",
+   "Shared laundry in a house with a suite."
+  ],
+  "tips": [
+   "Plan both summer and winter ventilation.",
+   "Check make-up air for shared spaces with exhaust devices."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.1.3": {
+  "summary": "Dryer exhaust must discharge directly outdoors through its own smooth, corrosion-resistant duct that is accessible for cleaning. Collective venting needs one common duct, one central fan and lint trap, an interlock, and make-up air where required.",
+  "details": "A clothes dryer vent must go straight outdoors. The duct must be independent of other exhaust ducts, accessible for cleaning, and made of a smooth corrosion-resistant material. If several dryers are vented collectively, as in multi-unit buildings, they need a common duct with one central exhaust fan and one central lint trap, an interlock that starts the fan when a dryer is on, and make-up air where required by 9.32.3.8. For example, a dryer in a house cannot share a duct with a bathroom fan.",
+  "commonScenarios": [
+   "Venting a new dryer in a laundry room.",
+   "Replacing a dryer vent.",
+   "Shared dryers in a multi-unit building."
+  ],
+  "tips": [
+   "Use smooth metal duct, not accordion foil duct.",
+   "Leave an access point for cleaning lint."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.2.1": {
+  "summary": "Non-heating-season ventilation must come from natural ventilation (openable windows and the like) under Article 9.32.2.2, or a mechanical ventilation system under Article 9.32.2.3.",
+  "details": "For the summer, the code lets you choose between two approaches: natural ventilation through openings, sized per 9.32.2.2, or a mechanical ventilation system per 9.32.2.3. In most houses, openable windows provide natural ventilation. Where a room cannot have enough openable area, such as an interior room or a windowless basement space, mechanical ventilation is the alternative. For example, a windowless bathroom would use an exhaust fan rather than a window.",
+  "commonScenarios": [
+   "Standard house with openable windows.",
+   "Windowless bathroom.",
+   "Basement room with small windows."
+  ],
+  "tips": [
+   "Check window openable areas against Table 9.32.2.2.",
+   "Use mechanical ventilation where windows are not possible."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.2.2": {
+  "summary": "Natural ventilation needs unobstructed openable area per Table 9.32.2.2: 0.09 m2 (about 140 sq in) for a bathroom, 0.28 m2 (about 3 sq ft) for finished rooms in a dwelling unit, 0.2% of floor area for unfinished basements. Openings need weather and insect protection.",
+  "details": "Within a dwelling unit, the minimum unobstructed openable area to the outdoors is 0.09 m2 (about 140 sq in) for a bathroom or toilet room, 0.28 m2 (about 3 sq ft) per room or combination of rooms for living rooms, bedrooms, kitchens and other finished rooms, and 0.2% of floor area for unfinished basement space. Outside dwelling units, other values apply (for example 0.14 m2 per occupant in sleeping areas and 4% of floor area in laundry rooms, kitchens and recreation rooms). A living or dining room can be ventilated through an adjoining vestibule. Openings other than windows must be protected from weather and insects, and screening must be corrosion-resistant.",
+  "commonScenarios": [
+   "Checking window opening sizes in a bedroom.",
+   "Ventilating an unfinished basement.",
+   "Adding a vent opening in a small room."
+  ],
+  "tips": [
+   "Use the clear openable area, not the whole window size.",
+   "Use corrosion-resistant screen material."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.2.3": {
+  "summary": "Rooms without natural ventilation need mechanical ventilation. If mechanically cooled, rates follow Table 9.32.2.3 or Subsection 9.32.3. If not cooled, the system must give one air change per hour.",
+  "details": "Where a habitable room lacks natural ventilation and is mechanically cooled, the system must meet the rates in Table 9.32.2.3 (rate values are not legible in the source here, so check the code) or comply with Subsection 9.32.3. Basement areas used for other purposes get 10 L/s if over 2/3 of the basement floor, or 5 L/s if 2/3 or less. Other habitable rooms (not access, storage or service spaces) get 5 L/s. At least one bedroom must be designated the master bedroom. Where the room is not cooled, the system must handle one air change per hour. Design must follow good practice such as ASHRAE and HRAI manuals.",
+  "commonScenarios": [
+   "Windowless room with a fan.",
+   "Basement without openable windows.",
+   "Air-conditioned house with fixed windows."
+  ],
+  "tips": [
+   "Check Table 9.32.2.3 for room-by-room rates.",
+   "Designate the master bedroom on the plans."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.1": {
+  "summary": "Heating-season ventilation must be a mechanical system complying with CSA F326-M practice, or for dwelling units with 5 or fewer bedrooms the rest of Subsection 9.32.3, or Part 6. It needs a principal fan, supplemental exhaust fans and depressurization protection.",
+  "details": "In the heating season you need a mechanical ventilation system. You can design it to good practice such as CAN/CSA-F326-M, follow Subsection 9.32.3 (only for units with 5 or fewer bedrooms), or use Part 6. A system built to 9.32.3 must include at least a principal ventilation system (9.32.3.3), supplemental exhaust fans (9.32.3.7) and protection against depressurization (9.32.3.8). For example, a typical 3-bedroom house can use a heat recovery ventilator and a kitchen and bathroom fans that meet the rest of 9.32.3, with no separate engineered design.",
+  "commonScenarios": [
+   "Standard house ventilation design.",
+   "House with 6 bedrooms.",
+   "Choosing between prescriptive and engineered design."
+  ],
+  "tips": [
+   "Count bedrooms: more than 5 means designing to F326 or Part 6.",
+   "Plan all three required components."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.2": {
+  "summary": "Ventilation systems must follow good practice where this Subsection is silent and the manufacturer's instructions unless these rules conflict. Fans and HRVs need resilient mounts, dampers must be accessible, and equipment must be accessible and protected from condensation.",
+  "details": "Where 9.32.3 does not cover something, use good practice such as ASHRAE, HRAI or SMACNA manuals. Install equipment per manufacturer instructions, but the Subsection governs if they conflict. Unless sitting on concrete foundations, fans and heat recovery ventilators need resilient mountings to limit noise and vibration. Adjustable flow dampers must be reachable without removing fans, motors, insulation or using special tools, and show their position from outside the duct. All equipment must be accessible for inspection, maintenance, repair and cleaning, and in unheated spaces installed to avoid condensation.",
+  "commonScenarios": [
+   "Hanging an HRV in a basement.",
+   "Installing balancing dampers.",
+   "Putting a fan in an attic."
+  ],
+  "tips": [
+   "Hang HRVs on rubber or spring isolators.",
+   "Leave service clearance around equipment."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.3": {
+  "summary": "A principal ventilation system needs a principal fan sized per Table 9.32.3.3, outdoor air supply, a manual switch labelled VENTILATION FAN in the living area, and exhaust intakes at least 2 m (about 6½ ft) above the floor in kitchens and bathrooms.",
+  "details": "The principal fan must be able to run at the normal operating exhaust capacity in Table 9.32.3.3 (capacities by bedroom count are not legible in the source here; more than 5 bedrooms must follow F326). It can be a single fan, the exhaust side of an HRV, or a group controlled together. Components must be approved for continuous operation. A manual switch labelled VENTILATION FAN must be in the living area, and if all controls are off the system must not run. A dehumidistat with a marked override can act as the switch, and the manual switch must work regardless of the automatic control. Intakes in kitchens and bathrooms must be at least 2 m above the floor. Where connected to a forced-air return, it must be at least 1 m upstream of the outdoor air connection.",
+  "commonScenarios": [
+   "Installing an HRV.",
+   "Choosing a principal exhaust fan.",
+   "Wiring controls with a dehumidistat."
+  ],
+  "tips": [
+   "Check the table for the fan's flow for your bedroom count.",
+   "Label the switch VENTILATION FAN."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.4": {
+  "summary": "Where outdoor air is introduced through a forced-air furnace, the system must be tempered or limited per Table 9.32.3.4, use a damper-controlled duct at least 3 m (about 10 ft) upstream of the furnace, and be balanced to within plus or minus 10% of the principal fan.",
+  "details": "This article applies when ventilation air is delivered through the furnace ducts. If the principal fan's exhaust exceeds the table's limit for a 15°C mixed air temperature (or the furnace maker's minimum return temperature, whichever is less), the outdoor air must be tempered or you must use another method. The outdoor air duct connects at least 3 m (about 10 ft) upstream of the furnace plenum or through a mixing device, and has an adjustable damper. The damper is set and permanently fixed so airflow is within plus or minus 10% of the principal fan's capacity. Measurements must be accurate within plus or minus 15%. Wiring must start the furnace fan when the principal fan runs. Table values are not legible in the source here.",
+  "commonScenarios": [
+   "Fresh-air duct into a furnace return.",
+   "Balancing outdoor air supply.",
+   "Adding an auxiliary supply fan."
+  ],
+  "tips": [
+   "Keep the intake duct at least 3 m from the furnace.",
+   "Have the damper balanced and locked."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.5": {
+  "summary": "If outdoor air is not supplied through the furnace, install an outdoor air supply fan within 10% of the principal fan's capacity, wired to it, with a damper, tempering to at least 12°C (about 54°F), and ducts to bedrooms and other storeys.",
+  "details": "When not using the furnace ducts, install an outdoor air supply fan rated within plus or minus 10% of the principal fan, wired to run with it only. It connects to outdoors through a duct with a flow-regulating damper set so airflow is within 10% of the principal fan. Unless an HRV supplies the air, outdoor air must be tempered to at least 12°C (about 54°F). Distribute air by trunk and branch ducts to each bedroom and each storey without a bedroom, or the principal living area if every storey has one. Supply outlets must be at least 2 m (about 6½ ft) above the floor. Provide gaps under doors, louvred doors or grilles for air flow.",
+  "commonScenarios": [
+   "HRV with separate ducting.",
+   "Ventilation in a house with hydronic heat.",
+   "Balancing supply ducts."
+  ],
+  "tips": [
+   "Undercut doors or add grilles for air movement.",
+   "Have the system balanced after installation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.6": {
+  "summary": "An exhaust-only ventilation system is allowed only if the unit has no solid-fuel or non-direct-vented fuel-fired appliances and has a forced-air system with a circulation fan of at least 5 times the principal fan's capacity.",
+  "details": "A system with no outdoor air supply can be used only if the dwelling unit has no solid-fuel-burning appliance, no fireplace other than a direct-vent type, and no fuel-fired space or water heating appliance other than direct-vented or mechanically vented types. It also needs a forced-air system whose circulation fan is rated at least 5 times the principal fan's actual exhaust capacity, with ducts meeting the listed articles. The principal fan control must start the circulation fan at its rated capacity, unless the system automatically runs the circulation fan at user-selected intervals. For example, a house with an electric furnace and electric water heater might qualify.",
+  "commonScenarios": [
+   "House with electric heat.",
+   "Home with a direct-vent gas furnace.",
+   "House with a wood stove."
+  ],
+  "tips": [
+   "Check all appliances before choosing exhaust-only.",
+   "Interlock the furnace fan with the ventilation fan."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.7": {
+  "summary": "A kitchen needs a supplemental exhaust fan rated at least 50 L/s (about 106 cfm) and a bathroom without a principal fan intake needs one rated at least 25 L/s (about 53 cfm), each with a manual switch in the room.",
+  "details": "Each kitchen needs a supplemental exhaust fan of at least 50 L/s (about 106 cfm), with two exceptions: where the only intake of the principal fan is in the kitchen, or where the principal fan draws from the kitchen and other rooms, can switch to at least 2.5 times the minimum capacity in Table 9.32.3.3, and is activated by a switch labelled KITCHEN EXHAUST. A bathroom or toilet room without a principal fan intake needs a fan of at least 25 L/s (about 53 cfm). Intakes in kitchens (other than cooktop hoods) go in the ceiling or on a wall at least 2 m above the floor. Fans need a manual switch in the room served, and the manual switch must work regardless of automatic controls.",
+  "commonScenarios": [
+   "Range hood in a new kitchen.",
+   "Bathroom fan.",
+   "Using the HRV boost as kitchen exhaust."
+  ],
+  "tips": [
+   "Check the rated capacity at the standard test pressure.",
+   "Put the switch inside the room."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.8": {
+  "summary": "In homes with non-direct-vented fuel-fired heating or water heating, other exhaust devices need outdoor make-up air from a fan delivering at least the device's exhaust rate and no more than 10% over, with several exceptions.",
+  "details": "This applies to dwelling units with a fuel-fired space or water heater that is not direct-vented or mechanically vented, and to ancillary spaces with exhaust devices in a house with a secondary suite. Any exhaust device other than the principal fan needs a make-up air fan delivering at least its capacity and no more than 10% above it, wired to run with the device. Make-up air must go to a normally unoccupied area or be tempered to at least 12°C (about 54°F). Exceptions: homes with solid-fuel appliances where all other fuel-fired appliances are direct-vented or mechanically vented; where a CAN/CGSB-51.71 depressurization test shows safe levels; and for radon subfloor depressurization fans.",
+  "commonScenarios": [
+   "Large range hood in a house with a gas furnace.",
+   "Dryer in a house with a suite.",
+   "Radon fan installation."
+  ],
+  "tips": [
+   "Check the heating appliance type before sizing a kitchen hood.",
+   "Consider a depressurization test for big hoods."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.9": {
+  "summary": "Article 9.32.3.9A applies to buildings with a residential occupancy and a fuel-burning appliance or storage garage, or served by an outside forced-air fuel-burning appliance. Articles 9.32.3.9B and 9.32.3.9C apply to every building.",
+  "details": "This article decides when the carbon monoxide alarm location rules apply. 9.32.3.9A applies to any building containing a residential occupancy that also has a fuel-burning appliance or a storage garage, or that is served by a forced-air fuel-burning appliance located outside the building. 9.32.3.9B and 9.32.3.9C apply to every building. For example, a house with an attached garage or a gas furnace is covered by 9.32.3.9A, while a home with electric heat and no garage may not be.",
+  "commonScenarios": [
+   "House with an attached garage.",
+   "House with a gas furnace.",
+   "All-electric detached house."
+  ],
+  "tips": [
+   "Assume alarms are needed if there is a garage or any fuel appliance.",
+   "Read 9.32.3.9A for where to put them."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.9A": {
+  "summary": "A CO alarm is required in a residential suite with a fuel-burning appliance, flue, forced-air fuel-burning heat, or shared wall, floor or ceiling with a fuel appliance room or garage. Put one adjacent to each bedroom and on each storey without a bedroom.",
+  "details": "A suite needs a CO alarm if it has a fuel-burning appliance or flue, gets heated air from a forced-air fuel-burning appliance, or shares a wall, floor or ceiling with a room or garage that has a fuel appliance, flue or storage garage. In suites other than a combined living and sleeping area, put an alarm adjacent to each sleeping room and on each storey without a sleeping room. In a bachelor-type suite, put it in the combined area. A bedroom also needs its own alarm if it contains a fuel appliance or flue, or shares a wall, floor or ceiling with such a room, a garage or an adjacent attic or crawl space also adjacent to the garage. Public corridors heated by forced-air fuel-burning equipment need alarms at least every 25 m (about 82 ft) and in each portion of a divided corridor.",
+  "commonScenarios": [
+   "House with an attached garage.",
+   "Basement suite beside a furnace room.",
+   "Corridor in a small apartment building."
+  ],
+  "tips": [
+   "Place alarms outside each bedroom area, not just one per house.",
+   "Check shared walls with garages and furnace rooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.9B": {
+  "summary": "A CO alarm must be installed in service rooms or other building areas that contain a fuel-burning appliance for building services or laundry drying equipment, where the room is not within a residential suite.",
+  "details": "In any building, service rooms outside the suites (such as a boiler room or a common laundry room with fuel-fired dryers) need a CO alarm if they contain a fuel-burning appliance used for building services or laundry drying equipment. The article does not require it inside suites; those are covered by 9.32.3.9A. For example, a common mechanical room with a gas boiler in a small apartment building needs its own alarm.",
+  "commonScenarios": [
+   "Boiler room in a small apartment building.",
+   "Common laundry with gas dryers.",
+   "Furnace room outside a suite."
+  ],
+  "tips": [
+   "Alarm the common service spaces too.",
+   "Interconnect as required by 9.32.3.9C."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.9C": {
+  "summary": "Required CO alarms must be hard-wired (battery-only if no power), have battery backup for 8 hours standby plus 12 hours alarm, be interconnected, be audible in bedrooms with doors closed, meet CAN/CSA-6.19 or UL 2034, and have a visual signal.",
+  "details": "CO alarms must be permanently wired to a circuit with no disconnect switch, with a battery giving at least 8 hours of standby followed by 12 hours of alarm. Activation of one alarm in a suite sounds all alarms in the suite (and in a house with a secondary suite, throughout the house including common spaces; and along a public corridor). Alarms near bedrooms must be audible with doors closed. They must meet CAN/CSA-6.19 or UL 2034. Battery-only alarms without a visual component are allowed where the building has no electrical power. Otherwise a visual signal is required, at least 175 cd in bedrooms, but it can be a separate interconnected device, and need not be on battery backup or synchronized in a dwelling unit. Install at the manufacturer's recommended height, or on or near the ceiling.",
+  "commonScenarios": [
+   "Wiring alarms in a new house.",
+   "Secondary suite interconnection.",
+   "Cottage without power."
+  ],
+  "tips": [
+   "Use hard-wired interconnected units with battery backup.",
+   "Plan visual signals for bedrooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.10": {
+  "summary": "Fan capacity and sound ratings must be determined under CAN/CSA-C260-M or HVI 916/915, measured at the static pressures in Table 9.32.3.10.-A (100 Pa, 62 Pa or 25 Pa), and fans near finished rooms must meet the sound limits in Table 9.32.3.10.-B.",
+  "details": "Required fans must have capacity ratings per CAN/CSA-C260-M or HVI 916, and sound ratings per C260 or HVI 915. Capacity is measured at the external static pressure in Table 9.32.3.10.-A: 100 Pa (0.4 in water column) for fans with ducts on both sides, 62 Pa (0.25 in) for ducted-one-side principal exhaust fans in exhaust-only systems, and 25 Pa (0.1 in) for other required fans. HRVs must be rated per CAN/CSA-C439 and have a low-temperature ventilation reduction factor of at least 50% at the outdoor design temperature, though not lower than -25°C. Fans with less than 1 m of duct to a finished room must meet Table 9.32.3.10.-B: principal exhaust fan 2.0 sones (C260), bathroom supplemental fans 2.5 sones. Devices must meet CSA C22.2 No. 113.",
+  "commonScenarios": [
+   "Choosing a bathroom fan.",
+   "Selecting an HRV.",
+   "Checking sone ratings."
+  ],
+  "tips": [
+   "Check sone ratings on the spec sheet.",
+   "Pick HRVs rated for Ontario winter temperatures."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.11": {
+  "summary": "Ventilation ducts must meet Article 9.33.6.2, be sealed with mastic or foil tape, supported, and not discharge into enclosed spaces. Exhaust ducts through unheated spaces need RSI 0.5 insulation. Cooktop exhaust ducts must be noncombustible, direct to outdoors, and have a grease filter.",
+  "details": "Ducts follow 9.33.6.2, though bathroom-only exhaust ducts can be combustible if reasonably airtight and water-impervious. Exhaust ducts must not discharge into heated or unheated enclosed spaces (such as an attic). Exhaust ducts through unheated space need insulation of at least RSI 0.5 (about R-2.8), as do untempered outdoor-air ducts through heated space, which also need a vapour barrier. Intakes within 3 m (about 10 ft) of a cooktop need a grease filter. Cooktop exhaust ducts must be noncombustible, corrosion-resistant, direct to outdoors, and have a grease filter. All ducts must avoid crushing, be permanently supported and sealed with mastic, foil tape or the manufacturer's sealants. Sizes come from the tables or Subsection 9.33.4; flexible duct can go up a size.",
+  "commonScenarios": [
+   "Running a bathroom fan duct through an attic.",
+   "Installing a range hood duct.",
+   "Sealing duct joints."
+  ],
+  "tips": [
+   "Insulate bathroom ducts through attics.",
+   "Never vent a fan into an attic or soffit space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.12": {
+  "summary": "Heat recovery ventilators must not be connected in parallel to a common supply or exhaust duct, must be started up and balanced per the manufacturer, and need a condensate drain of at least 1/2 inch with a trap or pump, in a space with suitable temperature.",
+  "details": "Two or more HRVs cannot be connected in parallel to a common supply duct unless the manufacturer allows it, and cannot be connected in parallel to a common exhaust duct. Follow all manufacturer start-up steps, including air balancing and airflow measurement. Provide for free flow of condensate, following the manufacturer, or else a drain of at least 1/2 inch nominal pipe size, sloped in the direction of flow, with a trap or condensate pump, connected to the drain, waste and vent system. The HRV and condensate lines must be in a space where the temperature will not hurt operation, so avoid freezing areas.",
+  "commonScenarios": [
+   "Installing an HRV in a basement.",
+   "Draining HRV condensate.",
+   "Using two HRVs in a large house."
+  ],
+  "tips": [
+   "Put HRVs in heated spaces.",
+   "Get the unit balanced at commissioning."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.32.3.13": {
+  "summary": "Air intakes must be at least 450 mm (about 18 in) above ground or snow depth, and 1 800 mm (about 6 ft) from contaminant exhausts; moisture exhaust outlets must be 1 800 mm from intakes and vented soffits; outlets need 100 mm (about 4 in) clearance and backdraft dampers.",
+  "details": "Place intakes away from car exhaust and other building exhaust. The bottom of an intake must be at least 450 mm or the expected snow depth above ground, whichever is more. Intakes must be at least 1 800 mm from gas vents or oil fill pipes. Moisture exhausts, such as bathroom fans and dryers, must be at least 1 800 mm from intakes and vented soffits. In a soffit, it must be unvented or blocked for 1 800 mm each side. In a side wall under 1 800 mm from a soffit, block the soffit above to the widths in Table 9.32.3.13.-A (from 1 000 mm up to 3 600 mm, depending on distance). Intakes must be labelled. Exhaust bottoms must be at least 100 mm above grade. Openings need rain protection, screens, backdraft dampers (except HRV exhausts), and removable, corrosion-resistant screens.",
+  "commonScenarios": [
+   "Locating an HRV intake and exhaust.",
+   "Dryer vent near a soffit.",
+   "Intake near a gas meter vent."
+  ],
+  "tips": [
+   "Keep intakes and exhausts far apart on the wall.",
+   "Check snow depth for your area."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

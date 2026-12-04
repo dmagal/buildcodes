@@ -1,0 +1,15 @@
+{
+ "9.2.1.1": {
+  "summary": "Words in italics in this Code are defined in Article 1.4.1.2 of Division A.",
+  "details": "This article explains how to read the Code. Where a word appears in italics, it has a specific defined meaning, and the definitions are in Article 1.4.1.2 of Division A, which is not reproduced here. For example, if a rule uses an italicized term such as a type of building or space, check the definition before assuming the everyday meaning, since the defined meaning can change who or what the rule covers.",
+  "commonScenarios": [
+   "Reading a Code rule that uses an italicized term.",
+   "Checking what a defined word means before interpreting a requirement."
+  ],
+  "tips": [
+   "Look up italicized words in Article 1.4.1.2 of Division A.",
+   "Do not rely on everyday meanings for defined terms."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

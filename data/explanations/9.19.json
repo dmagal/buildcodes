@@ -1,0 +1,72 @@
+{
+ "9.19.1.1": {
+  "summary": "Where insulation sits between a ceiling and the underside of roof sheathing, leave an air space above the insulation and install vents to the outside, unless venting can be shown to be unnecessary.",
+  "details": "In a typical attic, ceiling insulation must not touch the underside of the roof sheathing. A space must be left between the insulation and the sheathing, and vents must be installed so air can move from that space to the outside. This keeps the roof deck dry and helps prevent condensation, ice damming and rot. The only exception is where it can be shown that venting is unnecessary. For example, when you blow insulation into a new attic, you need baffles or other means to keep an air channel open at the eaves, and soffit and ridge or gable vents to let the air flow. Sizes and locations are set in Article 9.19.1.2.",
+  "commonScenarios": [
+   "Insulating a new attic.",
+   "Topping up attic insulation in an older house.",
+   "Re-roofing and adding vents."
+  ],
+  "tips": [
+   "Keep an air channel open above the insulation at the eaves.",
+   "Check vent sizing using Article 9.19.1.2."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.19.1.2": {
+  "summary": "Unobstructed vent area must be at least 1/300 of the insulated ceiling area, or 1/150 where the roof slope is under 1 in 6 or the roof has roof joists. At least 25% of vents must be at the top and 25% at the bottom, spread on opposite sides.",
+  "details": "Vent area must be not less than 1/300 of the insulated ceiling area. It goes up to 1/150 where the roof slope is less than 1 in 6 or where the roof is built with roof joists. For example, a 100 m2 (about 1,076 sq ft) insulated ceiling under a normal pitched roof needs 0.33 m2 of unobstructed vent area, and a flat-ish roof needs 0.67 m2. Vents can be roof, eave, gable-end or any combination, distributed uniformly on opposite sides, with at least 25% of the required openings at the top and at least 25% at the bottom. Roof joist spaces must be linked by 38 x 38 mm purlins on top of the joists, unless each joist space is vented separately. Vents must comply with CAN3-A93-M.",
+  "commonScenarios": [
+   "Sizing soffit and ridge vents for an attic.",
+   "Venting a low-slope roof with roof joists.",
+   "Adding gable vents to an older house."
+  ],
+  "tips": [
+   "Use the net free vent area on the product label, not the overall size.",
+   "Split vents between low (soffit) and high (ridge or gable) so air moves through."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.19.1.3": {
+  "summary": "Where a roof joist space is vented, leave at least 63 mm between the top of the insulation and the underside of the sheathing. At eaves with preformed baffles, keep a 25 mm air space and extend baffles 50 mm above insulation. Insulation must not block airflow.",
+  "details": "Where a roof joist space is vented, at least 63 mm (about 2 1/2 in) of space must be left between the top of the insulation and the underside of the roof sheathing. Where venting is at the junction of sloped roofs and exterior walls and preformed baffles hold the insulation back, the baffles must provide an unobstructed air space of at least 25 mm (about 1 in) between the insulation and sheathing, with enough cross-sectional area to meet Article 9.19.1.2. They must also extend vertically at least 50 mm (about 2 in) above the top of the insulation. In all cases, insulation must not restrict airflow through vents or through the attic or roof space. For example, install baffles at each rafter bay at the eaves before blowing in insulation.",
+  "commonScenarios": [
+   "Installing baffles at the eaves of an attic.",
+   "Blowing in insulation over a vented roof joist space.",
+   "Adding insulation to an older attic."
+  ],
+  "tips": [
+   "Install baffles before the insulation so they hold it back from the eaves.",
+   "Check that insulation hasn't slumped into the vent path."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.19.1.4": {
+  "summary": "The lower portion of a mansard or gambrel roof need not be ventilated, but the upper portion must be ventilated per Articles 9.19.1.1 to 9.19.1.3.",
+  "details": "Mansard and gambrel roofs have a steep lower section and a shallower upper section. The lower portion does not have to be ventilated. The upper portion must be ventilated in conformance with Articles 9.19.1.1 to 9.19.1.3, meaning there must be an air space above the insulation, sized vents to the outside, and the specified clearances. For example, on a gambrel-roofed barn-style house, you would put the vents and the air channel in the upper roof section, and you would not need them in the steep lower sections. The vent size would be based on the insulated ceiling area as described in 9.19.1.2.",
+  "commonScenarios": [
+   "A house with a gambrel roof.",
+   "A mansard roof on a small building.",
+   "Insulating an upper roof section."
+  ],
+  "tips": [
+   "Focus your vents and air channels on the upper roof portion.",
+   "Check the vent area calculation using 9.19.1.2."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.19.2.1": {
+  "summary": "An attic needs an access hatch if it is 10 m2 or more, 1 000 mm in length or width and 600 mm high, or holds a fuel-fired appliance. Hatch: 550 x 900 mm, or 0.32 m2 (no side under 500 mm) for one dwelling unit.",
+  "details": "Every attic or roof space needs an access hatch if it measures at least 10 m2 (about 108 sq ft) in area and 1 000 mm (about 39 in) in length or width, with at least 600 mm (about 24 in) of height over that area, or if it contains a fuel-fired appliance. The hatch must be at least 550 mm by 900 mm (about 21 1/2 by 35 1/2 in). Where the hatch serves no more than one dwelling unit, it may be reduced to 0.32 m2 in area with no dimension less than 500 mm (about 20 in). The hatch must have a door or cover. For example, a typical house attic needs a hatch of at least 0.32 m2, such as 500 mm by 650 mm.",
+  "commonScenarios": [
+   "Adding an attic hatch during a renovation.",
+   "Replacing a small hatch.",
+   "Installing a furnace or other appliance in an attic."
+  ],
+  "tips": [
+   "Check the attic dimensions to see whether a hatch is required.",
+   "Use a hatch with a cover that is insulated and weather-stripped."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

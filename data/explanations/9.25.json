@@ -1,0 +1,212 @@
+{
+ "9.25.1.1": {
+  "summary": "Walls, ceilings and floors between conditioned space and unconditioned space, outdoors or the ground need insulation, an air barrier and a vapour barrier, arranged in the right order under Subsection 9.25.5.",
+  "details": "This Section is about controlling heat, air and water vapour movement and preventing condensation. Any wall, ceiling or floor that separates heated (conditioned) space from unheated space, outside air or the ground must have thermal insulation (9.25.2), an air barrier system (9.25.3) and a vapour barrier (9.25.4). The materials must also be arranged so their properties and positions work together (9.25.5). For example, an insulated basement wall, an attic ceiling below an unheated attic and a floor over a cold crawl space all fall under this. Insulating and sealing heating and ventilating ducts is covered separately in Sections 9.32 and 9.33.",
+  "commonScenarios": [
+   "Finishing a basement with insulated walls against the foundation.",
+   "Insulating the ceiling below an unheated attic.",
+   "Insulating a floor over an unheated garage or crawl space."
+  ],
+  "tips": [
+   "Plan insulation, air barrier and vapour barrier together before closing up walls.",
+   "Check Sections 9.32 and 9.33 for duct insulation and sealing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.2.1": {
+  "summary": "Walls, ceilings and floors between heated and unheated space, outside air or exterior soil must have enough insulation to prevent condensation on the room side in winter and keep occupants comfortable.",
+  "details": "This article sets the goal rather than an R-value: enough insulation that the room-side surface does not collect moisture in winter and the room feels comfortable. It covers any assembly separating heated space from unheated space, the outside air or exterior soil. The specific insulation values for housing in Ontario are set elsewhere in the Code, and this article does not give a number. For example, an uninsulated section of basement wall against soil that sweats and grows mould in winter would fail the intent of this rule.",
+  "commonScenarios": [
+   "Insulating a basement wall below grade.",
+   "Insulating a cantilevered floor over exterior air.",
+   "Adding insulation to a cold wall that shows condensation."
+  ],
+  "tips": [
+   "Look up the required insulation values in the energy efficiency requirements; this article gives no numbers.",
+   "Insulate corners and edges fully, as cold spots cause condensation first."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.2.2": {
+  "summary": "Thermal insulation must conform to one of the listed standards (ASTM C726, CAN/CGSB-51.25-M, CGSB 51-GP-27M or CAN/ULC S701.1 through S706.1). Ground-contact insulation must resist soil and water. Type 1 EPS can't go above roofing.",
+  "details": "Use insulation products certified to one of the listed standards, such as CAN/ULC-S701.1 for polystyrene boards, S702.1 for mineral fibre, S703 for cellulose, S704.1 for polyurethane boards, S705.1 for spray foam or S706.1 for wood fibre boards. The flame-spread requirements in those standards do not apply. Insulation touching the ground must be inert to soil and water and not lose much insulating value when wet. Type 1 expanded polystyrene cannot be used as roof insulation above the roofing membrane. For example, standard foam board used on the outside of a foundation must be a type suited to ground contact.",
+  "commonScenarios": [
+   "Choosing foam board for the exterior of a foundation wall.",
+   "Selecting batt or blown insulation for an attic.",
+   "Picking insulation for a low-slope roof above the membrane."
+  ],
+  "tips": [
+   "Check the product label for a listed standard before buying.",
+   "Do not put Type 1 EPS above the roofing membrane."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.2.3": {
+  "summary": "Insulation must give reasonably uniform value, fill the full width and length between framing, and touch a low-air-permeance element on at least one face. Basement walls get full-height insulation. Exposed insulation needs protection.",
+  "details": "Install insulation evenly with no gaps, filling the full width and length between framing or furring. Unless the insulation itself is the main air barrier, one face must be in full continuous contact with a low air permeance element. Insulate foundation walls over their full height in a basement or heated crawl space. Exposed insulation vulnerable to damage needs at least 6 mm (about ¼ in) preservative-treated plywood or 12 mm (about ½ in) cement parging on wire lath. Insulation and vapour barrier at risk of damage must be covered with a material such as gypsum board or plywood, though mineral fibre in an unfinished basement can be covered with a compliant vapour barrier membrane instead.",
+  "commonScenarios": [
+   "Insulating basement walls from floor to ceiling.",
+   "Protecting exposed foam board above grade on a foundation.",
+   "Insulating an unfinished basement with batts and poly."
+  ],
+  "tips": [
+   "Cut batts to fit snugly and fill the cavity fully, with no compressed or missing areas.",
+   "Cover above-grade foam with treated plywood or parging."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.2.4": {
+  "summary": "Loose-fill insulation is for horizontal surfaces, or sloped up to 4.5 in 12 (mineral or cellulose fibre) or 2.5 in 12 (other types). Blown-in wall insulation in new buildings must meet four conditions.",
+  "details": "Loose-fill insulation generally goes on horizontal surfaces only. In an unconfined sloped space such as an attic over a sloped ceiling, the supporting slope can be at most 4.5 in 12 for mineral fibre or cellulose and 2.5 in 12 for other types. It is permitted in wood-frame walls of existing buildings. In new wood-frame walls, blown-in insulation must be dense enough to prevent settling, sit behind a membrane that allows visual inspection before the interior finish, not interfere with the finish, and have no water added unless that is shown not to harm other materials. Water-repellent loose-fill may be used inside masonry cavity walls.",
+  "commonScenarios": [
+   "Blowing cellulose into an attic floor.",
+   "Adding blown insulation to the walls of an older house.",
+   "Using blown-in insulation in a new wood-frame wall."
+  ],
+  "tips": [
+   "In new walls, install a membrane so the insulation can be inspected before drywall.",
+   "Check attic slope before choosing loose-fill."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.2.5": {
+  "summary": "Spray-applied polyurethane insulation must be installed according to CAN/ULC-S705.2, the standard for application of medium-density spray polyurethane foam.",
+  "details": "Spray foam has to be applied following CAN/ULC-S705.2. That standard covers how the foam is installed, as opposed to S705.1 which covers the material itself. In practice, hire a contractor trained and qualified to that application standard, rather than using a do-it-yourself kit for large areas. For example, a basement rim joist or wall sprayed with two-component foam should be done by an installer who follows S705.2, which includes quality assurance and checks of thickness and adhesion.",
+  "commonScenarios": [
+   "Spraying foam on basement rim joists.",
+   "Insulating a cathedral ceiling with spray foam.",
+   "Hiring a contractor for a spray foam wall retrofit."
+  ],
+  "tips": [
+   "Ask the contractor to confirm they follow CAN/ULC-S705.2.",
+   "Keep the installer's documentation for the inspector."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.3.1": {
+  "summary": "Walls, ceilings and floors separating conditioned space from unconditioned space or the ground must include a continuous air barrier system that extends throughout the basement.",
+  "details": "The air barrier must be continuous, stopping air moving from the inside into wall, floor, attic or roof spaces enough to prevent excess condensation in winter. From outside or the ground, it must stop air enough to prevent condensation on the room side, keep occupants comfortable and minimize soil gas entry. Continuity must extend throughout the basement. For example, an airtight polyethylene sheet or sealed drywall behind a basement finish provides a barrier, and gaps around pipes or at the top of foundation walls would break its continuity.",
+  "commonScenarios": [
+   "Finishing a basement over an insulated foundation wall.",
+   "Building an addition with new insulated walls and ceiling.",
+   "Renovating an attic ceiling below an unheated attic."
+  ],
+  "tips": [
+   "Think of the air barrier as one continuous surface and look for every break.",
+   "Include the basement in your air barrier plan."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.3.2": {
+  "summary": "Sheet and panel materials that serve as the main air barrier must leak no more than 0.02 L/(s·m2) at 75 Pa. Polyethylene used for airtightness must meet CAN/CGSB-51.34-M.",
+  "details": "A material relied on as the principal air barrier must have an air leakage characteristic of no more than 0.02 L/(s·m2) measured at 75 Pa pressure difference. Typical products include polyethylene sheet, which must conform to CAN/CGSB-51.34-M when used for airtightness. Common house wrap or perforated materials may not qualify unless tested. For example, standard 6 mil (0.15 mm) poly sold for vapour barrier use is normally marked with the CGSB standard, so check the label before using it as your air barrier.",
+  "commonScenarios": [
+   "Using poly as the air barrier in a basement wall.",
+   "Selecting a sheathing membrane as the air barrier.",
+   "Checking a product data sheet for air leakage."
+  ],
+  "tips": [
+   "Check the product data sheet for the 0.02 L/(s·m2) at 75 Pa figure.",
+   "Look for the CAN/CGSB-51.34-M mark on polyethylene."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.3.3": {
+  "summary": "The air barrier must be continuous: seal panel joints, seal or lap flexible sheet joints at least 100 mm, seal at wall intersections and penetrations, seal around windows and doors, and weatherstrip hatches and sump covers.",
+  "details": "All joints in panel-type air barriers must be sealed. Flexible sheet joints must be sealed with compatible tape or sealant, or lapped at least 100 mm (4 in) and clamped between framing, furring or rigid panels; in unsupported spots such as behind a bathtub or shower, joints must be sealed. Seal wiring, boxes, pipes and ductwork penetrations. Seal the barrier to door and window frames: interior with compatible tape or spray foam, exterior with flexible flashing, caulking or spray foam. Weatherstrip access hatches and sump pit covers. Chimney and vent clearances must be sealed with noncombustible material, and also sealed to the barrier and vent as stated in the article. Wall, floor and ceiling intersections and projections must be sealed or blocked.",
+  "commonScenarios": [
+   "Taping poly seams and sealing electrical boxes in a basement.",
+   "Sealing the barrier around new windows.",
+   "Sealing the attic hatch and chimney clearances."
+  ],
+  "tips": [
+   "Seal behind tubs and showers before they are installed, since access disappears afterwards.",
+   "Use tape or sealant made for the air barrier material."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.3.3A": {
+  "summary": "A vapour barrier that also serves as the air barrier must comply with the requirements of Subsection 9.25.3 for air barriers.",
+  "details": "When one product, such as polyethylene sheet, does both jobs as vapour barrier and air barrier, it must meet the air barrier requirements: its leakage rating, sealed or lapped joints, sealed penetrations and continuity at intersections. For example, if you rely on a sheet of poly on the warm side of a wall to serve as both, you cannot just staple it up loosely. Joints must be sealed or lapped and clamped, and holes sealed, so it works as an air barrier as well. The article itself gives no extra numbers; the requirements are found in the rest of the Subsection.",
+  "commonScenarios": [
+   "Using one layer of poly as both vapour and air barrier in a wall.",
+   "Detailing seams on a basement wall poly layer.",
+   "Checking whether a single membrane can serve both roles."
+  ],
+  "tips": [
+   "Follow all of 9.25.3 for any poly used as both barriers.",
+   "Seal every seam and penetration in the sheet."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.4.1": {
+  "summary": "Thermally insulated walls, ceilings and floors must have a vapour barrier to stop water vapour diffusing from the interior into wall, floor, attic or roof spaces.",
+  "details": "Whenever you insulate a wall, ceiling or floor assembly, include a vapour barrier so moist indoor air does not diffuse into the cavity and condense. This is separate from the air barrier, though one product can do both. For example, a typical exterior wall insulated with batts would get a layer of polyethylene on the warm (room) side before drywall. The specific materials and permeance limits are in 9.25.4.2, and position is in 9.25.4.3.",
+  "commonScenarios": [
+   "Insulating exterior walls in a renovation.",
+   "Insulating a ceiling below an attic.",
+   "Finishing a basement wall."
+  ],
+  "tips": [
+   "Install the vapour barrier on the room (warm) side of the insulation.",
+   "See 9.25.4.2 for acceptable materials."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.4.2": {
+  "summary": "Vapour barriers must have permeance of no more than 60 ng/(Pa·s·m2) by the dry cup test. Foundation walls may use variable-permeance barriers. High-moisture spaces need Part 5 design.",
+  "details": "A vapour barrier needs a permeance of no more than 60 ng/(Pa·s·m2) tested under ASTM E96 dry cup. Insulated foundation walls may instead use variable-permeance barriers that meet 60 or less dry cup and more than 300 wet cup. Polyethylene used only as a vapour barrier must meet CAN/CGSB-51.34-M clauses 4.4 and 5.7, and other membranes CAN/CGSB-51.33-M. Membranes harmed by UV must be covered or kept out of direct sunlight. Coatings on gypsum board must be tested to CAN/CGSB-1.501-M. If insulation acts as the vapour barrier, it must be thick enough to meet the 60 limit. Spaces with high moisture generation, such as a pool room, must be designed to Part 5.",
+  "commonScenarios": [
+   "Choosing poly for exterior walls.",
+   "Selecting a membrane for a basement wall.",
+   "Using vapour barrier paint on drywall."
+  ],
+  "tips": [
+   "Check product data for permeance of 60 ng/(Pa·s·m2) or less.",
+   "Use Part 5 design for pools, spas and similar rooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.4.3": {
+  "summary": "The vapour barrier must be on the warm side of wall, ceiling and floor assemblies, close enough to the warm side of the insulation to prevent condensation at design conditions.",
+  "details": "The product that works as the vapour barrier must protect the warm side of the assembly. If a separate vapour barrier and insulation are used, the barrier goes sufficiently close to the warm side of the insulation to prevent condensation. If one product does both jobs, as with some foam, it must sit sufficiently close to the warm side of the assembly. In a typical Ontario house, that means poly directly behind the drywall on exterior walls, not buried in the middle of the insulation. The article gives no fixed distance, so details of position depend on design conditions.",
+  "commonScenarios": [
+   "Poly behind drywall in exterior walls.",
+   "Foam board used as both insulation and vapour barrier.",
+   "Vapour barrier placement in a ceiling below an attic."
+  ],
+  "tips": [
+   "Place poly directly against the back of the interior finish.",
+   "Do not put a second vapour barrier on the cold side."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.5.1": {
+  "summary": "Low-permeance sheet and panel materials (air leakage under 0.1 L/(s·m2) at 75 Pa and vapour permeance under 60 ng/(Pa·s·m2)) must be positioned per 9.25.5.2, with listed exceptions and Part 5 design for high-moisture spaces.",
+  "details": "This rule controls where air- and vapour-tight sheet materials, such as foam sheathing or poly, can go in an assembly. Materials with air leakage under 0.1 L/(s·m2) at 75 Pa and permeance under 60 ng/(Pa·s·m2) dry cup must follow 9.25.5.2, unless the space has high moisture generation, which requires Part 5 design. Exceptions: wood-based sheathing no more than 12.5 mm thick complying with 9.23.17.2, and materials with permeance at least 30 ng/(Pa·s·m2) and thermal resistance at least 0.7 (m2·K)/W where heating degree-days are under 6000. For example, adding rigid foam sheathing to the outside of a wall triggers this check.",
+  "commonScenarios": [
+   "Adding foam board sheathing on the exterior of a wall.",
+   "Choosing a sheathing membrane.",
+   "Checking a retrofit with exterior insulation."
+  ],
+  "tips": [
+   "Check heating degree-days for your location before relying on the exception.",
+   "Use Part 5 for rooms with high moisture, such as pool rooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.25.5.2": {
+  "summary": "Low-permeance sheet materials must be on the warm face, or outboard of a vented air space, or placed so the outboard-to-inboard thermal resistance ratio meets Table 9.25.5.2 for the local heating degree-days.",
+  "details": "A low-permeance material must be on the warm face of the assembly, or located so the ratio of thermal resistance outboard of its innermost impermeable surface to the resistance inboard is at least the Table 9.25.5.2 value, or outboard of an air space vented to the outdoors. For walls, that air space must be drained, ventilated and at least 10 mm (about ⅜ in) deep behind the cladding across the full wall height and width. The table minimum rises with colder climate: 0.20 for up to 4 999 degree-days, 0.30 for 5 000 to 5 999, 0.35 for 6 000 to 6 999, and up to 0.75 at 12 000 or higher. For example, exterior foam must be thick enough relative to the inside insulation for your location.",
+  "commonScenarios": [
+   "Adding exterior rigid insulation over a wall in a colder area.",
+   "Comparing outboard and inboard R-values.",
+   "Using a vented air space behind cladding."
+  ],
+  "tips": [
+   "Look up your location's heating degree-days, then read the minimum ratio from the table.",
+   "Keep the vented air space at least 10 mm deep and drained."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

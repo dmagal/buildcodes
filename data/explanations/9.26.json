@@ -1,0 +1,1010 @@
+{
+ "9.26.1.1": {
+  "summary": "In Section 9.26, a roof is any sloped or near-horizontal assembly that protects the space below, including platforms that act as roofs. Roofing is the primary covering on it.",
+  "details": "These definitions decide what the roofing rules apply to. A roof includes ordinary sloped roofs, flat roofs and also platforms that effectively act as roofs by collecting or draining precipitation, such as a deck built over a finished room or a garage. Roofing means the main covering, such as shingles, metal panels or a built-up membrane. So if you build a balcony over a living space, the surface must be treated as a roof and covered with proper roofing, not just decking boards. The definitions give no numbers; they only set the scope of the rest of the Section.",
+  "commonScenarios": [
+   "Building a deck above a finished room.",
+   "Deciding whether a flat porch cover counts as a roof.",
+   "Choosing roofing for a garage roof used as a terrace."
+  ],
+  "tips": [
+   "Treat any platform over an enclosed space as a roof needing waterproof roofing.",
+   "Check the rest of Section 9.26 for the covering type you choose."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.1.2": {
+  "summary": "Roofs must have roofing and flashing that sheds water, keeps water out of building assemblies and occupied space, and limits ice-dam water entry. Comply with Section 9.26 or Part 5.",
+  "details": "Roofing, including flashing, has to do three jobs: shed water effectively, prevent water and moisture getting into building assemblies and living space, and minimize water entry from ice damming. You show compliance either by following Section 9.26 or by designing to Part 5. For most houses with shingles, following Section 9.26 is the practical route, using eave protection, flashing and correct installation. For example, a shingle roof that leaks at an unflashed chimney or at the eaves during ice buildup would not meet the intent of this rule.",
+  "commonScenarios": [
+   "Re-roofing a house with asphalt shingles.",
+   "Building a new addition roof.",
+   "Using a roofing system outside Section 9.26 under Part 5."
+  ],
+  "tips": [
+   "Follow Section 9.26 for common roof types unless you have a Part 5 design.",
+   "Give special attention to eaves, valleys and chimneys where leaks start."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.1.3": {
+  "summary": "Asphalt shingles on slopes of 1 in 6 or steeper may be installed using CSA A123.51 methods instead of the methods in Section 9.26.",
+  "details": "As an alternative to the shingle installation details in Section 9.26, you can use CSA A123.51, the standard for asphalt shingle application on roof slopes 1:6 and steeper. A slope of 1 in 6 is about 2 in 12. It is an either-or choice, so follow one method fully rather than mixing details from both. For example, a roofer who normally works to the CSA application standard can follow it for a typical house roof with a 4 in 12 pitch without redoing the details from 9.26.7 and 9.26.8.",
+  "commonScenarios": [
+   "Roofer follows CSA A123.51 for shingle installation.",
+   "Re-shingling a roof with a 4 in 12 pitch.",
+   "Comparing Code details with the manufacturer's CSA-based instructions."
+  ],
+  "tips": [
+   "Pick one installation method and stay with it for the whole roof.",
+   "Make sure the roof slope is 1 in 6 or steeper to use this option."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.1.4": {
+  "summary": "A solar collector system may be installed above roofing materials that conform to Sentence 9.26.2.1.(1).",
+  "details": "Solar collectors, such as solar thermal panels or similar systems, can be mounted on top of roofing as long as the roofing materials conform to the material standards in 9.26.2.1. This article only confirms the arrangement is allowed. It does not set mounting, structural or fire requirements, which are covered elsewhere. For example, a solar hot water collector on an asphalt-shingle roof is acceptable here, provided the shingles and substrate materials meet the listed standards and the mounting does not compromise the roofing's watertightness.",
+  "commonScenarios": [
+   "Adding solar collectors to an existing shingle roof.",
+   "Planning a new roof with a solar system.",
+   "Asking if solar can be mounted over roofing."
+  ],
+  "tips": [
+   "Confirm the roofing under the solar system meets the listed material standards.",
+   "Seal any roof penetrations from mounting hardware."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.2.1": {
+  "summary": "Roofing substrate materials and roofing materials covered by a standard in Tables 9.26.2.1.-A and 9.26.2.1.-B must conform to that standard.",
+  "details": "Table A lists substrate preparation materials: sheathing membranes must meet CAN/CGSB-51.32-M (breather type) and primers must meet CGSB 37-GP-9Ma. Table B lists standards for roofing materials by type, such as built-up roofing components. If a material falls within the scope of a listed standard, it must conform to it. For example, if you use a breather-type sheathing membrane under a roof, it should be labelled CAN/CGSB-51.32-M. Check the tables for your specific roofing type, since the list in Table B is long.",
+  "commonScenarios": [
+   "Choosing sheathing membrane for a roof.",
+   "Selecting roofing materials for a built-up roof.",
+   "Checking labels on delivered roofing products."
+  ],
+  "tips": [
+   "Keep product labels or data sheets showing the standard.",
+   "Look up your roofing type in Table 9.26.2.1.-B before ordering."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.2.2": {
+  "summary": "Materials listed in Tables 9.26.2.1.-A and 9.26.2.1.-B must be installed following the manufacturer's written instructions.",
+  "details": "For roofing substrate and roofing materials covered by the tables, the installation must follow the manufacturer's written instructions. The Code does not repeat those details, so the instructions on the package or data sheet become part of what an inspector can check. For example, if the shingle manufacturer specifies a nail pattern or minimum temperature for sealing, that applies in addition to Section 9.26. Keep the instructions on site, since installation outside them can also void the warranty.",
+  "commonScenarios": [
+   "Roofer installing shingles to the package instructions.",
+   "Applying primer or membrane to a roof deck.",
+   "Inspector asks how the product is being installed."
+  ],
+  "tips": [
+   "Keep the manufacturer's installation sheet on site.",
+   "Where Code and instructions differ, follow the stricter."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.2.3": {
+  "summary": "Roofing nails must be corrosion-resistant roofing or shingle nails meeting ASTM F1667 or CSA B111, long enough to go through sheathing or 12 mm into it, with specified head and shank sizes.",
+  "details": "Use corrosion-resistant roofing or shingle nails conforming to ASTM F1667 or CSA B111. Nails must penetrate through the roof sheathing or at least 12 mm (about ½ in) into it. For asphalt roofing, the head must be at least 9.5 mm (about ⅜ in) across and the shank at least 2.95 mm thick. For wood shingles or shakes, heads at least 4.8 mm and shanks at least 2.0 mm, in stainless steel, aluminum or hot-dipped galvanized. For example, with 12.5 mm plywood sheathing, a nail must be long enough for the tip to come through or reach at least 12 mm in.",
+  "commonScenarios": [
+   "Choosing nails for asphalt shingles.",
+   "Choosing fasteners for cedar shingles.",
+   "Checking nail length for thin sheathing."
+  ],
+  "tips": [
+   "Buy nails sized to include the shingle thickness plus sheathing penetration.",
+   "Use stainless, aluminum or hot-dip galvanized nails with cedar."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.2.4": {
+  "summary": "Staples for asphalt or wood shingles must be corrosion-resistant and driven with the crown parallel to the eaves. Size minimums differ for asphalt and wood shingles.",
+  "details": "Staples must be corrosion-resistant and driven with the crown parallel to the eaves. For asphalt shingles, they must be at least 19 mm (¾ in) long, 1.6 mm in diameter or thickness, with a crown of at least 25 mm (1 in), except an 11 mm crown may be used as allowed in 9.26.7.4(2). For wood shingles, staples must be at least 29 mm (about 1⅛ in) long, 1.6 mm thick with a crown of at least 9.5 mm, and be stainless steel or aluminum. For example, narrow-crown staples in asphalt shingles would only be acceptable with the extra staples called for in 9.26.7.4.",
+  "commonScenarios": [
+   "Stapling asphalt shingles with a roofing stapler.",
+   "Stapling cedar shingles.",
+   "Using narrow-crown staples."
+  ],
+  "tips": [
+   "Check the crown width of your staples before loading the gun.",
+   "Set the stapler so staples sit flush with the crown parallel to the eaves."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.3.1": {
+  "summary": "Roof slopes must meet the minimums and maximums in Table 9.26.3.1, such as 1 in 3 for normal asphalt shingles, with exceptions for drained BUR roofs and low-slope metal systems. Roofs must also slope away from walls.",
+  "details": "Table 9.26.3.1 sets the allowed slope by roofing type. For example, asphalt shingles in a normal application need at least 1 in 3 (about 4 in 12), or 1 in 6 (about 2 in 12) in a low-slope application. Cedar shakes need 1 in 3, wood shingles 1 in 4, and clay tile 1 in 2. Asphalt or coal tar and gravel roofs can go lower with roof drains at the lowest points, and profiled metal systems designed for low slopes can too, per manufacturer's instructions. Roofs and roof-like surfaces must slope away from exterior walls and connected guards, and keep a positive slope after framing shrinkage or loading, unless back-slope will not cause water ingress.",
+  "commonScenarios": [
+   "Checking minimum pitch for shingles on a low roof.",
+   "Building a flat roof over a porch.",
+   "Roof deck beside an exterior wall."
+  ],
+  "tips": [
+   "Look up your roofing type in the table before framing the roof.",
+   "Allow extra slope for frame shrinkage on decks next to walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.1": {
+  "summary": "Flashing must be installed where roofs meet walls that rise above the roof and guards connected by more than pickets or posts, unless leaving it out will not affect adjacent construction.",
+  "details": "Install flashing at the junction between a roof and a wall that rises above it, such as a dormer wall or a second-storey wall, and at guards that connect to the roof by more than pickets or posts, such as solid guard walls. The only exception is where omitting flashing will not harm adjacent supported or supporting construction. Details of how to flash different situations follow in the rest of 9.26.4. For example, an addition roof meeting the main house wall needs flashing at that line to stop water running behind the wall cladding.",
+  "commonScenarios": [
+   "Roof meeting a higher wall on an addition.",
+   "Roof next to a solid balcony guard wall.",
+   "Dormer sidewalls."
+  ],
+  "tips": [
+   "Flash every roof-to-wall junction unless you are sure it is not needed.",
+   "Install flashing before wall cladding so it is tucked behind."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.2": {
+  "summary": "Sheet metal flashing must be at least 1.73 mm lead, 0.33 mm galvanized steel, 0.33 mm copper, 0.35 mm zinc or 0.48 mm aluminum.",
+  "details": "Minimum flashing thicknesses are 1.73 mm sheet lead, 0.33 mm (about 0.013 in) galvanized steel, 0.33 mm copper, 0.35 mm zinc or 0.48 mm (about 0.019 in) aluminum. Thinner material is not acceptable even if it is sold for flashing. Note that aluminum has to be thicker than steel or copper to meet this rule. For example, 0.33 mm aluminum would be too thin, while 0.33 mm galvanized steel would meet the minimum. Check material thickness on the supplier's data sheet.",
+  "commonScenarios": [
+   "Buying step flashing for a chimney.",
+   "Making custom flashing from coil stock.",
+   "Comparing aluminum and steel flashing."
+  ],
+  "tips": [
+   "Check the stated metal thickness before buying coil stock.",
+   "Do not mix metals that react, such as aluminum next to copper."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.3": {
+  "summary": "Shingle roof valleys must be flashed over continuous sheathing. Closed valleys need sheet metal or membrane at least 600 mm wide, and open valleys need 600 mm metal or two layers of roll roofing.",
+  "details": "Valleys on shingled roofs must be flashed, over continuous sheathing. Closed valleys cannot be used with rigid shingles on slopes below 1 in 1.2. Closed valley flashing must be sheet metal, a self-sealing composite membrane, or one layer of Type S or Type M roll roofing at least 600 mm (about 24 in) wide, with no nails within 75 mm of its edge or 124 mm of the valley centre line. Open valleys need one layer of sheet metal at least 600 mm wide, or two layers of roll roofing: a bottom layer at least 457 mm wide nailed at 450 mm o.c. and a top layer of Type M, 914 mm wide, over 100 mm cement strips.",
+  "commonScenarios": [
+   "Re-roofing a house with several valleys.",
+   "Choosing an open or closed valley.",
+   "Using metal valley flashing."
+  ],
+  "tips": [
+   "Keep nails clear of the valley centre by the stated distances.",
+   "Use metal at least 600 mm wide for a simple open valley."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.4": {
+  "summary": "Where shingle roofs meet masonry walls or chimneys, flashing and counter flashing are required. Counter flashing is embedded 25 mm, extends 150 mm down and laps 100 mm. Step flashing has a 75 mm head lap.",
+  "details": "Counter flashing must be embedded at least 25 mm (1 in) in the masonry, extend at least 150 mm (6 in) down the masonry and lap the lower flashing at least 100 mm (4 in). Along the roof slopes, the flashing must be stepped with at least a 75 mm (3 in) head lap in both the lower flashing and counter flashing. Where the roof slopes upward from the masonry, flashing extends up the slope to a height equal to the flashing on the masonry, but not less than 1.5 times the shingle exposure. For example, a brick chimney needs flashing cut into mortar joints with counter flashing over it.",
+  "commonScenarios": [
+   "Re-flashing a brick chimney.",
+   "Roof meeting a masonry side wall.",
+   "Replacing step flashing during re-roofing."
+  ],
+  "tips": [
+   "Cut a mortar joint for counter flashing and seal it.",
+   "Weave step flashing with each shingle course."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.5": {
+  "summary": "Where shingle roofs meet walls with non-masonry cladding, flashing must extend at least 75 mm up the wall behind the sheathing paper and 75 mm horizontally, stepped with a 75 mm head lap.",
+  "details": "At a junction with a wall clad in something other than masonry, such as siding, the flashing has to go up the wall at least 75 mm (3 in) behind the sheathing paper and extend at least 75 mm horizontally onto the roof. Along the roof slope, it is stepped with at least a 75 mm head lap. For example, when a roof meets a vinyl-sided wall, step flashing goes under the wall paper and siding, over the shingles below it, so water running down the wall drains onto the roof surface rather than behind it.",
+  "commonScenarios": [
+   "Roof meeting a sided second-storey wall.",
+   "Adding a porch roof to an existing sided wall.",
+   "Re-roofing next to a dormer."
+  ],
+  "tips": [
+   "Slip flashing behind the housewrap, not over it.",
+   "Overlap each step flashing piece at least 75 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.6": {
+  "summary": "Where built-up roofs meet masonry, install a cant strip, mop the membrane over it and at least 150 mm up the wall, and add counter flashing embedded 25 mm, extending 150 mm down and lapping 100 mm.",
+  "details": "This is for flat built-up roofs meeting masonry walls or chimneys. A cant strip (an angled fillet) goes at the intersection and the roofing membrane is mopped over it and at least 150 mm (6 in) up the wall. Counter flashing goes over the junction, embedded at least 25 mm (1 in) in the masonry and extending down at least 150 mm, lapping the membrane on the wall at least 100 mm (4 in). For example, a flat roof on a garage meeting a brick wall needs this detail to keep water out at the junction.",
+  "commonScenarios": [
+   "Flat roof against a brick wall.",
+   "Built-up roof around a masonry chimney.",
+   "Re-roofing a flat roof next to masonry."
+  ],
+  "tips": [
+   "Install the cant strip before the membrane.",
+   "Check counter flashing laps the membrane by at least 100 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.7": {
+  "summary": "Where built-up roofs meet walls clad with non-masonry material, use a cant strip, mop the membrane over it, and extend flashing plies at least 150 mm up the wall behind the sheathing paper.",
+  "details": "At a flat built-up roof meeting a wall with siding or similar cladding, install a cant strip at the intersection, mop the membrane over the cant strip, and run the flashing plies at least 150 mm (6 in) up the wall behind the sheathing paper. Putting the plies behind the paper means water running down the wall paper lands on the flashing and flows onto the roof. For example, a flat porch roof meeting a vinyl-sided house wall needs the membrane to turn up the wall under the siding.",
+  "commonScenarios": [
+   "Flat roof meeting a sided wall.",
+   "Adding a flat-roof addition.",
+   "Repairing flashing on an older flat roof."
+  ],
+  "tips": [
+   "Lift siding and wall paper so flashing plies tuck behind them.",
+   "Turn the membrane up at least 150 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.4.8": {
+  "summary": "A chimney saddle is required where the upper side of a chimney on a sloped roof is wider than 750 mm, unless flashing extends up the chimney at least one-sixth its width, minimum 150 mm.",
+  "details": "Install a saddle (a small peaked deflector) behind a chimney wider than 750 mm (about 30 in) on its upper side. It must be covered with sheet metal or roofing of equivalent quality, flashed where it meets the roof, and flashed and counterflashed at the chimney per 9.26.4.4. A saddle is not needed if sheet metal flashing goes up the chimney at least one-sixth of its width, at least 150 mm, and up the roof slope to a height equal to the flashing on the chimney, but not less than 1.5 times the shingle exposure, also counterflashed. For example, a 1 m wide chimney generally gets a saddle.",
+  "commonScenarios": [
+   "Re-roofing around a wide chimney.",
+   "Building a new masonry chimney.",
+   "Replacing rotted flashing behind a chimney."
+  ],
+  "tips": [
+   "Measure the chimney's upper-side width first.",
+   "Counterflash the saddle at the masonry."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.5.1": {
+  "summary": "Shingle, shake or tile roofs need eave protection from the roof edge up at least 900 mm to a line 300 mm inside the exterior wall, with exceptions including 3 500 or fewer degree-days.",
+  "details": "Eave protection (a waterproof layer against ice-dam leaks) must extend from the roof edge up the slope at least 900 mm (about 3 ft) and to a line at least 300 mm (about 1 ft) inside the inner face of the exterior wall. It is not required over unheated garages, carports and porches; where the overhang exceeds 900 mm measured along the slope; on asphalt shingle roofs installed per Subsection 9.26.8; on roofs with slopes of 1 in 1.5 or greater; or in regions with 3 500 or fewer degree-days. For most Ontario houses with shingles, eave protection is usually needed.",
+  "commonScenarios": [
+   "Re-shingling a house in a cold region.",
+   "Roofing a steep-slope roof.",
+   "Roofing an unheated carport."
+  ],
+  "tips": [
+   "Check heating degree-days for your location before skipping eave protection.",
+   "Extend the membrane 300 mm past the inside wall face."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.5.2": {
+  "summary": "Eave protection goes beneath the starter strip and may be two plies of No. 15 felt lapped 480 mm and cemented, Type M or S roll roofing, coated base sheets, or self-sealing modified bituminous membrane.",
+  "details": "Lay eave protection under the starter strip using one of four options: No. 15 asphalt-saturated felt in two plies lapped 480 mm (about 19 in) and cemented with lap cement; Type M or S roll roofing with at least 100 mm (4 in) head and end laps cemented together; glass fibre or polyester fibre coated base sheets; or self-sealing composite membranes of modified bituminous coated material. In practice, most roofers use the self-sealing membrane, often called ice and water shield, because it seals around nails and goes on in one layer.",
+  "commonScenarios": [
+   "Applying ice and water membrane at eaves.",
+   "Using two-ply felt at eaves.",
+   "Choosing between roll roofing and membrane."
+  ],
+  "tips": [
+   "Place eave protection below the starter strip.",
+   "Follow the manufacturer's instructions for self-sealing membranes."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.6.1": {
+  "summary": "Underlay beneath shingles must be asphalt-saturated sheathing paper of at least 0.195 kg/m2 or No. 15 felt. Underlay under wood shingles must be breather type.",
+  "details": "When you use underlay beneath shingles, it must be either asphalt-saturated sheathing paper weighing at least 0.195 kg/m2 or No. 15 plain or perforated asphalt-saturated felt. Under wood shingles, it must be breather type so moisture can escape. The article does not say underlay is mandatory; it sets what is acceptable when it is used. For example, under cedar shingles, standard felt that does not breathe would not meet this requirement. Choose a breather-type material instead.",
+  "commonScenarios": [
+   "Choosing underlay for asphalt shingles.",
+   "Choosing underlay for cedar shingles.",
+   "Replacing underlay during a re-roof."
+  ],
+  "tips": [
+   "Use breather-type underlay under wood shingles.",
+   "Check the roll label for weight or felt number."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.6.2": {
+  "summary": "Shingle underlay runs parallel to the eaves with head and end laps of at least 50 mm, is nailed along its top edge, and overlaps eave protection by at least 100 mm.",
+  "details": "Install underlay in strips parallel to the eaves, lapping head and end joints at least 50 mm (2 in). Fasten the top edge of each strip with enough roofing nails to hold it until shingles go on. The underlay must overlap the eave protection by at least 100 mm (4 in). Working from the eave up, each upper strip sits over the one below so water runs down the roof. For example, start at the eaves with the membrane, overlap it by 100 mm with the first underlay strip, and continue up the roof.",
+  "commonScenarios": [
+   "Rolling underlay on a new roof.",
+   "Lapping underlay over ice and water shield.",
+   "Underlaying a roof in windy conditions."
+  ],
+  "tips": [
+   "Lap upper strips over lower ones, starting at the eaves.",
+   "Nail enough along the top edge to resist wind before shingles go on."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.1": {
+  "summary": "Asphalt shingle roofs (Subsection 9.26.7) must have at least 2 thicknesses of shingle over the entire roof, not counting cutouts.",
+  "details": "Standard asphalt shingle installation must give a minimum of two layers of shingle everywhere on the roof, disregarding the cutouts between the tabs. This is a standard exposure and lap, which results from the head lap and shingle size. For example, with typical three-tab shingles laid with the usual exposure, the upper course overlaps the course below so any point of the roof has at least two thicknesses. Installing shingles at a much larger exposure than the manufacturer specifies could break this requirement.",
+  "commonScenarios": [
+   "Laying three-tab shingles on a new roof.",
+   "Checking exposure on a re-roof.",
+   "Inspector checking coverage."
+  ],
+  "tips": [
+   "Follow the manufacturer's exposure chart.",
+   "Do not stretch exposure to save shingles."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.2": {
+  "summary": "A starter strip goes along the lower roof edge, extending about 12 mm past the eaves and rake and nailed along the bottom edge at no more than 300 mm o.c.",
+  "details": "Install a starter strip along the lower edge so it extends approximately 12 mm (½ in) beyond the eaves and rake, fastened along its bottom edge with nails at no more than 300 mm (12 in) o.c. The strip can be Type M mineral-surfaced roll roofing at least 300 mm (12 in) wide, shingles of the same weight and quality with tabs facing up the slope, or pre-manufactured starter strips with sealant at the eaves. It is not needed where eave protection is at least Type M mineral-surfaced roll roofing or a self-sealing composite membrane.",
+  "commonScenarios": [
+   "Starting a new shingle roof at the eaves.",
+   "Using pre-made starter shingles.",
+   "Skipping starter strips over self-sealing membrane."
+  ],
+  "tips": [
+   "Let the strip overhang about 12 mm.",
+   "Check whether your eave membrane makes a separate starter unnecessary."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.3": {
+  "summary": "Asphalt shingles must have a head lap of at least 50 mm.",
+  "details": "Each course of shingles must overlap the course beneath it by at least 50 mm (2 in) at the head, the part of the lower shingle that is covered by the one above. The head lap is a key part of what keeps water from getting under the shingles, especially on lower slopes. For example, if shingles are laid at too large an exposure for their length, the head lap shrinks and wind-driven rain can get through. Check your exposure so the lap stays at 50 mm or more.",
+  "commonScenarios": [
+   "Setting exposure on three-tab shingles.",
+   "Shingling a low-slope roof.",
+   "Checking installed shingles after a leak."
+  ],
+  "tips": [
+   "Measure the head lap on a trial course.",
+   "Use the manufacturer's exposure."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.4": {
+  "summary": "Shingles need at least 4 nails or staples per 1 m wide strip with no exposed fasteners, or 6 staples if using 11 mm crown staples. Place fasteners 25 to 40 mm from each end and at least 12 mm above cutouts.",
+  "details": "For a 1 m wide shingle, use at least 4 nails or staples so none are exposed, or at least 6 staples where the crown is 11 mm. Narrower shingles can use proportionally fewer, as can interlocking types. Fasteners go 25 to 40 mm (1 to 1½ in) from each end of a strip shingle with the others spaced equally between, and at least 12 mm (½ in) above the tops of the cutouts. For example, a standard 1 m shingle gets four nails, two near the ends and two evenly between.",
+  "commonScenarios": [
+   "Nailing three-tab shingles.",
+   "Using a stapler with narrow-crown staples.",
+   "Nailing narrower shingles."
+  ],
+  "tips": [
+   "Mark the nail line above the cutouts.",
+   "Use 6 staples if the crown is only 11 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.5": {
+  "summary": "Shingle tabs must be secured with a spot of plastic cement up to 25 mm across under each tab, or by interlocking devices or self-sealing strips.",
+  "details": "Tabs have to be held down so wind cannot lift them. Acceptable ways are a spot of plastic cement no more than 25 mm (1 in) in diameter under the centre of each tab, interlocking devices, or self-sealing strips (the factory adhesive strip on most modern shingles). For example, most roofers use shingles with factory sealing strips, which seal after warm sun. In cold weather, the strips may not seal, so hand-spotting plastic cement under each tab is needed. Don't use large daubs, because they can blister the shingle.",
+  "commonScenarios": [
+   "Roofing in cooler weather.",
+   "Using shingles with factory sealing strips.",
+   "Hand-sealing tabs on a late-season roof."
+  ],
+  "tips": [
+   "Hand-seal tabs if the strips have not bonded.",
+   "Keep cement spots to 25 mm or less."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.6": {
+  "summary": "Hip and ridge shingles must extend at least 100 mm on each side and be lapped at least 150 mm, fastened within 25 mm of the edge and 25 mm above the butt of the overlying shingle.",
+  "details": "Hip and ridge shingles are installed so they extend at least 100 mm (4 in) to each side of the hip or ridge line, and lapped at least 150 mm (6 in). They are fastened with nails or staples on each side, not more than 25 mm (1 in) from the edge and 25 mm above the butt of the overlying shingle. For example, cut three-tab shingles into ridge caps and lay them working away from the prevailing wind, so each cap's nails are covered by the next.",
+  "commonScenarios": [
+   "Capping a ridge with cut shingles.",
+   "Using pre-made ridge caps.",
+   "Roofing a hip roof."
+  ],
+  "tips": [
+   "Start ridge caps at the end away from the prevailing wind.",
+   "Keep nails near the edge, where the next shingle covers them."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.7": {
+  "summary": "Eave protection for asphalt shingle roofs under Subsection 9.26.7 must meet Subsection 9.26.5.",
+  "details": "This article points to the eave protection rules in Subsection 9.26.5. When you shingle with asphalt shingles under 9.26.7, follow that Subsection for where eave protection is required, how far it extends, and what materials qualify. It adds no new numbers of its own. For example, a re-roof on a house in a cold region would typically need protection extending 900 mm up the roof slope from the edge, subject to the exceptions listed in 9.26.5.1.",
+  "commonScenarios": [
+   "Planning eave protection on a shingled roof.",
+   "Checking exceptions for steep roofs.",
+   "Roofing a house with a small overhang."
+  ],
+  "tips": [
+   "Read 9.26.5 for the actual requirements.",
+   "Check whether an exception applies to your roof."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.7.8": {
+  "summary": "Flashing for asphalt shingle roofs under Subsection 9.26.7 must meet Subsection 9.26.4.",
+  "details": "This article refers to the flashing rules in Subsection 9.26.4, which cover roof-to-wall junctions, valleys, chimneys, saddles and the minimum flashing metal thicknesses. It adds no numbers of its own. For example, when shingling a roof that meets a brick chimney, you would follow the counter flashing, stepped flashing and saddle rules in 9.26.4.4 and 9.26.4.8. Check those articles for the detailed dimensions and materials.",
+  "commonScenarios": [
+   "Flashing a chimney during re-roofing.",
+   "Flashing valleys on a new roof.",
+   "Flashing a roof-to-wall junction."
+  ],
+  "tips": [
+   "Use 9.26.4 as your flashing checklist.",
+   "Plan flashing before shingling begins."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.1": {
+  "summary": "Under Subsection 9.26.8, shingles must give at least 3 thicknesses over the whole roof, except for the first 2 courses, disregarding cutouts.",
+  "details": "Under this Subsection, shingles must provide triple coverage over the entire roof, not counting cutouts, except for the first two courses. That is heavier than the two-thickness coverage required in 9.26.7.1. The rest of Subsection 9.26.8 relies on cement bands to secure tabs and courses (see 9.26.8.2 to 9.26.8.5), so this coverage requirement goes with that method. For example, if you lay shingles to this Subsection, you reduce the exposure so that every point beyond the first two courses sits under three layers of shingle. Check the shingle manufacturer's instructions as well.",
+  "commonScenarios": [
+   "Applying cemented shingles on a low-slope roof.",
+   "Setting exposure for triple coverage.",
+   "Inspecting a cemented shingle roof."
+  ],
+  "tips": [
+   "Reduce exposure to achieve triple coverage.",
+   "Check coverage after the first two courses."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.2": {
+  "summary": "Starter strips for cemented asphalt shingle roofs follow Article 9.26.7.2 and are laid in a continuous band of cement at least 200 mm wide.",
+  "details": "Install the starter strip as in 9.26.7.2, extending about 12 mm beyond the eave and rake and using one of the permitted materials. Then lay it in a continuous band of cement at least 200 mm (about 8 in) wide, which bonds the first courses firmly to the roof at the eaves, where wind and water are most severe. For example, a roofer applying cemented shingles at a low slope would spread a band of cement along the eave and press the starter strip into it.",
+  "commonScenarios": [
+   "Starting a cemented-shingle roof.",
+   "Setting the starter strip at the eaves.",
+   "Inspecting cement coverage at eaves."
+  ],
+  "tips": [
+   "Make the cement band at least 200 mm wide.",
+   "Check the starter's overhang is about 12 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.3": {
+  "summary": "Cemented shingle tabs must be secured with cold application cement at at least 0.5 L/m2 of cemented area, or hot asphalt at 1 kg/m2.",
+  "details": "Tabs under this method are secured with cement applied at set minimum rates: cold application cement at not less than 0.5 L per square metre of cemented area, or hot application asphalt at 1 kg per square metre. These rates give consistent bonding across the cemented band. For example, if you were cementing 10 m2 of roof area with cold cement, you would need at least 5 L. Spreading too thinly leaves unbonded patches that can lift in the wind.",
+  "commonScenarios": [
+   "Applying cold cement to shingle courses.",
+   "Estimating cement for a roof.",
+   "Checking coverage rates."
+  ],
+  "tips": [
+   "Calculate cement quantity from the cemented area, not the roof area.",
+   "Keep the rate at or above the minimum."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.4": {
+  "summary": "The first shingle course is secured by a continuous cement band equal to the exposure plus 100 mm. Later courses use a band of exposure plus 50 mm, no more than 50 mm above the butt of the overlying course.",
+  "details": "Cement bands hold the shingle courses down. The first course gets a continuous band along the eaves, as wide as the shingle exposure plus 100 mm (4 in). Later courses get a continuous band as wide as the exposure plus 50 mm (2 in), located not more than 50 mm above the butt of the course that overlies it. For example, with a 125 mm exposure the first band would be 225 mm wide and each following band 175 mm wide.",
+  "commonScenarios": [
+   "Cementing the first course at the eaves.",
+   "Cementing later courses.",
+   "Calculating band widths."
+  ],
+  "tips": [
+   "Work out band widths from your actual exposure.",
+   "Keep bands continuous."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.5": {
+  "summary": "Hip and ridge shingles in cemented systems must be at least 300 mm wide for triple coverage, cemented to the roof shingles and each other, with fasteners 40 mm above the butt and 50 mm from each edge.",
+  "details": "On hips and ridges, shingles must be at least 300 mm (12 in) wide and applied so they provide triple coverage. They are cemented to the roof shingles and to each other with a coat of cement, and fastened with nails or staples 40 mm (about 1½ in) above the butt of the overlying shingle and 50 mm (2 in) from each edge. For example, on a ridge you would spread cement on the roof shingles, set the ridge shingle in it, add the fasteners at the specified spots, and cover them with the next shingle.",
+  "commonScenarios": [
+   "Capping a ridge on a cemented roof.",
+   "Roofing a hip.",
+   "Checking fastener position."
+  ],
+  "tips": [
+   "Use at least 300 mm wide shingle pieces.",
+   "Place fasteners where the next shingle covers them."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.6": {
+  "summary": "Flashing for cemented shingle roofs under Subsection 9.26.8 must meet Subsection 9.26.4.",
+  "details": "This article refers back to the general flashing rules in 9.26.4, covering roof-to-wall junctions, valleys, chimneys and flashing metal thickness. It adds no new numbers. For example, a cemented shingle roof meeting a masonry chimney would use the same counter flashing and step flashing details as any other shingle roof. Use 9.26.4 as your checklist, including minimum metal thicknesses in 9.26.4.2.",
+  "commonScenarios": [
+   "Flashing a chimney on a cemented roof.",
+   "Flashing valleys.",
+   "Flashing a wall junction."
+  ],
+  "tips": [
+   "Follow 9.26.4 for dimensions.",
+   "Plan flashing before shingling."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.8.7": {
+  "summary": "Shingles in cemented systems must be fastened in accordance with Article 9.26.7.4.",
+  "details": "Even with cement bands, shingles still need mechanical fasteners as set out in 9.26.7.4. That article calls for at least 4 nails or staples for a 1 m wide shingle, or 6 where 11 mm crown staples are used, placed 25 to 40 mm from each end and at least 12 mm above cutouts. Cement does not replace the nails. For example, a shingle that is well cemented but only has two nails would not comply.",
+  "commonScenarios": [
+   "Nailing cemented shingles.",
+   "Checking fastener counts.",
+   "Using staples on a cemented roof."
+  ],
+  "tips": [
+   "Apply the 9.26.7.4 fastening pattern.",
+   "Do not rely on cement alone."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.1": {
+  "summary": "Decking for wood-shingled roofs may be continuous or spaced.",
+  "details": "You can put wood shingles over either solid sheathing or spaced boards (open sheathing). Spaced decking lets the underside of the shingles breathe and dry, which is traditional for cedar roofs. Continuous decking gives a more solid base and works with breather-type underlay. This article sets no spacing for spaced boards, so follow the manufacturer's guidance and fastening rules in the rest of the Subsection. For example, a cedar roof over strapping or open boards is acceptable, as is one over plywood.",
+  "commonScenarios": [
+   "Reroofing a cedar roof on open boards.",
+   "Installing cedar shingles on plywood.",
+   "Choosing between solid and spaced decking."
+  ],
+  "tips": [
+   "Use breather-type underlay over solid decking.",
+   "Make sure fasteners reach the decking."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.2": {
+  "summary": "Western cedar shingles must be at least No. 2 grade. Eastern white cedar shingles must be at least B (clear) grade.",
+  "details": "Roof shingle grade is set by species. Western cedar shingles can be No. 2 grade or better, while eastern white cedar shingles must be B (clear) grade or better. Lower grades have more knots or flaws that can leak or split. For example, if a supplier offers bargain eastern white cedar shingles that are a lower grade than B, they cannot be used on a roof under this Code. Check the bundle label for species and grade.",
+  "commonScenarios": [
+   "Buying cedar shingles for a roof.",
+   "Comparing western and eastern cedar.",
+   "Checking delivered bundles."
+  ],
+  "tips": [
+   "Check the grade stamp on each bundle.",
+   "Pay attention to species when comparing grades."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.3": {
+  "summary": "Wood shingles must be at least 400 mm long and between 75 mm and 350 mm wide.",
+  "details": "Roof shingles must be no shorter than 400 mm (about 16 in). Width must be at least 75 mm (3 in) and no more than 350 mm (about 14 in). Very narrow shingles are weak and very wide ones tend to split or cup. For example, a standard 16 in (400 mm) cedar shingle meets the length requirement. When sorting bundles, reject shingles over 350 mm wide and under 75 mm wide.",
+  "commonScenarios": [
+   "Ordering cedar shingles.",
+   "Sorting shingles on site.",
+   "Checking bundles for width."
+  ],
+  "tips": [
+   "Order at least 400 mm long shingles.",
+   "Cull overly wide or narrow shingles."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.4": {
+  "summary": "Wood shingles are spaced about 6 mm apart, with joints in adjacent courses offset at least 40 mm so alternate courses are staggered.",
+  "details": "Leave approximately 6 mm (about ¼ in) between shingles so they can swell when wet without buckling. Offset the joints in adjacent courses at least 40 mm (about 1½ in) so joints in alternate courses line up in a staggered pattern, rather than letting water run straight down through aligned gaps. For example, when laying a course, check that no joint falls within 40 mm of a joint in the course below. A small spacer, such as a nail, helps keep the gaps consistent.",
+  "commonScenarios": [
+   "Laying a new cedar shingle course.",
+   "Checking joint offsets.",
+   "Re-shingling in dry weather."
+  ],
+  "tips": [
+   "Use a spacer for consistent 6 mm gaps.",
+   "Check joint offset before nailing each course."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.5": {
+  "summary": "Wood shingles are fastened with 2 nails or staples located about 20 mm from the sides and 40 mm above the exposure line.",
+  "details": "Each shingle gets two fasteners, placed approximately 20 mm (¾ in) in from each side and 40 mm (about 1½ in) above the exposure line, so the next course covers the heads. Use fasteners meeting 9.26.2.3 or 9.26.2.4 (stainless steel, aluminum or hot-dipped galvanized nails, or stainless or aluminum staples). For example, use two nails per shingle, one near each side, set flush without crushing the wood.",
+  "commonScenarios": [
+   "Nailing cedar shingles.",
+   "Stapling shingles.",
+   "Checking fastener position."
+  ],
+  "tips": [
+   "Use only two fasteners per shingle.",
+   "Set fasteners flush, not over-driven."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.6": {
+  "summary": "Wood roof shingle exposure must conform to Table 9.26.9.6, which sets maximum exposure by roof slope and shingle length and grade.",
+  "details": "The maximum exposure (the part of each shingle visible to weather) depends on roof slope (below or at least 1 in 3), shingle length and grade. The table in the source text has empty value cells, so the exposure figures cannot be quoted here. Check the printed Code table for the actual limits. In general, a steeper roof can use a larger exposure, while lower slopes need a smaller exposure for better water protection. Confirm the figures for your shingle grade and length before laying out courses.",
+  "commonScenarios": [
+   "Setting exposure on a cedar shingle roof.",
+   "Roof pitch near 1 in 3.",
+   "Comparing exposure for different grades."
+  ],
+  "tips": [
+   "Read the exposure from the official table.",
+   "Measure your roof slope first."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.7": {
+  "summary": "Flashing for wood shingle roofs must meet Subsection 9.26.4.",
+  "details": "This article sends you to 9.26.4 for flashing at roof-to-wall junctions, valleys, chimneys and for sheet metal thicknesses. It adds no numbers. For example, flashing a cedar roof next to a brick chimney follows the counter flashing, stepped flashing and saddle requirements in 9.26.4.4 and 9.26.4.8. Use copper, galvanized steel, zinc, lead or aluminum at the thicknesses listed in 9.26.4.2.",
+  "commonScenarios": [
+   "Flashing a cedar roof chimney.",
+   "Valley flashing on a shingle roof.",
+   "Wall junctions on cedar."
+  ],
+  "tips": [
+   "Use 9.26.4 as your checklist.",
+   "Avoid metals that stain or react with cedar."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.9.8": {
+  "summary": "Eave protection for wood shingle roofs must meet Subsection 9.26.5.",
+  "details": "This article refers to the eave protection rules in 9.26.5, including the 900 mm extent up the roof slope, the line 300 mm inside the exterior wall and the listed exceptions. It adds no numbers of its own. For example, a cedar shingle roof in a cold part of Ontario would normally have eave protection laid under the starter course, unless an exception such as a steep slope of 1 in 1.5 or greater applies.",
+  "commonScenarios": [
+   "Cedar shingle roof at the eaves.",
+   "Checking exemptions.",
+   "Roofing a house with small overhangs."
+  ],
+  "tips": [
+   "Read 9.26.5.1 for exceptions.",
+   "Install the membrane before shingles."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.1": {
+  "summary": "Shakes must be at least 450 mm long and 100 to 350 mm wide, with a butt thickness between 9 mm and 32 mm.",
+  "details": "Roof shakes must be no shorter than 450 mm (about 18 in) and between 100 mm (4 in) and 350 mm (about 14 in) wide. Butt thickness has to be at least 9 mm (about ⅜ in) and no more than 32 mm (about 1¼ in). Shakes thicker than this are hard to lay flat, and thinner ones are too fragile. For example, when you inspect a delivery of handsplit shakes, measure the butts of a few bundles to confirm they are within the range.",
+  "commonScenarios": [
+   "Ordering handsplit cedar shakes.",
+   "Inspecting shake bundles.",
+   "Replacing shakes on an older roof."
+  ],
+  "tips": [
+   "Measure butt thickness on a sample.",
+   "Order at least 450 mm long shakes."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.2": {
+  "summary": "Where there is no eave protection, lay breather-type underlay at least 900 mm wide along the eaves, and interlay 450 mm strips between courses of shakes, with 150 mm laps at hips and ridges.",
+  "details": "Without eave protection, lay underlay as described for wood shingles (breather type) in a strip at least 900 mm (about 3 ft) wide along the eaves. Also interlay a strip at least 450 mm (about 18 in) wide between each course of shakes, with its bottom edge above the butt line at double the exposure of the shakes. Interlaid strips are lapped at least 150 mm (6 in) at hips and ridges to prevent water reaching the sheathing. For example, a shake roof with 250 mm exposure has strips placed 500 mm above each butt line.",
+  "commonScenarios": [
+   "Laying a new cedar shake roof.",
+   "Roof without ice and water membrane.",
+   "Detailing hips and ridges."
+  ],
+  "tips": [
+   "Calculate strip position from your exposure.",
+   "Use breather-type material."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.3": {
+  "summary": "Shakes are spaced 6 mm to 9 mm apart, and joints in any course must be at least 40 mm from joints in adjacent courses.",
+  "details": "Leave 6 to 9 mm (about ¼ to ⅜ in) between shakes so they can swell when wet. Joints in one course must be separated by at least 40 mm (about 1½ in) from joints in adjacent courses, so water cannot run straight down aligned gaps. For example, as you lay each course of shakes, check the offset against the course below and shift shakes where gaps line up. A spacer helps keep the gap within the 6 to 9 mm range.",
+  "commonScenarios": [
+   "Laying shakes in dry weather.",
+   "Checking joint offsets.",
+   "Laying shakes in damp conditions."
+  ],
+  "tips": [
+   "Check the gap for each shake.",
+   "Keep joints 40 mm or more from those below."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.4": {
+  "summary": "Shakes are fastened with nails located about 20 mm from the sides and 40 mm above the exposure line.",
+  "details": "Place nails approximately 20 mm (¾ in) in from each side of the shake and 40 mm (about 1½ in) above the exposure line, so the next course covers the nail heads. Nails must be stainless steel, aluminum or hot-dipped galvanized with the minimum head and shank sizes in 9.26.2.3. For example, use two nails per shake, one near each side, driven flush without splitting the shake.",
+  "commonScenarios": [
+   "Nailing handsplit shakes.",
+   "Checking nail position.",
+   "Replacing damaged shakes."
+  ],
+  "tips": [
+   "Pre-check nail position with a gauge.",
+   "Avoid over-driving nails."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.5": {
+  "summary": "Shake exposure must not exceed 190 mm for shakes at least 450 mm long, or 240 mm for shakes at least 600 mm long.",
+  "details": "Exposure is the part of each shake visible to the weather. For 450 mm (18 in) shakes, the maximum is 190 mm (about 7½ in). For shakes at least 600 mm (24 in) long, the maximum is 240 mm (about 9½ in). Greater exposure means less overlap and less protection from water. For example, a roofer laying 600 mm shakes can set the exposure at up to 240 mm, but 450 mm shakes must stay at or below 190 mm.",
+  "commonScenarios": [
+   "Laying out shake courses.",
+   "Choosing between 450 mm and 600 mm shakes.",
+   "Checking exposure on completed rows."
+  ],
+  "tips": [
+   "Snap chalk lines to hold exposure.",
+   "Match exposure to the shake length."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.6": {
+  "summary": "Flashing for shake roofs must meet Subsection 9.26.4.",
+  "details": "This article sends you to 9.26.4 for flashing at walls, valleys, chimneys and for minimum metal thicknesses. It has no numbers of its own. For example, a shake roof meeting a chimney would use the counter flashing, step flashing and saddle rules from 9.26.4.4 and 9.26.4.8. Flashing is where many roof leaks start, so careful installation matters on a shake roof, which has gaps between pieces.",
+  "commonScenarios": [
+   "Flashing chimneys on shake roofs.",
+   "Valleys on cedar shake roofs.",
+   "Wall junctions."
+  ],
+  "tips": [
+   "Follow 9.26.4 for all flashing.",
+   "Use compatible metals."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.7": {
+  "summary": "Eave protection for shake roofs must meet Subsection 9.26.5.",
+  "details": "This article refers to 9.26.5 for eave protection: the 900 mm extent up the slope, the line 300 mm inside the wall face, the materials and the exceptions. It adds no numbers. Note that 9.26.10.2 also adds an underlay strip along the eaves when eave protection is not provided. For example, a shake roof in a cold part of Ontario would usually include eave protection under the starter course.",
+  "commonScenarios": [
+   "Shake roof at the eaves.",
+   "Deciding on eave protection.",
+   "Checking exceptions."
+  ],
+  "tips": [
+   "Read 9.26.5.1 for exceptions.",
+   "Install before the first course."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.10.8": {
+  "summary": "Shakes must be at least No. 1 or Handsplit grade.",
+  "details": "Only shakes graded No. 1 or Handsplit (or better) can be used on a roof under this Section. Lower grades have more defects and are more likely to leak or split. For example, if a supplier offers cheaper bundles graded below No. 1, they would not be suitable for a roof. Check the grade stamp on the bundles when they are delivered, and keep the labels if the inspector asks.",
+  "commonScenarios": [
+   "Ordering shakes.",
+   "Checking bundle labels.",
+   "Comparing grades."
+  ],
+  "tips": [
+   "Check the grade mark on delivery.",
+   "Reject lower-grade bundles."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.1": {
+  "summary": "Bitumen quantities on built-up roofs must follow Table 9.26.11.1. For asphalt and aggregate roofs, the table shows 1 kg mopping coats between layers and a 3 kg flood coat.",
+  "details": "The table sets how much bitumen goes on per square metre of roof surface. For asphalt and aggregate roofs the entries are 1 kg for mopping coats between layers and 3 kg for the flood coat. For coal-tar and aggregate they are 1.2 kg and 3.6 kg. For cold process roofing, 0.75 L of cold process cement between layers and 2 L of cold process top coating. The column alignment in the source table looks off, so confirm against the printed table. For example, a 20 m2 asphalt roof's flood coat needs about 60 kg of bitumen.",
+  "commonScenarios": [
+   "Estimating bitumen for a flat roof.",
+   "Choosing between asphalt and coal-tar.",
+   "Checking quantities on site."
+  ],
+  "tips": [
+   "Estimate bitumen from the roof area.",
+   "Confirm the table values in the printed Code."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.2": {
+  "summary": "Coal-tar products and asphalt products must not be used together in built-up roof construction.",
+  "details": "On a built-up roof, choose either coal-tar or asphalt materials, and keep them separate. The two are not compatible and can react with each other, causing the roofing to break down. This applies to bitumen, felts and coatings. For example, you cannot add an asphalt cap sheet over a coal-tar built-up roof, or use an asphalt flood coat on coal-tar felts. If you are repairing an existing roof, find out which type it is before buying materials.",
+  "commonScenarios": [
+   "Repairing an existing flat roof.",
+   "Buying materials for a built-up roof.",
+   "Adding a layer to an old roof."
+  ],
+  "tips": [
+   "Identify whether the old roof is coal-tar or asphalt.",
+   "Use only one family of materials."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.3": {
+  "summary": "Bitumen roofing felts for built-up roofs must be at least No. 15 felt.",
+  "details": "Felts used in built-up roofing must be No. 15 or heavier. Lighter felts are thinner and weaker, and may tear or fail as the roof moves. For example, if a supplier offers a cheaper felt that is lighter than No. 15, it cannot be used for the layers in a built-up roof. Check the roll label for the felt number before laying out the plies.",
+  "commonScenarios": [
+   "Buying felt for a flat roof.",
+   "Checking roll labels.",
+   "Choosing felt weight."
+  ],
+  "tips": [
+   "Check the felt number on the roll.",
+   "Do not substitute lighter felts."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.4": {
+  "summary": "Aggregate on built-up roofs must be clean, dry, durable gravel, crushed stone or air-cooled slag, 6 mm to 15 mm in size, at a minimum of 15 kg/m2 (gravel or stone) or 10 kg/m2 (slag).",
+  "details": "Aggregate surfacing protects the membrane from sun and weather. It must be clean, dry and durable, made of gravel, crushed stone or air-cooled blast furnace slag, with particle size from 6 mm (about ¼ in) to 15 mm (about ⅝ in). Minimum amounts per square metre are 15 kg for gravel or crushed stone and 10 kg for crushed slag. For example, a 20 m2 flat roof surfaced with gravel needs at least 300 kg. Dusty or wet aggregate does not bond well to the flood coat.",
+  "commonScenarios": [
+   "Surfacing a flat roof with gravel.",
+   "Ordering aggregate.",
+   "Checking coverage."
+  ],
+  "tips": [
+   "Calculate weight from the roof area.",
+   "Keep aggregate dry before spreading."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.5": {
+  "summary": "Flashing for built-up roofs must meet Subsection 9.26.4.",
+  "details": "This article sends you to 9.26.4 for flashing at walls, chimneys and for sheet metal thicknesses. See also 9.26.4.6 and 9.26.4.7 for the specific cant strip and flashing details for built-up roofs meeting masonry and non-masonry walls. It adds no numbers of its own. For example, a flat roof meeting a brick wall would use a cant strip, a membrane turned 150 mm up the wall and counter flashing lapping 100 mm.",
+  "commonScenarios": [
+   "Flat roof against a wall.",
+   "Flashing a chimney on a flat roof.",
+   "Edge flashing."
+  ],
+  "tips": [
+   "Use 9.26.4.6 and 9.26.4.7 for detail.",
+   "Install flashing as the plies go on."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.6": {
+  "summary": "Built-up roofing must have at least 3 mopped-down layers of roofing felt flood coated with bitumen.",
+  "details": "A built-up roof needs a minimum of three layers of felt, each mopped down with bitumen, and finished with a flood coat of bitumen over the top. Fewer layers do not give enough redundancy if one has a flaw. The roof also needs the base felt, aggregate, and other details in the rest of this Subsection. For example, a flat garage roof built up with three plies of No. 15 felt, mopped with hot asphalt and flood coated, meets the layer count here.",
+  "commonScenarios": [
+   "Building a new flat roof.",
+   "Re-roofing a flat roof.",
+   "Counting plies on an existing roof."
+  ],
+  "tips": [
+   "Plan for at least three plies.",
+   "Add a flood coat on top."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.7": {
+  "summary": "In hot process applications each felt layer is laid while the bitumen is hot, with the full width under each lap coated so felt never touches felt, free of wrinkles and broomed from the centre outward.",
+  "details": "Each layer of bitumen-saturated felt must go down while the bitumen is hot, overlapping the previous one. The full width under every lap must be coated with bitumen so felt never touches felt. Felt must be laid free of wrinkles, rolled directly into the hot bitumen and broomed forward and outward from the centre for full adhesion. For example, the roofer mops a strip of hot asphalt, rolls the felt into it and brooms out air pockets before the bitumen cools. Cold weather and slow work can cause poor bonding.",
+  "commonScenarios": [
+   "Laying felt plies in hot asphalt.",
+   "Roofing in cool weather.",
+   "Inspecting laps."
+  ],
+  "tips": [
+   "Work in short sections so bitumen stays hot.",
+   "Check laps for dry felt-to-felt contact."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.8": {
+  "summary": "Built-up roofing over wood, plywood, OSB or waferboard needs an extra dry base felt layer with 50 mm head and side laps, which may be omitted for plywood, OSB or waferboard if joints are taped and the sheathing is primed.",
+  "details": "Over wood-based sheathing, lay an additional base layer of felt dry over the whole deck, with at least a 50 mm (2 in) head lap and 50 mm side lap between each sheet. The dry layer allows moisture and movement in the deck without damaging the membrane. For plywood, OSB or waferboard, you can omit it if you tape the joints and prime the sheathing with asphalt. For example, a plywood roof deck can have taped joints and primer instead of a dry sheet.",
+  "commonScenarios": [
+   "Flat roof over plywood.",
+   "Roof over board sheathing.",
+   "Choosing between dry felt and tape plus primer."
+  ],
+  "tips": [
+   "Tape all plywood joints if skipping dry felt.",
+   "Prime the sheathing before the first mopped layer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.9": {
+  "summary": "Built-up roofing must be securely attached to the decking, and any insulation above the deck must be securely attached to the deck before the first felt layer is fastened to it.",
+  "details": "The roof membrane has to be attached to the roof deck. Where insulation sits on top of the deck, fasten the insulation to the deck first, then attach the first felt layer to the insulation. This keeps the system from sliding or lifting in wind. The article gives no fastener spacing, so follow the manufacturer's instructions for the insulation and fasteners. For example, on a flat roof with rigid insulation over a plywood deck, mechanically fasten or adhere the boards before the felt goes on.",
+  "commonScenarios": [
+   "Flat roof with rigid insulation.",
+   "Re-roofing over a deck.",
+   "Attaching membrane to the deck."
+  ],
+  "tips": [
+   "Fasten insulation before starting felts.",
+   "Follow the product instructions for fastener layout."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.11.10": {
+  "summary": "Built-up roofs need a cant strip at the roof edges, with at least 2 membrane plies carried over it and flashing forming a drip, unless a gravel stop is installed.",
+  "details": "Provide a cant strip at roof edges. At least two plies of the membrane are carried over its top, and flashing extends over the top of the cant strip and is shaped into a drip. A cant strip is not needed if a gravel stop is installed at the edge. In that case, the membranes are carried over the roof edge before the gravel stop is fastened, and two plies are mopped to the top of the gravel stop before the flood coat. The gravel stop must extend over the edge to form a drip, or be flashed to do so.",
+  "commonScenarios": [
+   "Flat roof edge detail.",
+   "Using a gravel stop.",
+   "Re-roofing a flat roof edge."
+  ],
+  "tips": [
+   "Form a drip at the edge.",
+   "Carry two plies over the cant strip or gravel stop."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.12.1": {
+  "summary": "Wide selvage asphalt roofing must provide double coverage over the entire roof surface.",
+  "details": "Wide selvage roofing is roll roofing with a plain, unsurfaced strip along one edge that is overlapped by the next sheet. It must be laid so every part of the roof has two layers. Table 9.26.3.1 lists 480 mm wide selvage asphalt roofing with a minimum slope of 1 in 6. For example, a low-slope shed roof with selvage roll roofing would have each sheet cover only part of the one beneath it, so the roof has two thicknesses of roofing everywhere.",
+  "commonScenarios": [
+   "Roofing a shed.",
+   "Low-slope roof with roll roofing.",
+   "Laying roll roofing."
+  ],
+  "tips": [
+   "Overlap sheets enough for double coverage.",
+   "Check the minimum slope in Table 9.26.3.1."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.12.2": {
+  "summary": "Plies of selvage roofing must be cemented together to ensure a watertight joint.",
+  "details": "Where selvage roofing plies overlap, they have to be cemented, not just nailed, so water cannot work between them. The article does not specify cement type or rate, so follow the roofing manufacturer's instructions. For example, when laying selvage roll roofing on a shed, apply lap cement on the selvage strip before pressing the next sheet over it, and check that the joint is fully sealed along its length, particularly at ends and corners.",
+  "commonScenarios": [
+   "Laying selvage roofing.",
+   "Sealing laps.",
+   "Repairing lifted laps."
+  ],
+  "tips": [
+   "Use lap cement on every joint.",
+   "Press laps firmly and check for gaps."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.13.1": {
+  "summary": "Sheet metal roofing must be at least 0.33 mm galvanized steel, 0.46 mm copper, 0.46 mm zinc or 0.48 mm aluminum.",
+  "details": "Minimum thicknesses for sheet metal roofing are 0.33 mm (about 0.013 in) galvanized steel, 0.46 mm (about 0.018 in) copper, 0.46 mm zinc and 0.48 mm (about 0.019 in) aluminum. These differ from the flashing thicknesses in 9.26.4.2, so do not mix them up. For example, 0.33 mm copper meets the flashing minimum but is too thin for roofing sheets. Check the supplier's data sheet for the actual base metal thickness.",
+  "commonScenarios": [
+   "Choosing metal roofing.",
+   "Comparing steel and aluminum panels.",
+   "Checking panel thickness."
+  ],
+  "tips": [
+   "Check the thickness on the product data.",
+   "Use the roofing thickness, not the flashing value."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.13.2": {
+  "summary": "Where sheet metal roofing is not supported by decking but spans between spaced supports, the panels must be designed to support the specified roof live loads.",
+  "details": "If metal roofing sits on purlins or other spaced supports rather than solid decking, the panels themselves must be designed to carry the specified live loads for roofs, such as snow. The article gives no load numbers, which come from the Code's load provisions. For example, a metal roof on a barn or open carport framed with spaced purlins needs panels with a load rating suitable for local snow loads. Panel manufacturers publish span tables and load data.",
+  "commonScenarios": [
+   "Metal roof on purlins.",
+   "Open carport roof.",
+   "Checking panel span ratings."
+  ],
+  "tips": [
+   "Get the panel load and span data from the manufacturer.",
+   "Check local snow load before choosing the panel."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.14.1": {
+  "summary": "Where glass reinforced polyester roofing panels span between spaced supports instead of resting on decking, the panels must be designed to support the specified roof loads.",
+  "details": "Translucent glass-reinforced polyester panels, commonly used on patio covers, greenhouses and carports, can span spaced supports only if they are designed to carry the specified roof loads such as snow. The article gives no numeric loads or spans, so rely on the manufacturer's data. For example, a patio cover framed with purlins at a wide spacing needs panels rated for the local snow load at that span. Table 9.26.3.1 also lists a minimum slope of 1 in 4 for these panels.",
+  "commonScenarios": [
+   "Patio cover with polyester panels.",
+   "Greenhouse or carport roof.",
+   "Choosing panel supports."
+  ],
+  "tips": [
+   "Check the panel load rating at your support spacing.",
+   "Keep the roof at least 1 in 4 slope."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.15.1": {
+  "summary": "Hot applied rubberized asphalt roofing must be installed according to CAN/CGSB-37.51-M.",
+  "details": "This hot-applied roofing system must be installed following CAN/CGSB-37.51-M, the application standard for hot applied rubberized asphalt for roofing and waterproofing. The material itself is covered in CAN/CGSB-37.50-M, listed in the material tables. This type of roofing is specialized work, usually done by trained roofing contractors with heating equipment. For example, a flat roof on an addition roofed with hot rubberized asphalt would be installed under that application standard.",
+  "commonScenarios": [
+   "Flat roof with rubberized asphalt.",
+   "Hiring a roofing contractor.",
+   "Inspector asks about the standard."
+  ],
+  "tips": [
+   "Hire a contractor experienced with the system.",
+   "Ask for the application standard documentation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.16.1": {
+  "summary": "Polyvinyl chloride (PVC) sheet roofing membrane must be installed according to CGSB 37-GP-55M.",
+  "details": "PVC sheet membrane roofing has to be applied following CGSB 37-GP-55M, the application standard for sheet applied flexible polyvinyl chloride roofing membrane. This usually means heat-welded seams and specific attachment methods, typically done by trained installers. The article gives no dimensions, so refer to the standard and the manufacturer's instructions. For example, a low-slope roof on a small commercial or residential addition using PVC membrane would be installed under this standard.",
+  "commonScenarios": [
+   "Low-slope roof with PVC membrane.",
+   "Hiring a roofing contractor.",
+   "Inspector asks about the standard."
+  ],
+  "tips": [
+   "Use installers trained on the membrane.",
+   "Keep the manufacturer's instructions on site."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.17.1": {
+  "summary": "Concrete roof tiles must be installed according to the CAN/CSA-A220 Series.",
+  "details": "Concrete tile roofs must follow the CAN/CSA-A220 Series, the standard for concrete roof tiles, which covers the tiles and their installation. Concrete tiles are heavy, so check that the roof framing is designed for the added weight. This article gives no numbers, so refer to the standard and the tile manufacturer's instructions. For example, a house being re-roofed with concrete tile instead of shingles needs the framing checked for the load and the tiles installed according to the A220 series.",
+  "commonScenarios": [
+   "Replacing shingles with concrete tile.",
+   "New roof with tile.",
+   "Checking framing for tile weight."
+  ],
+  "tips": [
+   "Have the framing checked for the extra weight.",
+   "Follow the A220 and manufacturer instructions."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.18.1": {
+  "summary": "Roof drains, where provided, must conform to Part 7.",
+  "details": "Part 7 covers plumbing, so roof drains must meet its requirements, including sizing, connections and where they discharge. This article gives no numbers. For example, a flat garage roof with an internal roof drain needs the drain, piping and outlet to meet Part 7. Typical houses with sloped roofs and gutters do not use roof drains, but flat-roof additions, decks over rooms, and terraces often do. Plan the drainage route and check Part 7 before roofing.",
+  "commonScenarios": [
+   "Flat roof with an internal drain.",
+   "Terrace over a finished room.",
+   "Roof drain connection."
+  ],
+  "tips": [
+   "Check Part 7 for drain sizing and piping.",
+   "Plan the drain route before framing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.26.18.2": {
+  "summary": "Downspouts not connected to a sewer must have extensions that carry rainwater away from the building in a way that prevents soil erosion.",
+  "details": "If a downspout discharges onto the ground rather than into a sewer, add an extension or splash pad that directs water away from the building and prevents erosion. The article gives no minimum length, so use sensible judgment based on grading and soil. For example, extend the downspout across a lawn to a point where the ground slopes away from the foundation, or use a splash pad on a hard surface. Water next to the foundation can cause leaks and basement moisture.",
+  "commonScenarios": [
+   "Downspout at a house corner.",
+   "Fixing a wet basement.",
+   "Adding downspout extensions."
+  ],
+  "tips": [
+   "Grade the ground to slope away from the house.",
+   "Use a splash pad to reduce erosion."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

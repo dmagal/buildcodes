@@ -1,0 +1,296 @@
+{
+  "9.22.1.1": {
+    "summary": "This Section applies to masonry fireplaces built on site, unless it says otherwise. Factory-built fireplaces are covered in Article 9.22.8.1.",
+    "details": "Section 9.22 sets the rules for site-built masonry fireplaces: the firebox, liner, hearth, smoke chamber and clearances. A few articles, such as combustion air in Article 9.22.1.4, apply to factory-built fireplaces too, where they say so. Prefabricated fireplaces are instead governed by their own standard, CAN/ULC-S610 (Article 9.22.8.1). Example: a brick fireplace built by a mason in a new living room follows this Section, while a prefab metal fireplace follows its listing and installation manual.",
+    "commonScenarios": [
+      "Building a brick fireplace in a new house.",
+      "Adding a masonry fireplace to a renovated living room.",
+      "Installing a prefabricated metal fireplace."
+    ],
+    "tips": [
+      "Decide masonry or factory-built early, since the rules differ.",
+      "Check which articles apply to both types."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.1.2": {
+    "summary": "Fireplace masonry must meet Section 9.20 and concrete must meet Section 9.3. Masonry over openings needs steel lintels per Sentence 9.20.5.2.(2), reinforced concrete or a masonry arch.",
+    "details": "Brick or block used in a fireplace follows Section 9.20, and concrete follows Section 9.3, except where this Section says otherwise. Any masonry above an opening, such as the fireplace opening itself, must be carried by a steel lintel meeting Sentence 9.20.5.2.(2), a reinforced concrete lintel or a masonry arch. Example: a brick fireplace face needs a steel angle lintel over the opening, sized from the lintel table in Article 9.20.5.2.",
+    "commonScenarios": [
+      "Building a brick fireplace opening.",
+      "Using a steel angle over a firebox opening.",
+      "Pouring a concrete lintel."
+    ],
+    "tips": [
+      "Size the lintel from Article 9.20.5.2.",
+      "Do not rely on masonry alone over the opening."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.1.3": {
+    "summary": "Footings for masonry and concrete fireplaces must conform to Section 9.15.",
+    "details": "A masonry fireplace is heavy, so it needs its own proper footing, built to Section 9.15. The footing sizes and depths are in that Section and not in this article. Example: a new exterior fireplace on an addition needs a footing poured with the rest of the foundation. The footing is normally designed and poured as part of the foundation work, so raise it with your mason or foundation contractor early.",
+    "commonScenarios": [
+      "Adding a masonry fireplace to an addition.",
+      "Building a new fireplace on a slab.",
+      "Planning footing sizes."
+    ],
+    "tips": [
+      "Pour the fireplace footing with the foundation.",
+      "Check Section 9.15 for sizes."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.1.4": {
+    "summary": "Every solid-fuel fireplace, including factory-built, needs outdoor combustion air through a noncombustible, corrosion-resistant duct of at least 100 mm (4 in) diameter or equal area, with an exterior intake and a tight damper operable from the room.",
+    "details": "Solid-fuel fireplaces, factory-built ones included, need a supply of outdoor combustion air. The duct must be noncombustible and corrosion-resistant, at least 100 mm (4 in) diameter or equivalent area, with an exterior intake. It needs a tight-fitting damper near the interior outlet, operable from the fireplace room, with a mechanism that clearly shows the damper position. The interior outlet must be as close as possible to the fireplace opening and designed to stop embers entering the duct. Air supplied directly to the fire chamber follows CAN/CSA-A405-M.",
+    "commonScenarios": [
+      "Adding a masonry fireplace to a tight house.",
+      "Installing a prefab wood fireplace.",
+      "Putting in a fireplace air intake."
+    ],
+    "tips": [
+      "Locate the damper control where you can see its position.",
+      "Plan the outdoor intake location before framing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.2.1": {
+    "summary": "Every fireplace needs a firebrick liner, unless it has a steel liner.",
+    "details": "The firebox of a fireplace must be lined either with firebrick or with a steel liner assembly. A fireplace without either is not acceptable. The details are in Articles 9.22.2.2 (firebrick) and 9.22.2.3 (steel). Example: a masonry fireplace with a firebrick-lined firebox meets this, while a plain brick firebox does not. Check the fireplace manufacturer's or mason's drawings to see which liner type is being used before the firebox is built.",
+    "commonScenarios": [
+      "Building a masonry firebox.",
+      "Choosing between brick and steel liners.",
+      "Repairing a damaged firebox."
+    ],
+    "tips": [
+      "Decide firebrick or steel liner before design starts.",
+      "Use the matching liner article for details."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.2.2": {
+    "summary": "Firebrick liners must be at least 50 mm (2 in) thick on sides and back and 25 mm (1 in) on the floor, laid in high-temperature refractory mortar (CAN/CGSB-10.3), with joints offset from the backing masonry.",
+    "details": "Firebrick liners must be at least 50 mm (about 2 in) thick for the sides and back and 25 mm (1 in) thick for the floor. They must be laid with high-temperature air-setting refractory mortar meeting CAN/CGSB-10.3, not regular mortar. Joints between the firebrick and the backing masonry must be offset, so joints do not line up straight through the wall. Example: a mason staggers the firebrick joints against the brick behind them.",
+    "commonScenarios": [
+      "Lining a new firebox.",
+      "Replacing cracked firebrick.",
+      "Choosing mortar for a firebox."
+    ],
+    "tips": [
+      "Use refractory mortar for firebrick.",
+      "Stagger joints against the backing brick."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.2.3": {
+    "summary": "Steel fireplace liners must conform to CAN/ULC-S639M and be installed per the instructions in that standard.",
+    "details": "If a masonry fireplace uses a steel liner assembly instead of firebrick, the liner must meet CAN/ULC-S639M and be installed following its instructions. The wall thickness rules for steel-lined fireplaces are in Article 9.22.3.1. Example: a steel firebox liner installed in a masonry fireplace with an air circulating chamber, following its listing. Buy a liner with the standard marked on it and keep the installation instructions on site for the inspector.",
+    "commonScenarios": [
+      "Installing a steel firebox liner.",
+      "Choosing a liner for a new masonry fireplace.",
+      "Replacing a firebox with a steel liner."
+    ],
+    "tips": [
+      "Buy a liner labelled to CAN/ULC-S639M.",
+      "Follow the liner's installation instructions closely."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.3.1": {
+    "summary": "Fireplace back and sides must be at least 190 mm (7½ in) thick, including the liner, where a metal liner or firebrick under 51 mm is used. A steel liner with an air chamber allows 90 mm solid or 190 mm hollow units.",
+    "details": "Where a metal liner or a firebrick liner thinner than 51 mm is used, the back and sides of the fireplace must be at least 190 mm (about 7½ in) thick, counting the liner. There is an exception: when a steel liner is used with an air circulating chamber around the firebox, the back and sides can be solid masonry units at least 90 mm (about 3½ in) thick, or hollow units at least 190 mm thick. Example: a firebrick liner 50 mm thick plus backing brick makes up the 190 mm.",
+    "commonScenarios": [
+      "Designing the walls of a masonry fireplace.",
+      "Using a steel liner with a heat circulation chamber.",
+      "Choosing wall thickness around a firebox."
+    ],
+    "tips": [
+      "Add the liner thickness to the backing masonry when checking.",
+      "Check which exception applies if using a steel liner."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.4.1": {
+    "summary": "The fire chamber must be at least 300 mm (about 12 in) deep, measured from the back to the plane of the fireplace opening.",
+    "details": "A fire chamber must be at least 300 mm (about 12 in) from its back wall to the plane of the fireplace opening. Shallower chambers are not allowed. Example: a masonry fireplace with 400 mm of depth meets the minimum, while a shallow 250 mm decorative recess would not. Check this on the drawings before any masonry is laid, because it is hard to correct afterward.",
+    "commonScenarios": [
+      "Designing a masonry firebox.",
+      "Retrofitting a small fireplace.",
+      "Checking an existing fireplace depth."
+    ],
+    "tips": [
+      "Measure from the back wall to the opening plane.",
+      "Do not shrink the firebox to fit a tight space."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.5.1": {
+    "summary": "The hearth must be noncombustible and extend at least 400 mm (16 in) in front of the opening and 200 mm (8 in) beyond each side. A raised fire chamber floor, over 150 mm, adds to the front dimension.",
+    "details": "The noncombustible hearth must extend at least 400 mm (about 16 in) in front of the fireplace opening, measured from the facing, and at least 200 mm (about 8 in) beyond each side of the opening. If the fire chamber floor is raised more than 150 mm (about 6 in) above the hearth, the front dimension increases by at least 50 mm for an elevation of 150 to 300 mm, and by an additional 25 mm for every 50 mm of elevation above 300 mm. Example: a floor 250 mm raised needs at least 450 mm in front.",
+    "commonScenarios": [
+      "Building a hearth for a new fireplace.",
+      "Raising a firebox floor.",
+      "Replacing a hearth surface."
+    ],
+    "tips": [
+      "Measure the hearth from the fireplace facing.",
+      "Add extra depth when the firebox is raised."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.5.2": {
+    "summary": "The fire chamber floor and hearth must sit on a reinforced concrete slab at least 100 mm (4 in) thick at supports, and at least 50 mm thick at a cantilevered edge. A raised-opening exception exists.",
+    "details": "The fire chamber floor and hearth need support from a reinforced concrete slab at least 100 mm (about 4 in) thick at its supports. If the slab is cantilevered, it must be at least 50 mm (2 in) thick at its free edge. An exception allows a hearth to rest on a combustible floor if the fireplace opening is raised at least 200 mm (about 8 in) above that floor and the requirements of Clauses 5.3.6.5 to 5.3.6.7 of CAN/CSA-A405-M are followed. Those clauses are not in the provided text.",
+    "commonScenarios": [
+      "Building a fireplace hearth in a basement.",
+      "Building a cantilevered hearth on an upper floor.",
+      "Using a raised fireplace on a wood floor."
+    ],
+    "tips": [
+      "Plan the hearth slab support in the floor framing.",
+      "Check A405-M if relying on the raised-opening exception."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.6.1": {
+    "summary": "The throat of every fireplace needs a metal damper large enough to cover the whole throat opening.",
+    "details": "Every fireplace must have a metal damper at the throat, the narrow opening above the firebox. The damper must be big enough to cover the full area of the throat so it can be closed fully. Example: a cast-iron damper installed over the whole throat opening, with a control handle reachable from the room. Check the throat dimensions before ordering the damper.",
+    "commonScenarios": [
+      "Building a new masonry fireplace.",
+      "Replacing a broken damper.",
+      "Rebuilding an old fireplace."
+    ],
+    "tips": [
+      "Buy a damper sized to the throat opening.",
+      "Test the damper opens and closes freely."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.7.1": {
+    "summary": "The sides of the smoke chamber must not slope more than 45° from vertical.",
+    "details": "The smoke chamber links the fireplace throat to the flue. Its sides must not slope at more than 45° to the vertical. Steeper sloped sides (closer to vertical) are acceptable, but shallower slopes are not. Example: a smoke chamber corbelled inward at a 45° or steeper angle toward the flue. A properly shaped chamber helps smoke move up the flue.",
+    "commonScenarios": [
+      "Building the smoke chamber of a masonry fireplace.",
+      "Checking a smoke chamber during inspection.",
+      "Rebuilding a damaged smoke chamber."
+    ],
+    "tips": [
+      "Check the slope angle as you corbel the masonry.",
+      "Use a template or a level and angle guide."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.7.2": {
+    "summary": "Masonry walls around the smoke chamber must be at least 190 mm (about 7½ in) thick at the sides, front and back, except parts of the back exposed to the outside, which may be 140 mm (5½ in).",
+    "details": "Walls around the smoke chamber must be at least 190 mm (about 7½ in) thick at the sides, front and back. The only exception is the portions of the back wall that are exposed to the outside, which may be 140 mm (about 5½ in) thick. Example: an exterior-wall fireplace where the back of the smoke chamber is exposed to the weather can use 140 mm there, but not elsewhere.",
+    "commonScenarios": [
+      "Building a smoke chamber in an interior fireplace.",
+      "Building a fireplace in an exterior wall.",
+      "Checking chamber wall thickness."
+    ],
+    "tips": [
+      "Use 190 mm walls unless the back is exposed outside.",
+      "Check thickness before framing around it."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.8.1": {
+    "summary": "Factory-built fireplaces and their installation must conform to CAN/ULC-S610.",
+    "details": "A prefabricated fireplace must be listed to CAN/ULC-S610, the standard for factory-built fireplace systems, and installed according to it. In practice that means using the manufacturer's installation manual, including clearances, chimney components and hearth requirements. Example: a prefab wood-burning fireplace installed with its listed chimney and framing clearances from the manual. Mixing parts from different brands is a common way to fail inspection, so keep the manual on site.",
+    "commonScenarios": [
+      "Installing a prefab fireplace in a new house.",
+      "Replacing an old prefab unit.",
+      "Choosing chimney parts for a prefab fireplace."
+    ],
+    "tips": [
+      "Look for the S610 listing label.",
+      "Use only the chimney parts listed for that unit."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.9.1": {
+    "summary": "Combustible material must stay 150 mm (6 in) from the fireplace opening, and if it projects more than 38 mm (1½ in) out from the face above the opening, it must be at least 300 mm (about 12 in) above the top of the opening.",
+    "details": "Combustible material cannot be placed on or near the fireplace face within 150 mm (6 in) of the opening. The exception: where combustible material projects more than 38 mm (about 1½ in) from the face above the opening, such as a wood mantel, it must be at least 300 mm (about 12 in) above the top of the opening. Example: a wood mantel shelf that sticks out 100 mm needs to be 300 mm or more above the opening.",
+    "commonScenarios": [
+      "Installing a wood mantel above a fireplace.",
+      "Adding wood trim around a fireplace face.",
+      "Putting a shelf over the opening."
+    ],
+    "tips": [
+      "Measure from the top of the opening to the underside of the mantel.",
+      "Use noncombustible trim close to the opening."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.9.2": {
+    "summary": "Metal exposed to the fireplace interior, like the damper control, needs at least 50 mm (2 in) clearance from combustible material on the face where it passes through.",
+    "details": "Metal parts that are exposed to the inside of the fireplace, such as the damper control mechanism, can get hot. Where they pass through the face of the fireplace, they need at least 50 mm (2 in) clearance from any combustible material on the face. Example: wood trim or paneling around a damper handle must stay at least 50 mm back from the metal where it comes through the face.",
+    "commonScenarios": [
+      "Adding wood paneling near a damper handle.",
+      "Trimming around a fireplace face.",
+      "Installing a new damper control."
+    ],
+    "tips": [
+      "Keep wood trim 50 mm from metal controls.",
+      "Use noncombustible materials near the damper."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.9.3": {
+    "summary": "Combustible framing must be 100 mm (4 in) from the back and sides of a fireplace, or 50 mm (2 in) if the fireplace is in an exterior wall. Around the smoke chamber it is 50 mm, or 25 mm (1 in) in an exterior wall.",
+    "details": "Leave at least 100 mm (about 4 in) between the back and sides of the fireplace and combustible framing, reduced to 50 mm (2 in) if the fireplace is in an exterior wall. Around the back and sides of the smoke chamber, leave at least 50 mm, or 25 mm (1 in) if in an exterior wall. Example: when framing a chase for an interior fireplace, the studs must be at least 100 mm away from the masonry sides.",
+    "commonScenarios": [
+      "Framing around an interior fireplace.",
+      "Building a chase for a fireplace in an exterior wall.",
+      "Checking framing clearances at inspection."
+    ],
+    "tips": [
+      "Mark the clearance lines on the floor before framing.",
+      "Do not pack insulation into the clearance gap."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.9.4": {
+    "summary": "Combustible material above heat-circulating duct outlets must be at least 300 mm (12 in) away if it projects 38 mm (1½ in) or more from the face, and 150 mm (6 in) if it projects less.",
+    "details": "Above a heat-circulating duct outlet, combustible material must be at least 300 mm (about 12 in) from the outlet if it projects 38 mm (about 1½ in) or more from the face, such as a wood mantel. If it projects less than 38 mm, the clearance is at least 150 mm (6 in). Example: thin wood trim projecting 20 mm needs 150 mm above the outlet, while a deeper wood mantel needs 300 mm.",
+    "commonScenarios": [
+      "Locating a mantel above a circulating outlet.",
+      "Adding wood trim over a warm-air outlet.",
+      "Planning a heat-circulating fireplace face."
+    ],
+    "tips": [
+      "Measure the projection of trim to find the right clearance.",
+      "Use noncombustible finishes near outlets."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.10.1": {
+    "summary": "Fireplace inserts and hearth-mounted stoves vented through a fireplace throat must conform to ULC-S628.",
+    "details": "Inserts and hearth-mounted stoves that vent through the throat of an existing fireplace must meet ULC-S628, the standard for fireplace inserts. Look for a listing label showing it. Example: a wood-burning insert fitted into a masonry fireplace must carry this listing. The installation rules are in Article 9.22.10.2. An unlisted insert, or one imported without a Canadian listing, may not be accepted. Keep the paperwork that came with the unit for the inspector.",
+    "commonScenarios": [
+      "Fitting a wood insert into an old fireplace.",
+      "Buying a hearth-mounted stove.",
+      "Upgrading an open fireplace to an insert."
+    ],
+    "tips": [
+      "Check the insert's label for ULC-S628.",
+      "Do not use unlisted units."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.22.10.2": {
+    "summary": "Inserts and hearth-mounted stoves follow CSA B365. In existing fireplaces they need at least 190 mm (7½ in) of solid masonry behind the smoke chamber unless listed otherwise, plus a listed metal liner or sealed flue connection.",
+    "details": "Installation follows CSA B365. In an existing fireplace, the insert may be installed only if there is at least 190 mm (about 7½ in) of solid masonry between the smoke chamber and any existing combustible materials, unless the insert is listed for lesser clearances. A fireplace insert in a masonry fireplace must also have either a listed metal chimney liner running from the insert collar to the top of the chimney, or a direct sealed connection to the flue where that is part of an insert conforming to ULC-S628.",
+    "commonScenarios": [
+      "Retrofitting a wood insert in an old brick fireplace.",
+      "Adding a liner above an insert.",
+      "Checking masonry thickness behind an old fireplace."
+    ],
+    "tips": [
+      "Check the masonry thickness before buying an insert.",
+      "Run a full liner from the insert to the chimney top."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

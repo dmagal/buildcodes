@@ -1,0 +1,240 @@
+{
+ "9.24.1.1": {
+  "summary": "Section 9.24 covers sheet steel studs in non-loadbearing walls, interior and exterior. Loadbearing steel studs must be designed under Part 4.",
+  "details": "The prescriptive steel stud rules in this Section only work for walls that carry no structural load from floors or roofs above. They are for partitions and non-structural exterior wall infill. If you want to use steel studs to hold up a floor, roof or wall above, the Section 9.24 tables do not apply. Those studs must be designed by following Part 4, which usually means an engineer. For example, a basement partition between a rec room and a utility room can use the tables here, but a steel-framed wall carrying roof trusses cannot.",
+  "commonScenarios": [
+   "Framing a non-loadbearing basement partition with steel studs.",
+   "Using steel studs as infill framing in an exterior wall that carries no roof or floor load.",
+   "Proposing steel studs to carry roof trusses, which needs Part 4 design."
+  ],
+  "tips": [
+   "Confirm a wall is non-loadbearing before using the Section 9.24 tables.",
+   "If steel studs will carry load, get a Part 4 design before ordering material."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.1.2": {
+  "summary": "Steel studs and runners must meet AISI S201, the North American standard for cold-formed steel framing product data (2012 edition).",
+  "details": "Studs and runners (the top and bottom tracks) have to be made to AISI S201. In practice this means buying framing from a supplier that labels or certifies its products to that standard, rather than using unmarked or imported material with unknown thickness or steel grade. For example, if a drywall contractor offers cheaper no-name studs for a basement, ask for the product data showing it conforms to AISI S201 before you accept the delivery. The standard also underpins the thickness and size figures used in the other articles of this Section.",
+  "commonScenarios": [
+   "Buying steel studs and track from a building supply store for a basement renovation.",
+   "Accepting a substitute product from a drywall subcontractor.",
+   "Inspector asks for proof the steel framing meets the standard."
+  ],
+  "tips": [
+   "Keep the supplier's product data sheet or bundle labels on site.",
+   "Reject unmarked studs where you cannot confirm thickness or conformance."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.1.3": {
+  "summary": "Metal thickness figures in Section 9.24 mean minimum base steel thickness, not counting any coating.",
+  "details": "When this Section gives a thickness, such as 0.46 mm for interior studs, it refers to the bare steel only. Zinc or other coating does not count toward it. This matters when you compare product specs: a stud that measures close to the minimum with its galvanized coating on may fall below it once the coating is excluded. Check the supplier's listed base metal thickness, not just a caliper reading over the coated surface. For example, a 0.46 mm (about 0.018 in) minimum applies to the steel itself.",
+  "commonScenarios": [
+   "Comparing stud gauges from two suppliers.",
+   "Checking whether a thin stud meets the 0.46 mm interior minimum.",
+   "Inspector questions a stud measured with a caliper over the coating."
+  ],
+  "tips": [
+   "Ask suppliers for base steel thickness, not overall thickness.",
+   "Allow a margin above the minimum when reading specs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.1.4": {
+  "summary": "Screws used to attach cladding, sheathing or interior finish to steel studs, runners and furring channels must meet ASTM C954 or ASTM C1002.",
+  "details": "Use screws made for fastening to steel framing, certified to either ASTM C954 (drill screws for steel studs from 0.84 mm to 2.84 mm thick) or ASTM C1002 (self-piercing tapping screws). General-purpose wood or deck screws are not a substitute. For example, when hanging drywall on steel studs you would use drywall screws sold for steel studs, and the box should say which standard they meet. The right type matters because the screw has to bite into thin steel without stripping or snapping.",
+  "commonScenarios": [
+   "Hanging drywall on a steel-stud basement partition.",
+   "Fastening sheathing to steel studs in an exterior wall.",
+   "Attaching furring channels for a ceiling finish."
+  ],
+  "tips": [
+   "Buy screws labelled for steel studs and check the box for ASTM C954 or C1002.",
+   "Do not reuse leftover wood screws on steel framing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.1.5": {
+  "summary": "Cladding or sheathing and interior finish must be installed on steel stud framing, fastened with screws at the Section 9.29 spacing and penetrating at least 10 mm through the metal.",
+  "details": "Finishes on steel studs have to be screwed on, spaced as set out in Section 9.29, and each screw must poke at least 10 mm (about 3/8 in) through the steel. That means the screw has to be long enough to clear the stud flange by that amount, not just touch it. For example, with 12.7 mm (1/2 in) drywall on a steel stud, a screw that only just reaches the back of the flange is too short. The spacing itself comes from Section 9.29, so look there for the numbers.",
+  "commonScenarios": [
+   "Drywall on steel-stud partitions.",
+   "Sheathing over a steel-stud exterior wall.",
+   "Choosing screw length for a double layer of gypsum board."
+  ],
+  "tips": [
+   "Pick screw length so at least 10 mm shows through the flange.",
+   "Look up fastener spacing in Section 9.29 before starting."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.2.1": {
+  "summary": "Stud size and spacing in non-loadbearing interior steel-stud walls must follow Table 9.24.2.1, except as required by Articles 9.24.2.3 and 9.24.2.4.",
+  "details": "The table sets the minimum stud size, the maximum spacing and the maximum wall height that goes with each combination. Taller walls need wider studs or tighter spacing. For example, the first row shows a 32 × 41 mm stud at 400 mm (about 16 in) spacing for walls up to 3.0 m (about 10 ft) high. Runners and fire-separation door openings have their own rules in 9.24.2.3 and 9.24.2.4, which take priority. The table text in the source looks incomplete in places, so read the actual table for the other rows.",
+  "commonScenarios": [
+   "Framing a standard 2.4 m basement partition with steel studs.",
+   "Framing a tall partition in a high-ceiling room.",
+   "Choosing stud spacing to suit drywall sheet size."
+  ],
+  "tips": [
+   "Pick the row matching your wall height, then confirm the spacing column.",
+   "Check 9.24.2.4 if the wall is a fire separation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.2.2": {
+  "summary": "Steel studs in non-loadbearing interior walls must have a metal thickness of at least 0.46 mm, except where Article 9.24.2.4 requires more.",
+  "details": "Interior non-loadbearing steel studs cannot be thinner than 0.46 mm (about 0.018 in) of base steel, which is the figure that excludes coatings. Very light studs sold for non-structural uses may be thinner and would not qualify. The exception is door openings in fire-rated separations, where 9.24.2.4 can call for a thicker stud. For example, a regular basement partition can use studs of 0.46 mm or more, but a fire-rated wall with a wide door opening needs the heavier values given there.",
+  "commonScenarios": [
+   "Choosing stud gauge for a basement partition.",
+   "Comparing light and standard-gauge studs at a supplier.",
+   "Framing a fire-rated wall with a door."
+  ],
+  "tips": [
+   "Confirm the base metal thickness on the bundle label or data sheet.",
+   "Check 9.24.2.4 before using minimum thickness in fire-rated walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.2.3": {
+  "summary": "Runners for non-loadbearing interior and exterior steel-stud walls must be at least as thick as the studs and have flanges of at least 30 mm.",
+  "details": "The top and bottom track must not be thinner than the studs it holds, and its flanges (the legs that grip the stud) must be at least 30 mm (about 1¼ in) tall. So if you use 0.46 mm studs, the track must be at least 0.46 mm. Using lighter track to save money is not allowed. This applies to both interior and exterior non-loadbearing walls. For example, matching 0.85 mm studs with 0.46 mm track would not meet this rule.",
+  "commonScenarios": [
+   "Buying track to match studs for a partition.",
+   "Framing an exterior non-loadbearing wall.",
+   "Replacing damaged track on a renovation."
+  ],
+  "tips": [
+   "Buy studs and track of the same gauge together.",
+   "Check the flange height, not just the width, of the track."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.2.4": {
+  "summary": "Fire-rated non-loadbearing walls with door openings up to 1 200 mm wide need studs at least 63 mm wide and 0.46 mm thick. Wider openings need 91 mm and 0.85 mm.",
+  "details": "This applies to door openings in fire separations that must have a fire-resistance rating. Up to 1 200 mm (about 47 in) wide: studs at least 63 mm (about 2½ in) wide and 0.46 mm thick. Over 1 200 mm: at least 91 mm (about 3½ in) wide and 0.85 mm (about 0.033 in) thick. The first stud beyond the door jamb can be no more than 400 mm (about 16 in) away. If the framing over the opening is more than 400 mm below the top runner, add intermediate support at no more than 400 mm intervals above the opening. A double door in a fire-rated garage-to-house wall would be an example of the wider case.",
+  "commonScenarios": [
+   "Framing a fire-rated wall with a standard 900 mm door.",
+   "Framing a wide double-door opening in a fire separation.",
+   "Framing above a door where the ceiling is high."
+  ],
+  "tips": [
+   "Measure the opening width first to pick the stud width and thickness.",
+   "Add support above the header whenever the gap to the top runner exceeds 400 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.2.5": {
+  "summary": "Size and spacing of non-loadbearing steel studs in exterior walls must follow Table 9.24.2.5.",
+  "details": "The table ties stud size, metal thickness, spacing and maximum stud length together. Its rows list 30 × 91 mm studs in thicknesses from 0.53 mm to 1.0 mm, and the thicker the metal, the longer the stud can be at a given spacing. The source table appears to have misaligned columns, so read the printed table for the exact length limits rather than relying on this summary. As an example, for an exterior infill wall you pick the spacing you want (300, 400 or 600 mm o.c.) and then choose a stud thickness that allows your wall height.",
+  "commonScenarios": [
+   "Framing a non-loadbearing exterior steel-stud wall.",
+   "Choosing between 400 mm and 600 mm stud spacing.",
+   "Increasing stud thickness to reach a taller wall."
+  ],
+  "tips": [
+   "Select spacing first, then read across to the metal thickness that covers your wall height.",
+   "Confirm the table values against the official printed table."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.1": {
+  "summary": "Runners go at the top and bottom of steel-stud walls, fastened about 50 mm from each end and at no more than 600 mm o.c. (interior) or 300 mm o.c. (exterior).",
+  "details": "Fasten each runner to the building about 50 mm (2 in) from its ends, then at maximum intervals of 600 mm (about 24 in) on interior walls or 300 mm (about 12 in) on exterior walls. Fasteners must be equivalent to 63 mm (2½ in) nails or 25 mm (1 in) screws. Where studs stop short of full height at openings, they must sit on a runner piece at their ends, fastened to the full-length studs beside the opening. For example, a basement partition's bottom track needs a fastener near each end and one every 600 mm along a concrete or wood floor.",
+  "commonScenarios": [
+   "Fastening bottom track to a basement slab.",
+   "Fastening top track to joists or blocking.",
+   "Framing a short wall section above or below a window opening."
+  ],
+  "tips": [
+   "Mark fastener spots at 600 mm (interior) or 300 mm (exterior) before fastening.",
+   "Use fasteners suited to the base material, at least equal to the sizes listed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.2": {
+  "summary": "Steel studs in fire-rated walls need at least 12 mm clearance between the stud top and the top runner and must not be fixed in a way that prevents expansion.",
+  "details": "In walls required to have a fire-resistance rating, leave at least 12 mm (about ½ in) gap between the top of each stud and the top runner so the steel can expand in a fire. Do not fasten studs to the top track in a way that stops this, except as 9.24.3.6 allows. Above doors with steel frames in rated fire separations, use two runners laid flat and fastened back to back. The lower one must be cut through the flanges and bent upward at each end at least 150 mm (6 in), then fastened to the adjacent studs.",
+  "commonScenarios": [
+   "Building a fire-rated wall between a garage and house.",
+   "Framing above a steel door frame in a rated wall.",
+   "Cutting studs to length for a rated partition."
+  ],
+  "tips": [
+   "Cut studs about 12 mm short of the ceiling track height in rated walls.",
+   "Do not screw studs to the top runner in fire-rated walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.3": {
+  "summary": "Steel studs must be installed with webs at right angles to the wall face and, except at openings, run the full wall height without splicing.",
+  "details": "Each stud is turned so its web (the flat back of the channel) is perpendicular to the wall surface, which makes the flanges face the wall faces for screwing finishes on. Studs must be continuous from bottom runner to top runner except where there are openings. For example, you cannot splice two short studs end to end to make up a tall wall in a basement partition. Use one full-length stud at each position, apart from the short pieces above and below door and window openings.",
+  "commonScenarios": [
+   "Framing a standard partition wall.",
+   "Tempted to splice short offcuts to reach wall height.",
+   "Framing around a window opening."
+  ],
+  "tips": [
+   "Order studs in the full wall length rather than splicing offcuts.",
+   "Check orientation before screwing off the first sheet."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.4": {
+  "summary": "Corners and wall intersections must be framed so they give support for cladding materials.",
+  "details": "Where two walls meet or turn a corner, the framing must provide something solid for the cladding or finish to be fastened to. A corner with no backing leaves board edges unsupported, which causes cracking and loose sheets. For example, at an inside corner of a steel-stud partition you add an extra stud or other framing so the drywall edge on each side has a stud to screw into. The Code does not prescribe the exact method here, only the result.",
+  "commonScenarios": [
+   "Framing an inside corner in a basement partition.",
+   "Framing a T-intersection where one wall meets another.",
+   "Framing an outside corner for exterior cladding."
+  ],
+  "tips": [
+   "Add extra studs at corners and intersections so every board edge lands on framing.",
+   "Plan board layout first to see where backing is needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.5": {
+  "summary": "Studs must be doubled on each side of any opening wider than one stud space, and tripled where an exterior wall opening is wider than 2.4 m. They must be fastened to act as one unit.",
+  "details": "For openings that involve more than one stud space, double the studs on each side. Where an opening in an exterior wall is wider than 2.4 m (about 7 ft 10 in), triple them. The doubled or tripled studs must be joined by screws, crimping or welding so they work as one unit against transverse (sideways) loads such as wind. For example, a wide sliding door opening in an exterior steel-stud infill wall over 2.4 m would need three studs on each side, fastened together.",
+  "commonScenarios": [
+   "Framing a wide window in an exterior steel-stud wall.",
+   "Framing a wide interior opening in a partition.",
+   "Framing a patio door opening over 2.4 m."
+  ],
+  "tips": [
+   "Fasten the grouped studs together along their length, not just at the ends.",
+   "Check opening width against 2.4 m to decide on double or triple."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.6": {
+  "summary": "Studs must be attached to runners by screws, crimping or welding around openings and wherever needed to keep alignment. In fire-rated walls where expansion clearance is required, only bottom runners are attached.",
+  "details": "Around wall openings, and anywhere else the studs might shift during construction, fix them to the runners with screws, crimping or welding. In fire-rated walls where 9.24.3.2 requires a gap for expansion, attach studs to the bottom runner only so the top can move in a fire. For example, in a fire-rated garage wall you would screw each stud to the bottom track but leave the top free, with at least 12 mm of clearance, while a standard partition may be fastened where needed to hold alignment.",
+  "commonScenarios": [
+   "Fixing studs next to a door opening.",
+   "Keeping studs plumb while hanging drywall.",
+   "Building a fire-rated wall with expansion clearance."
+  ],
+  "tips": [
+   "In rated walls, fasten studs only to the bottom runner.",
+   "Fasten studs beside every opening, even in unrated walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.24.3.7": {
+  "summary": "Openings for fire dampers in rated non-loadbearing fire separations need double studs each side, runner track sill and header bent 300 mm, and a lining of at least 12.7 mm gypsum board.",
+  "details": "Frame the opening with double studs on each side. The sill and header are runner track with right-angle bends at each end that extend 300 mm (about 12 in) above the header or below the sill and are fastened to the studs. Line the opening with gypsum board at least 12.7 mm (½ in) thick, fastened to the stud and runner webs. For example, a duct passing through a fire-rated wall with a fire damper needs this framing and lining around the damper opening.",
+  "commonScenarios": [
+   "Passing a duct with a damper through a rated wall.",
+   "Framing a damper opening in a garage-to-house wall.",
+   "Retrofitting ductwork through a steel-stud fire separation."
+  ],
+  "tips": [
+   "Cut the track and bend the 300 mm tabs before installing.",
+   "Use gypsum board at least 12.7 mm thick for the opening lining."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

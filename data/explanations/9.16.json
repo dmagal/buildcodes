@@ -1,0 +1,198 @@
+{
+ "9.16.1.1": {
+  "summary": "Section 9.16 covers floors supported on the ground or on granular fill that do not carry the building's structure.",
+  "details": "This section is for ordinary slabs, such as a basement floor or garage slab, that rest on the ground or on a layer of granular fill and do not hold up the walls or roof. If the slab does carry loads from the building above, it falls outside this Section and must be designed under Part 4 (see Article 9.16.1.2). For example, a basement floor slab poured inside the foundation walls, with the house's weight carried on footings, is covered by these rules. A thickened slab that carries a bearing wall is not.",
+  "commonScenarios": [
+   "Pouring a basement floor slab.",
+   "Building a slab-on-grade for an addition.",
+   "Replacing an old basement floor."
+  ],
+  "tips": [
+   "Check whether any walls or posts bear on the slab, as that moves it outside this Section.",
+   "Read 9.16.1.2 if the slab carries load."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.1.2": {
+  "summary": "Floors-on-ground that carry loads from the superstructure must be designed under Part 4.",
+  "details": "If a ground-supported slab also holds up the building above, for example a slab-on-grade with walls or posts bearing on it, the simple rules in Section 9.16 don't apply. These structural slabs must be designed under Part 4 of the Code, which normally means an engineer. For example, a slab-on-grade garage with a loadbearing wall sitting directly on a thickened edge, without separate footings, would be a structural slab. A standard basement slab with footings under the walls and posts is not.",
+  "commonScenarios": [
+   "A slab-on-grade foundation with thickened edges carrying walls.",
+   "A post load landing directly on a basement slab.",
+   "A raft or mat foundation."
+  ],
+  "tips": [
+   "Use footings under walls and posts so the slab stays non-structural.",
+   "Hire an engineer for any slab that carries building loads."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.1.3": {
+  "summary": "Every space in a dwelling unit, except crawl spaces, needs a floor-on-ground where it can be accessed and has no structurally supported floor.",
+  "details": "Any accessible space inside a dwelling unit that doesn't have a floor supported by the structure must be given a floor on the ground. Crawl spaces are the exception. In other words, you cannot leave a basement or other accessible space with bare dirt. For example, if you have a basement with a framed floor above but the basement itself has no framed floor below, it needs a slab or other floor-on-ground. A crawl space, which is by definition not meant to be used as living space, can keep a ground cover instead, with rules in Section 9.18.",
+  "commonScenarios": [
+   "Finishing a basement that has a dirt floor.",
+   "Creating a new accessible room at ground level.",
+   "Deciding between a crawl space and a full basement."
+  ],
+  "tips": [
+   "If people can walk into the space, plan a floor for it.",
+   "Use Section 9.18 if you are building a crawl space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.1.4": {
+  "summary": "Dampproofing and waterproofing of floors-on-ground must conform to Section 9.13.",
+  "details": "This article is a pointer. Rules for keeping moisture out of ground-supported floors are in Section 9.13, which covers dampproofing, waterproofing and soil gas control, rather than in Section 9.16. For example, if you want to know what kind of polyethylene goes under your basement slab, or whether waterproofing is needed on a high water table, go to Section 9.13. The two sections work together, since this section covers the slab and fill, and 9.13 covers the moisture barrier.",
+  "commonScenarios": [
+   "Choosing a vapour or moisture barrier for a basement slab.",
+   "Waterproofing a basement floor in a wet area.",
+   "Planning a radon rough-in with the slab."
+  ],
+  "tips": [
+   "Plan the moisture barrier with the slab, not after.",
+   "Read Section 9.13 along with this section."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.2.1": {
+  "summary": "Place at least 100 mm of coarse clean granular material, with no more than 10% passing a 4 mm sieve, under floors-on-ground. Garage, carport and accessory building slabs, and certain industrial buildings, are exempt.",
+  "details": "Under a floor-on-ground, put at least 100 mm (about 4 in) of coarse, clean granular material (such as clear crushed stone) with no more than 10% passing a 4 mm sieve. This layer breaks the capillary rise of water and supports the slab. It does not have to be installed under slabs in garages, carports or accessory buildings, or under industrial buildings where the process requires large openings in the envelope even in winter. For example, a basement slab in a house needs the 100 mm stone layer, but a detached garage slab does not. The Code also points to Subsection 9.13.4 for the radon rough-in, which uses this layer.",
+  "commonScenarios": [
+   "Preparing the base for a basement slab.",
+   "Pouring a detached garage slab, which is exempt.",
+   "Planning the gravel layer for a radon pipe."
+  ],
+  "tips": [
+   "Order clear stone with few fines, not crusher run.",
+   "Check the exemption wording carefully: it lists garages, carports and accessory buildings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.2.2": {
+  "summary": "Fill under floors-on-ground must not be volume-unstable (moisture, oxidation or freezing) and must be compacted, except clean coarse aggregate with no more than 10% passing a 4 mm sieve.",
+  "details": "Fill under a slab must not be material that swells or shrinks with changes in moisture or by chemical-microbiological oxidation, in concentrations that would damage the building. Fill susceptible to volume change by freezing can't be used under slabs that will be subject to freezing temperatures. Fill must also be compacted, unless it is clean coarse aggregate with no more than 10% of material passing a 4 mm sieve. For example, if you need to raise the grade inside a foundation by 300 mm, use clean stone or compacted granular fill, and don't use soil containing organic matter or frost-susceptible silt. The Code refers to Article 9.4.4.4 for more detail.",
+  "commonScenarios": [
+   "Filling inside a foundation to raise the slab level.",
+   "Reusing excavated soil as fill under a slab.",
+   "Pouring a slab in an unheated space."
+  ],
+  "tips": [
+   "Use clean clear stone for deep fill, as it doesn't need compaction.",
+   "Avoid reusing excavated clay or organic soil under slabs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.3.1": {
+  "summary": "Prevent water getting under a floor-on-ground by grading or drainage, unless it can be shown unnecessary or Article 9.16.3.2 (hydrostatic pressure) applies.",
+  "details": "Water that gets under a slab can cause dampness, heaving and cracking. Ingress of water under a floor-on-ground must be prevented by grading or drainage, except where hydrostatic pressure applies (see Article 9.16.3.2) or where it can be shown to be unnecessary. In practice, this means grading the site so water flows away, providing foundation drainage, and having a granular layer under the slab. For example, a basement slab in a house with weeping tile and proper grading around the house is dealing with this rule. A basement in a low spot where water collects needs more attention.",
+  "commonScenarios": [
+   "Grading a lot around a new basement.",
+   "Fixing a damp basement floor.",
+   "Planning drainage for a lowest-level slab."
+  ],
+  "tips": [
+   "Combine surface grading with foundation drainage.",
+   "Do not rely on the slab alone to keep water out."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.3.2": {
+  "summary": "Where groundwater may cause hydrostatic pressure under a floor-on-ground, the floor must be a poured concrete slab designed to resist that pressure.",
+  "details": "When groundwater could push up on the underside of the slab, a normal slab isn't enough. The floor-on-ground must be a poured concrete slab, and it must be designed to resist such pressures. The article does not give a thickness or reinforcement, so the design is up to the designer. For example, a house built on a high water table lot will need an engineered slab, often along with the waterproofing system in Section 9.13. Check the water table and talk to an engineer if there is a risk of hydrostatic pressure.",
+  "commonScenarios": [
+   "Building on a lot with a high water table.",
+   "Building near a stream, lake or low-lying area.",
+   "A basement with a history of groundwater seepage."
+  ],
+  "tips": [
+   "Check the water table level before you finalize the foundation design.",
+   "Coordinate the slab design with the waterproofing system."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.3.3": {
+  "summary": "Where floor drains are required, slope the floor surface so no water can accumulate.",
+  "details": "If your building needs a floor drain (see Section 9.31), the slab surface must be sloped so water drains to it and doesn't pool. The article doesn't give a specific slope percentage. For example, in a basement laundry room or mechanical room with a floor drain, the concrete should be finished with a slight fall toward the drain, so that if a washing machine leaks or a water heater drips, the water goes to the drain. Plan the slope before you pour, because it is hard to fix later.",
+  "commonScenarios": [
+   "Pouring a basement slab with a floor drain.",
+   "A laundry or mechanical room drain.",
+   "A garage floor drain."
+  ],
+  "tips": [
+   "Mark the drain location and slope direction before pouring.",
+   "Check for puddles after the floor is finished, using a hose test."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.4.1": {
+  "summary": "Concrete slabs must be trowelled smooth and even. Dry cement must not be added to the surface to soak up extra water.",
+  "details": "The finished surface of a concrete floor slab must be trowelled smooth and even. It is also not allowed to sprinkle dry cement onto the surface to absorb surplus bleed water. That shortcut creates a weak, dusty surface that can flake or crack. For example, if water rises to the surface after you screed the slab, let it evaporate or remove it, and wait before final trowelling. Do not dust cement on to speed things up. A properly finished slab will be stronger and will hold flooring or coatings better.",
+  "commonScenarios": [
+   "Finishing a basement slab.",
+   "Pouring a garage floor.",
+   "Waiting for bleed water before trowelling."
+  ],
+  "tips": [
+   "Wait for bleed water to disappear before the final trowel pass.",
+   "Tell your concrete finisher not to dust dry cement on the surface."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.4.2": {
+  "summary": "A topping course on a concrete slab must be 1 part cement to 2.5 parts clean, well graded sand by volume, with a similar water/cement ratio to the base slab, and at least 20 mm thick.",
+  "details": "If you add a topping over a concrete slab, the mix must be 1 part cement to 2.5 parts clean, well graded sand by volume, and its water-to-cement ratio should be about the same as the base slab. A concrete topping must also be at least 20 mm (about 3/4 in) thick. For example, a thin topping to level a slab before installing flooring needs to be at least 20 mm. A thinner skim coat of a mix of this type would not meet this article, although proprietary self-levelling products are not addressed here.",
+  "commonScenarios": [
+   "Leveling an uneven basement slab.",
+   "Adding a topping before installing tile.",
+   "Resurfacing a worn slab."
+  ],
+  "tips": [
+   "Measure the minimum topping thickness at the thinnest spot.",
+   "Keep the water content similar to the base slab to limit shrinkage cracking."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.4.3": {
+  "summary": "Concrete slabs must be at least 75 mm thick, not counting any concrete topping.",
+  "details": "A floor slab on the ground must be at least 75 mm (about 3 in) thick. Any topping is not counted toward this thickness. Many builders pour thicker slabs, such as 100 mm (about 4 in), but 75 mm is the minimum under this article. For example, when you screed the slab, check that the gravel base is level so the slab doesn't end up thinner than 75 mm in places, since a high spot in the gravel can leave the slab too thin. Use depth marks or stakes to check the thickness as you pour.",
+  "commonScenarios": [
+   "Pouring a basement slab.",
+   "Pouring a garage floor.",
+   "Checking thickness before a pour."
+  ],
+  "tips": [
+   "Level the gravel base carefully before you pour.",
+   "Use depth gauges or screed guides to check thickness."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.4.4": {
+  "summary": "Place a bond-breaking material between the slab and the footings or rock.",
+  "details": "A slab should be free to move slightly relative to the footings or rock it touches, so it doesn't crack when it shrinks or settles. A bond-breaking material must therefore be placed between the slab and the footings or rock. The article doesn't name a material. For example, at the edge of a basement slab where it meets the footing or a rock outcrop, you would put a layer of poly, building paper or similar between them, so the concrete does not bond. This lets the slab move independently and reduces cracking.",
+  "commonScenarios": [
+   "Pouring a basement slab next to a footing.",
+   "Building over a rock outcrop.",
+   "Slab edges at foundation walls."
+  ],
+  "tips": [
+   "Put the bond break down before the pour, not after.",
+   "Cover all footing or rock surfaces the slab will touch."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.16.5.1": {
+  "summary": "Floors-on-ground built of wood must conform to CSA S406, the standard for permanent wood foundations.",
+  "details": "If your floor-on-ground is built of wood, such as in a permanent wood foundation, it has to follow CSA S406, the specification for permanent wood foundations for housing and small buildings. The Code doesn't give details here, since they are in the standard. For example, a treated-wood floor system on a gravel bed in a wood foundation basement must follow the S406 requirements for lumber, plywood, fasteners and drainage. This is rare in practice, since most basement floors are concrete.",
+  "commonScenarios": [
+   "Building a wood foundation basement.",
+   "Reviewing a wood floor-on-ground design.",
+   "Replacing a treated-wood basement floor."
+  ],
+  "tips": [
+   "Get a copy of CSA S406 before you start.",
+   "Use treated materials rated for ground contact."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

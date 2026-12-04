@@ -1,0 +1,226 @@
+{
+ "9.30.1.1": {
+  "summary": "Finished flooring must be provided in all residential occupancies.",
+  "details": "Every home or dwelling unit needs finished flooring. A bare subfloor or bare concrete slab does not count as finished flooring in the living areas. The article gives no material or thickness; the other articles in this Section set requirements for specific types and for wet areas. For example, in a new basement apartment, you cannot leave the floor as plain plywood or unfinished slab in the finished rooms and call it done.",
+  "commonScenarios": [
+   "Finishing a new basement suite.",
+   "Completing a new addition.",
+   "Converting a garage or workshop to living space."
+  ],
+  "tips": [
+   "Plan finished flooring for every residential room, not only the main floor.",
+   "Check wet-area rules in 9.30.1.2 when choosing material."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.1.2": {
+  "summary": "Floors in bathrooms, kitchens, public entrance halls, laundry and general storage areas must be resilient flooring, felted-synthetic-fibre covering, concrete, terrazzo, ceramic tile, mastic or similarly water-resistant flooring.",
+  "details": "In wet-prone rooms the floor must resist water. The listed options are resilient flooring (such as vinyl), felted-synthetic-fibre floor coverings, concrete, terrazzo, ceramic tile, mastic, or another type with a similar level of water resistance. The rooms named are bathrooms, kitchens, public entrance halls, laundry and general storage areas. For example, strip hardwood or carpet would not be a typical choice in a bathroom or laundry room under this rule, while ceramic tile or sheet vinyl would be.",
+  "commonScenarios": [
+   "Choosing flooring for a new bathroom.",
+   "Replacing kitchen flooring.",
+   "Finishing a laundry room."
+  ],
+  "tips": [
+   "Choose from the listed materials for wet rooms.",
+   "See the explanatory note A-9.30.1.2 for guidance on similar materials."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.1.3": {
+  "summary": "Wood sleepers under finished flooring over a ground-supported concrete base must be at least 19 mm x 38 mm (about 3/4 x 1½ in) and treated with wood preservative.",
+  "details": "If you build a wood floor over a concrete slab on the ground (as in a basement), the sleepers (the wood strips the floor sits on) must be at least 19 x 38 mm and be preservative-treated. Concrete holds moisture, and untreated wood would be at risk of rot. For example, a basement floor using 1x2 strapping laid on the slab must be treated lumber, not plain pine. Note that actual 1x2 lumber is smaller than 19 x 38 mm in some cases, so check the real size.",
+  "commonScenarios": [
+   "Building a raised wood floor in a basement.",
+   "Installing a subfloor system over slab.",
+   "Using strapping under hardwood floors on concrete."
+  ],
+  "tips": [
+   "Buy treated strapping rated for ground contact or concrete contact.",
+   "Measure actual strapping size, not nominal."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.1.4": {
+  "summary": "Finished flooring must have a smooth, even surface free from roughness or open defects.",
+  "details": "The surface of finished flooring has to be smooth and even, with no roughness or open defects such as gaps, holes or splinters. No numbers apply; it is a workmanship requirement. For example, if sanded hardwood still has raised edges or a vinyl floor shows a hole through to the underlay, it does not meet this requirement. Fill or patch defects before final finish.",
+  "commonScenarios": [
+   "Final inspection of a finished floor.",
+   "Sanding and refinishing hardwood.",
+   "Patching underlay before vinyl."
+  ],
+  "tips": [
+   "Check the floor under raking light before the final coat.",
+   "Patch and sand defects before covering."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.2.1": {
+  "summary": "A panel-type underlay is required under resilient flooring, parquet, ceramic tile, felted-synthetic-fibre coverings or carpet over lumber subflooring, over unsupported-edge panel subfloors, under tile applied with adhesive, and under resilient flooring on waferboard or strandboard.",
+  "details": "Underlay is a thin panel layer between the subfloor and finished floor. It is required in these cases: (1) under resilient flooring, parquet, ceramic tile, felted-synthetic-fibre floor coverings or carpet over lumber (board) subflooring; (2) under resilient, parquet, felted-synthetic-fibre or carpet on panel subfloor with unsupported edges; (3) under any ceramic tile applied with adhesive; (4) under resilient flooring on waferboard or strandboard subfloor. For example, sheet vinyl over OSB subfloor needs an underlay panel.",
+  "commonScenarios": [
+   "Sheet vinyl over OSB subfloor.",
+   "Tile laid with adhesive.",
+   "Carpet over old board subfloor."
+  ],
+  "tips": [
+   "Check the subfloor type before choosing underlay.",
+   "See 9.23.15.3 for edge support rules."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.2.2": {
+  "summary": "Panel-type underlay must be at least 6 mm (about 1/4 in) thick and conform to one of the listed standards: particleboard, hardboard, hardwood or decorative plywood, Douglas fir, Canadian softwood or poplar plywood, or OSB and waferboard.",
+  "details": "Underlay must be at least 6 mm (about 1/4 in) thick. It must meet one of the listed standards: ANSI A208.1 (particleboard), CAN/CGSB-11.3-M (hardboard), ANSI/HPVA HP-1 (hardwood and decorative plywood), CSA O121 (Douglas fir plywood), CSA O151 (Canadian softwood plywood), CSA O153 (poplar plywood), or CSA O437.0 (OSB and waferboard). For example, 6 mm plywood underlay stamped to CSA O151 is acceptable.",
+  "commonScenarios": [
+   "Buying underlay for a vinyl floor.",
+   "Choosing material for tile underlay.",
+   "Inspector checking stamps."
+  ],
+  "tips": [
+   "Look for the standard stamp on the panel.",
+   "Do not go thinner than 6 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.2.3": {
+  "summary": "Underlay is fastened with staples, annular grooved or spiral nails, spaced no more than 150 mm (6 in) along edges and 200 mm (8 in) both ways elsewhere. Nails must be 19 mm long for 6 mm underlay and 22 mm for 7.9 mm. Staples have size minimums.",
+  "details": "Fasten underlay with staples, annular grooved flooring nails or spiral nails, no more than 150 mm o.c. along edges and 200 mm o.c. both ways elsewhere. Nails must be at least 19 mm (about 3/4 in) long for 6 mm underlay and 22 mm (about 7/8 in) for 7.9 mm underlay. Staples must have at least a 1.2 mm shank and 4.7 mm crown, and be at least 22 mm long for 6 mm underlay or 28 mm long for 7.9 mm and 9.5 mm underlay. For example, 6 mm underlay with staples needs staples of 22 mm minimum.",
+  "commonScenarios": [
+   "Stapling underlay with a stapler.",
+   "Nailing underlay panels.",
+   "Choosing fasteners for thicker underlay."
+  ],
+  "tips": [
+   "Match fastener length to underlay thickness.",
+   "Use a grid layout to keep 200 mm spacing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.2.4": {
+  "summary": "Where underlay goes over plywood, OSB or waferboard, its joints must be offset at least 200 mm (about 8 in) from the joints in the subfloor.",
+  "details": "Underlay joints should not line up with subfloor joints, because any movement or ridge at the subfloor seam can telegraph through. The underlay joints must be offset at least 200 mm (about 8 in) from the subfloor joints below. For example, start the first underlay panel with a half sheet so its seams are staggered from the subfloor seams. This applies where the subfloor is plywood, OSB or waferboard.",
+  "commonScenarios": [
+   "Laying underlay over OSB subfloor.",
+   "Starting rows of underlay.",
+   "Underlay over plywood subfloor."
+  ],
+  "tips": [
+   "Mark subfloor seams before laying underlay.",
+   "Start with a half panel to offset."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.2.5": {
+  "summary": "Underlay beneath resilient or ceramic floors applied with adhesive must have all holes and open surface defects patched so they do not show through.",
+  "details": "If vinyl or tile is glued down, any hole, gap or open defect in the underlay would show through in the finished floor. All of them must be patched first. For example, fill nail dimples, knot holes and seams with patching compound and sand smooth before adhesive goes on. This applies to resilient or ceramic floors applied with an adhesive.",
+  "commonScenarios": [
+   "Vinyl glued over plywood underlay.",
+   "Tile laid on underlay with adhesive.",
+   "Underlay with voids or damaged edges."
+  ],
+  "tips": [
+   "Use a patching compound for underlay.",
+   "Sand patches flush before laying flooring."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.3.1": {
+  "summary": "Wood strip flooring thickness must conform to Table 9.30.3.1, which sets minimums by flooring type, joist spacing and whether there is a subfloor.",
+  "details": "The thickness of wood strip flooring is set in Table 9.30.3.1. Minimums depend on the type of flooring (matched hardwood for interior use, matched softwood for interior or exterior use, square-edge softwood for exterior use only), the joist spacing, and whether there is a subfloor beneath. The table in the source did not come through cleanly (columns are misaligned), so check the printed code for exact values. For example, thin strip flooring may be fine over a subfloor but not directly over joists.",
+  "commonScenarios": [
+   "Hardwood strip flooring over plywood subfloor.",
+   "Flooring laid directly on joists.",
+   "Choosing exterior softwood flooring."
+  ],
+  "tips": [
+   "Check the exact row in the code table.",
+   "Use thicker flooring if installing without a subfloor."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.3.2": {
+  "summary": "Wood strip flooring must not run parallel to lumber subflooring without a separate underlay. Without a subfloor, lay it at right angles to joists with staggered end joints over supports or end-matched.",
+  "details": "Do not lay strip flooring parallel to board subflooring unless you add a separate underlay. If there is no subfloor, lay the strips at right angles to the joists, so the end joints are staggered and fall over supports, or are end-matched. For end-matched strips, no two adjoining strips can break joints in the same space between supports, and each strip must bear on at least 2 supports. For example, direct-to-joist flooring needs careful layout.",
+  "commonScenarios": [
+   "Hardwood over board subfloor in the same direction.",
+   "Laying strip flooring directly on joists.",
+   "Using end-matched flooring."
+  ],
+  "tips": [
+   "Run strips perpendicular to the subfloor boards.",
+   "Stagger end joints."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.3.3": {
+  "summary": "Wood strip flooring is toe nailed or face nailed with at least one nail per strip at the spacings in Table 9.30.3.3. Face-nailed strips wider than 25 mm need at least two nails each, and face nails must be countersunk.",
+  "details": "Nail strip flooring by toe nailing or face nailing, with at least one nail per strip at the spacing and length in Table 9.30.3.3, which depends on finish floor thickness (7.9, 19.0 or 31.7 mm). The table is garbled in the source so check the code for exact lengths and spacing. Face-nailed strips wider than 25 mm need at least two nails per strip. Face nails must be countersunk. For example, a face-nailed 50 mm strip needs two nails at each fastening location.",
+  "commonScenarios": [
+   "Nailing hardwood flooring.",
+   "Face nailing wide strips.",
+   "Toe nailing tongue-and-groove strips."
+  ],
+  "tips": [
+   "Check the table for nail length and spacing.",
+   "Countersink every face nail."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.3.4": {
+  "summary": "Staples may fasten strip flooring up to 7.9 mm thick and 50 mm wide (29 mm long, 1.19 mm shank, 4.7 mm crown, 400 mm o.c.), or up to 19 mm thick and 83 mm wide (51 mm long, 1.82 mm shank, 12.7 mm crown, 400 mm o.c.).",
+  "details": "Two staple options exist. For flooring no more than 7.9 mm thick and 50 mm wide, staples must be at least 29 mm long, with at least a 1.19 mm shank and a 4.7 mm crown, spaced no more than 400 mm o.c. For flooring up to 19 mm thick and 83 mm wide, staples must be at least 51 mm (2 in) long, with a 1.82 mm shank and at least a 12.7 mm crown, again at 400 mm o.c. or less. For example, 19 mm thick hardwood strips 76 mm wide need the heavier 51 mm staples.",
+  "commonScenarios": [
+   "Stapling hardwood flooring.",
+   "Using a pneumatic flooring stapler.",
+   "Thin flooring with a lighter staple."
+  ],
+  "tips": [
+   "Check your stapler's staple dimensions against these minimums.",
+   "Stay within 400 mm spacing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.4.1": {
+  "summary": "Adhesive for parquet block flooring must be suitable for bonding wood to the subfloor material.",
+  "details": "When gluing parquet blocks, the adhesive has to be suitable for wood-to-subfloor bonding for the actual subfloor, whether plywood, concrete or another material. No numbers are given. For example, an adhesive meant for vinyl or one that does not bond to concrete would be the wrong choice. Follow the adhesive manufacturer's label for compatible substrates.",
+  "commonScenarios": [
+   "Gluing parquet on plywood.",
+   "Gluing parquet on concrete.",
+   "Renovating an old parquet floor."
+  ],
+  "tips": [
+   "Match the adhesive to the subfloor.",
+   "Check the label for substrate compatibility."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.5.1": {
+  "summary": "Resilient flooring on ground-supported concrete slabs must be asphalt, rubber, unbacked vinyl, or vinyl with inorganic backing, and attached with a waterproof, alkali-resistant adhesive.",
+  "details": "On a slab on ground, only certain resilient floors are allowed: asphalt, rubber, unbacked vinyl, or vinyl with an inorganic type backing. These must be glued with a suitable waterproof and alkali-resistant adhesive, because slabs carry moisture and are alkaline. For example, a basement slab covered with vinyl tile could use unbacked vinyl tile and an adhesive rated for concrete. Felt-backed sheet vinyl would not fit the listed types.",
+  "commonScenarios": [
+   "Vinyl tile on basement slab.",
+   "Rubber flooring in a garage.",
+   "Replacing sheet vinyl on slab."
+  ],
+  "tips": [
+   "Check the backing type on vinyl products.",
+   "Use a concrete-rated adhesive."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.30.6.1": {
+  "summary": "Ceramic tile must be set in a mortar bed or applied to a sound, smooth base with suitable adhesive. Panel subfloors under adhesive-applied tile must have edges supported per Article 9.23.15.3.",
+  "details": "Tile goes either in a mortar bed or on a sound, smooth base with a suitable adhesive. If it is a panel subfloor beneath adhesive-set tile, the panel edges must be supported according to Article 9.23.15.3 (for example, with blocking or tongue-and-groove edges). For example, tile over OSB needs edge support so the joints do not flex and crack the tile or grout.",
+  "commonScenarios": [
+   "Tiling a bathroom floor.",
+   "Tile over OSB subfloor.",
+   "Mortar bed tile job."
+  ],
+  "tips": [
+   "Add blocking at unsupported panel edges.",
+   "Check the base is flat before tile."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

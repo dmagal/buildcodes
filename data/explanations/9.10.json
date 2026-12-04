@@ -1,0 +1,1640 @@
+{
+ "9.10.1.1": {
+  "summary": "A roof sloped 60° or more from horizontal, next to an occupied room or space, is treated as a wall for the fire rules in Section 9.10.",
+  "details": "Steep roofs behave like walls in a fire, so Section 9.10 treats them that way. If a roof is 60° or steeper and sits next to a room or space people use, apply the wall rules (such as spatial separation and exposing building face limits) to it instead of the roof rules. For example, a steep mansard roof with living space behind it would be treated as a wall. Gentler slopes below 60° remain roofs.",
+  "commonScenarios": [
+   "A mansard roof with rooms behind it.",
+   "A steep A-frame style roof forming an exterior wall.",
+   "Checking window openings in a steep dormer-style roof near a property line."
+  ],
+  "tips": [
+   "Measure the roof slope early in design.",
+   "If the slope is 60° or more, check the wall rules for openings and cladding."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.1.2": {
+  "summary": "Fire protection and life safety systems that are linked together must be tested as a whole to CAN/ULC-S1001. Buildings with only dwelling units and none above another are exempt.",
+  "details": "When systems such as fire alarms, sprinklers, door releases and elevator recall work together, the whole integrated setup must be tested to CAN/ULC-S1001 to prove it works. This does not apply to a building containing only dwelling units where no unit is above another, which covers ordinary single houses and side-by-side townhouses. A stacked apartment building with an integrated alarm and door-hold system would be covered.",
+  "commonScenarios": [
+   "A small apartment building with linked alarms and door holders.",
+   "A detached house, which is exempt.",
+   "Side-by-side townhouses, which are exempt."
+  ],
+  "tips": [
+   "Ask your fire protection contractor who will do the integrated test.",
+   "Keep the test report for the building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.1.3": {
+  "summary": "Certain items, such as assembly rooms, basements over 600 m² or more than 1 storey, hazardous storage, tents and elevators, must follow Part 3 instead of Part 9.",
+  "details": "This article sends some uses to Part 3 (the large-building part of the Code). They include tents, air-supported structures, transformer vaults, walkways, elevators and escalators; assembly rooms; basements with more than 1 storey or over 600 m² (about 6,460 sq ft); and rooms for hazardous or explosive materials. It also covers unprotected floor openings, chutes and shafts (unless fully inside one dwelling unit), sprinklers, standpipes, fire pumps and rooftop fuel-fired appliances. For example, a two-level basement means Part 3 applies.",
+  "commonScenarios": [
+   "A large two-level basement.",
+   "A banquet room for assembly use.",
+   "A rooftop gas-fired unit."
+  ],
+  "tips": [
+   "Check basement area and levels before assuming Part 9 applies.",
+   "Hire a designer familiar with Part 3 if any item here applies."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.1.4": {
+  "summary": "Commercial cooking equipment that produces grease-laden vapours must be designed and installed to Article 6.3.1.6.",
+  "details": "Kitchens with commercial cooking equipment that produces grease-laden vapours, such as deep fryers or grills, fall under Part 6 rather than Part 9. The equipment must be designed and installed in conformance with Article 6.3.1.6. For example, a restaurant fryer line needs a design under that article. Home kitchen appliances do not fall under this.",
+  "commonScenarios": [
+   "A small restaurant kitchen.",
+   "A takeout shop with a fryer.",
+   "A commercial grill installation."
+  ],
+  "tips": [
+   "Have the hood and exhaust designed under Part 6.",
+   "Do not assume home-style venting is enough."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.2.1": {
+  "summary": "Every building or part of it is classified by its major occupancy into the groups in Table 9.10.2.1.",
+  "details": "Classification drives most fire-protection requirements. The table lists Group C (residential), Group D (business and personal services), Group E (mercantile), and Group F industrial occupancies (medium and low hazard). Houses and apartments are Group C. For example, a shop is Group E and an office is Group D. Garages serving houses or individual dwelling units are not counted as low-hazard industrial. The table as given in the source has some missing division labels for Group F.",
+  "commonScenarios": [
+   "Classifying a house as Group C.",
+   "Classifying a ground-floor shop as Group E.",
+   "Classifying a small office as Group D."
+  ],
+  "tips": [
+   "Identify the occupancy first; it sets later ratings.",
+   "For mixed uses, read 9.10.2.3 and 9.10.2.4."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.2.3": {
+  "summary": "If one major occupancy sits entirely above another, the floor and roof ratings for each part are set as if the whole building were that occupancy, unless Article 9.10.2.4 applies.",
+  "details": "In a mixed-use building where one use is completely above another, such as apartments over a shop, each part must meet the Article 9.10.8.1 fire-resistance requirements as though the entire building were that occupancy. Article 9.10.2.4 allows an exception for small areas. For example, with apartments above retail, you apply the 9.10.8.1 requirements to each portion using its own occupancy as if it covered the whole building.",
+  "commonScenarios": [
+   "Apartments above a ground-floor store.",
+   "An office on top of a small shop.",
+   "A mixed-use renovation."
+  ],
+  "tips": [
+   "Check 9.10.2.4 for the small-area exception.",
+   "List each occupancy by floor early."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.2.4": {
+  "summary": "Occupancies of the same group that total no more than 10% of the floor area on their storey need not be treated as separate major occupancies for 9.10.2.3 and 9.10.8.1, unless they are Group F, Division 2.",
+  "details": "Small secondary uses can be ignored. If all occupancies of one group or division on a storey add up to 10% or less of that storey's floor area, they need not count as major occupancies for 9.10.2.3 and 9.10.8.1. Group F, Division 2 occupancies are excluded from this relief. For example, a 20 m² office inside a 400 m² floor of another use is 5% and can be disregarded.",
+  "commonScenarios": [
+   "A small office in a larger building.",
+   "A tiny shop within a residential building.",
+   "A storage corner on a floor."
+  ],
+  "tips": [
+   "Calculate the percentage per storey.",
+   "Do not use the relief for Group F2 uses."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.3.1": {
+  "summary": "Required fire-resistance and fire-protection ratings must be determined by Part 3 test methods, MMAH Supplementary Standard SB-2, or SB-3.",
+  "details": "When the Code asks for a rating, such as 45 min or 1 h, you prove it using one of three sources: the test methods in Part 3, SB-2 (Fire Performance Ratings), or SB-3 (Fire and Sound Resistance Tables). Most builders use the SB-3 tables, which list tested wall and floor assemblies. For example, you might pick a 1 h rated wall from SB-3 for a party wall between units.",
+  "commonScenarios": [
+   "Choosing a rated wall assembly for a fire separation.",
+   "Picking a floor assembly for a stacked unit.",
+   "Checking a rated door."
+  ],
+  "tips": [
+   "Use SB-3 assembly numbers on drawings.",
+   "Build exactly as the listed assembly."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.3.2": {
+  "summary": "Flame-spread ratings must be determined by Part 3 test methods or SB-2. Unless called a 'surface' rating, the rating also applies to surfaces exposed by cutting through the material.",
+  "details": "A flame-spread rating shows how fast flame travels across a material. It is determined using Part 3 test methods or SB-2. Unless the Code says 'surface flame-spread rating', the rating applies to any surface exposed by cutting through the element, as well as the visible surface. For example, a foam board must meet the rating on its cut edges, not just the face.",
+  "commonScenarios": [
+   "Choosing wall finishes with a rating.",
+   "Using insulation board near an exit.",
+   "Checking cut edges of a panel."
+  ],
+  "tips": [
+   "Ask suppliers for the tested flame-spread rating.",
+   "Keep data sheets on file."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.3.3": {
+  "summary": "Floors, roofs and ceilings are rated for fire on the underside, exterior walls for fire from inside, and firewalls and interior fire separations for fire on each side.",
+  "details": "This sets which side of an assembly is tested. Floor, roof and ceiling assemblies are rated for fire from below. Exterior walls are rated for fire from inside, and need not meet temperature rise limits if the limiting distance is at least 1.2 m (about 3 ft 11 in) and heat radiation is allowed for under Part 3. Firewalls and interior fire separations are rated from each side. For example, a rated wall between units must perform from both sides.",
+  "commonScenarios": [
+   "Picking a rated floor assembly.",
+   "Choosing an exterior wall near a property line.",
+   "Building a rated wall between suites."
+  ],
+  "tips": [
+   "Use assemblies tested for the right exposure.",
+   "Check limiting distance for exterior walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.3.4": {
+  "summary": "Suspended ceilings with lay-in tiles that contribute to a fire rating need hold-down clips or similar to stop panels lifting in a fire.",
+  "details": "If a drop ceiling with lay-in panels is part of what gives an assembly its fire-resistance rating, the panels must be held down so they stay in place when heat builds up. Use hold-down clips or another suitable method. For example, a suspended T-bar ceiling in a rated corridor needs clips on its panels.",
+  "commonScenarios": [
+   "A rated corridor with a T-bar ceiling.",
+   "A rated floor-ceiling assembly in a small commercial unit.",
+   "Replacing ceiling tiles."
+  ],
+  "tips": [
+   "Follow the tested assembly's clip details.",
+   "Re-install clips when replacing tiles."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.4.1": {
+  "summary": "The space above a mezzanine can be left out of building height if mezzanines total no more than 10% of the building's floor area (and of the suite), or no more than 40% of the room's open area with open space above.",
+  "details": "Under Sentence (1), mezzanines that are not on top of each other must total no more than 10% of the building floor area, and the mezzanine in a suite no more than 10% of that suite's area. Under Sentence (2), alternatively, they can total up to 40% of the open area of the room, if the space above is open with partitions no higher than 1 070 mm (about 42 in). Sentence (3) allows an enclosed space up to 10% of the room's open area. Mezzanine area is added to the storey floor area for occupant load. Maintenance platforms need to be non-storage and noncombustible unless combustible construction is allowed.",
+  "commonScenarios": [
+   "A loft in a workshop.",
+   "A mezzanine in a retail space.",
+   "A maintenance catwalk."
+  ],
+  "tips": [
+   "Calculate the mezzanine percentage before design.",
+   "Keep partitions on the mezzanine below 1 070 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.4.2": {
+  "summary": "If a storey has more than one level of mezzanine, each level after the first counts as a storey.",
+  "details": "A second mezzanine on the same storey is treated as an extra storey, which can raise the building height and the requirements that go with it. For example, a warehouse with two stacked mezzanine levels counts the second one as a storey, so the building may have more storeys for the Code than it appears to.",
+  "commonScenarios": [
+   "A double mezzanine in a warehouse.",
+   "A tall retail space with two loft levels.",
+   "Adding a second loft level."
+  ],
+  "tips": [
+   "Count mezzanine levels when working out storeys.",
+   "Check height limits for your building type."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.4.3": {
+  "summary": "A basement used mostly as a storage garage can be treated as a separate building if the floor above and the exposed exterior walls are 2 h fire-rated masonry or concrete fire separations.",
+  "details": "This allows a basement parking garage to be considered a separate building for Section 9.10 if two conditions are met: the floor above it, and its exterior walls above adjoining ground level, are constructed as fire separations of masonry or concrete with a rating of at least 2 h. For example, an underground garage below a small apartment building can be separated this way.",
+  "commonScenarios": [
+   "An underground parking garage below apartments.",
+   "A basement garage under a mixed-use building.",
+   "Designing a concrete garage slab."
+  ],
+  "tips": [
+   "Confirm both the slab and exposed walls are 2 h rated.",
+   "Use concrete or masonry only."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.4.4": {
+  "summary": "Rooftop enclosures used only for elevator machinery, stairways or service rooms are not counted as a storey in building height.",
+  "details": "A rooftop penthouse for an elevator machine room, stair head or mechanical room does not add to the storey count, as long as it is used for nothing but service to the building. For example, a stair enclosure that only gives roof access does not make a 3-storey building a 4-storey building. If you use the space for anything else, it may count.",
+  "commonScenarios": [
+   "A stair headhouse on a roof.",
+   "An elevator machine room on top.",
+   "A mechanical room on a roof."
+  ],
+  "tips": [
+   "Keep rooftop enclosures service-only.",
+   "Do not add storage or living space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.5.1": {
+  "summary": "Membranes in fire-rated walls and ceilings must not have openings unless the assembly is tested for them, except electrical outlet boxes, which must be offset if on both sides of a rated wall.",
+  "details": "A rated wall or ceiling membrane (such as gypsum board) must be kept continuous. Openings are only allowed if the assembly was tested with them. The exception is electrical and similar outlet boxes, which must meet Article 9.10.9.8. Where boxes are on both sides of a rated wall, offset them as needed to keep the separation intact. For example, do not put back-to-back outlet boxes in a rated party wall.",
+  "commonScenarios": [
+   "Installing outlets in a rated wall.",
+   "Cutting recessed lights into a rated ceiling.",
+   "Adding wall boxes on both sides of a party wall."
+  ],
+  "tips": [
+   "Offset boxes on opposite sides of rated walls.",
+   "Check the tested assembly before cutting openings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.6.1": {
+  "summary": "Where noncombustible construction is required, combustible elements must be limited as set out in Subsection 3.1.5.",
+  "details": "If your building must be noncombustible, you cannot add combustible material freely. The allowed combustible elements are set in Subsection 3.1.5, which is not reproduced here. For example, a noncombustible steel-frame building may only use wood trim or finishes if 3.1.5 permits it.",
+  "commonScenarios": [
+   "A noncombustible building with wood trim.",
+   "Adding a wood feature to a steel-frame building.",
+   "Choosing cladding."
+  ],
+  "tips": [
+   "Read Subsection 3.1.5 before adding combustible items.",
+   "Confirm with your designer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.6.2": {
+  "summary": "Heavy timber construction built to Article 3.1.4.7 counts as having a 45 min fire-resistance rating.",
+  "details": "Large solid timber members built to the heavy timber rules in Article 3.1.4.7 are deemed to have a 45 min rating. For example, a post-and-beam floor with heavy timber that meets 3.1.4.7 can be used where 45 min is needed. The member sizes and details are in that article, not here.",
+  "commonScenarios": [
+   "A heavy timber floor structure.",
+   "Post-and-beam construction.",
+   "A timber-framed commercial space."
+  ],
+  "tips": [
+   "Check member sizes against Article 3.1.4.7.",
+   "Do not substitute standard lumber."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.7.1": {
+  "summary": "Structural steel in construction that needs a fire-resistance rating must be protected to provide that rating, except as permitted in Article 3.2.2.3.",
+  "details": "Steel loses strength quickly in fire, so where a rating is required the steel members must be protected, for example with gypsum board, spray-applied fireproofing or concrete encasement. Article 3.2.2.3 gives some exceptions. For example, a steel beam supporting a rated floor needs enough protection to reach the floor's rating.",
+  "commonScenarios": [
+   "A steel beam under a rated floor.",
+   "Steel columns in a rated assembly.",
+   "An exposed steel lintel."
+  ],
+  "tips": [
+   "Specify the protection method and rating on drawings.",
+   "Check Article 3.2.2.3 for exceptions."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.1": {
+  "summary": "Fire-resistance ratings for floors and roofs come from Table 9.10.8.1. See Subsection 9.10.2 for mixed occupancies and 9.10.21 for construction camps.",
+  "details": "The ratings depend on occupancy and building height and are in Table 9.10.8.1. The source table for this article is garbled, so no values are quoted here. In general, floors and roofs must be rated as the table says unless Article 9.10.8.10 exempts the building. For example, ordinary houses are mostly exempt under 9.10.8.10. Check the official table for your occupancy and storeys.",
+  "commonScenarios": [
+   "A small apartment building.",
+   "A mixed-use building.",
+   "A small commercial building."
+  ],
+  "tips": [
+   "Look up the official Table 9.10.8.1.",
+   "Check 9.10.8.10 for exemptions."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.2": {
+  "summary": "Roof fire-resistance ratings in Table 9.10.8.1 can be waived in sprinklered buildings if the sprinklers are electrically supervised and send a signal to the fire department. This does not apply to roofs that support an occupancy.",
+  "details": "A sprinklered building can skip the roof rating if the sprinkler system is electrically supervised (Sentence 3.2.4.9.(3)) and its operation transmits a signal to the fire department (Sentence 3.2.4.7.(4)). Roofs that support an occupancy, such as a rooftop deck, are not eligible. For example, a sprinklered small apartment building with a monitored system may not need a rated roof.",
+  "commonScenarios": [
+   "A sprinklered apartment building.",
+   "A monitored sprinkler system.",
+   "A flat roof without rooftop use."
+  ],
+  "tips": [
+   "Confirm supervision and fire-department signal early.",
+   "Do not use this for a roof deck."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.3": {
+  "summary": "Loadbearing walls, columns and arches directly below a floor or roof need at least the rating of the assembly they support. In a house with a secondary suite, framing supporting the floor between units needs 15.9 mm Type X gypsum board.",
+  "details": "Supports must be as fire-resistant as what they hold up. The loadbearing walls, columns and arches in the storey immediately below a rated floor or roof need at least the same rating. For houses with a secondary suite, light-frame walls, columns, arches and beams, and loadbearing steel supporting floors between dwelling units (including common spaces), must be protected by at least 15.9 mm (about 5/8 in) Type X gypsum board. For example, a steel beam in the basement holding the main floor over a suite needs that board.",
+  "commonScenarios": [
+   "A beam in a basement suite ceiling.",
+   "Loadbearing walls below a rated floor.",
+   "Steel posts in a secondary suite."
+  ],
+  "tips": [
+   "Wrap steel beams and posts with Type X.",
+   "See Note A-9.10.8.3.(2) for details."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.4": {
+  "summary": "An assembly that must be noncombustible and fire-rated must be supported by noncombustible construction.",
+  "details": "You cannot hold up a noncombustible rated assembly with combustible framing. For example, a rated noncombustible floor slab must sit on steel, concrete or masonry supports rather than wood posts.",
+  "commonScenarios": [
+   "A concrete slab on steel beams.",
+   "A rated roof on masonry walls.",
+   "A noncombustible floor system."
+  ],
+  "tips": [
+   "Pair noncombustible assemblies with noncombustible supports.",
+   "Check the support during design."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.5": {
+  "summary": "Construction supporting a service room does not need to meet Article 9.10.8.3.",
+  "details": "Walls, columns and other supports under or holding up a service room, such as a boiler or electrical room, are not required to meet the rating-matching rule of Article 9.10.8.3. For example, the structure supporting a rooftop mechanical room does not need to be rated to match the supported floor.",
+  "commonScenarios": [
+   "A rooftop mechanical room.",
+   "A service room on a platform.",
+   "A boiler room on the upper floor."
+  ],
+  "tips": [
+   "Check that other rules for service rooms still apply.",
+   "Confirm with your designer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.6": {
+  "summary": "Mezzanines that count as storeys must be built to the 'Floors Except Floors over Crawl Spaces' requirements in Table 9.10.8.1.",
+  "details": "A mezzanine that is counted as a storey (see 9.10.4.1 and 9.10.4.2) must have the same fire rating as an ordinary floor in Table 9.10.8.1. The values are in the table, not in this article. For example, a second mezzanine level counted as a storey needs the rated floor construction.",
+  "commonScenarios": [
+   "A second mezzanine level.",
+   "A large mezzanine over the limit.",
+   "A loft counted as a storey."
+  ],
+  "tips": [
+   "Look up the floor rating in Table 9.10.8.1.",
+   "Keep mezzanines under the limits if you want to avoid this."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.7": {
+  "summary": "A roof portion that supports an occupancy must be built as a fire separation rated per 'Floors Except Floors over Crawl Spaces' in Table 9.10.8.1.",
+  "details": "If people use part of a roof, for example a rooftop terrace or patio, that part must be built like a floor, with the rating from Table 9.10.8.1. For example, a rooftop deck over apartments needs a fire-rated floor-type assembly, not a regular roof. See the table for the rating.",
+  "commonScenarios": [
+   "A rooftop deck on an apartment building.",
+   "A roof terrace for a restaurant.",
+   "A rooftop playground."
+  ],
+  "tips": [
+   "Use floor-rated construction under occupied roofs.",
+   "Read Table 9.10.8.1."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.8": {
+  "summary": "Exterior passageway floors used for egress must be 45 min rated or noncombustible, except those serving Group D, E or F buildings up to 2 storeys, a house with a secondary suite, or a single dwelling unit with no unit above or below.",
+  "details": "The floor of an exterior walkway that is part of the escape route needs at least a 45 min fire-resistance rating or must be noncombustible. No rating is needed where it serves Group D, E or F buildings of not more than 2 storeys, or serves a house with a secondary suite, or a single dwelling unit with no suite above or below. For example, a wood balcony walkway on a 3-storey apartment building needs a rated or noncombustible floor.",
+  "commonScenarios": [
+   "An exterior walkway on a walk-up apartment.",
+   "A balcony access to a secondary suite.",
+   "A 2-storey office building walkway."
+  ],
+  "tips": [
+   "Check storeys and occupancy first.",
+   "See Sentence 9.9.9.3.(2) as well."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.9": {
+  "summary": "A crawl space is treated as a basement for floor-rating purposes if it is over 1.8 m high, used for any occupancy or as a plenum in combustible construction, or carries flue pipes.",
+  "details": "Crawl spaces that are tall, used for something, or used as an air plenum or flue pipe path are considered basements when applying Article 9.10.8.1. The trigger height is 1.8 m (about 5 ft 11 in). For example, a crawl space used for storage or as a return-air plenum in a wood building counts as a basement and picks up the associated floor rating requirements.",
+  "commonScenarios": [
+   "A tall crawl space under a house addition.",
+   "A crawl space used as a plenum.",
+   "A crawl space with a flue."
+  ],
+  "tips": [
+   "Keep crawl spaces under 1.8 m and unused if you want to avoid basement rules.",
+   "Check Table 9.10.8.1 if it counts."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.10": {
+  "summary": "Table 9.10.8.1 does not apply to a dwelling unit with no other unit above or below, a house with a secondary suite with the floor framing protected on the underside by continuous smoke-tight 15.9 mm Type X board, or a dwelling unit not above or below another major occupancy.",
+  "details": "Ordinary houses are exempt from the floor and roof rating table. The exemptions are: a dwelling unit with no other dwelling unit above or below; houses with a secondary suite where the floor framing is protected on the underside by a continuous smoke-tight barrier of at least 15.9 mm (about 5/8 in) Type X gypsum board; and a dwelling unit not above or below another major occupancy. For example, a basement suite ceiling with Type X board qualifies.",
+  "commonScenarios": [
+   "A detached house.",
+   "A house with a basement apartment.",
+   "A townhouse unit."
+  ],
+  "tips": [
+   "Install the Type X ceiling continuously with taped joints.",
+   "Seal penetrations to keep the barrier smoke-tight."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.8.11": {
+  "summary": "Floors, roofs, loadbearing walls, columns and arches need not follow Subsection 9.10.8 if they fully conform to the relevant parts of Section 3.2.",
+  "details": "Part 3 is allowed as an alternative route. If the assemblies meet all the appropriate requirements in Section 3.2, you do not need to meet Subsection 9.10.8. For example, a designer who has already designed a building to Part 3 fire-resistance rules does not also need to follow 9.10.8.",
+  "commonScenarios": [
+   "A building designed to Part 3.",
+   "An engineered structure.",
+   "A mixed Part 3 / Part 9 project."
+  ],
+  "tips": [
+   "Choose one route for the assembly and follow it fully.",
+   "Do not mix partial requirements."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.9.1": {
+  "summary": "Subsection 9.10.9 applies to required fire separations between rooms and spaces and to smoke-tight barriers required in houses with a secondary suite, including common spaces.",
+  "details": "This scope article says the next rules cover two things: fire separations required between rooms and spaces, and smoke-tight barriers needed in houses with a secondary suite. For example, the ceiling between a basement suite and the main floor may need to be a smoke-tight barrier under these rules.",
+  "commonScenarios": [
+   "A house with a basement suite.",
+   "A fire separation between units.",
+   "A rated corridor wall."
+  ],
+  "tips": [
+   "Identify which barrier your building needs.",
+   "Read 9.10.9.2 for construction."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.9.2": {
+  "summary": "Fire separations must be continuous barriers against fire and smoke spread, and smoke-tight barriers must be continuous against smoke. Firestops, joint sealing and gypsum board joints must meet the listed standards.",
+  "details": "A fire separation or smoke-tight barrier must be one unbroken barrier. Where a fire separation meets another separation, floor, ceiling or roof, a firestop with an FT rating at least equal to the abutting separation's rating (tested to CAN/ULC-S115) must maintain continuity. Floor-to-exterior-wall joints are sealed with a firestop with an F rating tested to ASTM E2307. Gypsum board joints follow CSA A82.31-M. Joints at ceilings, floors and corners need not meet these tests if the gypsum board is attached to framing so it restricts flame and smoke passage.",
+  "commonScenarios": [
+   "Sealing around pipes in a basement suite ceiling.",
+   "Taping gypsum joints in a smoke-tight barrier.",
+   "Firestopping at a wall to floor joint."
+  ],
+  "tips": [
+   "Tape and seal all joints in smoke-tight ceilings.",
+   "Use listed firestop products."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.11.1": {
+  "summary": "A party wall on a property line must be built as a firewall, except as allowed in 9.10.11.2.",
+  "details": "A wall shared between buildings on a property line has to be a firewall, which is built to Part 3 requirements. Article 9.10.11.2 gives relief for some residential buildings. For example, a wall between two commercial buildings on a lot line must be a firewall, but houses in some cases need only a 1 h fire separation.",
+  "commonScenarios": [
+   "Attached commercial buildings.",
+   "A party wall between townhouses.",
+   "Row buildings on lot lines."
+  ],
+  "tips": [
+   "Check 9.10.11.2 for residential relief.",
+   "Build to Part 3 if a firewall is needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.11.2": {
+  "summary": "A residential party wall on a property line may be a 1 h fire separation instead of a firewall, between dwelling units with none stacked, or involving houses with secondary suites. It must run from footings to roof deck.",
+  "details": "For townhouses and similar, the party wall can be a 1 h fire separation instead of a firewall where it separates: two dwelling units with no unit above another; a dwelling unit and a house with a secondary suite (including common spaces); or two houses with a secondary suite. The wall must give continuous protection from the top of the footings to the underside of the roof deck. Any space between the top of the wall and the roof deck must be tightly filled with mineral wool or noncombustible material.",
+  "commonScenarios": [
+   "Semi-detached houses.",
+   "Townhouse party walls.",
+   "Row houses with basement suites."
+  ],
+  "tips": [
+   "Carry the wall up to the roof deck.",
+   "Fill the gap at the top with mineral wool."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.11.3": {
+  "summary": "Where firewalls are used, Part 3 requirements apply.",
+  "details": "If you build a firewall, the construction details come from Part 3, not Part 9. For example, a firewall between two commercial buildings must meet the Part 3 firewall rules for rating, structural stability and extension past the roof.",
+  "commonScenarios": [
+   "A commercial party wall.",
+   "A firewall between buildings.",
+   "A large townhouse block firewall."
+  ],
+  "tips": [
+   "Hire a designer familiar with Part 3 firewalls.",
+   "Do not use 9.10.11.2 relief if a firewall is needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.11.4": {
+  "summary": "Where a detached garage is attached to a neighbour's garage, the shared wall must be a fire separation rated at least 45 min.",
+  "details": "If your detached garage (detached from your house) is joined to the neighbour's garage, the wall between them must be a fire separation with a rating of at least 45 min. For example, two garages built side by side on the lot line share a wall that needs 45 min rating.",
+  "commonScenarios": [
+   "Twin garages on a lot line.",
+   "A garage added next to a neighbour's.",
+   "Shared lot-line garage walls."
+  ],
+  "tips": [
+   "Use a listed 45 min assembly.",
+   "Discuss with the neighbour and the building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.12.1": {
+  "summary": "Floor areas and mezzanines that do not end at an exterior wall, firewall or vertical shaft must end at a vertical fire separation rated at least as high as the floor assembly. Mezzanines that do not count as storeys are exempt.",
+  "details": "A floor area has to be bounded by an exterior wall, a firewall, a shaft or a vertical fire separation with a rating not less than the floor assembly that ends at it. Exceptions are in Sentence (2) and Articles 9.10.1.3 and 9.10.9.5. A mezzanine that is not required to count as a storey (see 9.10.4.1 and 9.10.4.2) need not end at a vertical fire separation. For example, a floor within a rated building must be closed off at its edge.",
+  "commonScenarios": [
+   "A rated floor with an open edge.",
+   "A mezzanine within the limits.",
+   "A floor ending at a shaft."
+  ],
+  "tips": [
+   "Make sure every rated floor ends at a rated barrier or wall.",
+   "Check mezzanine limits."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.12.2": {
+  "summary": "Where a wall is exposed to a fire hazard from an unsprinklered adjoining roof of a separate fire compartment in the same building, the roof must have no skylights within 5 m of the windows in the exposed wall.",
+  "details": "A lower roof next to a higher wall with windows can send flames up through skylights into those windows. So no skylights are permitted within a horizontal distance of 5 m (about 16 ft 5 in) of the windows in the exposed wall. For example, a flat roof of a ground-floor shop next to the windows of an apartment above should have no skylights within 5 m of them.",
+  "commonScenarios": [
+   "A shop roof below apartment windows.",
+   "A stepped building with a skylight.",
+   "Adding skylights to a lower roof."
+  ],
+  "tips": [
+   "Place skylights more than 5 m from windows above.",
+   "This only applies where the roof is unsprinklered."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.12.3": {
+  "summary": "Where exterior walls meet at 135° or less, unprotected openings in different compartments or units must be at least 1.2 m apart, and the walls within that distance must be fire-rated or finished with 15.9 mm Type X board.",
+  "details": "At an outside corner of 135° or less, openings in different fire compartments, different dwelling units or spaces in a house with a secondary suite must be at least 1.2 m (about 3 ft 11 in) apart horizontally. The exterior wall of each compartment within the 1.2 m distance needs the rating of the interior fire separation. Where interior walls between units are not constructed as fire separations, that exterior wall must be finished inside with at least 15.9 mm (5/8 in) Type X gypsum board. Article 9.9.4.5 can override.",
+  "commonScenarios": [
+   "An L-shaped duplex.",
+   "A corner window at a house with a basement suite.",
+   "Windows near an inside corner."
+  ],
+  "tips": [
+   "Keep corner windows from different units at least 1.2 m apart.",
+   "Add Type X board where required."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.12.4": {
+  "summary": "Soffits within 2.5 m above and 1.2 m beside a window or door must be protected, where they enclose a common attic over more than 2 residential suites, or a projecting upper floor above a fire separation or between units. Protection uses specified materials and thicknesses.",
+  "details": "The soffit portion less than 2.5 m (about 8 ft 2 in) vertically above a window or door and less than 1.2 m (about 3 ft 11 in) from either side must have no unprotected openings, where it encloses a common attic spanning more than 2 residential suites, or a projecting upper floor at a fire separation or between units. Protection options: noncombustible material at least 0.38 mm thick with melting point at least 650°C; 12.7 mm gypsum soffit board; 11 mm plywood; 12.5 mm OSB; or 11 mm lumber. Exceptions apply for fire-blocked attic edges and fully sprinklered suites.",
+  "commonScenarios": [
+   "A row house soffit over entry doors.",
+   "An overhang above a basement suite door.",
+   "A common attic over townhouses."
+  ],
+  "tips": [
+   "Use solid, unvented soffit panels near doors and windows.",
+   "Check the sprinkler exception before relying on it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.1": {
+  "summary": "Openings in required fire separations need closures rated per Table 9.10.13.1 and installed to NFPA 80. For example, a 1 h separation needs a 45 min closure.",
+  "details": "Doors and other closures in a rated fire separation must have a fire-protection rating from Table 9.10.13.1: 20 min for 30 or 45 min separations; 45 min for 1 h; 1 h for 1.5 h; 1.5 h for 2 h; 2 h for 3 h; and 3 h for 4 h. Some entries have a footnote not shown here. Closures must be installed per NFPA 80 unless the Code says otherwise. Article 9.10.13.2 allows a solid-core wood door in some cases.",
+  "commonScenarios": [
+   "A door in a 1 h rated wall.",
+   "A rated door to a garage-adjacent room.",
+   "A door in a corridor separation."
+  ],
+  "tips": [
+   "Buy a labelled rated door and frame.",
+   "Follow NFPA 80 installation details."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.2": {
+  "summary": "A 45 mm solid core wood door to CAN/ULC-S113 can be used where a 20 min rating is allowed or between a public corridor and a suite, with at most 6 mm clearance below and 3 mm at sides and top.",
+  "details": "A 45 mm (about 1¾ in) thick solid core wood door meeting CAN/ULC-S113 may serve as a closure where a 20 min fire-protection rating is permitted, or between a public corridor and a suite. The gap under the door must be no more than 6 mm (about ¼ in), and at the sides and top no more than 3 mm (about ⅛ in). For example, a suite entrance door off an apartment corridor may be a solid core wood door.",
+  "commonScenarios": [
+   "An apartment entrance door.",
+   "A 20 min rated door.",
+   "A door in a corridor wall."
+  ],
+  "tips": [
+   "Check the door gaps with a gauge.",
+   "Make sure the door carries the right label."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.3": {
+  "summary": "Doors needing a 20 min rating, or permitted to be 45 mm solid core wood, must be in a wood frame at least 38 mm thick if the frame is not tested and rated.",
+  "details": "If the frame has no rated label, use a wood frame at least 38 mm (about 1½ in) thick for 20 min doors or 45 mm solid core wood doors. For example, a suite entrance door with a home-built frame needs 38 mm thick frame stock. Rated steel frames follow their own standards.",
+  "commonScenarios": [
+   "A suite door in a wood frame.",
+   "A garage-adjacent door frame.",
+   "Replacing a door frame."
+  ],
+  "tips": [
+   "Use 2-by (38 mm) lumber for unrated frames.",
+   "Check the frame fits tightly."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.4": {
+  "summary": "Doors that are part of an exit or public means of egress must also meet Subsection 9.9.6.",
+  "details": "Fire doors in exit routes still need to meet the egress door rules, such as swing direction, hardware and clear width. For example, a rated stair door must be both fire-rated and meet 9.9.6 for latching and opening force.",
+  "commonScenarios": [
+   "A rated door on an exit stair.",
+   "A corridor door.",
+   "An exit door in a fire separation."
+  ],
+  "tips": [
+   "Check both fire and egress rules together.",
+   "Use hardware that satisfies both."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.5": {
+  "summary": "Untested wired glass (6 mm thick minimum) can be used as a closure in vertical separations rated up to 1 h, in fixed steel frames, with panes limited to 0.8 m² and 1.4 m in height or width.",
+  "details": "Wired glass meeting Article 9.6.1.2 may be used as a closure if the separation is rated at most 1 h, the glass is at least 6 mm (about ¼ in) thick, and it is mounted in fixed steel frames of metal thickness at least 1.35 mm with glazing stops at least 20 mm on each side. Individual panes must not exceed 0.8 m² (about 8.6 sq ft) or 1.4 m (about 4 ft 7 in) in height or width, and unsupported glass area must not exceed 7.5 m².",
+  "commonScenarios": [
+   "A glazed panel near an exit door.",
+   "A vision panel in a 1 h wall.",
+   "A borrowed light in a corridor wall."
+  ],
+  "tips": [
+   "Keep individual panes under 0.8 m².",
+   "Use fixed steel frames only."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.6": {
+  "summary": "Steel door frames in fire separation closures, including anchorage, must meet CAN/ULC-S105.",
+  "details": "If you use a steel frame in a rated opening, the frame and its anchors must conform to CAN/ULC-S105. For example, hollow metal frames for a rated corridor door must be labelled and anchored as the standard requires.",
+  "commonScenarios": [
+   "A hollow metal door frame.",
+   "A rated stair door frame.",
+   "A steel frame in masonry."
+  ],
+  "tips": [
+   "Buy labelled frames.",
+   "Follow the anchor details."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.7": {
+  "summary": "Untested glass block can be used as a closure in fire separations rated up to 1 h.",
+  "details": "Glass block that has not been tested may serve as a closure where the separation is required to have a rating of not more than 1 h. For example, a glass block panel in a 1 h rated wall can be used without a tested assembly. For ratings over 1 h, use a tested assembly.",
+  "commonScenarios": [
+   "A glass block window in a 1 h wall.",
+   "A decorative glass block panel.",
+   "Light borrowing in a rated wall."
+  ],
+  "tips": [
+   "Check the separation rating is 1 h or less.",
+   "Keep the tested-assembly option in mind if you need a higher rating."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.8": {
+  "summary": "Openings in interior fire separations, even with closures, must not exceed 11 m² (no dimension over 3.7 m) if either side is unsprinklered, or 22 m² (no dimension over 6 m) if both sides are sprinklered.",
+  "details": "Size limits apply to openings in a fire separation: 11 m² (about 118 sq ft) with no dimension over 3.7 m (about 12 ft) when either compartment is unsprinklered; 22 m² (about 237 sq ft) with no dimension over 6 m (about 19 ft 8 in) when both sides are sprinklered. For example, a wide opening in a rated wall between two unsprinklered spaces cannot exceed 11 m².",
+  "commonScenarios": [
+   "A wide opening between shops.",
+   "A large doorway in a rated wall.",
+   "An opening in a firewall-type separation."
+  ],
+  "tips": [
+   "Check both area and dimension limits.",
+   "Divide very large openings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.9": {
+  "summary": "Every swing-type door in a fire separation must have a latch.",
+  "details": "A fire door must latch so it stays shut in a fire. For example, a rated door with only a passage-type roller catch is not enough if it does not latch positively. Use a latch compatible with the door's rating.",
+  "commonScenarios": [
+   "A rated suite door.",
+   "A stair door.",
+   "A corridor fire door."
+  ],
+  "tips": [
+   "Install a proper latch set on every rated swing door.",
+   "Test the door closes and latches fully."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.10": {
+  "summary": "Every door in a fire separation needs a self-closing device, except between public corridors and suites in business and personal services occupancies, unless in dead-end corridors or a hotel corridor.",
+  "details": "Fire doors must close by themselves. The exemption is for doors between public corridors and suites in business and personal services occupancies, which do not need a closer unless the corridor is a dead end or serves a hotel. For example, a rated stair door in an apartment needs a closer, but an office suite door in a through corridor may not.",
+  "commonScenarios": [
+   "A stair door in a small apartment building.",
+   "Office doors in a corridor.",
+   "A garage door to a house (see 9.10.13.15)."
+  ],
+  "tips": [
+   "Adjust closers so doors fully latch.",
+   "Check the exemption carefully."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.11": {
+  "summary": "Hold-open devices on doors in required fire separations must be installed per Article 3.1.8.14.",
+  "details": "If a fire door is held open, the device must be released automatically on a fire signal, as set out in Article 3.1.8.14. For example, a magnetic door holder tied to the alarm system is acceptable, but a wedge is not.",
+  "commonScenarios": [
+   "A magnetic holder on a corridor door.",
+   "A held-open stair door.",
+   "A shop door held open."
+  ],
+  "tips": [
+   "Use alarm-linked holders only.",
+   "Never prop a fire door with a wedge."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.12": {
+  "summary": "Doors to service rooms with fuel-fired equipment must open into the room where they lead to public corridors or assembly rooms, and swing outward from the room in all other cases.",
+  "details": "The swing direction depends on where the door leads. Doors that open into public corridors or assembly rooms must swing into the service room (so they do not block the corridor). In other cases, they must swing outward from the service room. For example, a boiler room door opening into an apartment corridor swings into the boiler room.",
+  "commonScenarios": [
+   "A boiler room door off a public corridor.",
+   "A furnace room door.",
+   "A service room in a small building."
+  ],
+  "tips": [
+   "Check what the door leads to before setting the swing.",
+   "Keep doors swinging the correct way."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.13": {
+  "summary": "Ducts through rated fire separations need fire dampers (Articles 3.1.8.4 and 3.1.8.10), with exceptions for small noncombustible branch ducts, exhaust risers, vertical service spaces and commercial cooking ducts.",
+  "details": "A duct passing through a rated separation must have a fire damper. Exceptions: a noncombustible branch duct with melting point at least 760°C, cross-section under 130 cm², supplying only air-conditioning or combined units discharging at no more than 1.2 m above the floor; branch ducts into an upward exhaust riser carried at least 500 mm up inside it and under negative pressure; noncombustible ducts (above 760°C melting point) exhausting directly outside at the top of a vertical service space; and commercial cooking exhaust ducts.",
+  "commonScenarios": [
+   "A supply duct through a corridor wall.",
+   "An exhaust riser.",
+   "A kitchen duct."
+  ],
+  "tips": [
+   "Show dampers on mechanical drawings.",
+   "Ensure damper access for inspection."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.14": {
+  "summary": "Fire stop flaps in ceiling membranes must meet CAN/ULC-S112.2 and activate approximately 30°C above the normal maximum duct temperature.",
+  "details": "Where fire stop flaps are used in ceiling membranes (see 9.10.5.1), they must conform to CAN/ULC-S112.2 and activate at about 30°C above the highest normal temperature in the ducts, whether the system is running or off. For example, a flap above a supply grille in a rated ceiling must be chosen for the duct's normal operating temperature.",
+  "commonScenarios": [
+   "A diffuser in a rated ceiling.",
+   "A return air grille.",
+   "A rated ceiling with ducts."
+  ],
+  "tips": [
+   "Check the flap's activation temperature.",
+   "Use labelled products."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.15": {
+  "summary": "A door between an attached garage and a dwelling unit must be tight-fitting, weather-stripped and fitted with a self-closing device. It must not be in a room used for sleeping.",
+  "details": "The door from an attached or built-in garage into the house must form an effective barrier to gases and exhaust fumes: tight-fitting, weather-stripped, and fitted with a self-closing device. The doorway must not open into a bedroom or other sleeping room. For example, the door from the garage to the mudroom needs weatherstripping and a closer, but a garage door directly into a bedroom is not allowed.",
+  "commonScenarios": [
+   "A garage to mudroom door.",
+   "A garage to hallway door.",
+   "Renovating a garage entry."
+  ],
+  "tips": [
+   "Install a closer and weatherstripping.",
+   "Keep garage doors away from bedrooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.13.16": {
+  "summary": "Door stops must be installed where an unrestricted swing could damage a fire separation.",
+  "details": "If a door could swing far enough to hit and damage a rated wall, install a door stop to prevent that. For example, a door opening against a rated shaft wall needs a stop so it does not punch through the gypsum board.",
+  "commonScenarios": [
+   "A door against a rated wall.",
+   "A corridor door near a shaft.",
+   "A door hitting a wall."
+  ],
+  "tips": [
+   "Add floor or wall stops during finishing.",
+   "Check swing clearances."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.14.1": {
+  "summary": "Subsection 9.10.14 (spatial separation) applies to buildings other than those covered by 9.10.15, and does not apply to a house with a secondary suite.",
+  "details": "This is the scope article for exposing building face rules in non-house buildings. Subsection 9.10.15 covers buildings with only dwelling units and none above another, and houses with a secondary suite; 9.10.14 covers everything else. For example, a small apartment building with stacked units follows 9.10.14, while a detached or semi-detached house follows 9.10.15.",
+  "commonScenarios": [
+   "A small stacked apartment building.",
+   "A small shop or office building.",
+   "A house with a basement suite (follows 9.10.15)."
+  ],
+  "tips": [
+   "Decide which subsection applies before checking window limits.",
+   "Houses go to 9.10.15."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.14.2": {
+  "summary": "An exposing building face is the wall area facing one direction, measured from finished ground to the uppermost ceiling, or per fire compartment if separations are at least 45 min rated. Limiting distance can be measured differently under a registered agreement with the municipality.",
+  "details": "The exposing building face is the exterior wall area facing in one direction on any side, measured from ground level to the uppermost ceiling, or per fire compartment where fire separations are rated at least 45 min. For irregular or skewed walls, you may divide the face into portions and use a vertical plane and project openings onto it. The limiting distance can be measured to a point other than the street centre line if neighbouring owners and the municipality enter an agreement that runs with the land and cannot be removed without municipal consent.",
+  "commonScenarios": [
+   "A building with an angled wall near a lot line.",
+   "A multi-compartment building.",
+   "Neighbours agreeing to a shared limiting distance."
+  ],
+  "tips": [
+   "Sketch the exposing face and the lot line early.",
+   "Get legal help for any limiting-distance agreement."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.14.3A": {
+  "summary": "Where there is no adequate fire department, the required limiting distance in several articles is doubled for unsprinklered buildings.",
+  "details": "If your community has no fire department, or one that is not organized, trained and equipped to meet its needs, the required limiting distance from Sentences 9.10.14.4.(2), (5) and (6) and 9.10.14.5.(6) is doubled for a building that is not sprinklered. For example, a building needing 3 m limiting distance would need 6 m in such an area. Sprinklers avoid the doubling.",
+  "commonScenarios": [
+   "A building in a remote area without a fire department.",
+   "A rural commercial building.",
+   "Choosing sprinklers to avoid the doubling."
+  ],
+  "tips": [
+   "Ask your municipality whether the fire service qualifies.",
+   "Consider sprinklers where space is tight."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.14.4": {
+  "summary": "The maximum area of unprotected openings in an exposing building face comes from Table 9.10.14.4, Subsection 3.2.3, or, where limiting distance is at least 1.2 m, a limit based on limiting distance squared (halved for mercantile and medium-hazard industrial).",
+  "details": "Windows and other unprotected openings facing a property line are capped. Options: use Table 9.10.14.4; use Subsection 3.2.3; or, if limiting distance is at least 1.2 m (about 3 ft 11 in), keep the opening area at or below the limiting distance squared for residential, business and personal services and low-hazard industrial, or half that for mercantile and medium-hazard industrial. For example, at a 3 m limiting distance in a residential building, opening area up to 9 m² would be allowed by that formula. The table in the source is garbled, so its values are not given.",
+  "commonScenarios": [
+   "Planning windows on a side wall near a lot line.",
+   "A small apartment building.",
+   "A shop building side wall."
+  ],
+  "tips": [
+   "Measure limiting distance accurately.",
+   "Use the table or formula that gives you the most area."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.14.5": {
+  "summary": "Each exposing building face and wall above it enclosing an attic must meet Table 9.10.14.5 (construction, cladding and fire-resistance rating) and Subsection 9.10.8. Cladding relief applies if there are no unprotected openings, limiting distance is at least 0.6 m and the cladding meets listed conditions.",
+  "details": "The table sets the required rating, construction type and cladding based on occupancy and limiting distance. The cladding requirement can be skipped when the face has no unprotected openings, the limiting distance is at least 0.6 m (about 2 ft), and the cladding conforms to Subsection 9.27.12, is installed without furring over 12.7 mm gypsum sheathing or masonry, has a flame-spread rating of 25 or less, and is no more than 2 mm thick. The table values are not repeated here.",
+  "commonScenarios": [
+   "Choosing cladding near a property line.",
+   "A small apartment's side wall.",
+   "A shop's side wall."
+  ],
+  "tips": [
+   "Check the table row for your occupancy and limiting distance.",
+   "Use the cladding relief only if all conditions are met."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.15.1": {
+  "summary": "Subsection 9.10.15 applies to buildings with only dwelling units and none above another, and to houses with a secondary suite including their common spaces.",
+  "details": "This is the house version of the spatial separation rules. It covers detached houses, semi-detached houses and townhouses where no unit is above another, plus houses with a secondary suite. For example, a bungalow with a basement apartment follows 9.10.15 for window limits near the property line.",
+  "commonScenarios": [
+   "A detached house.",
+   "Townhouses.",
+   "A house with a basement apartment."
+  ],
+  "tips": [
+   "Use this subsection for typical homes.",
+   "Move to 9.10.14 if units are stacked."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.15.2": {
+  "summary": "The exposing building face of a house is the wall area facing one direction, measured from ground to the uppermost ceiling, per fire compartment (45 min separations), or in portions when using Table 9.10.15.4.",
+  "details": "For houses, the exposing building face is the exterior wall facing in one direction. It is measured from finished ground to the uppermost ceiling, per fire compartment where separations are rated at least 45 min, or in individual portions when you use Table 9.10.15.4 for glazed openings. For skewed or irregular walls, take a vertical plane so there are no glazed openings between it and the line to which limiting distance is measured. For example, a side wall of a house facing the lot line is one exposing face.",
+  "commonScenarios": [
+   "A house side wall near a lot line.",
+   "A skewed wall.",
+   "Dividing a wall into portions."
+  ],
+  "tips": [
+   "Measure from ground to the highest ceiling.",
+   "Use portions to allow more glazing in distant sections."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.15.3A": {
+  "summary": "Where there is no adequate fire department, required limiting distance in the glazing rules is doubled for houses that are not sprinklered throughout.",
+  "details": "If your area has no fire department or one that is not organized, trained and equipped for local needs, the required limiting distance from Sentences 9.10.15.4.(2) and (5) and 9.10.15.5.(6) doubles for a building not sprinklered throughout. For example, a house on a rural lot with no fire service may need twice the limiting distance for the same window area. Sprinklering the whole building avoids it.",
+  "commonScenarios": [
+   "A rural house with no fire department.",
+   "A cottage in an unserviced area.",
+   "A house with a sprinkler system."
+  ],
+  "tips": [
+   "Ask your municipality about fire service status.",
+   "Consider sprinklers to avoid doubling."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.15.4": {
+  "summary": "The maximum area of glazed openings in a house wall comes from Table 9.10.15.4, from Subsection 3.2.3, or, if limiting distance is at least 1.2 m, up to the limiting distance squared. Openings can double with glass block or sprinklers, and some wall faces are exempt.",
+  "details": "Window area on a wall facing a lot line is capped. Use Table 9.10.15.4 (garbled in the source, so not given here), Subsection 3.2.3, or limiting distance squared where limiting distance is at least 1.2 m (about 3 ft 11 in). The area can double with glass block or with a fully sprinklered house (including closets, bathrooms and attached garages). Limits do not apply to a house wall facing its own detached garage or accessory building on the same lot when it is the only major occupancy. Walls under 1.2 m limiting distance need closures (not wired glass or glass block), but openings of 130 cm² or less need none.",
+  "commonScenarios": [
+   "Windows on a side wall near a lot line.",
+   "A house facing its own garage.",
+   "Choosing glass block."
+  ],
+  "tips": [
+   "Check limiting distance before drawing windows.",
+   "Use the doubling option if the whole house is sprinklered."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.15.5": {
+  "summary": "Houses' exposing faces must meet Subsection 9.10.8, with relief by limiting distance: none needed at 1.2 m or more, 45 min between 0.6 and 1.2 m, and 45 min plus noncombustible cladding under 0.6 m. Combustible projections are limited near property lines.",
+  "details": "The face must be rated unless: limiting distance is at least 1.2 m (about 3 ft 11 in), no rating is needed; between 0.6 m and 1.2 m, a 45 min rating is needed; under 0.6 m (about 2 ft), a 45 min rating and noncombustible cladding are required. Under 0.6 m, cladding options include metal or noncombustible cladding, thin cladding of up to 2 mm over gypsum sheathing with a flame-spread of 25 or less, or a wall assembly passing CAN/ULC-S134. Walls facing the owner's own detached garage are exempt in listed conditions. Except for buildings with 1 or 2 dwelling units, combustible projections more than 1 m above grade must be at least 1.2 m from the property line.",
+  "commonScenarios": [
+   "A house built close to the lot line.",
+   "A rear addition near the side line.",
+   "Adding a combustible bay or overhang."
+  ],
+  "tips": [
+   "Know your limiting distance before choosing cladding.",
+   "Use noncombustible cladding on walls under 0.6 m."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.16.1": {
+  "summary": "Concealed spaces in interior walls, ceilings, floors and crawl spaces must be fire blocked from concealed spaces in exterior walls and attics. Unsprinklered concealed spaces over a ceiling or attic must be divided into compartments, generally no more than 60 m in length.",
+  "details": "Fire blocks stop fire running through hidden spaces. They are needed between interior concealed spaces and those in exterior walls and attics, at coved ceilings, drop ceilings and soffit interconnections, and at the top and bottom of stair runs through floors (where exposed materials have a flame-spread over 25). Unsprinklered combustible concealed spaces must be divided into compartments of not more than 60 m in greatest dimension, and if materials exceed flame-spread 25, not more than 300 m² or 20 m in any dimension. Mansard roofs, cornices, balconies and canopies need vertical fire blocks at not more than 20 m.",
+  "commonScenarios": [
+   "A drop ceiling in a basement.",
+   "An attic over several units.",
+   "Fire-blocking a stairwell opening."
+  ],
+  "tips": [
+   "Fire block at every transition between vertical and horizontal spaces.",
+   "Use approved block materials from 9.10.16.3."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.16.2": {
+  "summary": "Fire blocks must close off concealed wall spaces at each floor, at rated ceiling levels, and so spacing does not exceed 20 m horizontally and 3 m vertically. Exceptions apply for narrow spaces, noncombustible or low flame-spread contents, and insulated spaces.",
+  "details": "Block concealed spaces in wall assemblies, including furring spaces, at each floor level, at each ceiling level where the ceiling contributes to a required rating, and elsewhere so blocks are not farther than 20 m (about 65 ft) horizontally or 3 m (about 9 ft 10 in) vertically. Blocks are not needed if the insulated wall has no more than one concealed air space not over 25 mm (about 1 in) thick; the exposed materials are noncombustible; the exposed materials (including insulation, but not wiring or piping) have a flame-spread rating of 25 or less; or the wall space is filled with insulation.",
+  "commonScenarios": [
+   "A tall wall with furring.",
+   "A wall cavity with an air space.",
+   "A wall filled with insulation."
+  ],
+  "tips": [
+   "Fully filling the cavity with insulation avoids extra blocking.",
+   "Block at floor lines in every case unless exempt."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.16.3": {
+  "summary": "Fire blocks must stay in place and stop flames for at least 15 min. Deemed-to-comply materials include 0.38 mm sheet steel, 12.7 mm gypsum board, 12.5 mm plywood or OSB, two layers of 19 mm lumber, or 38 mm lumber.",
+  "details": "A fire block must resist the standard fire in CAN/ULC-S101 for at least 15 min. It is deemed to comply if made of: 0.38 mm sheet steel; 12.7 mm (½ in) gypsum board; 12.5 mm plywood, OSB or waferboard with continuous support at the joints; two layers of lumber at least 19 mm (¾ in) thick each with staggered joints; or 38 mm (1½ in) lumber. In combustible buildings, semi-rigid fibre insulation board of density 45 kg/m³ or more can block a vertical gap up to 25 mm wide in double-frame walls, if fastened, full height and fully filling the space.",
+  "commonScenarios": [
+   "Blocking a wall cavity with 2x4 lumber.",
+   "Using gypsum board as a fire block.",
+   "A double-stud wall gap."
+  ],
+  "tips": [
+   "Use a plain 2x lumber block for a quick compliant fire block.",
+   "Fasten blocks securely."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.16.4": {
+  "summary": "Where pipes, ducts or other items pierce fire blocks, the effectiveness of the fire block must be maintained around them.",
+  "details": "After plumbers, electricians or HVAC installers drill through fire blocks, the gaps must be sealed so the block still works. For example, fill the gaps around pipes in a blocked wall cavity with suitable material, rather than leaving open holes.",
+  "commonScenarios": [
+   "Plumbing through a fire-blocked wall.",
+   "Wires through blocking.",
+   "A duct through a block."
+  ],
+  "tips": [
+   "Seal penetrations as a last step of each trade.",
+   "Inspect before covering walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.1": {
+  "summary": "Interior walls, ceilings, skylights and glazing must have a surface flame-spread rating of 150 or less. Doors may be up to 200, and doors within dwelling units (other than garage doors) are exempt.",
+  "details": "Interior finishes must not spread flame too fast. The limit is a surface flame-spread rating of 150 for walls, ceilings, skylights and glazing. Doors may be up to 200, and doors within dwelling units, other than garage doors, need not meet either limit. For example, most ordinary gypsum board and painted finishes are well within 150, but some decorative wall panels may not be. Check the product's rating.",
+  "commonScenarios": [
+   "Choosing wall panelling.",
+   "Choosing a ceiling finish.",
+   "Selecting a door."
+  ],
+  "tips": [
+   "Check ratings on decorative panels.",
+   "Ask suppliers for the tested flame-spread rating."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.2": {
+  "summary": "At least 90% of every exit ceiling, and of unsprinklered public corridor ceilings, must have a surface flame-spread rating of 25 or less.",
+  "details": "Ceilings in exits and in unsprinklered public corridors need a low flame-spread surface: at least 90% of the exposed surface must be rated 25 or less. For example, a common stair ceiling in an apartment building should use a finish with a rating of 25 or lower, with only up to 10% of the area allowed to be higher.",
+  "commonScenarios": [
+   "An exit stair ceiling.",
+   "An unsprinklered public corridor.",
+   "A shared hallway renovation."
+  ],
+  "tips": [
+   "Choose ceiling finishes with a rating of 25 or less.",
+   "Keep higher-rated areas under 10%."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.3": {
+  "summary": "At least 90% of the exposed wall surface in every exit must have a flame-spread rating of 25 or less, and at least 75% of wall surface in an exit lobby.",
+  "details": "Walls in exits need a low flame-spread finish: at least 90% of the exposed wall surface must be 25 or less. A lobby used as an exit under Article 9.9.8.5 must have at least 75% of its wall surface at 25 or less. For example, in a shared stair, most of the wall finish must be low-spread, so decorative wood panelling may only cover a small portion.",
+  "commonScenarios": [
+   "A shared exit stair.",
+   "An exit lobby.",
+   "Renovating stair walls."
+  ],
+  "tips": [
+   "Use gypsum board and paint on exit walls.",
+   "Limit decorative combustible panels."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.4": {
+  "summary": "Where an exterior exit passageway is the only egress, its wall and ceiling finishes, soffit and guard must have a flame-spread rating of 25 or less, except up to 10% of wall and ceiling area may be up to 150.",
+  "details": "This applies to exterior exit passageways that provide the only way out of the rooms or suites they serve. Wall and ceiling finishes, the soffit beneath and the guard must have a surface flame-spread rating of 25 or less. Up to 10% of the total wall area and 10% of the total ceiling area may be up to 150. For example, a wood-guarded balcony walkway serving the only exit may need guards that meet the rating of 25 or less.",
+  "commonScenarios": [
+   "A balcony walkway serving suites.",
+   "An exterior walkway guard.",
+   "A soffit under a walkway."
+  ],
+  "tips": [
+   "Check the flame-spread of guards and soffits.",
+   "Use noncombustible guards where possible."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.5": {
+  "summary": "In unsprinklered public corridors, at least 90% of the wall surface must have a flame-spread rating of 75 or less, or at least 90% of the upper half of the walls must be 25 or less.",
+  "details": "There are two ways to comply: at least 90% of the total wall surface has a surface flame-spread rating of 75 or less, or at least 90% of the upper half of the walls has a rating of 25 or less. For example, a corridor with wood wainscot on the lower half can still pass if the upper half is a low-spread finish. This applies only to unsprinklered public corridors.",
+  "commonScenarios": [
+   "An unsprinklered apartment corridor.",
+   "A hall with wood wainscot.",
+   "Re-finishing corridor walls."
+  ],
+  "tips": [
+   "Use low-spread finish on the upper half of corridor walls.",
+   "Check sprinkler status first."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.6": {
+  "summary": "Skylights, glazing, combustible doors and combustible light diffusers and lenses are not counted in calculating wall and ceiling areas for these flame-spread limits.",
+  "details": "When working out the 90% and 75% finish percentages in this subsection, leave out skylights, glazing, combustible doors, and combustible light diffusers and lenses. For example, a corridor's ceiling area for the calculation excludes light lenses and skylights, so only the remaining ceiling surface counts.",
+  "commonScenarios": [
+   "Calculating a corridor ceiling area.",
+   "Counting doors in a wall.",
+   "Skylights in a corridor."
+  ],
+  "tips": [
+   "Subtract these items from the surface area when calculating.",
+   "Keep calculations on file."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.7": {
+  "summary": "Where a public corridor or corridor used by the public contains an occupancy, the walls and ceiling finishes of that occupancy must meet the flame-spread requirements for public corridors.",
+  "details": "If part of a public corridor is used for something, such as a kiosk or small shop, the finishes on its walls and ceiling must meet the same flame-spread rating as the corridor. For example, a coffee kiosk in a corridor needs finishes with the corridor's rating.",
+  "commonScenarios": [
+   "A kiosk in a hall.",
+   "A seating area in a corridor.",
+   "A display in a corridor."
+  ],
+  "tips": [
+   "Use corridor-compliant finishes inside corridor occupancies.",
+   "Check 9.10.17.2 and 9.10.17.5."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.8": {
+  "summary": "Light diffusers and lenses with flame-spread ratings above the ceiling finish limit must meet Sentence 3.1.13.4.(1).",
+  "details": "Plastic light covers can burn faster than the ceiling around them. If their flame-spread rating is higher than the ceiling finish permits, they must conform to Sentence 3.1.13.4.(1), which is not reproduced here. For example, a plastic lens in a low-spread ceiling needs to meet that sentence.",
+  "commonScenarios": [
+   "Plastic light lenses in a corridor.",
+   "Light covers in an exit.",
+   "Replacing diffusers."
+  ],
+  "tips": [
+   "Check the product's rating before substituting lenses.",
+   "Read 3.1.13.4 for the limits."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.9": {
+  "summary": "Individual combustible skylights in corridors required to be fire separated from the rest of the building must be no larger than 1 m² and at least 1.2 m apart.",
+  "details": "Skylights in a rated corridor are limited in size and spacing. Each combustible skylight must not exceed 1 m² (about 10.8 sq ft), and they must be spaced not less than 1.2 m (about 3 ft 11 in) apart. For example, two plastic skylights in a corridor must be separated by at least 1.2 m and each be 1 m² or smaller.",
+  "commonScenarios": [
+   "A plastic skylight in a hall.",
+   "Multiple skylights in a corridor.",
+   "Adding a skylight."
+  ],
+  "tips": [
+   "Check size and spacing together.",
+   "Use noncombustible skylights if you need more area."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.10": {
+  "summary": "Foamed plastics in walls or ceilings must be covered from the adjacent space by an interior finish from 9.29.4 to 9.29.9, 0.38 mm sheet metal, or a thermal barrier per 3.1.5.15.(2). Exceptions apply to coolers, and garage doors.",
+  "details": "Foam insulation must be protected from occupied spaces. Acceptable coverings: interior finishes in Subsections 9.29.4 to 9.29.9 (such as gypsum board); sheet metal at least 0.38 mm thick, with melting point at least 650°C, mechanically fastened independent of the insulation (not allowed in buildings with a Group C occupancy); or a thermal barrier per Sentence 3.1.5.15.(2). Adjacent concealed spaces in attics, crawl spaces, and wall and ceiling assemblies do not need it. Factory-built walk-in coolers have specific allowances, and thermosetting foam in factory-made garage doors serving residential is allowed if foil-covered with a flame-spread of 200 or less and no air spaces.",
+  "commonScenarios": [
+   "Spray foam on a basement wall.",
+   "Rigid foam in a ceiling.",
+   "An insulated garage door."
+  ],
+  "tips": [
+   "Cover exposed spray foam with gypsum board.",
+   "Sheet metal does not work as a covering in a house."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.11": {
+  "summary": "Interior finishes of walls and ceilings in bathrooms within residential suites must have a flame-spread rating of 200 or less.",
+  "details": "In bathrooms inside residential suites, the wall and ceiling finish must have a surface flame-spread rating of not more than 200. For example, typical tile, painted gypsum and moisture-resistant boards meet this. Check unusual finishes, such as some plastic panels.",
+  "commonScenarios": [
+   "Choosing bathroom wall panels.",
+   "Ceiling finish in a bathroom.",
+   "Decorative wood in a bathroom."
+  ],
+  "tips": [
+   "Check ratings on non-standard bathroom panels.",
+   "Standard painted drywall is typically fine."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.17.12": {
+  "summary": "Coverings or linings on ducts must have a flame-spread rating that conforms to Article 3.6.5.4 or 9.33.6.4.",
+  "details": "Duct insulation and lining need to meet the flame-spread limits in Article 3.6.5.4 or 9.33.6.4, which are not reproduced here. For example, if you wrap a duct in insulation, check that the product meets those limits.",
+  "commonScenarios": [
+   "Insulating ducts.",
+   "Duct liner in HVAC.",
+   "Replacing duct wrap."
+  ],
+  "tips": [
+   "Buy duct wrap labelled for flame-spread.",
+   "Check Article 9.33.6.4."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.1": {
+  "summary": "Where access is provided through a firewall, the fire alarm rules apply to the floor areas on both sides as if they were one building.",
+  "details": "If there is a door through a firewall, treat both sides as a single building for fire alarm and detection purposes. For example, an opening between two commercial units across a firewall means the alarm requirements are calculated for the combined area.",
+  "commonScenarios": [
+   "A door through a firewall.",
+   "Connected units.",
+   "Linked shop spaces."
+  ],
+  "tips": [
+   "Count both sides together for occupant load and storeys.",
+   "Discuss with your fire alarm designer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.2": {
+  "summary": "A fire alarm system is required in buildings over 3 storeys, over 300 occupants, or above Table 9.10.18.2 limits. Residential buildings with an exit or corridor serving 4 or fewer suites, or direct exterior exits, are exempt.",
+  "details": "A fire alarm system is required when the building has more than 3 storeys including storeys below the first, the total occupant load exceeds 300, or an occupancy exceeds its table value: residential, more than 10 (sleeping accommodation); business and personal services and mercantile, 150 above or below the first storey; low- or medium-hazard industrial, 75 above or below the first storey. A residential occupancy does not need one where an exit or public corridor serves no more than 4 suites, or each suite has direct access to an exterior exit facility to ground level.",
+  "commonScenarios": [
+   "A small apartment building.",
+   "A 4-suite walk-up.",
+   "A building with a basement shop."
+  ],
+  "tips": [
+   "Count suites per exit or corridor.",
+   "Check the table by occupancy."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.3": {
+  "summary": "Fire alarm, fire detection and smoke detection systems must meet Subsections 3.2.4, 3.2.7.8 and 3.2.7.10, except for certain 3.2.4 articles that do not apply to Part 9 buildings.",
+  "details": "Required systems follow the Part 3 rules. Articles 3.2.4.1, 3.2.4.10, 3.2.4.11, 3.2.4.12, 3.2.4.13, 3.2.4.20 and 3.2.4.22 do not apply to Part 9 buildings. For example, an alarm system for a small apartment building is designed using 3.2.4 but without those listed articles. Details are in Part 3, not this article.",
+  "commonScenarios": [
+   "An alarm in a small apartment building.",
+   "An upgrade of an alarm.",
+   "A new commercial unit."
+  ],
+  "tips": [
+   "Engage a fire alarm designer familiar with Part 3.",
+   "Keep records of the listed articles that are waived."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.4": {
+  "summary": "Where a fire alarm system is required, public corridors in residential buildings and exit stair shafts need smoke detectors. Unsprinklered buildings also need fire detectors in listed rooms, except dwelling units. Hotels need heat detectors in most rooms.",
+  "details": "If an alarm system is required: every public corridor in residential buildings and every exit stair shaft gets smoke detectors. In unsprinklered buildings, fire detectors are also needed in storage rooms, service rooms and janitors' rooms outside dwelling units, rooms with hazardous substances, elevator hoistways, chutes and dumbwaiter shafts, and laundry rooms in residential buildings (except in dwelling units). These are not needed in dwelling units or in sprinklered buildings with a supervised system and water flow alarm. Hotels need heat detectors in every room, with some exceptions.",
+  "commonScenarios": [
+   "An apartment corridor.",
+   "A storage room in a building with an alarm.",
+   "A hotel."
+  ],
+  "tips": [
+   "List rooms needing detectors early.",
+   "Check the sprinkler exemption."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.5": {
+  "summary": "Where a fire alarm is required, recirculating air systems serving more than one suite on a floor or more than 1 storey must stop spreading smoke upon a signal from a duct smoke detector. Single dwelling units are exempt.",
+  "details": "A shared forced-air system could spread smoke. If a fire alarm is required, any recirculating air handling system supplying more than one suite on a floor, or serving more than 1 storey, must be designed to stop circulating smoke when a duct-type smoke detector signals. A system serving only one dwelling unit is exempt. For example, one rooftop unit serving several apartments needs a duct detector linked to shutdown.",
+  "commonScenarios": [
+   "A shared HVAC unit serving apartments.",
+   "A rooftop unit serving two floors.",
+   "A commercial unit."
+  ],
+  "tips": [
+   "Install duct smoke detectors wired to shut down fans.",
+   "Skip this only for single-unit systems."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.6": {
+  "summary": "A portion of a building separated by a 1 h vertical fire separation with no openings except pipes, wiring and conduits may be treated as a separate building for fire alarm requirements, but not service or storage rooms.",
+  "details": "If a part of the building is separated by a vertical fire separation with a rating of at least 1 h and nothing penetrates except piping, tubing, wiring and conduit, you can apply the alarm and detection requirements to each portion as separate buildings. This does not apply to service rooms and storage rooms. For example, a 1 h wall dividing an apartment wing from a shop wing could let each wing be assessed on its own.",
+  "commonScenarios": [
+   "A building with a 1 h dividing wall.",
+   "An attached shop and residence.",
+   "A building with a firewall-like separation."
+  ],
+  "tips": [
+   "Ensure there are no doors or other openings through the wall.",
+   "Confirm with the building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.7": {
+  "summary": "Central vacuum systems serving more than one suite or storey in a building with a fire alarm system must shut down when the alarm activates.",
+  "details": "Central vacuums can spread smoke through their piping. In a building equipped with a fire alarm, a central vacuum serving more than one suite or storey must be designed to shut down when the alarm goes off. For example, a central vacuum serving two floors of an apartment building needs an interlock with the alarm. This does not apply to a vacuum in a building without a fire alarm.",
+  "commonScenarios": [
+   "A central vacuum in an apartment building.",
+   "A multi-storey building.",
+   "A retrofit of a vacuum."
+  ],
+  "tips": [
+   "Wire an interlock to the alarm.",
+   "Check if your building has a fire alarm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.8": {
+  "summary": "A fire alarm system is not required in an open-air storage garage conforming to Article 3.2.2.92, provided there are no other occupancies in the building.",
+  "details": "If a parking garage is open-air and meets Article 3.2.2.92, no fire alarm is required, as long as the building contains no other occupancies. For example, a standalone open parking structure may skip the alarm, but one with shops would not.",
+  "commonScenarios": [
+   "A standalone open parking garage.",
+   "An open-air parkade.",
+   "A parking structure with offices."
+  ],
+  "tips": [
+   "Check Article 3.2.2.92 for the open-air requirements.",
+   "Alarms return if other uses share the building."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.9": {
+  "summary": "If a fire alarm system is required in a building containing a hotel, it must be a single stage system.",
+  "details": "A hotel needing a fire alarm must have a single stage fire alarm system. For example, a small hotel's alarm sounds as a general alarm rather than a staged one. The article gives no further details.",
+  "commonScenarios": [
+   "A small hotel.",
+   "A motel.",
+   "A building with a hotel floor."
+  ],
+  "tips": [
+   "Specify a single-stage system with your alarm designer.",
+   "Check the hotel definition."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.18.10": {
+  "summary": "Linked fire protection and life safety systems must be tested as a whole to CAN/ULC-S1001. Buildings with only dwelling units and none above another are exempt.",
+  "details": "When systems such as fire alarms, sprinklers, door releases and elevator recall are integrated, they must be tested together to CAN/ULC-S1001 to verify proper integration. A building containing only dwelling units with no unit above another is exempt, which covers ordinary single houses and side-by-side townhouses. This repeats the rule in 9.10.1.2.",
+  "commonScenarios": [
+   "A small apartment building with linked systems.",
+   "A detached house (exempt).",
+   "A commissioning step."
+  ],
+  "tips": [
+   "Plan the integrated test with your contractor.",
+   "Keep test reports."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.1": {
+  "summary": "Smoke alarms to CAN/ULC-S531 are required in each dwelling unit, in each sleeping room not within a dwelling unit, and in ancillary and common spaces of a house with a secondary suite. They need a visual signalling component, with 175 cd in sleeping rooms.",
+  "details": "Smoke alarms conforming to CAN/ULC-S531 go in each dwelling unit, each sleeping room outside a dwelling unit, and ancillary and common spaces not in dwelling units in a house with a secondary suite. Alarms need a visual signalling component (strobe) per NFPA 72 section 18.5.3. In a house with a secondary suite or an individual dwelling unit, the strobe need not be integrated (if interconnected), have battery backup, or flash in sync. In sleeping rooms the strobe must be at least 175 cd.",
+  "commonScenarios": [
+   "A house with a basement suite.",
+   "A new apartment.",
+   "A rooming house."
+  ],
+  "tips": [
+   "Choose alarms with a visual component or add interconnected strobes.",
+   "Check bedroom strobe intensity of 175 cd."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.2": {
+  "summary": "Smoke alarm sound patterns must meet the temporal pattern for alarm signals, or combine the temporal pattern with a voice message.",
+  "details": "Alarm sounds must follow the standard temporal pattern, or a combination of that pattern and voice relay. For example, a smoke alarm marked as meeting CAN/ULC-S531 will normally have this pattern. The article does not give specific numbers.",
+  "commonScenarios": [
+   "Buying smoke alarms.",
+   "Replacing alarms.",
+   "Specifying alarms for a new suite."
+  ],
+  "tips": [
+   "Buy alarms listed to CAN/ULC-S531.",
+   "Do not mix non-standard sounders."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.3": {
+  "summary": "Within dwelling units, smoke alarms are needed on each storey including basements, in each sleeping room, and between the bedrooms and the rest of the storey (in the hallway if there is one). They must be on or near the ceiling.",
+  "details": "Install at least one smoke alarm on each storey of a dwelling unit including basements. On storeys with sleeping rooms, put an alarm in each sleeping room and one in the location between the bedrooms and the rest of the storey. If bedrooms are served by a hallway, the alarm goes in the hallway. In a house with a secondary suite, each shared means of egress and common area needs an alarm. Install to CAN/ULC-S553 on or near the ceiling, with a visual signalling component (175 cd in sleeping rooms).",
+  "commonScenarios": [
+   "A two-storey house with basement.",
+   "A bedroom hall.",
+   "A shared stairwell in a house with a suite."
+  ],
+  "tips": [
+   "Place hall alarms outside bedroom doors.",
+   "Follow the CAN/ULC-S553 spacing from walls and corners."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.4": {
+  "summary": "Smoke alarms must be hard-wired to an electrical circuit with no disconnect switch, and have battery backup for at least 7 days plus 4 minutes of alarm. Battery-only alarms are allowed where there is no electrical supply.",
+  "details": "Required alarms must be permanently connected to an electrical circuit with no disconnect switch between the overcurrent device and the alarm, and have a battery that lasts at least 7 days in normal conditions followed by 4 minutes of alarm. Where the building has no electrical power, battery-operated alarms are permitted. Residential suites may use smoke detectors instead if they sound at 75 to 110 dBA in the suite, are installed per CAN/ULC-S524, and are part of the fire alarm system.",
+  "commonScenarios": [
+   "A new house wiring.",
+   "A cabin without power.",
+   "An apartment with a central fire alarm."
+  ],
+  "tips": [
+   "Do not put a switch in the smoke alarm circuit.",
+   "Test battery backup after installation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.5": {
+  "summary": "In a dwelling unit with more than one required smoke alarm, all must sound when any one activates. In a house with a secondary suite, all alarms in the house must sound, wirelessly or hard-wired.",
+  "details": "Interconnect smoke alarms so that activation of one triggers all. Within a dwelling unit, they must be wired together. In a house with a secondary suite, all alarms throughout the house, including both suites, must sound when any one is activated, using wireless or hard-wired interconnection. For example, a fire in the basement suite should sound the alarm on the main floor.",
+  "commonScenarios": [
+   "A house with a basement suite.",
+   "A two-storey house.",
+   "A new build."
+  ],
+  "tips": [
+   "Use alarms of the same brand when wirelessly linking.",
+   "Test that one alarm sounds all."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.6": {
+  "summary": "A smoke alarm in a dwelling unit must have a silencing device that mutes it for no more than 10 min, after which it resets. Suites with smoke detectors on the fire alarm system are exempt.",
+  "details": "Alarms in dwelling units need a manual hush feature that silences the alarm for up to 10 min, then it resets and sounds again if smoke persists. Suites using smoke detectors tied to a fire alarm system under 9.10.19.4.(3) need not have it. For example, a hush button helps with cooking smoke without disabling the alarm permanently.",
+  "commonScenarios": [
+   "A kitchen-adjacent alarm.",
+   "A suite with a hush button.",
+   "A new house."
+  ],
+  "tips": [
+   "Choose alarms with a hush feature.",
+   "Never remove the battery to silence."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.7": {
+  "summary": "Where instructions are needed to describe smoke alarm maintenance and care, they must be posted where occupants can easily see them.",
+  "details": "If the alarms need maintenance instructions to keep working, put them where residents can read them. For example, leave the manufacturer's care instructions near the alarm or in a convenient location in the suite. The article does not specify a format or location.",
+  "commonScenarios": [
+   "A new rental suite.",
+   "Alarm replacement.",
+   "Handover to a tenant."
+  ],
+  "tips": [
+   "Leave the manual with the unit.",
+   "Post care notes near the panel if there is one."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.19.8": {
+  "summary": "Where no fire alarm system is installed or required, a residential fire warning system to CAN/ULC-S540 may replace the smoke alarms in 9.10.19.1 and 9.10.19.3 if it sounds as required, is powered per 9.10.19.4, and has silencing per 9.10.19.6.",
+  "details": "As an alternative to individual smoke alarms, you may install smoke detectors forming part of a residential fire warning system installed per CAN/ULC-S540. This is only allowed where no fire alarm system is installed or required. The system must sound audible signals per 9.10.19.2 and 9.10.19.5, be powered per 9.10.19.4, and have a silencing device per 9.10.19.6. For example, a large house with a monitored fire warning system can use it instead of standalone alarms.",
+  "commonScenarios": [
+   "A large house with a fire warning panel.",
+   "A custom home.",
+   "An upgraded system."
+  ],
+  "tips": [
+   "Make sure the system meets CAN/ULC-S540.",
+   "Check silencing and power requirements."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.20.1": {
+  "summary": "Unsprinklered second and third storeys need a street-facing window or access panel at least 1 100 mm high by 550 mm wide, sill 900 mm or lower. Houses and houses with secondary suites are exempt.",
+  "details": "For firefighter access, unsprinklered second and third storeys need an opening not less than 1 100 mm (about 43¼ in) high and 550 mm (about 21¾ in) wide with a sill no more than 900 mm (about 35½ in) above the floor, in at least one wall facing a street. Access panels must be readily openable from both inside and outside, or glazed with plain glass. Panels are not needed in buildings containing only dwelling units with none above another, or in houses with a secondary suite.",
+  "commonScenarios": [
+   "A small apartment building with unsprinklered upper floors.",
+   "A walk-up commercial building.",
+   "Detached houses (exempt)."
+  ],
+  "tips": [
+   "Check the opening size and sill height.",
+   "Use plain glass for access panels."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.20.2": {
+  "summary": "Unsprinklered basements over 25 m long or wide need direct outdoor access to a street (opening at least 1 100 by 550 mm, sill 900 mm or lower). Single-unit and secondary-suite house basements are exempt.",
+  "details": "Large basements need a way for firefighters in. Each unsprinklered basement longer or wider than 25 m (about 82 ft) must have direct access to the outdoors to at least one street. That access may be a door, window or other opening at least 1 100 mm (about 43¼ in) high and 550 mm (about 21¾ in) wide with a sill no more than 900 mm (about 35½ in) above the floor, or an interior stair accessible from outdoors. Basements in houses with a secondary suite and basements serving not more than one dwelling unit are exempt.",
+  "commonScenarios": [
+   "A large commercial basement.",
+   "An apartment building basement.",
+   "A typical house basement (exempt)."
+  ],
+  "tips": [
+   "Plan an exterior entry for large basements.",
+   "Check the basement dimensions."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.20.3": {
+  "summary": "Fire department equipment must have access to each building by a street, private roadway or yard. Roadway design must consider public road connection, equipment weight, width, curve radius, clearance, hydrants, fire department connections and parking.",
+  "details": "Fire trucks need to reach the building. For access via a roadway or yard, the design and location must take into account connection with public roads, weight of firefighting equipment, road width, radius of curves, overhead clearance, hydrant locations, fire department connections and vehicle parking. The article gives no numbers. For example, a long private lane to a building needs to hold truck weight and have turning room.",
+  "commonScenarios": [
+   "A long private driveway.",
+   "A rear building behind a house.",
+   "A lane serving a small development."
+  ],
+  "tips": [
+   "Ask your fire department about their truck dimensions.",
+   "Keep lanes clear of parking."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.20.4": {
+  "summary": "Portable fire extinguishers must be installed in all buildings except within dwelling units, as required by the Fire Code.",
+  "details": "Buildings need portable extinguishers placed as the Fire Code requires, except inside dwelling units. For example, the common corridor of an apartment building should have extinguishers while an individual apartment does not need one by this article. Location and type details are in the Fire Code.",
+  "commonScenarios": [
+   "A shared corridor in an apartment building.",
+   "A commercial unit.",
+   "A building's service room."
+  ],
+  "tips": [
+   "Check Fire Code spacing.",
+   "Keep extinguishers serviced."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.20.5": {
+  "summary": "Fire protection equipment that freezing could damage, located in an unheated area, must be protected from freezing.",
+  "details": "Equipment such as sprinkler piping or standpipes in an unheated space must be protected from freezing. For example, heat trace or insulation could keep a sprinkler line in an unheated garage from freezing. The article does not prescribe a method.",
+  "commonScenarios": [
+   "A sprinkler pipe in an unheated attic.",
+   "A standpipe in a parking garage.",
+   "A fire pump room."
+  ],
+  "tips": [
+   "Insulate or heat-trace exposed pipes.",
+   "Check winter temperatures."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.1": {
+  "summary": "Worker construction camps must meet Subsections 9.10.1 to 9.10.20, except as modified by 9.10.21.2 to 9.10.21.9.",
+  "details": "This opens the construction camp subsection. Camps for housing workers follow the general fire rules in 9.10.1 through 9.10.20, with the changes in the rest of 9.10.21. For example, a bunkhouse building is subject to the same smoke alarm and egress rules, adjusted by 9.10.21 where applicable.",
+  "commonScenarios": [
+   "A work camp bunkhouse.",
+   "A remote worker lodging.",
+   "A temporary housing building."
+  ],
+  "tips": [
+   "Read 9.10.21 with the general rules.",
+   "Check local requirements."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.2": {
+  "summary": "In worker camp buildings, sleeping rooms (other than within dwelling units) must be separated from each other and the rest of the building by fire separations rated at least 30 min.",
+  "details": "Each sleeping room in a camp building must be enclosed by a fire separation of at least 30 min rating, both from other bedrooms and from the remainder of the building. Sleeping rooms within dwelling units are excluded. For example, bunk rooms along a camp corridor each need 30 min rated walls.",
+  "commonScenarios": [
+   "A camp bunkhouse.",
+   "A dormitory building.",
+   "Bunk rooms off a hall."
+  ],
+  "tips": [
+   "Use a 30 min rated wall assembly.",
+   "Include doors with suitable ratings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.3": {
+  "summary": "In a camp building, a floor assembly between the first and second storey must be a fire separation rated at least 30 min, except in dwelling units.",
+  "details": "In worker camp buildings, the floor between the first and second storey must have a fire-resistance rating of at least 30 min, other than in a dwelling unit. For example, a two-storey bunkhouse needs a 30 min floor assembly between levels.",
+  "commonScenarios": [
+   "A two-storey bunkhouse.",
+   "A camp dormitory.",
+   "A camp office building."
+  ],
+  "tips": [
+   "Use a listed 30 min floor assembly.",
+   "Seal penetrations."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.4": {
+  "summary": "Combustible walkways connecting camp buildings must be separated from each connected building by a fire separation rated at least 45 min.",
+  "details": "A combustible walkway joining two camp buildings must be separated from each building by a fire separation of at least 45 min. For example, a wood covered walkway between bunkhouses needs rated walls where it meets each building.",
+  "commonScenarios": [
+   "A covered wood walkway.",
+   "A link between camp buildings.",
+   "A connecting corridor."
+  ],
+  "tips": [
+   "Provide rated separation at both ends.",
+   "Use noncombustible walkways to avoid this."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.5": {
+  "summary": "Camp buildings must be at least 10 m apart unless Subsection 9.10.14 permits closer spacing.",
+  "details": "Buildings in a worker camp must have not less than 10 m (about 33 ft) between them, unless Subsection 9.10.14 allows otherwise. For example, bunkhouses placed 6 m apart would need to meet 9.10.14 limits on openings and construction.",
+  "commonScenarios": [
+   "Laying out camp buildings.",
+   "Adding a new bunkhouse.",
+   "Placing trailers."
+  ],
+  "tips": [
+   "Plan a 10 m spacing on the site plan.",
+   "Use 9.10.14 if you need less."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.6": {
+  "summary": "In camp corridors and walkways (not in dwelling units), at least 90% of wall and ceiling surfaces must have a flame-spread rating of 25 or less and the rest 150 or less. Corridors of 45 min rating serving sleeping rooms follow 9.10.17.",
+  "details": "Corridor and walkway wall and ceiling surfaces, excluding doors, must be rated 25 or less over at least 90% of the exposed area and 150 or less on the remainder. Corridors giving access to exit from sleeping rooms that have a fire-resistance rating of at least 45 min follow the appropriate rules of 9.10.17 instead. Dwelling units are exempt. For example, bunkhouse corridor walls need low-spread finish.",
+  "commonScenarios": [
+   "A bunkhouse corridor.",
+   "A covered walkway.",
+   "A dormitory hall."
+  ],
+  "tips": [
+   "Choose low flame-spread finishes.",
+   "Keep any higher-spread areas under 10%."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.7": {
+  "summary": "In camp buildings sleeping more than 10 persons, corridors giving access to exit from sleeping rooms need a smoke detector connected to the building alarm system, except in dwelling units.",
+  "details": "Where a camp building has sleeping accommodation for more than 10 persons, the corridors that lead from bedrooms to exits need a smoke detector connected to the building alarm system. Dwelling units are exempt. For example, a 20-person bunkhouse corridor needs a connected detector.",
+  "commonScenarios": [
+   "A 20-person bunkhouse.",
+   "A dormitory.",
+   "A camp with a building alarm."
+  ],
+  "tips": [
+   "Connect detectors to the alarm panel.",
+   "Count sleeping capacity."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.8": {
+  "summary": "Each camp building must have portable fire extinguishers per the Fire Code under the Fire Protection and Prevention Act, 1997.",
+  "details": "Every building in a worker camp needs portable extinguishers placed as required by the Fire Code. For example, each bunkhouse should have extinguishers in the corridors or as the Fire Code specifies. Details such as type and spacing are in the Fire Code.",
+  "commonScenarios": [
+   "A bunkhouse.",
+   "A camp kitchen.",
+   "A camp office."
+  ],
+  "tips": [
+   "Follow Fire Code spacing and type.",
+   "Service extinguishers regularly."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.21.9": {
+  "summary": "A camp building with sleeping for more than 30 persons needs a freeze-protected hose station near an exit, with hose at least 19 mm inside diameter, on a supply of at least 4 500 L and 5 L/s at 300 kPa.",
+  "details": "Every camp building providing sleeping accommodation for more than 30 persons needs a hose station protected from freezing, with enough hose length that every part of the building is within reach of a hose stream. It must be located near an exit. Hose must be at least 19 mm (about ¾ in) inside diameter, connected to a central water supply or to a storage tank of at least 4 500 L (about 1,190 US gallons) with a pump supplying at least 5 L/s at a gauge pressure of 300 kPa (about 43.5 psi).",
+  "commonScenarios": [
+   "A 40-person bunkhouse.",
+   "A large camp dormitory.",
+   "A camp with a water tank."
+  ],
+  "tips": [
+   "Size the tank and pump to the figures given.",
+   "Protect the hose cabinet from freezing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.22.1": {
+  "summary": "Clearances and protection around gas, propane and electric ranges must be at least those in Articles 9.10.22.2 and 9.10.22.3.",
+  "details": "This article points to the cooktop clearances in the next two articles. They apply to gas, propane and electric ranges. For example, a new kitchen layout with a range under a cabinet needs to meet the vertical clearance in 9.10.22.2 and the protection in 9.10.22.3.",
+  "commonScenarios": [
+   "Installing a new range.",
+   "Renovating a kitchen.",
+   "Placing cabinets over a cooktop."
+  ],
+  "tips": [
+   "Read 9.10.22.2 and 9.10.22.3 together.",
+   "Check the range manufacturer's clearances too."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.22.2": {
+  "summary": "Framing, finishes and cabinets directly above a cooktop must be at least 750 mm above the burners, or 600 mm if they are noncombustible or protected by a metal hood projecting 125 mm beyond them.",
+  "details": "The standard clearance is 750 mm (about 29½ in) between the cooktop burners or elements and framing, finishes or cabinets directly above. It may be reduced to 600 mm (about 23½ in) if those items are noncombustible, or protected by a metal hood that projects 125 mm (about 5 in) beyond them. For example, wood cabinets 650 mm above the burners need a metal hood to comply.",
+  "commonScenarios": [
+   "Hanging cabinets over a range.",
+   "Installing a microwave above a range.",
+   "Renovating a kitchen."
+  ],
+  "tips": [
+   "Measure from the burners, not the counter.",
+   "Use a metal hood to reduce the clearance to 600 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.10.22.3": {
+  "summary": "Combustible wall framing, finishes or cabinets within 450 mm of the cooktop must be protected above the burners by 9.5 mm gypsum board or material with a 10 min rating and flame-spread of 25 or less. Backsplashes and cabinets 450 mm or higher above the burners are exempt.",
+  "details": "Combustible wall framing, finishes or cabinets within 450 mm (about 17¾ in) of the cooktop area need protection above the burner level: gypsum board at least 9.5 mm (about ⅜ in) thick, or a material with a fire-resistance rating of at least 10 min and a flame-spread rating of 25 or less. Countertop splash boards or back plates need not be protected. Cabinets 450 mm or more above the burners also need no protection, except the cabinets covered by 9.10.22.2. For example, put gypsum board behind a wood side wall next to the range.",
+  "commonScenarios": [
+   "A wood cabinet beside a range.",
+   "A wood wall near a cooktop.",
+   "A kitchen renovation."
+  ],
+  "tips": [
+   "Install gypsum board behind combustible walls near the cooktop.",
+   "Keep 450 mm in mind for side cabinets."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

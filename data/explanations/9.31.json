@@ -1,0 +1,226 @@
+{
+ "9.31.1.1": {
+  "summary": "Section 9.31 applies to plumbing facilities and systems inside dwelling units. Other occupancies follow Subsection 3.7.2, and medical gas piping follows Subsection 3.7.5.",
+  "details": "This Section is about plumbing inside dwelling units: houses, apartments and suites. In buildings that are not dwelling units, such as a shop or office, plumbing facilities, grab bars, floor drains and floor and wall finishes around urinals follow Subsection 3.7.2 (and Section 3.8 for barrier-free plumbing). Medical gas piping follows Subsection 3.7.5. For example, the bathroom in your house falls under 9.31, but a washroom in a small commercial unit does not.",
+  "commonScenarios": [
+   "Adding a bathroom to a house.",
+   "Finishing a basement suite.",
+   "Building a small shop with a washroom."
+  ],
+  "tips": [
+   "Check whether the space is a dwelling unit before using Section 9.31.",
+   "Look to Part 3 for non-dwelling washrooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.2.1": {
+  "summary": "The construction, extension, alteration, renewal or repair of plumbing and sewage disposal systems must conform to Part 7.",
+  "details": "The detailed plumbing rules are in Part 7, and this article sends you there for any plumbing work, whether new, extended, altered, renewed or repaired. That includes sewage disposal systems. For example, adding a bathroom in a basement means the piping, venting and drains must meet Part 7, not just the room requirements in Section 9.31. Section 9.31 only adds a few dwelling-specific rules.",
+  "commonScenarios": [
+   "Adding a bathroom in a basement.",
+   "Replacing drain piping.",
+   "Extending plumbing for a kitchen."
+  ],
+  "tips": [
+   "Use Part 7 for pipe sizing, venting and drains.",
+   "Check permit requirements for plumbing changes."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.2.2": {
+  "summary": "Metal pipes in contact with cinders or other corrosive material must be protected by a heavy coating of bitumen or other corrosion protection.",
+  "details": "If metal piping touches cinders or other corrosive material, it must be coated with a heavy coat of bitumen, or other corrosion protection. This most often shows up in older fill or slab bases. For example, a metal drain pipe laid in cinder fill under a slab should be coated, or swapped for a non-metallic pipe permitted by Part 7.",
+  "commonScenarios": [
+   "Pipes under a slab on cinder fill.",
+   "Underground metal pipes in corrosive soil.",
+   "Repairing old metal piping."
+  ],
+  "tips": [
+   "Find out what fill is around the pipe.",
+   "Wrap or coat any metal pipe in corrosive fill."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.2.3": {
+  "summary": "When grab bars are provided, they must resist a load of at least 1.3 kN (about 290 lb of force) applied vertically or horizontally.",
+  "details": "Grab bars are not required in dwelling units by this article, but if you install them they must handle a load of at least 1.3 kN (about 290 pounds-force), applied either vertically or horizontally. That means solid blocking and proper fasteners, not just drywall anchors. For example, a bathtub grab bar should be screwed into blocking or studs placed behind the wall finish.",
+  "commonScenarios": [
+   "Installing a grab bar by a tub.",
+   "Adding bars for aging in place.",
+   "Renovating a bathroom."
+  ],
+  "tips": [
+   "Add blocking before closing the wall.",
+   "Use bars rated for the load."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.3.1": {
+  "summary": "Every dwelling unit must have a water distribution system where a drinking water system is available.",
+  "details": "If a drinking water system (such as a municipal supply or a drilled well) is available, every dwelling unit must be supplied with a water distribution system, meaning piping to fixtures. The article does not say what size. For example, a new house on a municipal street must be connected to the water supply and piped to its fixtures. In places without any drinking water source, this does not apply the same way.",
+  "commonScenarios": [
+   "New house on a municipal water line.",
+   "Secondary suite in a house.",
+   "House with a drilled well."
+  ],
+  "tips": [
+   "Confirm water availability with the municipality.",
+   "Check Part 7 for pipe sizing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.3.2": {
+  "summary": "Where a water distribution system is available, hot and cold water must be piped to every kitchen sink, lavatory, bathtub, shower, slop sink and laundry area. Cold water must be piped to every water closet.",
+  "details": "Hot and cold piping must reach every kitchen sink, lavatory (bathroom sink), bathtub, shower, slop sink and laundry area. Toilets (water closets) need cold water only. For example, a new laundry room needs hot and cold supply to the washer connections, while the toilet in the same bathroom needs only cold. This applies where a water distribution system is available.",
+  "commonScenarios": [
+   "Rough-in for a new bathroom.",
+   "Adding a laundry room.",
+   "Adding a basement kitchen."
+  ],
+  "tips": [
+   "Rough in both hot and cold to sinks, tubs and showers.",
+   "Cold-only is fine for toilets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.4.1": {
+  "summary": "Every dwelling unit must have a kitchen sink, a lavatory, a bathtub or shower, and a water closet where a water distribution system is available.",
+  "details": "Where water is available, every dwelling unit must have four things: a kitchen sink, a lavatory (bathroom sink), a bathtub or shower, and a water closet (toilet). For example, a secondary suite in a basement needs its own kitchen sink, toilet, bathroom sink and a tub or shower; it cannot rely on sharing the main house's bathroom, because the requirement is for every dwelling unit.",
+  "commonScenarios": [
+   "Building a basement suite.",
+   "Adding a laundry-less bachelor unit.",
+   "New home construction."
+  ],
+  "tips": [
+   "Count fixtures per dwelling unit, not per building.",
+   "Include tub or shower and a toilet in each suite."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.4.1A": {
+  "summary": "Laundry facilities, or a space for them, must be provided in every dwelling unit or grouped elsewhere in the building in a location conveniently accessible to every dwelling unit's occupants.",
+  "details": "Each dwelling unit needs laundry facilities, or at least space set aside for them. Alternatively, laundry can be grouped elsewhere in the building if it is conveniently accessible to occupants of every dwelling unit. For example, a duplex could have a shared laundry room, or each unit could have its own washer and dryer hookup. The article does not define what counts as conveniently accessible.",
+  "commonScenarios": [
+   "Basement suite with a laundry closet.",
+   "Duplex with shared laundry.",
+   "New house with a laundry room."
+  ],
+  "tips": [
+   "Rough in laundry space even if you install the machines later.",
+   "For shared laundry, keep access easy."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.4.2": {
+  "summary": "Where a water distribution system is available, every dwelling unit must have a hot water supply, and the system supplying hot water to fixtures must conform to Subsection 7.2.10.",
+  "details": "Hot water is required in every dwelling unit where water is available. The hot water distribution system supplying plumbing fixtures must meet Subsection 7.2.10. For example, a new secondary suite needs its own supply of hot water, either from a shared heater that provides it or its own heater. The detailed distribution rules, such as pipe protection and temperature controls, are in Part 7.",
+  "commonScenarios": [
+   "Adding a secondary suite.",
+   "New house build.",
+   "Replacing a water heater."
+  ],
+  "tips": [
+   "Check Subsection 7.2.10 for hot water distribution rules.",
+   "Make sure each unit gets hot water."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.4.3": {
+  "summary": "Where gravity drainage to a sewer, drainage ditch or dry well is possible, a floor drain must be installed in a basement that forms part of a dwelling unit.",
+  "details": "If a basement can drain by gravity to a sewer, drainage ditch or dry well, it needs a floor drain. If gravity drainage is not possible, this requirement does not apply. For example, a house basement with a sewer below the slab level must have a floor drain, usually near the furnace or laundry. The article gives no location for the drain; Part 7 covers its installation.",
+  "commonScenarios": [
+   "New basement construction.",
+   "Basement renovation.",
+   "Basement with no gravity outlet."
+  ],
+  "tips": [
+   "Check sewer elevation early.",
+   "Confirm drain location per Part 7."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.6.1": {
+  "summary": "Hot water equipment must provide an adequate supply of hot water and be installed in conformance with Part 7.",
+  "details": "Where hot water is required, the water heater or equivalent equipment must provide an adequate supply and be installed according to Part 7. The article does not set a tank size or flow rate. For example, a very small tank for a house with several bathrooms may not be adequate. Check the fixture count and likely use when sizing equipment.",
+  "commonScenarios": [
+   "Choosing a water heater size.",
+   "Installing a new water heater.",
+   "Adding a bathroom."
+  ],
+  "tips": [
+   "Size the heater to your fixture load.",
+   "Follow Part 7 for installation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.6.1A": {
+  "summary": "Equipment must supply every dwelling unit with adequate service hot water in the range 45°C to 60°C (113°F to 140°F). Electric storage-type heaters must have a minimum set storage temperature of 60°C (140°F).",
+  "details": "Hot water equipment must provide each dwelling unit with enough hot water at a temperature between 45°C and 60°C (about 113°F to 140°F). Electric storage-type water heaters must have a minimum set storage temperature of 60°C (140°F). For example, if you install an electric tank heater, set the thermostat to at least 60°C. Mixing valves can help deliver water at a safer temperature at the tap within the allowed range.",
+  "commonScenarios": [
+   "Installing an electric tank heater.",
+   "Setting a thermostat.",
+   "Installing a heater in a new suite."
+  ],
+  "tips": [
+   "Set electric tanks to at least 60°C.",
+   "Check delivered temperature at the fixtures."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.6.2": {
+  "summary": "Every service water heater and its installation must conform to Part 7. Where Sa(0.2) is greater than 0.55, water heaters must be secured to the structure to resist overturning.",
+  "details": "All service water heaters and their installation must meet Part 7. In locations with spectral response acceleration Sa(0.2) greater than 0.55 (an earthquake-hazard measure listed for your site), heaters must be secured to the structure to resist overturning. For example, in a higher-seismic location, strap a tank heater to the wall framing so it cannot tip over. See explanatory note A-9.31.6.2.(3) for guidance. Sentence 2 does not appear in the source text.",
+  "commonScenarios": [
+   "Installing a tank water heater.",
+   "Building in a high-seismic location.",
+   "Replacing a heater."
+  ],
+  "tips": [
+   "Look up your site's Sa(0.2) value.",
+   "Strap tanks to framing where required."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.6.3": {
+  "summary": "Steel storage tanks for service water heaters must be coated with zinc, vitreous enamel (glass lined), hydraulic cement or other corrosion-resistant material.",
+  "details": "If the water heater tank is made of steel, it must have a corrosion-resistant coating: zinc, vitreous enamel (glass lining), hydraulic cement, or another corrosion-resistant material. Standard residential tank water heaters are glass-lined. For example, a bare steel tank used for domestic hot water would not meet this rule. The article does not set coating thickness.",
+  "commonScenarios": [
+   "Buying a tank water heater.",
+   "Installing a used or custom tank.",
+   "Replacing a heater."
+  ],
+  "tips": [
+   "Check the product description for glass lining.",
+   "Avoid uncoated steel tanks."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.6.4": {
+  "summary": "Fuel-burning service water heaters must be connected to a chimney flue conforming to Section 9.21.",
+  "details": "Gas, oil and other fuel-burning water heaters must vent into a chimney flue that meets Section 9.21. They cannot simply vent into the room. For example, a gas water heater in a basement must be connected to a code-compliant chimney or flue. Details on flue sizing and construction are in Section 9.21.",
+  "commonScenarios": [
+   "Installing a gas water heater.",
+   "Replacing a heater with a different type.",
+   "Venting an older heater."
+  ],
+  "tips": [
+   "Check flue condition and size before replacing.",
+   "See Section 9.21 for chimney rules."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.31.6.5": {
+  "summary": "Heating coils of service water heaters must not be installed in a flue or in the combustion chamber of a boiler or furnace heating the building.",
+  "details": "Water heating coils must not sit in a flue or in the combustion chamber of a furnace or boiler that heats the building. This prevents overheating and safety issues. For example, an old-style coil heater built into a boiler is not permitted under this rule. If you have such a system in an older house, it may need to be replaced with a separate water heater.",
+  "commonScenarios": [
+   "Replacing an old boiler.",
+   "Upgrading hot water in an older home.",
+   "Inspecting an old coil-type heater."
+  ],
+  "tips": [
+   "Use a separate water heater.",
+   "Check older systems for coils in the flue."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

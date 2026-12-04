@@ -1,0 +1,338 @@
+{
+ "9.28.1.1": {
+  "summary": "Stucco over a wood-frame wall needs sheathing behind it, unless the lath is installed as described in Article 9.28.4.2. Where sheathing is used, it must meet Subsection 9.23.17.",
+  "details": "If you are stucco-ing a wood-frame wall, the default is that there is sheathing (plywood, OSB or similar) between the studs and the stucco system. The only way around that is the lath option in 9.28.4.2, such as closely spaced wire or paper-backed welded wire lath. Whatever sheathing you do use has to meet the sheathing rules in Subsection 9.23.17, which cover material and installation. For example, on a new stucco-clad addition framed in 2x6 studs, you would sheathe the walls first, then add lath and stucco over it.",
+  "commonScenarios": [
+   "New wood-frame addition that will be finished in stucco.",
+   "Replacing old siding with stucco on a framed house.",
+   "Choosing between sheathing and paper-backed wire lath on a framed wall."
+  ],
+  "tips": [
+   "Decide early whether you are using sheathing or the no-sheathing lath option, since it changes the wall build-up.",
+   "Check sheathing type and thickness against Subsection 9.23.17 before ordering."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.1.2": {
+  "summary": "Stucco needs lath or reinforcing on anything other than masonry. On masonry it is also required if the masonry is soft-burned or weaker than the stucco, or the surface is not sound, clean and rough enough. Stucco on masonry chimneys must be reinforced.",
+  "details": "Lath or reinforcing is how stucco is anchored to a wall. On any non-masonry base, such as wood framing or sheathing, you must use it. Stucco can go straight onto masonry only if the masonry is sound, clean and rough enough to grip, and is not soft-burned tile or brick weaker than the stucco. If either condition fails, add lath. Stucco over a masonry chimney is always reinforced, even if the masonry looks fine. For example, a smooth, painted brick wall would normally need lath because the surface will not give the stucco a good key.",
+  "commonScenarios": [
+   "Stucco over a smooth or painted brick wall.",
+   "Re-stuccoing a masonry chimney.",
+   "Stucco over a framed wall or sheathing."
+  ],
+  "tips": [
+   "Judge the masonry surface honestly; if it is dusty, painted or smooth, plan on lath.",
+   "Always allow for reinforcement on chimneys."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.1.3": {
+  "summary": "Do not apply stucco over concrete block less than one month old, unless the blocks were autoclave-cured.",
+  "details": "Fresh concrete block shrinks as it cures, which can crack stucco applied over it. The code therefore requires the block to be at least one month old before stucco goes on. The exception is block that was cured by the autoclave process (steam-pressure curing at the plant). For example, if you build a concrete block garage wall in early June and plan to stucco it the following week, you would have to wait, unless you can show the units are autoclave-cured.",
+  "commonScenarios": [
+   "Concrete block garage or addition scheduled for stucco soon after the walls are built.",
+   "Block foundation wall extension being stuccoed in the same season.",
+   "Supplier offers autoclaved block and you want to stucco sooner."
+  ],
+  "tips": [
+   "Note the block delivery or laying date so you can show the one-month age.",
+   "Ask the supplier whether the block is autoclave-cured and get it in writing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.1.4": {
+  "summary": "Stucco must stay at least 200 mm (about 8 in) above finished ground level, unless it is applied over concrete or masonry.",
+  "details": "Keeping stucco off the ground protects it and the wall behind from splashing, snow and constant moisture. On a wood-frame wall, the bottom edge of the stucco must be at least 200 mm (about 8 in) above the finished grade. The exception is stucco applied over concrete or masonry, where the clearance is not required. For example, on a framed house with a stucco upper wall, the stucco should stop at least 200 mm above the final landscaped grade, even if you plan to add topsoil later.",
+  "commonScenarios": [
+   "Stucco on a framed wall near a driveway or patio.",
+   "Raising a landscaped bed or adding soil against a stucco wall.",
+   "Stucco carried down over a concrete foundation wall."
+  ],
+  "tips": [
+   "Measure from the final grade, not today's rough grade.",
+   "Use a stucco stop or casing bead at the bottom edge, set above the 200 mm line."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.1.5": {
+  "summary": "Flashing and caulking used with stucco must meet Subsections 9.27.3 and 9.27.4. Aluminum flashing must be separated from the stucco by an impervious membrane or coating.",
+  "details": "Stucco work uses the same flashing and caulking rules as other cladding, set out in Subsections 9.27.3 (flashing) and 9.27.4 (caulking). The added rule is for aluminum: fresh stucco is alkaline and attacks bare aluminum, so aluminum flashing must be isolated from the stucco with an impervious membrane or coating. For example, aluminum flashing over a window head that runs into stucco should be coated or have a membrane between the metal and the stucco.",
+  "commonScenarios": [
+   "Flashing above windows and doors in a stucco wall.",
+   "Aluminum drip flashing at a roof-to-wall junction.",
+   "Sealing joints between stucco and window frames."
+  ],
+  "tips": [
+   "Choose a non-aluminum flashing if you want to avoid the extra isolation step.",
+   "If using aluminum, coat or wrap every surface that touches stucco."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.2.1": {
+  "summary": "Portland cement used in stucco must meet CSA A3001, Cementitious Materials for Use in Concrete.",
+  "details": "This article only sets the product standard for the cement in a stucco mix: it must conform to CSA A3001. In practice this means buying standard bagged Portland cement from a normal building supplier, which will be labelled to that standard. For example, if you are mixing stucco on site, check the bag markings rather than using unlabelled or imported cement. The mix proportions are covered separately in Subsection 9.28.5.",
+  "commonScenarios": [
+   "Mixing stucco on site for a small repair.",
+   "Buying cement for a contractor-mixed base coat.",
+   "Inspector asking what standard the cement meets."
+  ],
+  "tips": [
+   "Keep the bag labels or supplier documents showing the CSA standard.",
+   "Do not substitute other cement types without checking the mix rules in 9.28.5."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.2.2": {
+  "summary": "Stucco aggregate must be clean, well-graded sand with no significant deleterious material, and its grading must conform to Table 9.28.2.2.",
+  "details": "The sand in stucco has to be clean and well graded: natural sand, or sand made from crushed stone, gravel or air-cooled blast furnace slag. Dirt, clay, organic matter and similar contaminants are not allowed in significant amounts. The grading itself (how much passes each sieve size) is set in Table 9.28.2.2. The values in that table did not come through legibly in the source used for this page, so check the printed code for the percentages. For example, play sand or dirty fill would not be suitable for stucco.",
+  "commonScenarios": [
+   "Ordering sand for a stucco mix.",
+   "Using site sand instead of bagged plaster sand.",
+   "Inspector asking for the sand grading."
+  ],
+  "tips": [
+   "Buy sand sold for stucco or plaster and ask the supplier for its grading.",
+   "Check the exact limits in Table 9.28.2.2 of the code itself."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.2.3": {
+  "summary": "Water for stucco must be clean and free of significant amounts of deleterious material.",
+  "details": "The mixing water for stucco has to be clean. No numbers are given; the requirement is simply that there is no significant amount of harmful material in it. In practice, tap water is fine. Water from a muddy pail, a stagnant barrel, or a tub that has held other mixes or chemicals is not. For example, rinse out mixing containers and use fresh water so dirt, oil or salts do not weaken the stucco or stain it.",
+  "commonScenarios": [
+   "Mixing stucco on site from a hose.",
+   "Using stored rain water in a barrel.",
+   "Reusing buckets that held paint or other materials."
+  ],
+  "tips": [
+   "Use potable tap water where you can.",
+   "Clean mixing tubs and pails between batches."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.3.1": {
+  "summary": "Fasteners for stucco lath or reinforcing must be corrosion-resistant and not aluminum.",
+  "details": "Nails and staples that hold stucco lath in place sit inside an alkaline, damp material, so they must resist corrosion. Aluminum fasteners are specifically not permitted. In practice that usually means galvanized or similarly protected steel fasteners. For example, bright (uncoated) steel nails would not be suitable and neither would aluminum nails, even though aluminum does not rust. Size and length requirements are in Article 9.28.3.2.",
+  "commonScenarios": [
+   "Buying nails or staples for wire lath.",
+   "Repairing a stucco wall where the old fasteners rusted.",
+   "A crew proposing aluminum nails for convenience."
+  ],
+  "tips": [
+   "Look for galvanized or other corrosion-resistant ratings on the box.",
+   "Never use aluminum fasteners with stucco lath."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.3.2": {
+  "summary": "Lath nails must be at least 3.2 mm diameter with 11.1 mm heads. Staples must be at least 1.98 mm. On walls fasteners must penetrate framing 25 mm; on horizontal surfaces nails must be at least 38 mm long.",
+  "details": "Nails for lath need a shank of at least 3.2 mm (about 1/8 in) and a head of at least 11.1 mm (about 7/16 in). Staples must be at least 1.98 mm (about 5/64 in) in diameter or thickness. On vertical surfaces, fasteners must be long enough to go 25 mm (1 in) into the framing, or all the way through the sheathing where the sheathing is what you are fastening to. On horizontal surfaces, such as a soffit, nails must be at least 38 mm (about 1½ in) long. For example, a nail through lath and 12.5 mm sheathing into a stud must reach 25 mm into the stud.",
+  "commonScenarios": [
+   "Choosing nails for lath on a wall with sheathing.",
+   "Stuccoing a soffit or porch ceiling.",
+   "Switching from nails to a staple gun."
+  ],
+  "tips": [
+   "Add lath thickness and sheathing thickness to the 25 mm when picking a length.",
+   "Check the staple gauge, not just the length."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.4.1": {
+  "summary": "Rib lath or expanded metal stucco mesh must be either copper-alloy steel painted with rust-inhibitive paint after fabrication, or galvanized. Woven or welded wire mesh must be galvanized.",
+  "details": "Lath must be protected against rust. Rib lath and expanded metal mesh can be copper-alloy steel painted after it is made, or galvanized. Woven or welded wire mesh has just one option, galvanized. For example, if you buy rolls of welded wire mesh for a wall, they must be galvanized; plain black wire is not acceptable. If the lath is rib lath, either of the two protection methods is acceptable.",
+  "commonScenarios": [
+   "Buying lath for a new stucco wall.",
+   "Reusing leftover lath from a previous job.",
+   "Choosing between expanded metal and welded wire mesh."
+  ],
+  "tips": [
+   "Check the product label for galvanizing before buying.",
+   "Do not reuse rusty or unprotected leftover lath."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.4.2": {
+  "summary": "Sheathing is not required under stucco if galvanized wire of at least 1.19 mm diameter is applied horizontally to the framing at vertical intervals of no more than 150 mm, or if paper-backed welded wire lath is used.",
+  "details": "This is the exception to the sheathing requirement in 9.28.1.1. Two options let you skip sheathing on a framed wall. One is galvanized wire, at least 1.19 mm in diameter, run horizontally across the framing with no more than 150 mm (about 6 in) between strands. The other is paper-backed welded wire metal lath. For example, a framed shed or garage wall could be wired at 150 mm spacing, with paper behind it, instead of using sheathing. Other lath and fastening rules in 9.28.4 still apply.",
+  "commonScenarios": [
+   "Garage or outbuilding walls finished in stucco without sheathing.",
+   "Using paper-backed lath to save on sheathing.",
+   "Inspector asking why there is no sheathing behind the stucco."
+  ],
+  "tips": [
+   "Check the wire is galvanized and at least 1.19 mm, not just 'about right'.",
+   "Keep strand spacing at 150 mm or less."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.4.3": {
+  "summary": "Stucco lath must meet Table 9.28.4.3. On vertical surfaces, welded or woven wire is 1.15 mm wire with a 25 mm opening, 1.30 mm with 38 mm, or 1.50 mm with 51 mm. Expanded metal mesh must weigh at least 0.98 kg/m2.",
+  "details": "Table 9.28.4.3 sets the lath on vertical surfaces. For welded or woven wire, the wire must be at least 1.15 mm with openings no bigger than 25 mm (about 1 in), or at least 1.30 mm with openings up to 38 mm (about 1½ in), or at least 1.50 mm with openings up to 51 mm (about 2 in). Expanded metal stucco mesh must have openings up to 25.8 cm2 and a minimum mass of 0.98 kg/m2. On horizontal surfaces, the table lists 9.5 mm rib lath at 1.84 kg/m2 minimum, and cedar lath; a footnote, not shown here, applies. Thicker wire allows a wider mesh opening.",
+  "commonScenarios": [
+   "Choosing wire lath for a wall.",
+   "Lathing a soffit with rib lath.",
+   "Checking a supplier's mesh against the table."
+  ],
+  "tips": [
+   "Match wire gauge and mesh size as a pair; a lighter wire needs the smaller opening.",
+   "Check the footnote to the table in the code for horizontal surfaces."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.4.4": {
+  "summary": "Stucco lath must be held at least 6 mm (about 1/4 in) away from the backing using suitable self-furring devices.",
+  "details": "Stucco has to get behind the lath to lock it in. To allow that, the lath must sit at least 6 mm (about 1/4 in) off the surface behind it. This is done with self-furring devices, which may be dimples or crimps in the lath, furring nails, or similar. For example, flat mesh pressed against the sheathing would not comply. Use lath with built-in furring, or add furring devices so the first coat can fully embed the mesh.",
+  "commonScenarios": [
+   "Installing flat welded wire mesh over sheathing.",
+   "Using paper-backed lath on a framed wall.",
+   "Inspector checking the gap behind lath before the first coat."
+  ],
+  "tips": [
+   "Buy self-furring lath so the gap is built in.",
+   "Check there is at least 6 mm behind the lath at several spots."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.4.5": {
+  "summary": "Stucco lath goes on with the long dimension horizontal, joints lapped at least 50 mm (2 in), end joints staggered over framing members, and external corners reinforced or wrapped at least 150 mm (6 in) each way.",
+  "details": "Install lath with the long side running horizontally. Joints, both horizontal and vertical, must overlap by at least 50 mm (2 in). End joints need to be staggered and must land on framing members, not between them. At external corners, either add a vertical strip of lath or reinforcing extending at least 150 mm (about 6 in) on both sides of the corner, or wrap the lath itself around the corner at least 150 mm. For example, a corner strip 300 mm wide, folded at the corner, gives 150 mm each side.",
+  "commonScenarios": [
+   "Lathing a wall with multiple sheets.",
+   "Turning an outside corner of a house.",
+   "Re-lathing a wall for repair."
+  ],
+  "tips": [
+   "Mark stud lines before cutting lath so end joints land on framing.",
+   "Overlap more than the minimum if in doubt, never less."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.4.6": {
+  "summary": "Lath fastening follows Subsection 9.27.5. On vertical surfaces fasteners go at 150 mm vertically and 400 mm horizontally, or 100 mm and 600 mm. Other patterns work with at least 20 fasteners per square metre. On horizontal surfaces, 150 mm or 100 mm along framing.",
+  "details": "On walls, space fasteners no more than 150 mm (about 6 in) vertically and 400 mm (about 16 in) horizontally, or no more than 100 mm (about 4 in) vertically and 600 mm (about 24 in) horizontally. A different pattern is allowed if there are at least 20 fasteners per square metre of wall. On horizontal surfaces such as soffits, fasteners go at no more than 150 mm along framing spaced up to 400 mm o.c., or no more than 100 mm along framing spaced up to 600 mm o.c. The fastening rules in 9.27.5 also apply.",
+  "commonScenarios": [
+   "Nailing lath to wall studs at 400 mm or 600 mm spacing.",
+   "Lathing a porch soffit.",
+   "Using a nail gun with a custom pattern."
+  ],
+  "tips": [
+   "Match fastener spacing to your stud spacing: 400 mm studs use 150 mm; 600 mm studs use 100 mm.",
+   "If using your own pattern, count fasteners on a square metre to confirm at least 20."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.5.1": {
+  "summary": "Stucco mixes must conform to Table 9.28.5.1, which sets the proportions of Portland cement, masonry cement, lime and aggregate by volume.",
+  "details": "The mix proportions for stucco are set in Table 9.28.5.1, by volume. The table here is incomplete in the source, showing only a partial row of 0.25 to 1 for Portland cement and 3.25 to 4 parts of aggregate per part of cementitious material. For exact proportions of each type of mix, refer to the printed code. In practice, pre-bagged stucco mixes are designed to the table, and if you mix your own, measure by volume (shovels or buckets) rather than guessing.",
+  "commonScenarios": [
+   "Mixing your own stucco base coat.",
+   "Choosing between bagged stucco and site-mixed.",
+   "Inspector asking about mix proportions."
+  ],
+  "tips": [
+   "Measure each ingredient by volume with the same bucket.",
+   "Check the full Table 9.28.5.1 in the code before mixing on site."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.5.2": {
+  "summary": "Pigment in stucco must be pure mineral oxides inert to sun, lime and cement, and must not exceed 6% of the Portland cement by weight.",
+  "details": "If you colour stucco with pigment, it must be pure mineral oxide that stands up to sunlight, lime and cement. The amount is capped at 6% of the weight of the Portland cement in the mix. For example, if a batch uses 50 kg of Portland cement, the pigment must be no more than 3 kg. Adding more can weaken the stucco, so for stronger colours use a pigmented finish coat designed for the purpose rather than adding more pigment.",
+  "commonScenarios": [
+   "Colouring a finish coat on site.",
+   "Matching colour for a repair patch.",
+   "Buying pigment for a coloured stucco job."
+  ],
+  "tips": [
+   "Weigh the pigment and cement, do not estimate.",
+   "Use pigment sold for cement products."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.5.3": {
+  "summary": "Stucco materials must be thoroughly mixed before and after water is added, and the stucco must be applied no later than 3 hours after initial mixing.",
+  "details": "Mix the dry materials well first, then mix again after adding water. Once the stucco is first mixed, you have a maximum of 3 hours to apply it. After that it should not be used. For example, if you mix a batch at 9:00 a.m. for a patch, it has to be on the wall by noon. Adding more water to revive a stiff batch is not a way around this limit; mix smaller batches in hot weather so you stay within the time.",
+  "commonScenarios": [
+   "Mixing a large batch for a wall on a hot day.",
+   "A job delayed after mixing.",
+   "Mixing stucco on site for a small repair."
+  ],
+  "tips": [
+   "Write the mix time on the bucket or board.",
+   "Mix batches you can apply well within 3 hours."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.6.1": {
+  "summary": "The stucco base must be kept above freezing. Stucco must stay at 10°C (50°F) or warmer during application and for at least 48 hours afterwards.",
+  "details": "Cold ruins stucco. The surface you are applying to must be above freezing. The stucco itself must be kept at 10°C (50°F) or higher while you apply it and for at least 48 hours after. In a typical Ontario fall or spring job, that usually means enclosing the wall and using heat, such as a tarped scaffold with a heater. For example, if the forecast drops below 10°C the night after you finish, you would need to heat the enclosure.",
+  "commonScenarios": [
+   "Late-fall stucco job.",
+   "Early-spring stucco repair.",
+   "Cold night forecast after finishing a coat."
+  ],
+  "tips": [
+   "Check the overnight forecast for the 48 hours after application.",
+   "Plan temporary enclosure and heat in advance."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.6.2": {
+  "summary": "Stucco needs at least two base coats and one finish coat, with a total thickness of at least 15 mm (about 5/8 in), measured from the face of the lath, or from the masonry where there is no lath.",
+  "details": "A stucco job is made up of two base coats and a finish coat. Together they must be at least 15 mm (about 5/8 in) thick. Measure from the face of the lath, or from the face of the masonry if there is no lath. For example, on a lath wall, the total from the face of the wire to the outside of the finish must be 15 mm or more. The individual coat minimums are in the next articles: 6 mm for each base coat and 3 mm for the finish coat.",
+  "commonScenarios": [
+   "Stuccoing a framed wall with lath.",
+   "Applying stucco directly to masonry.",
+   "Inspector checking total thickness at an edge."
+  ],
+  "tips": [
+   "Use screeds or gauges to hold thickness.",
+   "Check thickness at several spots, not just one."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.6.3": {
+  "summary": "The first stucco coat must be at least 6 mm (about 1/4 in) thick, fully embed the lath, and be scored to give a key for the second coat.",
+  "details": "The first coat, or scratch coat, must be at least 6 mm (about 1/4 in) thick, measured from the face of the lath or masonry, and it has to fully cover and embed the lath. While it is still workable, score the surface with horizontal grooves so the second coat bonds to it. For example, a scratch comb dragged across the surface is the usual tool. A smooth first coat with no scoring would not meet the requirement.",
+  "commonScenarios": [
+   "Applying the first coat over wire lath.",
+   "Applying the first coat to masonry.",
+   "Re-checking a coat that dried smooth."
+  ],
+  "tips": [
+   "Score the coat before it sets.",
+   "Check that no lath shows through."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.6.4": {
+  "summary": "The second stucco coat must be at least 6 mm (about 1/4 in) thick, and lightly roughened to key with the finish coat unless the finish is stone dash.",
+  "details": "The second base coat must be at least 6 mm (about 1/4 in) thick. Its surface needs to be lightly roughened so the finish coat bonds to it. The one exception is when the finish coat is stone dash, where the stone is pressed into the wet second coat instead (see 9.28.6.5). For example, a float or brush can be used to roughen a second coat that will get a sand or float finish.",
+  "commonScenarios": [
+   "Preparing the second coat for a smooth or float finish.",
+   "Planning a stone dash finish.",
+   "Re-checking coat thickness before finish."
+  ],
+  "tips": [
+   "Roughen the surface before it hardens.",
+   "Do not roughen if the stone dash will go into it wet."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.28.6.5": {
+  "summary": "The finish coat must be at least 3 mm (about 1/8 in) thick. If it is not stone dash, dampen the base but do not saturate it first. For stone dash, embed the stone in the second coat before it starts to set.",
+  "details": "For regular finishes, dampen the base coat before applying, but do not soak it. The finish coat must be at least 3 mm (about 1/8 in) thick. For stone dash finishes, the stone is thrown onto the second coat and must be partially embedded in it before that coat starts to set or stiffen. For example, if a crew plans a stone dash, they need to have the stone ready before the second coat goes on, because the timing is tight.",
+  "commonScenarios": [
+   "Applying a smooth or float finish coat.",
+   "Applying a stone dash finish.",
+   "Finishing in hot, dry weather."
+  ],
+  "tips": [
+   "Dampen the wall with a fine mist, not a soaking.",
+   "Have stone ready to apply right after the second coat."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

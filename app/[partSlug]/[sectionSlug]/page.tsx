@@ -1,10 +1,11 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { getPart, getSection, getSectionsList, getAllSectionSlugs, slugToSectionId, partNumFromSectionSlug, articleAnchor } from '@/lib/data';
-import { Subsection, Article, Sentence, CodeTable as CodeTableType } from '@/lib/types';
-import CodeTable from '@/components/CodeTable';
-import CodeText from '@/components/CodeText';
+import { getPart, getSection, getSectionsList, getAllSectionSlugs, slugToSectionId, partNumFromSectionSlug, articleAnchor, articleUrl, sectionArticleCount, sectionHasExplanations } from '@/lib/data';
+import { Subsection, Article } from '@/lib/types';
+import ArticleBody from '@/components/ArticleBody';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata, breadcrumbJsonLd, trimDescription } from '@/lib/site';
 import RelatedArticles from '@/components/RelatedArticles';
 
 interface Props {
@@ -24,10 +25,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const sectionId = slugToSectionId(params.sectionSlug);
   const section = getSection(partNum, sectionId);
   if (!section) return {};
-  return {
-    title: `Section ${section.id} — ${section.title}`,
-    description: `Ontario Building Code 2024, Section ${section.id}: ${section.title}. Full official text.`,
-  };
+  const subTitles = section.subsections.slice(0, 5).map((s) => s.title).filter(Boolean);
+  const covers = subTitles.length >= 2
+    ? ` Covers ${subTitles.slice(0, -1).join(', ')} and ${subTitles[subTitles.length - 1]}.`
+    : subTitles.length === 1 ? ` Covers ${subTitles[0]}.` : '';
+  const explained = sectionHasExplanations(section) ? ' Includes plain-English explanations.' : '';
+  return pageMetadata({
+    title: `Section ${section.id} ${section.title} — Ontario Building Code 2024`,
+    description: trimDescription(
+      `Ontario Building Code 2024, Section ${section.id}: ${section.title}.${covers}${explained} Full official text.`,
+      200
+    ),
+    path: `/part-${partNum}/${params.sectionSlug}/`,
+    noindex: sectionArticleCount(section) === 0,
+  });
 }
 
 export default function SectionPage({ params }: Props) {
@@ -38,12 +49,15 @@ export default function SectionPage({ params }: Props) {
   const section = getSection(partNum, sectionId);
   if (!part || !section) notFound();
 
-  const articleCount = section.subsections.reduce(
-    (sum: number, sub: Subsection) => sum + (sub.articles?.length ?? 0), 0
-  );
+  const articleCount = sectionArticleCount(section);
 
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
+      <JsonLd data={breadcrumbJsonLd([
+        { name: 'Home', path: '/' },
+        { name: `Part ${part.part}: ${part.partTitle}`, path: `/part-${part.part}/` },
+        { name: `${section.id} ${section.title}`, path: `/part-${part.part}/${params.sectionSlug}/` },
+      ])} />
       <nav className="text-sm text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
         <Link href="/" className="hover:text-blue-600">Home</Link>
         <span>›</span>
@@ -98,7 +112,14 @@ export default function SectionPage({ params }: Props) {
                       <div className="flex items-start justify-between gap-3 mb-3">
                         <div className="flex items-start gap-3">
                           <span className="article-id flex-shrink-0">{article.id}</span>
-                          <h3 className="font-semibold text-slate-800 leading-snug">{article.title}</h3>
+                          <h3 className="font-semibold text-slate-800 leading-snug">
+                            {article.explanation ? (
+                              <Link href={articleUrl(part.part, section, article)}
+                                    className="hover:text-blue-700 hover:underline">
+                                {article.title}
+                              </Link>
+                            ) : article.title}
+                          </h3>
                         </div>
                         <a href={`#${articleAnchor(article.id)}`}
                            className="text-slate-300 hover:text-blue-400 flex-shrink-0 mt-0.5 transition-colors"
@@ -110,45 +131,18 @@ export default function SectionPage({ params }: Props) {
                         </a>
                       </div>
 
-                      {article.sentences && article.sentences.length > 0 && (
-                        <div className="space-y-3 text-sm text-slate-700 leading-relaxed">
-                          {article.sentences.map((sentence: Sentence) => (
-                            <div key={sentence.number}>
-                              <p>
-                                <span className="font-semibold text-slate-400 mr-1.5 select-none">({sentence.number})</span>
-                                <CodeText text={sentence.text} />
-                              </p>
-                              {sentence.clauses && sentence.clauses.length > 0 && (
-                                <ul className="mt-1.5 space-y-1 ml-6">
-                                  {sentence.clauses.map((clause: string, ci: number) => (
-                                    <li key={ci} className="text-slate-700"><CodeText text={clause} /></li>
-                                  ))}
-                                </ul>
-                              )}
-                            </div>
-                          ))}
+                      {article.explanation && (
+                        <div className="mb-4 rounded-md border border-blue-100 bg-blue-50/60 px-4 py-3">
+                          <p className="text-xs font-semibold text-blue-700 uppercase tracking-wide mb-1">In plain English</p>
+                          <p className="text-sm text-slate-700 leading-relaxed">{article.explanation.summary}</p>
+                          <Link href={articleUrl(part.part, section, article)}
+                                className="inline-block mt-2 text-sm text-blue-600 hover:text-blue-800 hover:underline">
+                            Read the full explanation →
+                          </Link>
                         </div>
                       )}
 
-                      {article.tables && article.tables.length > 0 && (
-                        <div className="mt-4 space-y-4">
-                          {article.tables.map((table: CodeTableType) => (
-                            <CodeTable key={table.id} table={table} />
-                          ))}
-                        </div>
-                      )}
-
-                      {article.tags && article.tags.length > 0 && (
-                        <div className="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
-                          {article.tags.map((tag: string) => (
-                            <Link key={tag} href={`/search?q=${encodeURIComponent(tag)}`}
-                                  rel="nofollow"
-                                  className="text-xs text-slate-500 bg-slate-100 hover:bg-blue-50 hover:text-blue-600 px-2 py-0.5 rounded-full transition-colors">
-                              {tag}
-                            </Link>
-                          ))}
-                        </div>
-                      )}
+                      <ArticleBody article={article} />
 
                       {article.relatedArticles && article.relatedArticles.length > 0 && (
                         <RelatedArticles ids={article.relatedArticles} />

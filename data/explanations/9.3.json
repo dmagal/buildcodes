@@ -1,0 +1,267 @@
+{
+ "9.3.1.1": {
+  "summary": "Plain and nominally reinforced concrete follows CSA A23.1 \"R\" class rules, or Articles 9.3.1.2 to 9.3.1.9 if site-batched. Fully reinforced concrete follows Part 4, with an exception for some ICF walls.",
+  "details": "Plain concrete (and concrete with only nominal reinforcing) must be designed, mixed, placed, cured and tested to the \"R\" class requirements in CSA A23.1, except where Articles 9.3.1.6 and 9.3.1.7 say otherwise. If you mix it on site, follow Articles 9.3.1.2 to 9.3.1.9 instead. Properly reinforced concrete goes to Part 4, apart from Subsection 9.15.4 and Section 9.40. For flat insulating concrete form (ICF) walls up to 2 storeys and 3 m (about 9 ft 10 in) floor to floor in light-frame buildings, you may instead use 19 mm (about 3/4 in) maximum aggregate, CSA G30.18 bars with 400 MPa yield strength, and lap splices of at least 450 mm (about 17\u00be in) for 10M bars and 650 mm (about 25\u00bd in) for 15M bars.",
+  "commonScenarios": [
+   "Pouring a basement slab or garage floor from a ready-mix truck.",
+   "Building an ICF foundation wall for a two-storey house.",
+   "Mixing concrete on site for a small pad or step."
+  ],
+  "tips": [
+   "For ICF walls, check lap lengths: 450 mm for 10M bars and 650 mm for 15M bars.",
+   "Site-batched jobs should follow Articles 9.3.1.2 to 9.3.1.9 closely."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.2": {
+  "summary": "Cement must meet CSA A3001, \"Cementitious materials for use in concrete.\"",
+  "details": "Whatever cement goes into your concrete, whether in a truck or a site mix, has to meet CSA A3001. The article gives no further numbers. In practice this means using standard bagged cement or ready-mix from a supplier that works to that standard. For example, a homeowner mixing a small patio pad should buy cement labelled as meeting CSA A3001 rather than an unmarked or old product.",
+  "commonScenarios": [
+   "Buying bagged cement for a small site-mixed slab.",
+   "Ordering ready-mix from a concrete supplier."
+  ],
+  "tips": [
+   "Check the bag for the CSA A3001 reference.",
+   "Do not use old, lumpy or damp-hardened cement."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.3": {
+  "summary": "Concrete in contact with sulphate soil must meet Clause 4.1.1.6 of CSA A23.1.",
+  "details": "Some soils contain sulphates that attack ordinary cement. Where concrete touches this kind of soil, it must meet Clause 4.1.1.6 of CSA A23.1, which is not reproduced here. For example, if a soil report or a local history shows sulphates in the ground at your footing or foundation, tell your concrete supplier so they can provide a mix that meets that clause.",
+  "commonScenarios": [
+   "Pouring footings in soil known to contain sulphates.",
+   "Replacing a deteriorating foundation in an area with aggressive soil."
+  ],
+  "tips": [
+   "Ask for a soil test if you suspect sulphates.",
+   "Tell your concrete supplier about the soil conditions when ordering."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.4": {
+  "summary": "Aggregates must be sand, gravel, crushed rock, crushed air-cooled blast furnace slag, expanded shale or expanded clay meeting CSA A23.1, and be clean, well-graded and free of harmful organic material.",
+  "details": "The stone and sand in concrete must be one of the listed materials and conform to CSA A23.1. It must also be clean, well-graded (a good mix of sizes) and free of injurious amounts of organic or other harmful matter. For example, if you are mixing your own concrete, do not use sand or gravel taken from a topsoil-rich pit or one with roots and clay mixed in. Buy washed, graded material from a supplier.",
+  "commonScenarios": [
+   "Mixing concrete on site from bagged sand and gravel.",
+   "Choosing aggregate for a small slab."
+  ],
+  "tips": [
+   "Use washed, graded material from a supplier.",
+   "Reject aggregate with visible dirt, roots or clay."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.5": {
+  "summary": "Mixing water must be clean and free of harmful amounts of oil, organic matter, sediment or other harmful material.",
+  "details": "The water used for concrete must be clean. It cannot contain injurious amounts of oil, organic matter, sediment or any other harmful material. For example, use tap water rather than water from a muddy pond, a barrel with sludge in it or a container that held oil or chemicals. The article gives no numeric test limits, so the practical check is that the water is clean.",
+  "commonScenarios": [
+   "Mixing a small batch with a garden hose.",
+   "Using stored water on a remote site."
+  ],
+  "tips": [
+   "Use potable water where possible.",
+   "Rinse mixing containers well before use."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.6": {
+  "summary": "Plain concrete must reach at least 32 MPa at 28 days for garage floors, carport floors and exterior flatwork, 20 MPa for other interior floors, and 15 MPa for other uses. Site-batched exterior concrete needs 5 to 8% air.",
+  "details": "After 28 days, unreinforced concrete must be at least 32 MPa (about 4,640 psi) for garage floors, carport floors and all exterior flatwork such as driveways and steps. Other interior floors need 20 MPa (about 2,900 psi), and everything else needs 15 MPa (about 2,175 psi), unless another part of Part 9 says otherwise. Site-batched concrete for garage floors, carport floors and exterior flatwork must also have 5 to 8% air entrainment. For example, a basement slab can be 20 MPa, but the garage slab next to it needs 32 MPa.",
+  "commonScenarios": [
+   "Ordering concrete for a garage slab and a front walkway.",
+   "Pouring a basement floor.",
+   "Pouring footings or other non-floor concrete."
+  ],
+  "tips": [
+   "Tell the supplier where each pour is going, since the garage and basement need different strengths.",
+   "For site-batched exterior concrete, confirm air entrainment of 5 to 8%."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.7": {
+  "summary": "Water-to-cementing-materials ratio by weight must not exceed 0.45 for garage floors, carport floors and exterior flatwork, 0.65 for other interior floors, and 0.70 for other uses.",
+  "details": "For pre-mixed concrete and the site-batched mixes in Table 9.3.1.7, the water-to-cement ratio (by weight) can be at most 0.45 for garage floors, carport floors and exterior flatwork, 0.65 for other interior floors, and 0.70 for everything else. In unreinforced site-batched mixes, the largest stone can be no more than 1/5 of the distance between the sides of vertical forms, or 1/3 of the thickness of flatwork. For example, in a 100 mm (about 4 in) slab, the largest stone could be about 33 mm. Table 9.3.1.7 lists two mixes with 20 mm aggregate, by volume.",
+  "commonScenarios": [
+   "Adding water to a ready-mix truck on a driveway pour.",
+   "Choosing stone size for a thin site-mixed pad."
+  ],
+  "tips": [
+   "Do not add extra water to make concrete easier to place; it weakens it.",
+   "Match the stone size to the form width or slab thickness."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.8": {
+  "summary": "Admixtures must meet ASTM C260/C260M (air-entraining) or ASTM C494/C494M (chemical), as applicable.",
+  "details": "Admixtures are additives mixed into concrete. Air-entraining ones must meet ASTM C260 / C260M, and chemical ones (like water reducers or accelerators) must meet ASTM C494 / C494M. For example, if you want an accelerator for cold-weather pouring, buy a product that states it meets ASTM C494. This article does not set dosage amounts, so follow the manufacturer's instructions.",
+  "commonScenarios": [
+   "Adding an air-entraining product to a site mix for a driveway.",
+   "Using a set accelerator in cool weather."
+  ],
+  "tips": [
+   "Look for the ASTM reference on the product label.",
+   "Follow the dosage on the label."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.1.9": {
+  "summary": "When the air is below 5\u00b0C, concrete must be 10 to 25\u00b0C while mixing and placing, and kept at 10\u00b0C or more for 72 hours. No frozen material or ice may be used.",
+  "details": "When the air temperature is below 5\u00b0C (41\u00b0F), concrete must be between 10\u00b0C and 25\u00b0C (50\u00b0F to 77\u00b0F) while being mixed and placed. After placing, keep it at 10\u00b0C (50\u00b0F) or warmer for 72 hours (3 days). You cannot use frozen materials or ice in the mix. For example, a late-fall slab pour needs heated enclosures or insulated blankets for three days, and frozen gravel must be thawed before it goes in the mixer.",
+  "commonScenarios": [
+   "Pouring a foundation in late fall.",
+   "Placing a garage slab on a cold morning."
+  ],
+  "tips": [
+   "Plan heat and insulating covers before the pour.",
+   "Check air temperature on the day, and thaw aggregate if it has frozen."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.1": {
+  "summary": "Lumber for joists, rafters, trusses, beams and the uses in Table 9.3.2.1 must carry a grade stamp showing its NLGA grade.",
+  "details": "Lumber used for joists, rafters, trusses and beams, and for the uses in Table 9.3.2.1 (such as studs, subflooring and sheathing), must be marked with a grade stamp. The stamp shows the grade under the NLGA Standard Grading Rules for Canadian Lumber. For example, a stack of 2x10 floor joists should have a visible grade stamp on each piece. Unstamped lumber may be refused at inspection.",
+  "commonScenarios": [
+   "Buying joists for a deck or floor.",
+   "Checking lumber delivered for roof framing."
+  ],
+  "tips": [
+   "Look for the stamp on each piece before installing.",
+   "Keep the stamps visible until inspection."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.2": {
+  "summary": "Visually graded lumber, other than joists, rafters, trusses and beams, must meet the minimum grades in Table 9.3.2.1 for each use.",
+  "details": "Table 9.3.2.1 sets the lowest grade you can use for each job. For example, loadbearing stud walls need Stud, Standard or No. 2 framing grade, while non-loadbearing studs can be Stud, Utility or No. 3. Subflooring boards need at least No. 3 Common, and wall sheathing boards need No. 4 Common if they act as a nailing base, or No. 5 Common if not. Roof sheathing boards need No. 3 Common. Boards are covered for several species, with different grade names. Joists, rafters, trusses and beams are covered by span tables, not this table.",
+  "commonScenarios": [
+   "Choosing studs for a loadbearing wall.",
+   "Buying board subflooring.",
+   "Selecting lumber for non-loadbearing partitions."
+  ],
+  "tips": [
+   "Check the table row for your use before buying cheaper grades.",
+   "Tell your lumber yard the use so they can match the grade."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.3": {
+  "summary": "Machine stress rated lumber must conform to Subsection 4.3.1.",
+  "details": "Machine stress rated (MSR) lumber is lumber that has been tested by machine for stiffness and strength. It must meet Subsection 4.3.1, which is not reproduced here. For example, if a supplier offers MSR lumber for floor joists, ask for its stamp and rating and give the information to your designer or inspector, because span values depend on the rating.",
+  "commonScenarios": [
+   "Using MSR joists or trusses in a floor or roof.",
+   "Substituting MSR lumber for visually graded lumber."
+  ],
+  "tips": [
+   "Keep the MSR grade stamp visible.",
+   "Check span values with the supplier or designer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.4": {
+  "summary": "OSB, waferboard and plywood used for roof sheathing, wall sheathing and subflooring must be marked on the face with the manufacturer, the standard, and that it is an exterior type.",
+  "details": "Panels used as roof sheathing, wall sheathing or subflooring must have a legible mark on the face showing three things: who made it, the standard it is made to, and that it is an exterior-type material. For example, when sheathing a roof with OSB, the stamp on each sheet should be readable before installation. Panels with missing or unreadable marks may not be accepted at inspection.",
+  "commonScenarios": [
+   "Sheathing a roof with OSB.",
+   "Installing plywood subfloor.",
+   "Wall sheathing on a new house."
+  ],
+  "tips": [
+   "Check the stamp is readable before installing.",
+   "Keep stamps facing up or exposed where an inspector can see them."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.5": {
+  "summary": "Lumber moisture content must be no more than 19% when installed.",
+  "details": "Lumber must not be wetter than 19% moisture content at the time it is installed. For example, if framing lumber has been left in the rain for weeks, check it and let it dry before closing walls in. Installing wet lumber can lead to shrinkage, nail pops and drywall cracks later, although this article only states the 19% limit.",
+  "commonScenarios": [
+   "Framing delivered and stored outdoors in rain.",
+   "Closing in walls on a rainy-season build."
+  ],
+  "tips": [
+   "Cover lumber stored on site.",
+   "Use a moisture meter if lumber looks wet."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.6": {
+  "summary": "Lumber dimensions in Part 9 are actual dimensions measured per CSA O141, \"Softwood Lumber.\"",
+  "details": "When Part 9 gives a lumber size, it means the real measured size under CSA O141, not the nominal name. For example, a \"2x4\" is not 2 in by 4 in; it measures less, and the Code uses the real size. When you check a span table or minimum size, compare the actual dimension of the piece in your hand.",
+  "commonScenarios": [
+   "Checking a minimum thickness for blocking or framing.",
+   "Comparing a span table with real lumber sizes."
+  ],
+  "tips": [
+   "Measure actual sizes when the Code gives a dimension.",
+   "Do not use nominal names in calculations."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.7": {
+  "summary": "Panel thicknesses stated in Part 9 for plywood, hardboard, particleboard, OSB and waferboard allow the tolerances in each product's standard, unless stated otherwise.",
+  "details": "If Part 9 requires a certain panel thickness, such as for sheathing or subfloor, the panel can be slightly thinner or thicker within the tolerances allowed by its product standard. For example, a panel sold as a given thickness that measures a little under it, within the standard's tolerance, still counts. The article does not give numeric tolerances; those are in the referenced product standards.",
+  "commonScenarios": [
+   "Checking sheathing thickness at inspection.",
+   "Substituting one panel brand for another."
+  ],
+  "tips": [
+   "Use panels made to the referenced standard.",
+   "Do not accept panels that are visibly under thickness."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.8": {
+  "summary": "Joists, rafters, lintels and beams up to 5% under standard Canadian size may be used if allowable spans are reduced by 5%.",
+  "details": "If your joists, rafters, lintels or beams are up to 5% smaller than the actual Canadian standard sizes, you can still use them. You must cut the allowable span from the span tables by 5%. For example, a joist that the table allows to span 4.0 m (about 13 ft) would be limited to 3.8 m (about 12\u00bd ft) when undersized. Reclaimed or older lumber is a typical case.",
+  "commonScenarios": [
+   "Reusing old or reclaimed joists in a renovation.",
+   "Using slightly undersized lumber from a local mill."
+  ],
+  "tips": [
+   "Measure the actual size of every piece.",
+   "Apply the 5% span reduction to the full span table value."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.2.9": {
+  "summary": "Where termites occur, keep structural wood at least 450 mm above ground and visible, or pressure-treat it. Treat structural wood less than 150 mm above ground against decay, and treat tall or critical retaining walls.",
+  "details": "In termite areas, keep structural wood at least 450 mm (about 17\u00be in) above finished ground with all sides visible for inspection, or pressure-treat it with a termite-toxic chemical. Where foundation insulation or finishes could hide termites, install a metal or plastic barrier through them and keep the assembly visible. Wood within 150 mm (about 6 in) of the ground must be pressure-treated against decay. Wood in retaining walls or cribbing must be treated if it supports ground critical to the foundation or the wall is over 1.2 m (about 4 ft). Treated wood must be marked, and the treatment follows the Use Categories in CAN/CSA-O80.1.",
+  "commonScenarios": [
+   "Building a deck or porch posts close to the ground.",
+   "Insulating the outside of a foundation in a termite area.",
+   "Building a timber retaining wall over 1.2 m high."
+  ],
+  "tips": [
+   "Look for the treatment mark on each treated piece.",
+   "Ask your municipality whether your area is a known termite locality."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.3.1": {
+  "summary": "Minimum sheet metal thicknesses in Part 9 are actual base metal thicknesses at any point, including the galvanizing coating for galvanized steel unless stated otherwise.",
+  "details": "When Part 9 gives a minimum thickness for sheet metal, it means the real minimum base metal thickness anywhere on the sheet. For galvanized steel described in Sentence 9.3.3.2(1), that includes the thickness of the galvanizing coating, unless a rule says otherwise. For example, if you buy flashing or ductwork metal, the thickness at its thinnest point must meet the stated minimum, not just the average or nominal gauge.",
+  "commonScenarios": [
+   "Buying sheet metal flashing.",
+   "Checking metal thickness for a chimney or duct component."
+  ],
+  "tips": [
+   "Ask the supplier for actual thickness, not just gauge.",
+   "Keep product data sheets for inspection."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.3.3.2": {
+  "summary": "Required galvanized sheet steel must be zinc or 55% aluminum-zinc coated to ASTM A653 or A792. For weather exposure or flashing, use at least G90 (Z275) zinc or AZM150 aluminum-zinc coating.",
+  "details": "Where the Code says sheet steel must be galvanized, it must be coated with zinc or 55% aluminum-zinc alloy to ASTM A653 / A653M or ASTM A792 / A792M. If the steel is exposed to the weather or used as flashing, the coating must be at least G90 (Z275) for zinc or AZM150 for aluminum-zinc. For example, galvanized flashing at a roof-to-wall joint should be marked G90 or better, not a lighter coating sold for indoor ducts.",
+  "commonScenarios": [
+   "Buying galvanized roof or wall flashing.",
+   "Choosing sheet steel for exterior metal work."
+  ],
+  "tips": [
+   "Check the coating designation on the product label.",
+   "Do not substitute light-coated indoor duct metal for flashing."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

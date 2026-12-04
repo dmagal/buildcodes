@@ -1,0 +1,675 @@
+{
+ "9.8.1.1": {
+  "summary": "Section 9.8 applies to interior and exterior stairs, steps, ramps, landings, handrails and guards.",
+  "details": "This Section covers the design and construction of stairs and steps (inside and outside), ramps, landings, handrails and guards. It applies whether the stair is in a house, a garage or a small building, with different limits in many articles for stairs serving a single dwelling unit. For example, a homeowner building a new back deck stair or finishing a basement stair uses this Section for dimensions, handrails and guards.",
+  "commonScenarios": [
+   "Building a deck stair.",
+   "Finishing a basement stairway.",
+   "Adding a front porch with steps."
+  ],
+  "tips": [
+   "Check each article for the single dwelling unit limits.",
+   "Plan landings, handrails and guards together with the stair."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.1.2": {
+  "summary": "Stairs, ramps, landings, handrails and guards in a garage serving one dwelling or a house with a secondary suite follow the same rules as stairs inside a dwelling unit, except as Sentence 9.8.6.2(3) provides.",
+  "details": "Where a garage serves a single dwelling unit, or a house with a secondary suite, the stairs, ramps, landings, handrails and guards in it must meet the rules for those inside a dwelling unit, apart from the exception in Sentence 9.8.6.2(3). For example, the two or three steps from an attached garage up to the house door are built to the same riser, tread and handrail rules as indoor stairs, not to a lower standard.",
+  "commonScenarios": [
+   "Steps from an attached garage into a house.",
+   "Garage stair to a loft or workshop."
+  ],
+  "tips": [
+   "Do not treat garage steps as exempt from stair rules.",
+   "Check the landing rules in Article 9.8.6.2 for garage doors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.1.3": {
+  "summary": "Where a stair, ramp or landing is part of an exit, the requirements in Sections 9.9 and 9.10 apply as well.",
+  "details": "If your stair, ramp or landing is part of an exit (the route out of the building), then Sections 9.9 and 9.10 also apply in addition to Section 9.8. Those sections are not included here. For example, the stair from an upper floor to the outside in a small apartment building is an exit stair, so exit rules for width, fire protection and doors need checking along with the stair dimensions.",
+  "commonScenarios": [
+   "Exit stair from an upper floor to outside.",
+   "Stair serving a basement suite exit."
+  ],
+  "tips": [
+   "Identify which stairs are exits early in design.",
+   "Read Sections 9.9 and 9.10 for exit stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.1.4": {
+  "summary": "Escalators and moving walks must meet the appropriate requirements in Part 3.",
+  "details": "Escalators and moving walks are not covered by Part 9 requirements. They must meet Part 3, whose details are not included here. For example, a small building owner planning a moving walk or escalator would look to Part 3 instead of this Section. This is unlikely to come up in a house.",
+  "commonScenarios": [
+   "Adding an escalator to a small commercial building.",
+   "Installing a moving walk in a small building."
+  ],
+  "tips": [
+   "Consult Part 3 early.",
+   "Expect separate elevating device requirements and inspections."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.2.1": {
+  "summary": "Required exit stairs and public stairs in residential buildings must be at least 900 mm wide. Stairs serving a single dwelling unit or a house with a secondary suite can be 860 mm.",
+  "details": "Required exit stairs and public stairs in residential buildings need a width of at least 900 mm (about 35\u00bd in). Exit stairs serving one dwelling unit or a house with a secondary suite, including common spaces, need at least 860 mm (about 34 in). The same 860 mm applies to at least one stair between floors inside a dwelling unit and to exterior stairs serving a single unit. Other buildings need the greater of 900 mm or 8 mm per person based on occupant load in Table 3.1.17.1. Spiral stairs follow Article 9.8.4.7. For example, a basement stair in a house can be 860 mm wide.",
+  "commonScenarios": [
+   "Framing a basement stairwell in a house.",
+   "Building an exterior stair to a single-family deck.",
+   "Designing a stair in a small apartment building."
+  ],
+  "tips": [
+   "Measure stair width between finished surfaces, allowing for handrail projection.",
+   "Use 900 mm for apartments or shared stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.2.2": {
+  "summary": "Clear height over stairs must be at least 2,050 mm generally, 1,950 mm for stairs serving a single dwelling unit or a house with a secondary suite, and 1,850 mm under beams and ducts in secondary suites.",
+  "details": "Headroom over stairs is measured vertically from a line touching the tread and landing nosings to the lowest thing above. It must be at least 2,050 mm (about 6 ft 8\u00be in) in general. For stairs serving one dwelling unit or a house with a secondary suite, including common spaces, it is 1,950 mm (about 6 ft 4\u00be in). Under beams and ducts in secondary suites, it can be 1,850 mm (about 6 ft 1 in). Spiral stairs follow Article 9.8.4.7. For example, in a basement stair, a duct crossing the stairwell must still leave 1,950 mm above the nosing line.",
+  "commonScenarios": [
+   "Finishing a basement stair with a beam above.",
+   "Running ducts over a stairway.",
+   "Creating a basement suite."
+  ],
+  "tips": [
+   "Measure from the nosing line, not the floor.",
+   "Check beams and ducts before drywall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.3.1": {
+  "summary": "Stairs are straight, curved or spiral. Inside dwellings and houses with a secondary suite they can also have winders or a mix of rectangular and tapered treads. Spiral stairs must meet Article 9.8.4.7.",
+  "details": "Stairs generally consist of straight flights, curved flights or spiral stairs. Inside a dwelling unit or house with a secondary suite, including common spaces, you can also use flights with rectangular treads and winders, or a mix of rectangular and tapered treads. Curved flights in exits must meet Sentence 3.4.6.9(2). Spiral stairs must meet Article 9.8.4.7. For example, a basement stair with a 90 degree turn can use winders instead of a landing.",
+  "commonScenarios": [
+   "Building an L-shaped stair with winders.",
+   "Using a curved stair in a house."
+  ],
+  "tips": [
+   "Check winder rules in Article 9.8.4.6.",
+   "Check spiral stair limits before selecting a kit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.3.2": {
+  "summary": "Interior flights must have at least three risers, except stairs within a dwelling unit.",
+  "details": "Outside a dwelling unit, an interior flight of stairs needs at least three risers. Inside a dwelling unit this minimum does not apply. For example, a public hallway in a small building cannot have one or two isolated steps. It would need either a ramp or a flight of at least three risers.",
+  "commonScenarios": [
+   "Small level change in a building corridor.",
+   "Interior steps in a shared hallway."
+  ],
+  "tips": [
+   "Avoid single steps in common areas.",
+   "Consider a ramp for small level changes."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.3.3": {
+  "summary": "A flight of stairs cannot exceed 3.7 m in vertical height.",
+  "details": "The vertical height of any flight of stairs can't exceed 3.7 m (about 12 ft 1\u00bd in). Taller rises need an intermediate landing to break up the flights. For example, a stair rising 4.2 m between a basement floor and a main floor with a tall ceiling needs a landing partway up.",
+  "commonScenarios": [
+   "Stair between tall floors.",
+   "Stair to a mezzanine or high loft."
+  ],
+  "tips": [
+   "Plan a landing when total rise exceeds 3.7 m.",
+   "Check total rise before laying out stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.1": {
+  "summary": "Rise must be 125 to 200 mm for private stairs and 125 to 180 mm for public stairs; run for rectangular treads is 235 to 355 mm private, 280 to 355 mm public. Some stairs have no limit.",
+  "details": "Table 9.8.4.1 sets rise (nosing to nosing). Private stairs: rise 125 to 200 mm (about 5 to 7\u215e in), run 235 to 355 mm (about 9\u00bc to 14 in) for rectangular treads. Public stairs: rise 125 to 180 mm (about 5 to 7 in), run 280 to 355 mm (about 11 to 14 in). Service stairs, stairs to unoccupied attics or crawl spaces, and stairs to mezzanines up to 20 m2 in live/work units have no limit. Spiral stairs follow Article 9.8.4.7. For example, a house stair with a 190 mm (about 7\u00bd in) rise and 250 mm (about 9\u215e in) run fits.",
+  "commonScenarios": [
+   "Laying out a house stair.",
+   "Building public stairs at a small building entrance.",
+   "Building attic access stairs."
+  ],
+  "tips": [
+   "Work out total rise and divide evenly.",
+   "Check the table for public or private classification."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.2": {
+  "summary": "Rectangular tread run follows Table 9.8.4.1. Tread depth must be at least the run and no more than the run plus 25 mm.",
+  "details": "The run of a rectangular tread must meet Table 9.8.4.1. The tread depth (the actual board) must be not less than the run and not more than the run plus 25 mm (1 in). The extra depth allows for the nosing overhang. For example, with a 255 mm (10 in) run, the tread could be between 255 mm and 280 mm (about 11 in) deep.",
+  "commonScenarios": [
+   "Cutting stair treads.",
+   "Choosing prefabricated tread boards."
+  ],
+  "tips": [
+   "Subtract nosing overhang when computing run.",
+   "Do not exceed 25 mm of overhang."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.3": {
+  "summary": "Tapered treads need a run of at least 150 mm at the narrow end and must meet rectangular tread dimensions at a point 300 mm from the handrail centre line at the narrow end.",
+  "details": "Tapered treads must have a run of at least 150 mm (about 6 in) at the narrow end. They must also meet the run limits for rectangular treads in Table 9.8.4.1 when measured 300 mm (about 11\u00be in) from the centre line of the handrail at the narrow end. Tread depth can't be less than the run at any point, nor more than the run plus 25 mm. Tapered treads in required exit stairs follow Article 3.4.6.9. For example, a curved basement stair must be checked at the 300 mm walking line.",
+  "commonScenarios": [
+   "Building a curved stair.",
+   "Laying out a stair with a turn."
+  ],
+  "tips": [
+   "Draw the 300 mm walking line on your layout.",
+   "Check the narrow end is at least 150 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.4": {
+  "summary": "Risers and runs must be uniform: 5 mm between adjacent steps and 10 mm across a flight. Treads can't slope more than 1 in 50.",
+  "details": "Risers in a flight must be uniform within 5 mm (about 3/16 in) between adjacent treads or landings, and 10 mm (about 3/8 in) between the tallest and shortest. Rectangular treads must have run uniform within 5 mm between adjacent treads and 10 mm across the flight. Tread slope can't exceed 1 in 50. Except in required exit stairs, a top or bottom riser next to a sloping surface like a garage floor or driveway can vary by up to 1 in 12 across the stair. For example, check that finished floor thickness is the same at the top and bottom.",
+  "commonScenarios": [
+   "Stairs from garage floor with a slope.",
+   "Finishing a stair with different flooring top and bottom."
+  ],
+  "tips": [
+   "Account for finished flooring thickness when cutting stringers.",
+   "Measure every riser before finishing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.5": {
+  "summary": "In dwelling flights mixing tapered and rectangular treads, all treads need uniform run at 300 mm from the inside handrail centre line, though tapered treads at the bottom may be longer.",
+  "details": "Where a flight within a dwelling unit mixes tapered and rectangular treads, all treads must have the same run measured 300 mm (about 11\u00be in) from the centre line of the inside handrail, unless winders under Article 9.8.4.6 apply. If tapered treads are at the bottom of the flight, their run at that point can exceed the run of the rectangular treads. For example, a stair with a flared bottom step can have a deeper bottom tread.",
+  "commonScenarios": [
+   "Stair with a curved bottom step.",
+   "Mixed straight and turning stair."
+  ],
+  "tips": [
+   "Check run at the 300 mm walking line, not the middle.",
+   "Use a deeper bottom tread only at the bottom."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.6": {
+  "summary": "Winders in dwelling units can turn up to 90 degrees total, each tread turning 30 to 45 degrees, with adjacent winders the same angle. Separate multiple winder sets by at least 1,200 mm.",
+  "details": "In dwelling units, winders converging to a centre point are allowed if they turn through no more than 90 degrees in total, each tread turns between 30 and 45 degrees, and adjacent winders turn the same angle. If there is more than one set of winders in one stairway between adjacent floors, they must be separated in plan by at least 1,200 mm (about 3 ft 11 in). For example, a typical 90 degree corner can use three winders at 30 degrees each.",
+  "commonScenarios": [
+   "L-shaped basement stair using winders.",
+   "Replacing a landing with winders."
+  ],
+  "tips": [
+   "Use equal angles, such as three 30 degree winders.",
+   "Keep two winder sets at least 1,200 mm apart."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.7": {
+  "summary": "Spiral stairs need handrails both sides (outer at least 1,070 mm), clear width 660 mm, risers up to 240 mm, treads 190 mm deep at 300 mm from the handrail, and 1,980 mm headroom. Only for egress if serving 3 people or fewer.",
+  "details": "Spiral stairs need handrails on both sides, the outer at least 1,070 mm (about 42 in) high. Clear width between handrails must be at least 660 mm (about 26 in). Risers can't exceed 240 mm (about 9\u00bd in). Treads must be at least 190 mm (about 7\u00bd in) deep at 300 mm from the handrail centre line at the narrower edge, with a consistent angle and turning the same direction. Clear height must be at least 1,980 mm (about 6 ft 6 in). A conforming spiral stair can be the only means of egress if it serves 3 persons or fewer. Otherwise it can't be an exit.",
+  "commonScenarios": [
+   "Adding a spiral stair to a loft.",
+   "Installing a kit spiral stair to a deck."
+  ],
+  "tips": [
+   "Check kit stairs meet the 660 mm width and 240 mm rise.",
+   "Do not use a spiral as the only exit if more than 3 people use it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.8": {
+  "summary": "Tread nosings need a rounded or bevelled edge extending 6 to 14 mm; 3 mm minimum where resilient material covers the nosing.",
+  "details": "The top of a tread nosing must have a rounded or bevelled edge extending at least 6 mm (about \u00bc in) and no more than 14 mm (about 9/16 in) measured horizontally from the front of the nosing. If resilient material (like vinyl or rubber) covers the nosing, the minimum can drop to 3 mm (about 1/8 in). For example, a square-edge oak tread needs to be eased to a rounded profile.",
+  "commonScenarios": [
+   "Installing hardwood treads.",
+   "Covering stairs with vinyl nosing."
+  ],
+  "tips": [
+   "Check the round-over amount on nosings.",
+   "Use a router with a suitable bit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.9": {
+  "summary": "Stairs can't have open risers, except interior and exterior stairs serving a single dwelling unit or house with a secondary suite, fire escapes, maintenance stairs, service room stairs and industrial stairs other than storage garages.",
+  "details": "Open risers (gaps between treads) are not allowed in general. They are permitted on interior and exterior stairs serving a single dwelling unit or a house with a secondary suite, fire escape stairs, stairs principally used for maintenance, stairs serving service rooms, and stairs serving industrial occupancies other than storage garages. For example, a deck stair at a single family house can have open risers, but a stair at a small shop's public entrance cannot.",
+  "commonScenarios": [
+   "Deck stairs at a house.",
+   "Stairs at a small commercial entrance."
+  ],
+  "tips": [
+   "Check the building type before choosing open risers.",
+   "Consider closed risers on stairs serving the public."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.4.10": {
+  "summary": "Interior stairways that extend through the roof must be protected from ice and snow.",
+  "details": "Where an interior stairway extends through the roof, it must be protected from ice and snow. The article does not say how, so the method is up to the designer. For example, a stair that rises to a roof deck needs some form of cover or enclosure at the top so snow and ice do not collect on the steps or at the opening. Ask your building department what they would accept.",
+  "commonScenarios": [
+   "Stair to a roof terrace.",
+   "Roof access stair through a roof hatch."
+  ],
+  "tips": [
+   "Plan the cover or enclosure at the stair exit during design.",
+   "Confirm the protection method with your building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.5.1": {
+  "summary": "Subsection 9.8.5 covers pedestrian ramps other than those in a barrier-free path of travel, which follow Article 3.8.3.4.",
+  "details": "These ramp rules apply to pedestrian ramps except ramps that form part of a barrier-free path of travel, which follow Article 3.8.3.4 instead. For example, a ramp at the back of a house for wheeling in equipment uses this Subsection, but a ramp required for barrier-free access to an apartment building uses Article 3.8.3.4.",
+  "commonScenarios": [
+   "Building a ramp at a house.",
+   "Building a ramp for a barrier-free entrance."
+  ],
+  "tips": [
+   "Decide first whether the ramp is part of a barrier-free route.",
+   "Read Article 3.8.3.4 for barrier-free ramps."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.5.2": {
+  "summary": "Ramps must be at least 1,100 mm wide, or 860 mm for ramps serving one dwelling unit or a house with a secondary suite.",
+  "details": "Ramps must be at least 1,100 mm (about 43\u00bc in) wide. Ramps serving a single dwelling unit or a house with a secondary suite, including common spaces, need at least 860 mm (about 34 in). For example, a ramp up to a front door of a single family house can be 860 mm wide, while a ramp to a shared entrance of a small building needs 1,100 mm.",
+  "commonScenarios": [
+   "Wheelchair ramp for a house.",
+   "Ramp at a small building entrance."
+  ],
+  "tips": [
+   "Measure clear width between handrails.",
+   "Allow for the 100 mm handrail projection limit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.5.3": {
+  "summary": "Clear height over ramps must be at least 2,050 mm, or 1,950 mm for ramps serving one dwelling unit or a house with a secondary suite.",
+  "details": "The clear height over a ramp must be at least 2,050 mm (about 6 ft 8\u00be in). For ramps serving a single dwelling unit or a house with a secondary suite, including common spaces, it must be at least 1,950 mm (about 6 ft 4\u00be in). For example, a ramp running under a porch roof or beam at a house needs 1,950 mm clearance.",
+  "commonScenarios": [
+   "Ramp under a porch roof.",
+   "Ramp passing beneath a beam."
+  ],
+  "tips": [
+   "Check clearance under beams and roofs.",
+   "Measure from the ramp surface."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.5.4": {
+  "summary": "Ramp slope can't exceed 1 in 10 for exterior ramps and interior residential ramps, 1 in 6 for industrial, and 1 in 8 for all others.",
+  "details": "The maximum slope is 1 in 10 for exterior ramps and for interior ramps serving residential occupancies, 1 in 6 for industrial occupancies, and 1 in 8 for all other occupancies. A 1 in 10 slope means 1 m of rise needs 10 m (about 33 ft) of length. For example, a ramp over a 600 mm (about 2 ft) high porch needs at least 6 m (about 20 ft) of run at 1 in 10.",
+  "commonScenarios": [
+   "Ramp to a house entry.",
+   "Ramp inside a small commercial building."
+  ],
+  "tips": [
+   "Divide the rise by slope to find ramp length.",
+   "Plan space for the ramp early."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.5.5": {
+  "summary": "Where ramp slope is steeper than 1 in 12, the maximum rise between floors or landings is 1,500 mm.",
+  "details": "If the slope of a ramp is greater than 1 in 12, the rise between floors or landings is limited to 1,500 mm (about 4 ft 11 in). A landing is needed to break up higher rises. For example, a 1 in 10 ramp that rises 2 m would need an intermediate landing so that no run rises more than 1,500 mm.",
+  "commonScenarios": [
+   "Ramp to a raised deck.",
+   "Long ramp with a steep slope."
+  ],
+  "tips": [
+   "Add landings for higher ramps.",
+   "Use a gentler slope when space allows."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.6.1": {
+  "summary": "Subsection 9.8.6 covers landings other than those for barrier-free ramps (Article 3.8.3.4). Finished floors and ground with slope up to 1 in 50 at the top and bottom of stairs or ramps count as landings.",
+  "details": "These landing rules apply to all landings except landings for ramps in a barrier-free path of travel, which follow Article 3.8.3.4. A finished floor, or ground surface with a slope of no more than 1 in 50, at the top or bottom of a stair or ramp counts as a landing. For example, a flat concrete pad at the bottom of exterior steps, or the hall floor at the top of a basement stair, can serve as the landing if it is level enough.",
+  "commonScenarios": [
+   "Level concrete pad at the bottom of porch steps.",
+   "Hall floor at the top of a basement stair."
+  ],
+  "tips": [
+   "Keep the ground at stair ends flatter than 1 in 50.",
+   "Check barrier-free ramp landings in Article 3.8.3.4."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.6.2": {
+  "summary": "Landings are required at the top and bottom of stairs, at the top and bottom of ramps steeper than 1 in 50, and where a door opens onto a stair or ramp, with exceptions for some house entrances.",
+  "details": "A landing is required at the top and bottom of each flight of stairs (interior, exterior and garage), at the top and bottom of every ramp steeper than 1 in 50, and wherever a doorway opens onto a stair or ramp. Exceptions: inside a dwelling unit, no landing is needed at the top if the door swings away from the stair. At the top of an exterior secondary-entrance stair with up to three risers, a landing can be omitted if the main door slides or swings away, but not where that entrance is also a main entrance in a house with a secondary suite. At the bottom of exterior stairs, no landing is needed if nothing blocks 900 mm (about 35\u00bd in) for a single dwelling unit, or 1,100 mm (about 43\u00bc in) otherwise.",
+  "commonScenarios": [
+   "Back door with three steps to the yard.",
+   "Basement stair with a door at the top.",
+   "Front porch stair."
+  ],
+  "tips": [
+   "Make sure doors swing in the right direction for the landing exception.",
+   "Keep gates and obstructions away from the stair bottom."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.6.3": {
+  "summary": "Landings must be at least as wide and long as the stair or ramp. Length need not exceed the lesser of the required width or 1,100 mm when the stair turns under 90 degrees. Slope is 1 in 50 maximum.",
+  "details": "Landings must be at least as wide and as long as the width of the stair or ramp. Where a landing doesn't turn, or turns less than 90 degrees, its length need not exceed the lesser of the required width or 1,100 mm (about 43\u00bc in). Where a door swings toward a stair, the full door swing arc must be over the landing. Landing slope can't exceed 1 in 50. Where a doorway or stair opens onto the side of a ramp, the landing must extend at least 300 mm (about 11\u00be in) beyond each side of the doorway, except next to an end wall. For example, an 860 mm wide stair needs a landing at least 860 mm wide.",
+  "commonScenarios": [
+   "Landing at the top of an exterior stair with an inswing door.",
+   "Landing between two flights of stairs."
+  ],
+  "tips": [
+   "Check the door swing arc fits on the landing.",
+   "Keep landings nearly level, no steeper than 1 in 50."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.6.4": {
+  "summary": "Clear height over landings must be at least 2,050 mm, or 1,950 mm for landings serving one dwelling unit or a house with a secondary suite.",
+  "details": "The clear height over landings must be at least 2,050 mm (about 6 ft 8\u00be in). For landings serving a single dwelling unit or a house with a secondary suite, including common spaces, it must be at least 1,950 mm (about 6 ft 4\u00be in). For example, a landing in a basement stair under a low beam or duct must still leave 1,950 mm of headroom.",
+  "commonScenarios": [
+   "Basement stair landing with ducts overhead.",
+   "Porch landing under a roof beam."
+  ],
+  "tips": [
+   "Check headroom at landings, not just on the flight.",
+   "Move ducts away from landings before framing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.1": {
+  "summary": "Handrails are required per Table 9.8.7.1: one side on stairs and ramps under 1,100 mm wide, both sides when 1,100 mm or wider. Not required on dwelling stairs with up to 2 interior or 3 exterior risers.",
+  "details": "Table 9.8.7.1 requires a handrail on one side of stairs and ramps narrower than 1,100 mm (about 43\u00bc in), and on both sides when 1,100 mm or wider, in dwellings and other locations alike. Handrails aren't required for a single dwelling unit when interior stairs have up to 2 risers, exterior stairs have up to 3 risers, or ramps rise no more than 400 mm (about 15\u00be in). Exterior stairs with more than 3 risers serving one dwelling unit or a house with a secondary suite need only one handrail. Stairs and ramps at least 2,200 mm wide need handrails so no spot is over 825 mm from one. With tapered treads in a dwelling, put a handrail at the narrow end.",
+  "commonScenarios": [
+   "Basement stair with 13 risers.",
+   "Front porch with 3 steps.",
+   "Deck stair with 5 risers."
+  ],
+  "tips": [
+   "Count risers to see if a handrail is needed.",
+   "Put the handrail at the narrow end of tapered treads."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.2": {
+  "summary": "Required handrails must be continuously graspable along the full stair or ramp. Outside single dwellings, at least one must be continuous through landings. In dwellings, a handrail may start from a newel post on the bottom tread.",
+  "details": "Required handrails must be continuously graspable along ramps and along stair flights from the bottom riser to the top riser. Except for stairs and ramps serving a single dwelling unit or a house with a secondary suite, at least one required handrail must be continuous, including at landings, except where doorways interrupt it. For a single dwelling unit or house with a secondary suite, the handrail can start from a newel post or volute on the bottom tread. For example, a basement stair handrail can end at a newel post at the bottom.",
+  "commonScenarios": [
+   "Installing a handrail on a house stair.",
+   "Shared stair in a small building with landings."
+  ],
+  "tips": [
+   "Do not break the handrail at landings in shared stairs.",
+   "Use a newel post only where permitted for single dwelling stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.3": {
+  "summary": "Handrails must end so they don't block travel or create a hazard. Outside single dwellings, at least one handrail must extend horizontally 300 mm beyond the top and bottom of each flight or ramp.",
+  "details": "Handrails must terminate in a way that won't obstruct pedestrian travel or create a hazard, such as by returning them to the wall. For stairs and ramps other than those serving only one dwelling unit or a house with a secondary suite, at least one handrail must extend horizontally at least 300 mm (about 11\u00be in) beyond the top and bottom of each flight or ramp. For example, a shared stair in a small apartment building needs a handrail extension at the top and bottom, but a house stair does not.",
+  "commonScenarios": [
+   "Handrail ends at the bottom of a shared stair.",
+   "Finishing handrail ends at a wall."
+  ],
+  "tips": [
+   "Return handrail ends to the wall to avoid catching clothing.",
+   "Add 300 mm extensions on shared stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.4": {
+  "summary": "Required handrails must be 865 to 1,070 mm high, measured vertically from the nosing line or the ramp, floor or landing surface. Extra handrails may be at other heights.",
+  "details": "The height of a required handrail is measured vertically from its top to a line touching the tread nosings, or to the ramp, floor or landing surface. It must be between 865 mm (about 34 in) and 1,070 mm (about 42 in). Exceptions include spiral stairs (Article 9.8.4.7) and Clause 3.8.3.4(1)(e). Additional handrails beyond those required, for example a lower one for children, need not meet that range. For example, a handrail at 900 mm (about 35\u00bd in) above the nosing line complies.",
+  "commonScenarios": [
+   "Mounting a stair handrail.",
+   "Adding a second lower handrail for children."
+  ],
+  "tips": [
+   "Measure from the nosing line on stairs.",
+   "Mark the height on the wall before installing brackets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.5": {
+  "summary": "Handrails need at least 50 mm clearance to the wall behind (60 mm if rough or abrasive), and must be graspable along their full length with nothing on or above to break the grip.",
+  "details": "The gap between a handrail and the surface behind it must be at least 50 mm (about 2 in), or 60 mm (about 2\u215c in) if the surface is rough or abrasive, such as brick or stucco. Handrails must be graspable along their entire length, with no obstruction on or above them breaking a handhold. For example, a handrail mounted on brackets with a 40 mm gap to a wall would be too tight. A rail interrupted by a post top that you have to let go of would also fail.",
+  "commonScenarios": [
+   "Mounting a rail on a stucco or brick wall.",
+   "Handrail passing a newel post."
+  ],
+  "tips": [
+   "Use brackets that hold the rail at least 50 mm from the wall.",
+   "Check there is no obstruction along the top."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.6": {
+  "summary": "Handrails and the parts below them, including supports and stringers, can project no more than 100 mm into the required width of a stair or ramp.",
+  "details": "Handrails and projections below them, including supports and stair stringers, can't project more than 100 mm (about 4 in) into the required width of a stair or ramp. For example, if you need a clear width of 860 mm (about 34 in), you must account for the rail on each side so the clear width is still met. A stair with rails on both sides would need to be wider than 860 mm between walls.",
+  "commonScenarios": [
+   "Putting rails on both sides of a narrow stair.",
+   "Adding stair stringers inside a stairwell."
+  ],
+  "tips": [
+   "Check clear width after rails are installed.",
+   "Allow for up to 100 mm projection when planning width."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.7.7": {
+  "summary": "Handrails must withstand a 0.9 kN concentrated load, plus 0.7 kN/m for non-single-dwelling stairs. For house handrails fixed to wood studs or blocking, attachment points no more than 1.2 m apart with 2 No. 8 screws 32 mm deep are deemed to comply.",
+  "details": "Handrails and their supports must resist a concentrated load of at least 0.9 kN (about 200 lb of force) at any point and direction. Handrails other than those serving a single dwelling unit must also resist a uniform load of 0.7 kN/m. For handrails serving a single dwelling unit or a house with a secondary suite attached to wood studs or blocking, the attachment is deemed to comply if points are no more than 1.2 m (about 4 ft) apart horizontally, the first is no more than 300 mm (about 11\u00be in) from each end, and each has at least 2 No. 8 wood screws penetrating at least 32 mm (about 1\u00bc in) into solid wood.",
+  "commonScenarios": [
+   "Fixing a handrail to a basement stair wall.",
+   "Mounting a rail on an exterior deck stair."
+  ],
+  "tips": [
+   "Locate studs or add blocking before drywall.",
+   "Do not fasten into drywall alone."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.1": {
+  "summary": "Guards are required on open sides of walking surfaces where the drop is more than 600 mm within 1.2 m. Doors and openable windows in residential buildings also need protection against falls, with exceptions.",
+  "details": "A guard is required on each open side of a walking surface where the drop to the adjacent surface within 1.2 m (about 4 ft) is more than 600 mm (about 23\u00bd in). That covers stairs, ramps, landings, porches, balconies and decks. Not required at loading docks, repair garage floor pits or maintenance-only access. A door in a residential building with a drop of over 600 mm on the other side needs a guard or a device limiting the opening to 100 mm (about 4 in). Openable windows need a guard or a tool-release limiter to 100 mm, unless the bottom edge is over 900 mm above the floor or under 1,800 mm above the ground outside. Glazing near stairs needs protection under 1,070 mm (900 mm in dwelling units).",
+  "commonScenarios": [
+   "Building a deck 800 mm above grade.",
+   "Installing a second-floor window.",
+   "Putting a door onto a raised deck."
+  ],
+  "tips": [
+   "Measure the drop from the walking surface to the lower surface.",
+   "Use window opening limiters on upper floors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.2": {
+  "summary": "Guards must resist the loads in Table 9.8.8.2, such as 0.5 kN/m or 1.0 kN concentrated horizontal load and 1.5 kN/m vertical for house guards. Guards built to SB-7 are deemed to comply.",
+  "details": "Guards must be designed for the loads in Table 9.8.8.2. For guards within dwelling units and exterior guards serving up to 2 dwelling units, that is a horizontal load of 0.5 kN/m or a 1.0 kN concentrated load at the top, 0.5 kN on balusters over 300 mm by 300 mm, and 1.5 kN/m vertical. Other guards have higher or different loads, for example 0.75 kN/m. For house guards, the table need not apply if the guard is shown to perform effectively. Guards built per MMAH Supplementary Standard SB-7, Guards for Housing and Small Buildings, are deemed to satisfy the requirement. Loads aren't considered to act together.",
+  "commonScenarios": [
+   "Building a deck guard from stock parts.",
+   "Designing a custom glass or cable guard."
+  ],
+  "tips": [
+   "Follow SB-7 for a ready-made compliant design.",
+   "Get an engineer for custom guard designs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.3": {
+  "summary": "Guards must be at least 1,070 mm high, but 900 mm within dwelling units and for exterior guards serving one dwelling unit where the walking surface is no more than 1,800 mm above ground. Exterior stairs and landings over 10 m need 1,500 mm.",
+  "details": "Most guards must be at least 1,070 mm (about 42 in) high. Guards within a dwelling unit or house with a secondary suite, including common spaces, need only 900 mm (about 35\u00bd in). Exterior guards serving one dwelling unit or a house with a secondary suite need 900 mm where the walking surface is no more than 1,800 mm (about 5 ft 11 in) above the ground. Guards on exterior stairs and landings more than 10 m (about 33 ft) above grade must be at least 1,500 mm (about 59 in). On stairs, height is measured from the top of the guard to a line through the tread nosings. For example, a deck 1 m above grade at a house needs a 900 mm guard.",
+  "commonScenarios": [
+   "Building a low deck at a house.",
+   "Building a second-storey balcony.",
+   "Building a guard at a small apartment building."
+  ],
+  "tips": [
+   "Measure the walking surface height above ground first.",
+   "Use 1,070 mm if the height exceeds 1,800 mm at a house."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.4": {
+  "summary": "Where garage floors or ramps are 600 mm or more above adjacent ground, openings and edges without exterior walls need a continuous curb at least 140 mm high and a guard at least 1,070 mm high.",
+  "details": "For garage floors or ramps 600 mm (about 23\u00bd in) or more above the adjacent ground or floor, every opening through the floor and the perimeter of floors and ramps without exterior walls needs a continuous curb at least 140 mm (about 5\u00bd in) high and a guard at least 1,070 mm (about 42 in) above the floor level. Garage floors covered by Section 9.35 are excepted. Vehicle guardrails must withstand the loads in Sentence 4.1.5.15(1). For example, an elevated parking deck needs both a curb and a guard on open edges.",
+  "commonScenarios": [
+   "Parking deck over a lower level.",
+   "Raised garage ramp."
+  ],
+  "tips": [
+   "Include both the curb and the guard.",
+   "Check Section 9.35 if the garage is a house garage."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.5": {
+  "summary": "Openings through guards must not let a 100 mm sphere pass. The triangle formed by a stair riser, tread and bottom guard element must stop a 150 mm sphere. Industrial guards and non-required guards have separate rules.",
+  "details": "Openings through guards must be small enough to stop a 100 mm (about 4 in) sphere. The triangular gap formed by a stair riser, tread and the bottom guard element must stop a 150 mm (about 6 in) sphere, except in industrial occupancies. Industrial guards (not in storage garages) may use a top rail and horizontal intermediate rails with openings stopping a 535 mm (about 21 in) sphere. A guard that isn't required by Article 9.8.8.1 and serves a non-industrial use may instead either stop a 100 mm sphere or allow a 200 mm (about 8 in) sphere through. For example, baluster spacing must be under 100 mm clear.",
+  "commonScenarios": [
+   "Spacing balusters on a deck.",
+   "Spacing cables on a railing.",
+   "Building a stair guard."
+  ],
+  "tips": [
+   "Test gaps with a 100 mm ball or measure clear openings.",
+   "Check the stair triangle gap at the bottom rail."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.6": {
+  "summary": "Required guards must be designed so no member, attachment or opening between 140 and 900 mm above the walking surface facilitates climbing, except in industrial occupancies or where shown not hazardous.",
+  "details": "Guards required by Article 9.8.8.1 must be designed so that no member, attachment or opening located between 140 mm (about 5\u00bd in) and 900 mm (about 35\u00bd in) above the floor or walking surface helps a child climb. This does not apply in industrial occupancies or where the location and size of openings can be shown to be no hazard. For example, a horizontal-rail guard on a deck provides footholds in that zone and might not comply, while vertical balusters do.",
+  "commonScenarios": [
+   "Choosing a deck rail style.",
+   "Fitting horizontal cable railing."
+  ],
+  "tips": [
+   "Prefer vertical balusters in the 140 to 900 mm zone.",
+   "Avoid horizontal rails or decorative ledges in that zone."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.8.7": {
+  "summary": "Glass in guards must be laminated or tempered safety glass to CAN/CGSB-12.1, or wired glass to CAN/CGSB-12.11-M.",
+  "details": "Glass used in guards must be safety glass of the laminated or tempered type conforming to CAN/CGSB-12.1, or wired glass conforming to CAN/CGSB-12.11-M. Ordinary annealed glass doesn't meet this. For example, a glass balcony guard needs tempered or laminated panels with a safety glazing label. The loading and opening rules in Articles 9.8.8.2 and 9.8.8.5 still apply.",
+  "commonScenarios": [
+   "Installing a glass balcony guard.",
+   "Glass panels on a deck railing."
+  ],
+  "tips": [
+   "Look for the safety glazing label.",
+   "Check the glass system meets guard load requirements."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.9.1": {
+  "summary": "Stairs and ramps must carry 1.9 kPa if serving one dwelling unit or a house with a secondary suite, and 4.8 kPa otherwise.",
+  "details": "Stairs and ramps must be designed to support uniform loads of 1.9 kPa (about 40 psf) when serving not more than one dwelling unit or a house with a secondary suite, including common spaces, and 4.8 kPa (about 100 psf) for all others. Articles 9.8.9.4 and 9.8.9.5 are exceptions. For example, a basement stair at a house is designed for 1.9 kPa, but a shared stair in a small apartment building uses 4.8 kPa.",
+  "commonScenarios": [
+   "Sizing stringers for a house stair.",
+   "Designing a stair in a small multi-unit building."
+  ],
+  "tips": [
+   "Use the higher load for shared stairs.",
+   "Follow the tables in Articles 9.8.9.4 and 9.8.9.5 for typical wood stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.9.2": {
+  "summary": "Exterior concrete stairs with more than 2 risers and 2 treads must sit on masonry or concrete walls or piers at least 150 mm in cross-section, or be cantilevered from the foundation wall. Footing depth follows Section 9.12.",
+  "details": "Exterior concrete stairs with more than 2 risers and 2 treads must be supported on unit masonry or concrete walls or piers at least 150 mm (about 6 in) in cross-section, or be cantilevered from the main foundation wall. Cantilevered stairs must follow Subsection 9.8.10. Foundations for exterior steps must go to the depth set in Section 9.12. For example, a poured concrete front stair of four steps needs piers or walls beneath, or a cantilever anchored in the foundation.",
+  "commonScenarios": [
+   "Pouring a concrete front porch stair.",
+   "Cantilevered steps from the foundation."
+  ],
+  "tips": [
+   "Plan foundation depth for frost with Section 9.12.",
+   "Check anchorage details for cantilevers."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.9.3": {
+  "summary": "Exterior wood steps can't touch the ground unless treated with a wood preservative.",
+  "details": "Exterior wood steps can't sit in direct contact with the ground unless the wood is suitably treated with a preservative. For example, deck steps ending on bare soil need pressure-treated wood, or should land on a concrete pad instead. Section 9.3.2.9 sets treatment details for wood close to the ground.",
+  "commonScenarios": [
+   "Deck steps that end on soil.",
+   "Wooden steps to a shed or garden."
+  ],
+  "tips": [
+   "Use pressure-treated lumber for any wood touching soil.",
+   "Set steps on a concrete pad where possible."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.9.4": {
+  "summary": "Wooden stair stringers need at least 90 mm effective depth and 235 mm overall depth, thickness of 25 mm (supported) or 38 mm (unsupported), and spacing up to 900 mm in house stairs and 600 mm in others.",
+  "details": "Wooden stringers need at least 90 mm (about 3\u00bd in) of effective depth measured at the thinnest point, and an overall depth of at least 235 mm (about 9\u00bc in). They must be supported and secured at top and bottom. Thickness must be at least 25 mm (1 in) if supported along their length, or 38 mm (about 1\u00bd in) if not. Spacing is up to 900 mm (about 35\u00bd in) on centre for stairs serving one dwelling unit or house with a secondary suite, and 600 mm (about 24 in) for others. Where risers support the front of the tread in house stairs, spacing can go up to 1,200 mm (about 4 ft).",
+  "commonScenarios": [
+   "Cutting stringers for a deck stair.",
+   "Building a basement stair."
+  ],
+  "tips": [
+   "Check effective depth at the notch.",
+   "Add a middle stringer if width exceeds the spacing limit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.9.5": {
+  "summary": "Treads of lumber, plywood or O-2 OSB in dwellings must be at least 25 mm thick, or 38 mm with open risers and stringers more than 750 mm apart. Plywood or OSB treads need face grain across the stringers if not supported by the riser.",
+  "details": "Stair treads of lumber, plywood or O-2 grade OSB within dwelling units must be at least 25 mm (1 in) actual thickness. If open risers are used and the distance between stringers is over 750 mm (about 29\u00bd in), treads must be at least 38 mm (about 1\u00bd in) thick. Plywood or OSB treads not continuously supported by the riser must have face grain or face orientation at right angles to the stringers. For example, a wide open-riser basement stair with stringers 800 mm apart needs 38 mm treads.",
+  "commonScenarios": [
+   "Building open-riser stairs.",
+   "Using plywood treads on a basement stair."
+  ],
+  "tips": [
+   "Check stringer spacing before choosing tread thickness.",
+   "Orient plywood face grain across the stringers."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.9.6": {
+  "summary": "Tread, landing and ramp finishes must be wear-resistant, slip-resistant and smooth. Interior dwelling stairs have finish rules, and non-house stairs need contrast marking and tactile indicators.",
+  "details": "Finishes on treads, landings and ramps must be wear-resistant, slip-resistant, and smooth, even and free of open defects. Interior dwelling stair treads and landings, other than stairs to unfinished basements, must be hardwood, vertical grain softwood, resilient flooring or equivalent. Stairs and ramps elsewhere must be slip-resistant, or have slip-resistant strips rising no more than 1 mm. Stairs and ramps other than for houses with secondary suites, individual units or service spaces need colour contrast or a distinct pattern on tread and landing leading edges and ramp ends. They also need tactile attention indicators per Article 3.8.3.18 at the top of stairs and at landing edges where a doorway opens onto stairs.",
+  "commonScenarios": [
+   "Finishing a house stair with carpet or hardwood.",
+   "Finishing public stairs in a small commercial building.",
+   "Exterior concrete steps."
+  ],
+  "tips": [
+   "Choose a finish with traction for exterior stairs.",
+   "Add contrast nosings on public stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.10.1": {
+  "summary": "Exterior concrete steps cantilevered from a foundation wall and their anchorage must be designed and installed to carry the loads they may face.",
+  "details": "Exterior concrete steps that cantilever out from a foundation wall, and the system anchoring them, must be designed and installed to support the loads they may be subjected to. The article gives no numbers. For example, a cast-in-place front stair attached to the foundation needs a design that accounts for people's weight and the loads from snow and ice. Engineered details are advisable.",
+  "commonScenarios": [
+   "Pouring front steps cantilevered from the foundation.",
+   "Replacing an old cantilevered stoop."
+  ],
+  "tips": [
+   "Have a designer detail the reinforcing.",
+   "Follow Articles 9.8.10.2 and 9.8.10.3 for wall thickness and frost."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.10.2": {
+  "summary": "Cantilevered concrete steps must be anchored to concrete foundation walls at least 200 mm thick.",
+  "details": "Cantilevered concrete steps must be anchored to concrete foundation walls at least 200 mm (about 8 in) thick. For example, if your foundation wall is only 150 mm (about 6 in) thick, you can't cantilever steps from it under this article. In that case, support the steps on piers or walls instead, as in Article 9.8.9.2.",
+  "commonScenarios": [
+   "Anchoring front steps into a foundation wall.",
+   "Checking wall thickness before adding steps."
+  ],
+  "tips": [
+   "Confirm foundation wall thickness before design.",
+   "Use piers if the wall is too thin."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.8.10.3": {
+  "summary": "Take precautions during backfilling and grading so soil freezing will not lift cantilevered concrete steps and damage the steps or walls.",
+  "details": "During backfilling and grading, take suitable precautions so later freezing of the soil doesn't push up on the underside of cantilevered concrete steps and damage the steps or the walls they attach to. The article gives no specific method or numbers. For example, a contractor backfilling next to a new stoop would think about what soil sits directly under the steps, since frozen soil can lift them. Ask your designer or building department what they would accept.",
+  "commonScenarios": [
+   "Backfilling around cantilevered steps.",
+   "Grading a yard after steps are poured."
+  ],
+  "tips": [
+   "Ask your designer how to protect the underside of the steps from frost.",
+   "Do this before final grading, not after."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "9.18.1.1": {
+  "summary": "In Section 9.18, a crawl space is an enclosed space between the underside of a floor assembly and the ground cover directly below, with clearance less than 1 800 mm high.",
+  "details": "This definition decides whether the crawl space rules apply to your space. A crawl space is an enclosed space under a floor assembly, above a ground cover, where the clear height is less than 1 800 mm (about 5 ft 11 in). A taller space is not treated as a crawl space under this section, so these crawl space rules do not apply to it. For example, a 1.2 m (about 4 ft) high space under a main floor with a poly-covered dirt floor is a crawl space, but a 2.1 m (about 6 ft 11 in) high space under the floor would not be.",
+  "commonScenarios": [
+   "Building an addition on a shallow foundation.",
+   "Deciding whether a low area under the house is a crawl space.",
+   "Renovating the space under an older house."
+  ],
+  "tips": [
+   "Measure the clearance from the ground cover to the underside of the floor assembly.",
+   "If the height is 1 800 mm or more, check the basement rules instead."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.1.2": {
+  "summary": "Foundations enclosing crawl spaces must conform to Section 9.15.",
+  "details": "The walls and footings around a crawl space follow the same rules as other foundations, in Section 9.15. That covers footing sizes, wall thickness, materials, reinforcement and similar requirements. For example, if your addition has a crawl space, the foundation wall needs a footing sized under Section 9.15, a wall of the right thickness for its height and backfill, and the same detailing as a basement wall. A crawl space is not a shortcut around foundation requirements, although the walls are typically shorter than for a basement.",
+  "commonScenarios": [
+   "Building a crawl space foundation for an addition.",
+   "Choosing wall thickness for a crawl space.",
+   "Sizing footings for a crawl space."
+  ],
+  "tips": [
+   "Use Section 9.15 tables for footing and wall design.",
+   "Check frost depth rules in Section 9.12 as well."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.1.3": {
+  "summary": "A crawl space counts as heated if it is a warm air plenum, has unsealed and uninsulated heating ducts or pipes, or is not separated from heated space per Section 9.25. Heated crawl spaces need heating per 9.33 and insulated, sealed walls per 9.25.",
+  "details": "A crawl space is considered heated if any one of these is true: it is used as a warm air plenum, it contains heating ducts or pipes that are not sealed and insulated to minimize heat loss into the space, or it is not separated from heated space in accordance with Section 9.25. Heating of heated crawl spaces must meet Section 9.33. Insulation, an air barrier system and a vapour barrier must be installed in the walls of heated crawl spaces per Section 9.25. For example, a crawl space with bare, uninsulated furnace ducts running through it is treated as heated, so you would need to insulate the walls and use the heated crawl space ground cover.",
+  "commonScenarios": [
+   "A crawl space with uninsulated ducts.",
+   "Insulating a crawl space to become part of the conditioned space.",
+   "Using the crawl space as a plenum."
+  ],
+  "tips": [
+   "Seal and insulate ducts and pipes if you want the crawl space treated as unheated.",
+   "Plan wall insulation early if the crawl space will be heated."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.2.1": {
+  "summary": "Each crawl space needs an access opening of at least 500 x 700 mm if it serves a single dwelling unit, or 550 x 900 mm otherwise. It needs a door or hatch unless it is heated and accessed from adjacent heated space.",
+  "details": "An access opening of at least 500 mm by 700 mm (about 20 by 27 1/2 in) must be provided to each crawl space serving a single dwelling unit. For other crawl spaces, such as those under multi-unit buildings, the opening must be at least 550 mm by 900 mm (about 21 1/2 by 35 1/2 in). The opening must have a door or hatch, except when the crawl space is heated and the access is from an adjacent heated space. For example, a crawl space under a single-family house can use a 500 by 700 mm hatch in a closet floor or an exterior wall panel.",
+  "commonScenarios": [
+   "Adding a hatch to a new crawl space.",
+   "Cutting an access into an existing crawl space.",
+   "Accessing a heated crawl space from the basement."
+  ],
+  "tips": [
+   "Size the hatch for the dwelling type: single unit or other.",
+   "Put a cover on any opening to an unheated crawl space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.3.1": {
+  "summary": "Unheated crawl spaces must be ventilated, naturally or mechanically. Natural ventilation needs at least 0.1 m2 of unobstructed vent area per 50 m2 of floor area, vents on opposite sides, and protection from snow, rain and insects.",
+  "details": "Unheated crawl spaces must be ventilated by natural or mechanical means. If using natural ventilation, provide at least 0.1 m2 (about 1.1 sq ft) of unobstructed vent area to the outside air for every 50 m2 (about 540 sq ft) of floor area. Vents must be uniformly distributed on opposite sides of the building and designed to prevent the entry of snow, rain and insects. For example, a 100 m2 crawl space needs at least 0.2 m2 of unobstructed vent area, which is the net open area after screens or louvres are accounted for, split between opposite walls.",
+  "commonScenarios": [
+   "Adding vents to a crawl space.",
+   "Replacing damaged vent covers.",
+   "Sizing vents for a crawl space under an addition."
+  ],
+  "tips": [
+   "Use the net free area listed on the vent, not the overall size.",
+   "Place vents on opposite walls for cross-ventilation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.3.2": {
+  "summary": "Heated crawl spaces must be ventilated in accordance with Section 9.32.",
+  "details": "This article does not give crawl space ventilation numbers. It sends you to Section 9.32 for heated crawl spaces. Unlike an unheated crawl space, a heated one is part of the building's conditioned envelope, so it follows the general ventilation requirements for the house. For example, if you insulate the crawl space walls and treat the space as heated, its ventilation comes from Section 9.32 rather than the unheated crawl space vent rules. Check Section 9.32 for what is required.",
+  "commonScenarios": [
+   "Converting a vented crawl space into a heated one.",
+   "Designing a new heated crawl space.",
+   "Ventilating a crawl space used as a plenum."
+  ],
+  "tips": [
+   "Close off foundation vents when a crawl space becomes heated, if the design calls for it.",
+   "Read Section 9.32 for ventilation of heated space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.4.1": {
+  "summary": "Where equipment needing service, such as plumbing cleanouts, traps or burners, is in a crawl space, provide an access way at least 600 mm high and wide from the access door to the equipment, and 900 mm along its serviced sides.",
+  "details": "If you put serviceable equipment such as plumbing cleanouts, traps or burners in a crawl space, you must provide a path to it. The access way must be at least 600 mm (about 24 in) high and wide, running from the access door to the equipment and for a distance of 900 mm (about 35 in) at the side or sides of the equipment to be serviced. For example, if a floor drain trap is halfway across the crawl space, the clear path from the hatch to the trap and beside it must be at least 600 mm by 600 mm, with no ductwork or pipes blocking it.",
+  "commonScenarios": [
+   "Placing a cleanout in a crawl space.",
+   "Routing ducts and pipes in a crawl space.",
+   "Installing a furnace or water heater in a crawl space."
+  ],
+  "tips": [
+   "Plan duct and pipe routes to keep the access way clear.",
+   "Keep service equipment near the hatch where possible."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.5.1": {
+  "summary": "Control water getting into a crawl space by grading or drainage, unless shown unnecessary. Foundation wall drainage follows Article 9.14.2.1, ground cover drainage follows Subsection 9.16.3, and drains follow Section 9.14.",
+  "details": "Water must be kept out of crawl spaces by grading or drainage, unless it can be shown that this is unnecessary. Foundation wall drainage must conform to Article 9.14.2.1, drainage of the ground cover or floor-on-ground in the crawl space must conform to Subsection 9.16.3, and any drains must conform to Section 9.14. For example, a crawl space on a sloped lot where surface water runs toward the house needs grading to carry water away, and likely weeping tile at the footing. A dry, well-drained site might be able to show that extra drainage is not needed.",
+  "commonScenarios": [
+   "Grading around a crawl space foundation.",
+   "Adding weeping tile to a crawl space.",
+   "Fixing a wet crawl space."
+  ],
+  "tips": [
+   "Check how water moves across your lot before closing in the crawl space.",
+   "Follow the foundation drainage rules in 9.14.2.1 even for short walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.6.1": {
+  "summary": "Unheated crawl spaces need a ground cover of at least 50 mm of asphalt, 100 mm of 15 MPa concrete, Type S roll roofing, or 0.10 mm polyethylene. Sheet joints must lap at least 100 mm and be weighted down.",
+  "details": "For an unheated crawl space, the ground cover can be at least 50 mm (about 2 in) of asphalt, 100 mm (about 4 in) of 15 MPa Portland cement concrete, Type S roll roofing, or 0.10 mm (about 4 mil) polyethylene. Sheet-type covers, such as poly or roll roofing, must have joints lapped at least 100 mm (about 4 in) and be weighted down. For example, a typical solution is 0.10 mm poly laid across the dirt with 100 mm overlaps and weighted with stones or bricks so it stays flat. The heated crawl space rules in 9.18.6.2 are more demanding.",
+  "commonScenarios": [
+   "Covering the dirt floor in an unheated crawl space.",
+   "Replacing torn poly.",
+   "Choosing between poly and a concrete floor."
+  ],
+  "tips": [
+   "Lap sheet joints at least 100 mm and weight them.",
+   "Check the poly thickness on the roll, which must be at least 0.10 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.6.2": {
+  "summary": "Heated crawl spaces need a ground cover of at least 0.15 mm polyethylene to CAN/CGSB-51.34-M, as part of the air barrier. Joints lap at least 300 mm and are sealed and weighted, or covered by 50 mm of concrete. Seal the perimeter and penetrations.",
+  "details": "In a heated crawl space, the ground cover must be at least 0.15 mm (about 6 mil) polyethylene conforming to CAN/CGSB-51.34-M, installed as part of the air barrier system per Subsection 9.25.3. Joints must be lapped at least 300 mm (about 12 in) and either be sealed and evenly weighted down, or be covered with at least 50 mm (about 2 in) of concrete. The perimeter must be sealed to the foundation wall, and all penetrations sealed against air leakage. For example, tape the poly seams, seal it to the wall with acoustical sealant or tape, and seal around posts and pipes that go through it.",
+  "commonScenarios": [
+   "Converting a crawl space to heated.",
+   "Installing poly in a new heated crawl space.",
+   "Sealing around columns and pipes."
+  ],
+  "tips": [
+   "Use thicker 0.15 mm poly, not the thinner sheet allowed for unheated crawl spaces.",
+   "Seal the poly to the wall and around penetrations."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.18.7.1": {
+  "summary": "Only crawl spaces under 1-storey portions of dwelling units may be used as warm air plenums. Enclosing materials must have flame-spread rating of 150 or less, and combustible ground cover must be covered with noncombustible material extending at least 300 mm past register openings.",
+  "details": "A crawl space can serve as a warm air plenum only under 1-storey portions of dwelling units. The enclosing material, including insulation, must have a surface flame-spread rating of no more than 150. If the ground cover is combustible, such as poly, it must be covered with noncombustible material. That noncombustible covering must extend at least 300 mm (about 12 in) beyond the projection of a register opening and have turned-up edges. For example, a house with a 1-storey section over a crawl space could use it as a plenum, but a 2-storey part could not. Plenum crawl spaces are uncommon in modern houses.",
+  "commonScenarios": [
+   "An older home with a plenum crawl space.",
+   "Replacing a furnace in a house with a plenum crawl space.",
+   "Insulating a plenum crawl space."
+  ],
+  "tips": [
+   "Check the flame-spread rating of insulation used in a plenum crawl space.",
+   "Cover combustible ground cover near register openings with noncombustible material."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "9.5.1.0A": {
+  "summary": "Section 9.5 applies only to dwelling units used year-round as someone's principal residence, unless Part 9 says otherwise.",
+  "details": "The room size, height and doorway rules in this Section are written for homes people live in all year as their main residence. Other uses, such as a seasonal cottage, are outside this article's scope unless another rule in Part 9 says they apply. For example, the minimum bedroom areas that follow apply to a family house, but a seasonal cabin used only in summer is not covered by this article. Check with your building department on how your use is classified.",
+  "commonScenarios": [
+   "Designing a new year-round house.",
+   "Deciding whether a seasonal cottage must meet room-size minimums."
+  ],
+  "tips": [
+   "Confirm how your building department classifies the use.",
+   "Do not assume cottage rules are the same as house rules."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.1.1": {
+  "summary": "Room areas, dimensions and heights are measured between finished wall surfaces and between finished floor and ceiling, unless Part 9 says otherwise.",
+  "details": "When you check whether a room is big enough or tall enough, measure to the finished surfaces, meaning the drywall or final wall finish, and from finished floor to finished ceiling. Do not measure to studs or joists. For example, a bedroom framed at 2.4 m (about 7 ft 10 in) inside the studs will measure slightly less after drywall and trim, and it is the finished measurement that counts.",
+  "commonScenarios": [
+   "Checking if a basement room meets the ceiling height rule.",
+   "Measuring a bedroom after framing but before drywall."
+  ],
+  "tips": [
+   "Allow for drywall, flooring and trim when planning room sizes.",
+   "Measure the finished size, not the framing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.1.1A": {
+  "summary": "Minimum floor areas in this Section do not include closets or built-in bedroom cabinets unless stated otherwise.",
+  "details": "When counting floor area to meet a minimum, leave out closets and built-in bedroom cabinets, unless a rule says to include them. For example, if a bedroom must be at least 7 m2 (about 75 sq ft), a bedroom of 7.5 m2 that includes a 1 m2 closet only counts as 6.5 m2 and falls short. Some later articles reduce minimums where built-in cabinets are provided.",
+  "commonScenarios": [
+   "Sizing a bedroom with a closet.",
+   "Checking a small room in a renovation."
+  ],
+  "tips": [
+   "Subtract closet area before checking against the minimum.",
+   "Read the specific article, as some include cabinets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.1.2": {
+  "summary": "Two areas can be a combination room if the opening between them is at least the larger of 3 m2 or 40% of the dependent area's wall, with no doors or windows in it.",
+  "details": "Two areas can be treated as one combination room if the opening between them is at least the larger of 3 m2 (about 32 sq ft) or 40% of the wall on the side of the dependent area. The opening can't contain doors or windows. If the dependent area is a bedroom, there must be direct passage between the two areas. For example, an open living and dining area works as a combination room when the opening is wide enough, with no sliding doors.",
+  "commonScenarios": [
+   "Open-concept living and dining area.",
+   "Combining a bedroom space with an adjoining room."
+  ],
+  "tips": [
+   "Calculate both numbers and use the larger one.",
+   "Leave the opening completely open; no doors or windows."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.1.3": {
+  "summary": "Rooms may be smaller than the minimums in this Section if you can show they are adequate for their use, for example by providing built-in furniture.",
+  "details": "The minimum areas in this Section can be relaxed when it can be shown that the room works for its intended use. The article's example is built-in furniture that makes up for the smaller size. For example, a small bedroom with a built-in bed and storage might be accepted even if it is under the standard minimum. It is up to you to show this to the building official, so bring drawings.",
+  "commonScenarios": [
+   "Small bedroom in a renovated older house.",
+   "Compact unit with built-in furniture."
+  ],
+  "tips": [
+   "Show the layout and furniture on drawings.",
+   "Talk to the building department before construction."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.2.1": {
+  "summary": "Buildings must meet Section 3.8 barrier-free requirements, but not detached houses, semi-detached houses, houses with a secondary suite, duplexes, triplexes, row houses, or boarding houses with fewer than eight boarders.",
+  "details": "Section 3.8 (barrier-free design) applies to buildings in general, except as Article 3.8.1.1 provides. It does not need to be provided in detached houses, semi-detached houses, houses with a secondary suite, duplexes, triplexes, row houses, or boarding or rooming houses with fewer than eight boarders or roomers. For example, a new detached house or a house with a basement apartment does not need to meet Section 3.8, but a small apartment building usually would.",
+  "commonScenarios": [
+   "Building a detached house or semi.",
+   "Building a small apartment building.",
+   "Adding a basement apartment."
+  ],
+  "tips": [
+   "Check which building type your project is.",
+   "If you are building multiple units in one building, check the exemption list carefully."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.2.2": {
+  "summary": "If a barrier-free path of travel is provided to any storey above the first, Article 3.3.1.7 applies.",
+  "details": "When a barrier-free route (such as an elevator) serves an upper storey, Article 3.3.1.7 applies to that storey. The details of that article are not included here. For example, if a small building with an elevator has living space on the second floor, the second-floor requirements from Article 3.3.1.7 would apply.",
+  "commonScenarios": [
+   "Small building with an elevator to the second floor.",
+   "Adding a lift to an upper floor."
+  ],
+  "tips": [
+   "Read Article 3.3.1.7 before designing upper-floor areas.",
+   "Confirm with your designer whether the barrier-free route is required."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.2.4": {
+  "summary": "If wood or steel studs enclose the main bathroom, install reinforcement for future grab bars at the toilet, shower and tub, as described in Section 3.8.",
+  "details": "In a dwelling unit's main bathroom framed with wood or sheet steel studs, reinforcement must be installed in the walls so grab bars can be added later. This covers the toilet (two grab bars per Clauses 3.8.3.8(3)(a) and (c)), the shower (Clause 3.8.3.13(2)(g)) and the bathtub (Clause 3.8.3.13(7)(e)). The positions are set in those clauses, which are not included here. For example, add plywood blocking between studs before drywall so grab bars can be fastened later.",
+  "commonScenarios": [
+   "Framing a new bathroom in a house.",
+   "Gutting and rebuilding a bathroom."
+  ],
+  "tips": [
+   "Install blocking before the drywall goes up.",
+   "Photograph blocking positions for future reference."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3.1": {
+  "summary": "Table 9.5.3.1 sets minimum ceiling heights by room type. Secondary suites need at least 1.95 m, and 1.85 m under beams and ducts. Minimum heights must be contiguous with the entry.",
+  "details": "For living, dining and kitchen areas, ceilings must be 2,300 mm (about 7 ft 6\u00bd in) over at least 75% of the required area, with 2,100 mm (about 6 ft 10\u00bd in) clear at any point. Bedrooms need 2,300 mm over at least 50% of the area, or 2,100 mm over all of it. Basements need 2,100 mm over at least 75%, reduced to 1,950 mm under beams and ducts. Halls and most other rooms need 2,100 mm. Secondary suites need at least 1.95 m (about 6 ft 5 in), and 1.85 m (about 6 ft 1 in) under beams and ducting. The compliant area must connect to the room entry.",
+  "commonScenarios": [
+   "Finishing a basement as a bedroom or rec room.",
+   "Creating a basement secondary suite.",
+   "Lowering ceilings for ducts."
+  ],
+  "tips": [
+   "For secondary suites, use 1.95 m and 1.85 m, not the table values.",
+   "Keep beams and ducts out of the entry path."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3.2": {
+  "summary": "The ceiling height above and below a mezzanine floor must be at least 2.1 m in all occupancies.",
+  "details": "Both the space above a mezzanine floor and the space below it need a ceiling height of at least 2.1 m (about 6 ft 10\u00bd in). For example, a loft or mezzanine built into a tall room needs 2.1 m clear under the mezzanine floor, and another 2.1 m above it, so the room needs a total height of more than 4.2 m (about 13 ft 9 in) once the floor thickness is included.",
+  "commonScenarios": [
+   "Adding a loft in a tall living room.",
+   "Building a mezzanine in a workshop or shop."
+  ],
+  "tips": [
+   "Include the floor thickness when calculating total height.",
+   "Check heights before framing the mezzanine."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3.3": {
+  "summary": "Storage garages must have at least 2 m clear height.",
+  "details": "The clear height inside a storage garage must be at least 2 m (about 6 ft 7 in). Clear height means the space actually free of obstructions, so beams, garage door tracks, ducts and lights that hang down reduce it. For example, if you install a garage door opener rail or a beam lower than 2 m, the clear height is measured at that low point.",
+  "commonScenarios": [
+   "Building a new garage.",
+   "Adding hanging storage or a lift in a garage."
+  ],
+  "tips": [
+   "Account for hanging items when planning height.",
+   "Check clearance where the door tracks run."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3A.1": {
+  "summary": "Living areas in dwelling units must be at least 13.5 m2, or 11 m2 where the living space is combined with kitchen and dining and the unit sleeps no more than two people.",
+  "details": "The living area in a dwelling unit, separate or combined with other spaces, must be at least 13.5 m2 (about 145 sq ft). Where the living space is combined with a kitchen and dining area and the unit sleeps no more than two persons, the living area alone must be at least 11 m2 (about 118 sq ft). For example, a bachelor suite with one bed and an open kitchen/living layout can use the 11 m2 figure for the living portion.",
+  "commonScenarios": [
+   "Designing a bachelor or one-bedroom suite.",
+   "Planning a new house living room."
+  ],
+  "tips": [
+   "Check how many people the unit sleeps before using 11 m2.",
+   "Measure to finished walls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3B.1": {
+  "summary": "A dining space combined with other space must be at least 3.25 m2; a separate dining room must be at least 7 m2.",
+  "details": "A dining space combined with other space must have an area of at least 3.25 m2 (about 35 sq ft). A dining room that is a separate room must be at least 7 m2 (about 75 sq ft). For example, a dining nook in an open kitchen needs 3.25 m2 of its own area, while a closed dining room needs 7 m2, such as about 2.6 m by 2.7 m.",
+  "commonScenarios": [
+   "Adding a dining area to a kitchen layout.",
+   "Planning a formal dining room."
+  ],
+  "tips": [
+   "Show the dining area clearly on plans.",
+   "Do not count the kitchen floor towards it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3C.1": {
+  "summary": "Kitchens must be at least 4.2 m2 including base cabinets, or 3.7 m2 where the unit sleeps no more than two people.",
+  "details": "A kitchen area, separate or combined with other space, must be at least 4.2 m2 (about 45 sq ft) including the floor area under base cabinets. In units sleeping no more than two people, the minimum is 3.7 m2 (about 40 sq ft). For example, a 2 m by 2.1 m kitchen just meets the 4.2 m2 rule, and cabinets count towards the area.",
+  "commonScenarios": [
+   "Planning a small kitchen in a house.",
+   "Designing a studio apartment kitchen."
+  ],
+  "tips": [
+   "Include the cabinet footprint in the area.",
+   "Use the 3.7 m2 figure only for units sleeping one or two."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3D.1": {
+  "summary": "Bedrooms in dwelling units must be at least 7 m2, or 6 m2 where built-in cabinets are provided, subject to the master and combination bedroom articles.",
+  "details": "A bedroom must be at least 7 m2 (about 75 sq ft) without built-in cabinets, or 6 m2 (about 65 sq ft) with them. Articles 9.5.3D.2 and 9.5.3D.3 give different figures for the master bedroom and for combination bedroom spaces. For example, a bedroom measuring 2.5 m by 2.8 m has 7 m2 and meets the minimum without built-ins. Closets don't count towards the area.",
+  "commonScenarios": [
+   "Adding a bedroom to a basement.",
+   "Designing bedrooms in a new house."
+  ],
+  "tips": [
+   "Measure to finished walls and exclude closets.",
+   "Plan for a larger bedroom if only one meets the master size."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3D.2": {
+  "summary": "At least one bedroom in each dwelling unit must be at least 9.8 m2, or 8.8 m2 with built-in cabinets, unless it is a combination bedroom.",
+  "details": "At least one bedroom in every dwelling unit must have an area of 9.8 m2 (about 105 sq ft) where built-in cabinets are not provided, or 8.8 m2 (about 95 sq ft) where they are. The exception is Article 9.5.3D.3 for combination bedrooms. For example, a three-bedroom house needs one bedroom at 9.8 m2, such as about 3.1 m by 3.2 m, with the other bedrooms meeting the standard minimum.",
+  "commonScenarios": [
+   "Designing the primary bedroom of a new house.",
+   "Renovating a floor plan and shrinking bedrooms."
+  ],
+  "tips": [
+   "Make sure at least one bedroom clears the larger minimum.",
+   "Use built-in cabinets only if you really install them."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3D.3": {
+  "summary": "Bedroom spaces combined with other spaces in dwelling units must be at least 4.2 m2.",
+  "details": "Where a bedroom is a space combined with other space, as in a studio, it needs an area of at least 4.2 m2 (about 45 sq ft). For example, a sleeping alcove in a one-room suite needs about 4.2 m2 for the sleeping area. This is lower than the 7 m2 for a separate bedroom, but the combination rules in Article 9.5.1.2 must also be met.",
+  "commonScenarios": [
+   "Sleeping alcove in a studio suite.",
+   "Open-plan small unit."
+  ],
+  "tips": [
+   "Make sure the alcove opening meets the combination room rule.",
+   "Show the sleeping area clearly on plans."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3D.4": {
+  "summary": "Sleeping rooms outside dwelling units must provide at least 7 m2 per person for single occupancy and 4.6 m2 per person for multiple occupancy.",
+  "details": "For sleeping rooms that are not in dwelling units, such as rooms in a rooming house, the minimum is 7 m2 (about 75 sq ft) for one person and 4.6 m2 (about 49\u00bd sq ft) per person when more than one person sleeps there. For example, a rented room for one person needs 7 m2, and a shared room for two needs 9.2 m2 (about 99 sq ft).",
+  "commonScenarios": [
+   "Rooms in a rooming house.",
+   "Shared sleeping rooms in a small residence."
+  ],
+  "tips": [
+   "Calculate per person for shared rooms.",
+   "Confirm the occupancy before design."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3D.5": {
+  "summary": "Recreational camps need at least 3.72 m2 of sleeping area per camper, or 2.79 m2 per camper with double or triple-tier bunks.",
+  "details": "Sleeping quarters in recreational camps must provide at least 3.72 m2 (about 40 sq ft) per camper. If double or triple tier bunks are used, the minimum is 2.79 m2 (about 30 sq ft) per camper. For example, a bunk cabin for 8 campers with two-tier bunks needs at least 22.3 m2 (about 240 sq ft).",
+  "commonScenarios": [
+   "Planning a bunk cabin at a camp.",
+   "Designing sleeping quarters for a youth camp."
+  ],
+  "tips": [
+   "Calculate area by total number of campers.",
+   "Use the lower figure only with tiered bunks."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3D.6": {
+  "summary": "Camps housing workers need at least 3.72 m2 per employee in every sleeping room.",
+  "details": "Each room used for sleeping in a worker camp must have at least 3.72 m2 (about 40 sq ft) per employee. Unlike recreational camps, this article gives no lower figure for bunk beds. For example, a room for 4 workers needs at least 14.9 m2 (about 160 sq ft).",
+  "commonScenarios": [
+   "Bunkhouse for seasonal workers.",
+   "Temporary worker camp."
+  ],
+  "tips": [
+   "Count every worker assigned to the room.",
+   "Plan room sizes before ordering bunks or trailers."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3E.1": {
+  "summary": "In a unit sleeping no more than two people, combined living, dining, bedroom and kitchen space must total at least 13.5 m2, regardless of the separate minimums.",
+  "details": "Despite the individual minimums, when living, dining, bedroom and kitchen spaces are all combined in a dwelling unit sleeping no more than two people, the combined area need only be at least 13.5 m2 (about 145 sq ft). For example, a small studio or bachelor unit with one open room can be designed to this total instead of meeting each space's minimum separately.",
+  "commonScenarios": [
+   "Studio or bachelor suite.",
+   "Very small apartment unit."
+  ],
+  "tips": [
+   "Count only the combined space.",
+   "Bathroom and closets are still separate requirements."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3F.1": {
+  "summary": "Every dwelling unit needs an enclosed space big enough for a toilet, sink and bathtub or shower.",
+  "details": "Each dwelling unit must have an enclosed space sized to hold a water closet (toilet), lavatory (sink) and a bathtub or shower stall. The article gives no minimum dimensions. For example, when converting a closet or storage room into a bathroom, make sure the room can physically hold all three fixtures with enough room to use them.",
+  "commonScenarios": [
+   "Adding a bathroom to a small unit.",
+   "Converting a closet to a bathroom."
+  ],
+  "tips": [
+   "Draw fixtures to scale on plans.",
+   "Check plumbing code clearances for fixtures."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.3F.2": {
+  "summary": "Every room containing a toilet in a dwelling unit must have a door.",
+  "details": "A door is required on each room containing a water closet in a dwelling unit. For example, you cannot build a toilet in an open alcove of a bedroom or hallway without a door. The article does not say what type of door or its size, as that is set elsewhere, such as in Section 9.5.5.",
+  "commonScenarios": [
+   "Adding a toilet in a basement.",
+   "Planning an ensuite bath."
+  ],
+  "tips": [
+   "Include the door in your layout.",
+   "Check door size rules for bathrooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.4.1": {
+  "summary": "Hallways in dwelling units must be at least 860 mm wide, or 710 mm where only bedrooms and bathrooms are at the far end and a second exit is provided as described.",
+  "details": "The unobstructed width of a hallway in a dwelling unit must be at least 860 mm (about 34 in). It can be 710 mm (about 28 in) where only bedrooms and bathrooms are at the end farthest from the living area, and a second exit is provided either in the hallway near that end or in each bedroom served by the hallway. For example, a short bedroom hall in a small house can be 710 mm if each bedroom has an egress window door or a second exit.",
+  "commonScenarios": [
+   "Designing a bedroom hallway.",
+   "Renovating a narrow hallway."
+  ],
+  "tips": [
+   "Measure unobstructed width, not framing.",
+   "Check second exit provisions before using the narrow width."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.5.1": {
+  "summary": "Doorways in dwelling units and houses with secondary suites must fit the door sizes in Table 9.5.5.1. Secondary suite doorways must fit doors at least 1,890 mm high where ceiling height meets Sentence 9.5.3.1(2).",
+  "details": "Doorways within dwelling units, and within houses with a secondary suite including common spaces, must fit at least the door sizes in Table 9.5.5.1. Some entries list a minimum height of 1,980 mm (about 6 ft 6 in), for example utility rooms, walk-in closets and bathrooms. The width values are blank in the source table, so none are given here. Doorways within secondary suites must fit swing or folding doors at least 1,890 mm (about 6 ft 2\u00bd in) high where the ceiling height meets Sentence 9.5.3.1(2). Articles 9.5.5.3, 9.9.6.2 and 9.9.6.3 also affect this.",
+  "commonScenarios": [
+   "Framing doors in a new house.",
+   "Basement suite with lower ceilings."
+  ],
+  "tips": [
+   "Check the full table for door widths.",
+   "Use the secondary suite height only inside the suite."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.5.2": {
+  "summary": "Doors to public water closet rooms must be at least 810 mm wide and 2,030 mm high.",
+  "details": "Doors to public water closet rooms must be at least 810 mm (about 32 in) wide and 2,030 mm (about 80 in, or 6 ft 8 in) high. For example, a small shop or office with a public washroom needs a door at least this size, which is a typical 32-inch by 80-inch door.",
+  "commonScenarios": [
+   "Public washroom in a small store.",
+   "Customer washroom in an office."
+  ],
+  "tips": [
+   "Order a door that meets both width and height.",
+   "Check hardware doesn't reduce the opening."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.5.5.3": {
+  "summary": "Where a barrier-free path leads into a residential suite, bathroom and same-level bedroom doorways need 760 mm clear (810 mm if the corridor is under 1,060 mm wide) with the door open.",
+  "details": "When a barrier-free path of travel under Section 3.8 leads into a residential suite and a bathroom in the suite is at the entrance level, the doorway to that bathroom and to each bedroom on that level needs a clear width with the door open of at least 760 mm (about 30 in) if the corridor or space serving it is at least 1,060 mm (about 41\u00be in) wide. If the corridor is narrower than 1,060 mm, it needs at least 810 mm (about 32 in).",
+  "commonScenarios": [
+   "Barrier-free suite in a small apartment building.",
+   "Designing bathroom doors for accessible units."
+  ],
+  "tips": [
+   "Measure clear width with the door open, not the door size.",
+   "Use offset hinges to gain clear width."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

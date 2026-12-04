@@ -1,0 +1,145 @@
+{
+ "9.1.1.1": {
+  "summary": "Part 9 applies as described in Subsection 1.3.3 of Division A. That subsection, not this article, sets out which buildings Part 9 covers.",
+  "details": "This article is a pointer. It does not list building sizes or uses itself. To find out whether your project falls under Part 9 (the part for houses and small buildings), you have to read Subsection 1.3.3 of Division A, which is not reproduced here. For example, a homeowner planning a new house or an addition would look there first to confirm that Part 9 is the right set of rules, rather than the larger-building rules in Part 3.",
+  "commonScenarios": [
+   "Deciding whether a new house or addition is covered by Part 9 or Part 3.",
+   "A small builder checking which Code Part applies before starting design."
+  ],
+  "tips": [
+   "Read Subsection 1.3.3 of Division A before starting design to confirm which Part applies.",
+   "If the building is borderline, ask your local building department early."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.2": {
+  "summary": "Signs must meet the requirements in Section 3.15.",
+  "details": "This article sends you to Section 3.15 for any sign rules. Part 9 itself does not set sign requirements, and the details of Section 3.15 are not included here. For example, a small commercial building covered by Part 9 that gets a new sign would be checked against Section 3.15, not against anything in Part 9. Check with your building department on whether your sign needs a permit.",
+  "commonScenarios": [
+   "Adding a sign to a small shop or office building.",
+   "Replacing a sign on a building otherwise built under Part 9."
+  ],
+  "tips": [
+   "Read Section 3.15 before ordering a sign.",
+   "Ask your municipality whether a sign permit is needed in addition to the Code check."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.3": {
+  "summary": "Self-service storage buildings must meet the requirements in Section 3.10.",
+  "details": "If you are building a self-service storage building (the rent-a-unit type), Part 9 does not set the rules. This article sends you to Section 3.10, whose contents are not included here. For example, a small builder planning a row of storage units on a rural lot would design to Section 3.10 rather than only following the house-oriented rules in Part 9.",
+  "commonScenarios": [
+   "Building a drive-up storage facility with rental units.",
+   "Converting a barn or warehouse into rentable storage units."
+  ],
+  "tips": [
+   "Get Section 3.10 in hand at the start of design.",
+   "Do not assume the house rules in Part 9 cover storage facilities on their own."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.4": {
+  "summary": "Tents must meet Subsection 3.14.1, and air-supported structures must meet Subsection 3.14.2.",
+  "details": "Tents and air-supported structures (buildings held up by air pressure, like some sports domes) are not designed under Part 9 rules. Tents go to Subsection 3.14.1 and air-supported structures go to Subsection 3.14.2. The requirements in those subsections are not included here. For example, a business setting up a large tent for a seasonal event would look at Subsection 3.14.1 for the rules.",
+  "commonScenarios": [
+   "Putting up a large event or sales tent.",
+   "Installing an air-supported cover over a tennis court or sports field."
+  ],
+  "tips": [
+   "Check Subsection 3.14.1 or 3.14.2 before buying or erecting the structure.",
+   "Ask your building department whether a permit applies to temporary tents."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.5": {
+  "summary": "If a building is built close to existing above-ground electrical conductors, Subsection 3.1.20 applies.",
+  "details": "When you build near existing overhead power lines, Part 9 hands the question to Subsection 3.1.20. The distances and limits are in that subsection, and are not given here. For example, if you plan an addition or a new house on a lot with a power line running close to the proposed wall, check Subsection 3.1.20 early, because the line location can affect where the building can go.",
+  "commonScenarios": [
+   "Building an addition under an existing overhead hydro line.",
+   "Siting a new house on a lot crossed by power lines."
+  ],
+  "tips": [
+   "Mark overhead lines on your site plan before finalizing the layout.",
+   "Contact the utility early if the building will be close to its lines."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.6": {
+  "summary": "Subsection 3.7.6 applies to all food premises.",
+  "details": "If any part of your project is a food premises, such as a restaurant, takeout counter or commercial kitchen, Subsection 3.7.6 applies on top of the rest of the Code. The content of that subsection is not included here. For example, a small builder fitting out a caf\u00e9 in a small building would check Subsection 3.7.6 in addition to the Part 9 requirements.",
+  "commonScenarios": [
+   "Opening a small caf\u00e9 or takeout shop.",
+   "Renovating a space into a commercial kitchen."
+  ],
+  "tips": [
+   "Read Subsection 3.7.6 before laying out the kitchen and service areas.",
+   "Check local health unit requirements as well, which are separate from this Code."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.7": {
+  "summary": "In Elliot Lake, Faraday Township and Hyman Township, buildings must be built so annual average radon 222 stays at or below 200 Bq/m3 of air inside.",
+  "details": "In three designated areas, the City of Elliot Lake, the Township of Faraday (Hastings County) and the geographic Township of Hyman (Sudbury District), a building must also be designed and built so radon 222 does not exceed an annual average of 200 Bq/m3. The radon decay products must stay at or below 0.02 working levels. This is in addition to all other requirements. For example, a new house in Elliot Lake needs a radon-control design, not just the standard details. Outside these areas this article does not impose a radon limit.",
+  "commonScenarios": [
+   "Building a new house in Elliot Lake.",
+   "Designing an addition in the Township of Faraday or Hyman."
+  ],
+  "tips": [
+   "Confirm your lot falls inside one of the three named areas.",
+   "Talk to your building department about radon-control details before drawings are finished."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.8": {
+  "summary": "Buildings on flood plains must be designed to withstand water pressure from flooding and must keep exits and escape routes usable during a flood.",
+  "details": "If you build on a flood plain, the structure has to be designed using good engineering practice to resist the vertical and horizontal pressure of floodwater. It also has to include floodproofing so exits and means of egress (the routes people use to get out) keep working during flooding. For example, a house on a flood plain lot needs a design that deals with water loads on foundation walls and still allows a safe way out when water is high. The article gives no numeric values.",
+  "commonScenarios": [
+   "Building a new house on a lot in a regulated flood plain.",
+   "Adding to a house near a river or creek."
+  ],
+  "tips": [
+   "Involve an engineer early, since the article calls for good engineering practice.",
+   "Check with your conservation authority about flood plain rules, which are separate from the Code."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.9": {
+  "summary": "A manufactured building is deemed to comply if built to CSA Z240.2.1 (sections not wider than 4.88 m) or CSA A277. Site installation and outside-built components must still meet the Code.",
+  "details": "A manufactured building is treated as complying if it is built to CSA Z240.2.1, when built in sections no wider than 4.88 m (about 16 ft), or to CSA A277. Either standard works for the building itself, subject to the exceptions in Sentence 12.2.1.2(2), which is not included here. The Code still applies to building components made away from the place of manufacture and to installing such buildings on site. For example, a modular home bought from a factory still needs its foundation and site connections to meet the Code.",
+  "commonScenarios": [
+   "Buying a factory-built modular home and placing it on a foundation.",
+   "Using prefabricated wall panels or modules assembled on site."
+  ],
+  "tips": [
+   "Ask the manufacturer for the certification label and standard it was built to.",
+   "Plan for Code-compliant foundation and site work, which is not covered by the factory approval."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.10": {
+  "summary": "Public pools must meet Section 3.11 and public spas must meet Section 3.12.",
+  "details": "Public pools and public spas have their own rules in Sections 3.11 and 3.12, which are not included here. Part 9 does not set these requirements. For example, a small hotel or apartment building adding a pool for guests would follow Section 3.11, and a spa open to the public would follow Section 3.12. These rules are about public facilities, not a private backyard pool.",
+  "commonScenarios": [
+   "A small hotel or condo adding a pool for residents or guests.",
+   "A fitness business installing a public spa."
+  ],
+  "tips": [
+   "Check whether your pool counts as public before designing it.",
+   "Get Sections 3.11 and 3.12 early, since they affect layout and mechanical systems."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.1.1.11": {
+  "summary": "Shelf and rack storage systems must meet Section 3.16.",
+  "details": "Shelf and rack storage systems, such as warehouse-style racking, have to meet Section 3.16. Part 9 does not set the details, and Section 3.16 is not included here. For example, a small builder fitting out a warehouse bay with tall storage racks would check Section 3.16 for requirements that may apply to the rack system.",
+  "commonScenarios": [
+   "Installing tall racking in a warehouse or shop.",
+   "Fitting out a small distribution space with shelf storage."
+  ],
+  "tips": [
+   "Read Section 3.16 before purchasing rack systems.",
+   "Ask your building department whether racking needs a permit."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

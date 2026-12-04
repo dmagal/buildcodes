@@ -1,0 +1,156 @@
+{
+ "9.12.1.1": {
+  "summary": "Remove topsoil and vegetable matter from unexcavated areas under a building, and keep excavation bottoms free of organic material. In termite areas, also remove stumps, roots and wood debris to at least 300 mm deep.",
+  "details": "Topsoil and plant material rot and settle, so they cannot be left under a building. All topsoil and vegetable matter in unexcavated areas under the building comes out, and the bottom of every excavation must be free of organic material. Where termites are a known local problem, you must also remove all stumps, roots and wood debris from the soil in unexcavated areas under the building to a depth of at least 300 mm (about 12 in). For example, if you are building a slab-on-grade garage, strip the grass and dark topsoil layer across the whole footprint before bringing in fill.",
+  "commonScenarios": [
+   "Stripping sod and topsoil before pouring a garage or addition slab.",
+   "Digging out an old tree stump within a new house footprint.",
+   "Building in a termite-affected municipality where buried wood must come out."
+  ],
+  "tips": [
+   "Walk the excavation bottom before the footing inspection and clear any roots or dark organic soil.",
+   "Ask your building department whether termites are a known problem locally."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.1.2": {
+  "summary": "Excavations must be kept free of standing water.",
+  "details": "Water pooled in an excavation can soften the soil that your footings will bear on and make it hard to see what you are building on. The Code requires that excavations be kept free of standing water. In practice, that means pumping out rain or groundwater, and ideally grading the site so surface water runs away from the hole. For example, if a heavy rain fills your footing trench overnight, pump it out and have any softened soil removed before you place concrete.",
+  "commonScenarios": [
+   "Rain fills a footing trench the night before a concrete pour.",
+   "A high water table seeps into a basement excavation.",
+   "Surface runoff from a neighbouring slope flows into an open dig."
+  ],
+  "tips": [
+   "Keep a sump pump on site during excavation season.",
+   "Cut a small diversion ditch to direct surface water away from the excavation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.1.3": {
+  "summary": "Keep the bottom of excavations from freezing during the entire construction period.",
+  "details": "Frozen ground under a footing can heave or settle when it thaws, so the bottom of an excavation must be kept from freezing throughout construction. The article does not say how to do this. Common practice is to cover the excavation bottom with straw, insulated blankets or tarps, or to place concrete right after the dig is approved. For example, if you dig a foundation in November but cannot pour for a week, cover the excavation bottom so frost does not get in, and have anything frozen removed before pouring.",
+  "commonScenarios": [
+   "Digging a foundation in late fall and delaying the pour.",
+   "A cold snap hits between excavation and footing inspection.",
+   "Winter construction of an addition foundation."
+  ],
+  "tips": [
+   "Schedule excavation close to the footing pour in cold weather.",
+   "Cover exposed trench bottoms at day's end when overnight frost is forecast."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.1.4": {
+  "summary": "Excavate so as not to damage neighbouring property, structures, utilities, roads or sidewalks. Do not place material or equipment where it could endanger the excavation or its supports.",
+  "details": "Digging next to a neighbour's wall, a buried gas line or a city sidewalk can cause damage if it is done carelessly. Excavations must be carried out so that adjacent property, existing structures, utilities, roads and sidewalks are not damaged at any stage of construction. Soil piles, materials and machines also must not be put in or beside the excavation in a way that could weaken it or its supports. For example, parking an excavator or stacking a pile of fill right at the edge of a deep trench can cause the side to collapse, so keep heavy loads back from the edge.",
+  "commonScenarios": [
+   "Digging a foundation close to a neighbour's property line.",
+   "Excavating near buried utilities or a municipal sidewalk.",
+   "Stockpiling soil beside an open basement excavation."
+  ],
+  "tips": [
+   "Locate buried utilities before you dig.",
+   "Keep spoil piles and machines well back from the edge, and shore the excavation where needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.2.1": {
+  "summary": "Excavations for foundations must extend down to undisturbed soil.",
+  "details": "Footings must sit on solid ground that has not been dug up, filled or loosened before. Excavations for foundations must therefore go all the way down to undisturbed soil. If you dig through fill, topsoil or an old backfilled trench, keep going until you reach native ground. For example, if you discover loose fill from an old demolished building where your footing goes, you cannot just place the footing on top of it. It must be dug out to undisturbed soil, or the footing must be designed to deal with it.",
+  "commonScenarios": [
+   "Finding loose fill from a previous structure during footing excavation.",
+   "Over-digging a footing trench and being tempted to backfill it loose.",
+   "Building next to a previously excavated utility trench."
+  ],
+  "tips": [
+   "Have the inspector or engineer confirm the soil at the bottom before you pour footings.",
+   "Never re-fill an over-dug footing area with loose soil."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.2.2": {
+  "summary": "Foundation depth below finished ground must meet Table 9.12.2.2, which depends on soil type, drainage and whether heated space is enclosed. In clay or undefined soil the table gives 1.2 m. Exceptions apply for small accessory buildings and decks.",
+  "details": "The table sets minimum foundation depth by soil type, soil drainage and whether the foundation encloses a heated basement or crawl space. For clay or undefined soil it is 1.2 m (about 4 ft) for heated space, and 1.2 m but not less than frost depth for unheated space. Other soils are listed as no limit or below frost depth. Insulating a foundation so it cuts heat flow to the soil under the footings means using the unheated-space depth. Steps with 1 or 2 risers may rest on ground level. Depths may be reduced where local experience or design supports it. Exceptions cover certain non-masonry buildings meeting a manufactured-home test, and accessory buildings and decks of 1 storey, up to 55 m2 (about 590 sq ft), joists within 600 mm (24 in) of ground; decks must carry no roof and not be attached to another structure.",
+  "commonScenarios": [
+   "Footings for a house on clay soil, where 1.2 m or more applies.",
+   "A freestanding deck under 55 m2 with joists within 600 mm of the ground, which is exempt if it has no roof.",
+   "A small detached shed or garage meeting the accessory building limits."
+  ],
+  "tips": [
+   "Find out the local frost depth from your building department, as the table refers to it without giving a number.",
+   "A deck attached to the house needs extra care: it must not affect the house if it moves."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.3.1": {
+  "summary": "Place backfill so it does not damage the foundation wall, drainage tile, drainage layer, exterior insulation, waterproofing or dampproofing.",
+  "details": "Backfilling is a common time for damage. Heavy equipment dumping soil or rocks against the foundation can crack the wall, crush the weeping tile, tear the dampproofing or waterproofing, or damage exterior insulation or a drainage layer. The Code requires backfill to be placed in a way that avoids damaging any of those. For example, instead of dropping a bucket of clay against a freshly coated basement wall, backfill in layers, use clean material next to the wall, and keep heavy machines back from the foundation.",
+  "commonScenarios": [
+   "Backfilling a basement wall with a coat of dampproofing on it.",
+   "Filling around exterior rigid insulation on a foundation.",
+   "Covering weeping tile at the footing."
+  ],
+  "tips": [
+   "Protect membranes with a drainage board or protection layer before filling.",
+   "Backfill in layers and keep large rocks away from the wall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.3.2": {
+  "summary": "Backfill must be graded so that, after it settles, water does not drain toward the foundation.",
+  "details": "Backfill settles over time, and a slope that looked fine on day one can end up directing rainwater to the house. The Code requires backfill to be graded to prevent drainage toward the foundation after settling. In practice, that means building it up a bit higher than your final grade next to the wall, so that once it has settled it still slopes away. For example, if you backfill an addition in fall, check the grade next spring and add soil where a dip has formed against the wall.",
+  "commonScenarios": [
+   "Finishing grade after backfilling a new foundation.",
+   "A settled trench around an addition creating a low spot at the wall.",
+   "Re-grading after a foundation repair."
+  ],
+  "tips": [
+   "Overfill slightly to allow for settling.",
+   "Recheck the grade after the first heavy rain and top up any low areas."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.3.3": {
+  "summary": "Backfill within 600 mm of the foundation must have no deleterious debris or boulders larger than 250 mm. Backfill must not contain damaging pyritic material or ice-lensing soils, except against certain wall types.",
+  "details": "Within 600 mm (about 24 in) of the foundation, backfill must be free of deleterious debris and of boulders larger than 250 mm (about 10 in) in diameter. More generally, backfill must not contain pyritic material or soil prone to ice lensing in concentrations that could damage the building or the assemblies separating different environments. Ice-susceptible material is allowed in any concentration where the foundation walls are cast-in-place concrete, concrete block insulated on the outside, or concrete block protected from the backfill by a material that works as a slip plane. For example, do not backfill against a block wall with soil full of construction scrap and big rocks.",
+  "commonScenarios": [
+   "Reusing excavated soil with rocks as backfill around a new foundation.",
+   "Backfilling against a poured concrete wall with frost-susceptible silt.",
+   "Choosing between imported granular fill and site soil."
+  ],
+  "tips": [
+   "Screen out large rocks and trash from the first 600 mm of fill next to the wall.",
+   "If your site soil is silty, use a cast-in-place wall or protect block walls as described above."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.3.4": {
+  "summary": "Where a foundation wall needs lateral support, or its concrete has not reached the required strength, brace or support it before backfilling.",
+  "details": "Soil pushes sideways on a foundation wall. If the wall is tall enough that it depends on floor framing or other lateral support, or if the concrete has not yet reached its required strength, it must be braced or supported before backfilling. For example, a basement wall that is meant to be held at the top by the floor joists should not be backfilled until the floor system is in place, or until temporary bracing is installed. Backfilling too early can crack or push in a wall.",
+  "commonScenarios": [
+   "Backfilling a basement wall before the floor deck is installed.",
+   "Backfilling a few days after the pour while concrete is still gaining strength.",
+   "Tall foundation walls in a walkout or sloped lot."
+  ],
+  "tips": [
+   "Install the floor framing and sheathing before backfilling basement walls.",
+   "Ask the concrete supplier or engineer when the wall will be strong enough, or use temporary bracing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.12.4.1": {
+  "summary": "Soil in trenches under footings for sewers and watermains must be compacted by tamping up to the footing base, or filled with concrete of at least 10 MPa.",
+  "details": "When a sewer or water service trench passes beneath a footing, the loose soil in that trench can let the footing settle. The Code requires that the soil in these trenches be compacted by tamping up to the level of the footing base, or that the trench be filled with concrete with a strength of at least 10 MPa (about 1,450 psi) to support the footing. For example, if a new water line goes under the footing of an addition, the trench below the footing should be filled with lean concrete rather than left as loose backfill.",
+  "commonScenarios": [
+   "Running a new sewer lateral under an existing or new footing.",
+   "Installing a water service line before pouring footings.",
+   "Replacing an old pipe beneath a house footing."
+  ],
+  "tips": [
+   "Install services before footings where possible so the trench can be properly filled.",
+   "Tell the concrete supplier you need a 10 MPa minimum lean mix for trench fill."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'A fast, searchable, plain-English guide to the 2024 Ontario Building Code. Find any requirement by section number, topic, or keyword.',
   openGraph: {
     siteName: 'BuildCodes.ca',
-    url: 'https://www.buildcodes.ca',
+    // url is set per page (must equal that page's canonical)
   },
   verification: {
     google: 'BpbgAOMvfibYQWdmOMic6NeYQl4vESnoozRl169joT4',

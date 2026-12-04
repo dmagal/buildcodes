@@ -1,0 +1,200 @@
+{
+ "9.7.1.1": {
+  "summary": "Section 9.7 covers windows, doors and skylights between conditioned space and unconditioned space or the outside, plus main entrance doors. Skylights include unit skylights, roof windows and tubular daylighting devices.",
+  "details": "This Section applies to windows, doors and skylights that separate heated or cooled space from unheated space or the outdoors, and to main entrance doors. Here, \"skylight\" includes unit skylights, roof windows and tubular daylighting devices (sun tunnels), and \"doors\" includes glass in doors and door sidelights. For example, a front door, a basement window, a roof window and a sun tunnel all fall under this Section, while a door between two heated rooms generally does not.",
+  "commonScenarios": [
+   "Replacing windows in a house.",
+   "Installing a new exterior door or sun tunnel."
+  ],
+  "tips": [
+   "Remember sidelights count as part of the door.",
+   "Check which Subsection applies to the product type you choose."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.2.1": {
+  "summary": "Every dwelling unit entrance needs a door. Main entrance doors need a door viewer, transparent glazing in the door, or a sidelight.",
+  "details": "A door must be provided at each entrance to a dwelling unit. The main entrance door must also have a way to see out: a door viewer (peephole), transparent glazing in the door, or a sidelight. For example, a solid steel front door with no window needs a peephole installed, or you can pick a door with a glass insert or add a sidelight beside it.",
+  "commonScenarios": [
+   "Choosing a new front door.",
+   "Adding a basement suite entrance door."
+  ],
+  "tips": [
+   "If your door has no glass, install a viewer.",
+   "Choose a door style with glass if you prefer not to add a viewer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.2.2": {
+  "summary": "This article points to other parts of the Code for doorway sizes, fall protection, exit and egress windows, fire spread, garage doors, flame spread, firefighting access and ventilation windows.",
+  "details": "This article lists where other rules for windows, doors and skylights live. Doorway sizes on a barrier-free path follow Section 9.5. Fall protection at openings follows Article 9.8.8.1. Doors in exits follow Section 9.9, and bedroom egress windows follow Subsection 9.9.10. Fire-spread rules are in Subsection 9.10.12, house-to-garage doors in Article 9.10.13.15, flame spread in Article 9.10.17.1, and firefighting access in Subsection 9.10.20. Ventilation windows follow Article 9.32.2.2. For example, replacing a basement bedroom window means checking Subsection 9.9.10 too.",
+  "commonScenarios": [
+   "Replacing a bedroom window.",
+   "Installing a door between a house and garage."
+  ],
+  "tips": [
+   "Check the linked article for your specific window or door.",
+   "Do not rely on this article alone for egress or fire rules."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.2.3": {
+  "summary": "Residential rooms need minimum unobstructed window glass areas from Table 9.7.2.3, such as 10% of floor area for living rooms and kitchens and 5% for bedrooms, with exceptions for egress windows and live/work units.",
+  "details": "Table 9.7.2.3 sets minimum glass area as a share of the area served. Living and dining rooms need 10%, with or without electric lighting. Bedrooms and other finished rooms need 5%. Kitchens need 10% where there is no electric lighting. Laundry, basement rec rooms and unfinished basements need 4%, and a water-closet room needs 0.37 m2 (about 4 sq ft), both without electric lighting. With electric lighting, windows are not required in those spaces. Unobstructed door or skylight glass counts. If rooms combine under Sentence 9.5.1.2(1), the stricter requirement governs. Article 9.9.10.1 may require more for bedrooms.",
+  "commonScenarios": [
+   "Planning window sizes for a new house.",
+   "Finishing a basement rec room.",
+   "Combining kitchen and living space."
+  ],
+  "tips": [
+   "Calculate window area against floor area for each room.",
+   "Use the stricter value in open-plan combined rooms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.3.1": {
+  "summary": "Windows, doors and skylights between conditioned and unconditioned space must resist rain, wind, air leakage, insects and, where required, forced entry. Storm and sliding doors must have air leakage between 5 and 8.35 m3h/m.",
+  "details": "Closed windows, doors and skylights must keep out rain, resist wind loads, control air leakage, keep out insects and vermin, resist forced entry where required, and be easy to operate when not fixed. Skylights must also resist snow loads. Main entrance doors must control air leakage, resist insects, resist forced entry and be easy to operate. Storm doors and sliding doors must resist wind and have air leakage between 5 and 8.35 m3h/m. You show compliance by meeting Subsections 9.7.4 or 9.7.5 and 9.7.6, or by designing to Part 5.",
+  "commonScenarios": [
+   "Buying a sliding patio door.",
+   "Selecting windows for a new house."
+  ],
+  "tips": [
+   "Choose products that meet the standards in Subsection 9.7.4.",
+   "Ask the manufacturer for air leakage test data on sliding doors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.3.2": {
+  "summary": "Windows, doors and skylights must minimize interior condensation and keep occupants comfortable. Compliance is by Article 9.7.3.3 or Part 5.",
+  "details": "Windows, doors and skylights between conditioned space and the outside must be built and installed to minimize surface condensation on the warm side and to keep occupants comfortable. You show this by meeting Article 9.7.3.3 or by designing to Part 5. For example, a poorly insulated window frame can fog and drip in winter, so choose a product that meets the thermal limits in Article 9.7.3.3.",
+  "commonScenarios": [
+   "Choosing windows for a cold climate.",
+   "Replacing old drafty windows."
+  ],
+  "tips": [
+   "Check the U-value or temperature index on the label.",
+   "Ask your supplier for the product's rating data."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.3.3": {
+  "summary": "Metal frames and sash need a thermal break, with exceptions. Table 9.7.3.3 sets maximum U-value or minimum temperature index by climate, for example 2.0 W/m2K for windows and doors where the January design temperature is -15 to -30\u00b0C.",
+  "details": "Metal window, door and skylight frames and sash must have a thermal break, except vehicular access doors, storm windows and doors, and fire-rated windows and doors. In normal-moisture spaces, Table 9.7.3.3 sets a maximum U-value or minimum temperature index. Where the 2.5% January design temperature is between -15\u00b0C and -30\u00b0C, windows and doors need U of 2.0 W/m2K or less or I of 25 or more, and skylights 3.0. Where colder than -30\u00b0C, windows and doors need U of 1.7 or less or I of 29 or more, and skylights 2.7. High-moisture spaces follow Subsection 5.3.",
+  "commonScenarios": [
+   "Buying aluminum-framed windows.",
+   "Choosing windows for a cold northern location.",
+   "Fitting a pool room or high-humidity area."
+  ],
+  "tips": [
+   "Find your design temperature before picking windows.",
+   "Check that metal frames show a thermal break."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.4.1": {
+  "summary": "Subsection 9.7.4 applies to windows, doors and skylights within the scope of the North American Fenestration Standard AAMA/WDMA/CSA 101/I.S.2/A440.",
+  "details": "This Subsection covers windows, doors and skylights that fall within the scope of the harmonized North American Fenestration Standard (AAMA/WDMA/CSA 101/I.S.2/A440). In practice that means factory-made windows and doors that carry certification to that standard. For example, a typical vinyl window ordered from a manufacturer falls here, while a one-off site-built window may not and would follow Subsection 9.7.5 instead.",
+  "commonScenarios": [
+   "Ordering factory-made replacement windows.",
+   "Buying a pre-hung exterior door."
+  ],
+  "tips": [
+   "Check the product's certification label.",
+   "Use Subsection 9.7.5 if the product is outside the standard's scope."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.4.2": {
+  "summary": "Manufactured and pre-assembled windows, doors and skylights, and their installation, must meet the AAMA/WDMA/CSA 101/I.S.2/A440 standard, the CSA A440S1 supplement, the rest of Subsection 9.7.4, and Subsection 9.7.6.",
+  "details": "Factory-made windows, doors and skylights, and how they are installed, must conform to the North American Fenestration Standard (A440), the Canadian supplement CSA A440S1, the remainder of Subsection 9.7.4, and the applicable parts of Subsection 9.7.6. For example, a window ordered for a house should be labelled to A440 and installed per Subsection 9.7.6.",
+  "commonScenarios": [
+   "Installing manufactured replacement windows.",
+   "Hanging a pre-assembled door unit."
+  ],
+  "tips": [
+   "Keep the label showing the standard until inspection.",
+   "Check installation steps in Subsection 9.7.6."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.4.3": {
+  "summary": "Performance grades are chosen under CSA A440S1 for local conditions and tested to A440. Minimum performance is Performance Class R. Exterior wood doors must meet CAN/CSA-O132.2 and be marked.",
+  "details": "Performance grades must be selected under CSA A440S1 to suit the conditions and location where the product is installed. The product must meet that grade when tested to A440. The minimum level is Performance Class R. Exterior wood doors must conform to CAN/CSA-O132.2 Series and be legibly marked with the manufacturer, the standard, and that they are exterior type. For example, an exposed lakefront house may need a higher grade than a sheltered site, and a wood door without an exterior-type mark may not be accepted.",
+  "commonScenarios": [
+   "Selecting windows for an exposed site.",
+   "Buying an exterior wood door."
+  ],
+  "tips": [
+   "Ask the manufacturer which performance grade suits your location.",
+   "Check the marking on exterior wood doors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.5.1": {
+  "summary": "Windows, doors and skylights outside the A440 standard's scope must meet the rest of Subsection 9.7.5 or 9.7.4, plus 9.7.6, or Part 5. Site-built glass must meet Section 9.6.",
+  "details": "Products that separate conditioned space from outside but fall outside the scope of the A440 standard must meet the rest of this Subsection or Subsection 9.7.4, plus the applicable parts of Subsection 9.7.6, or be designed to Part 5. Glass in site-built windows, doors, door sidelights and skylights must comply with Section 9.6. For example, a custom site-built window with glass you cut locally follows Section 9.6 for glass and Subsection 9.7.6 for installation.",
+  "commonScenarios": [
+   "Building a custom window on site.",
+   "Using unusual or custom-made door units."
+  ],
+  "tips": [
+   "Check Section 9.6 for glass type and size.",
+   "Consider Part 5 design for unusual units."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.5.2": {
+  "summary": "Swinging dwelling entrance doors need solid-core or stile-and-rail wood at least 45 mm thick, a 5-pin deadbolt with a 25 mm bolt throw, and secured hinges, strikeplates and blocking, unless they meet ASTM F476 Grade 10.",
+  "details": "This applies to swinging dwelling entrance doors, doors from a dwelling to an attached garage, and doors from a storage garage into a dwelling. Wood doors must be solid core or stile-and-rail, at least 45 mm (about 1\u00be in) thick, with stile-and-rail panels at least 19 mm (about \u00be in) thick and covering no more than half the door. Doors need a deadbolt with at least 5 pins and a bolt throw of at least 25 mm (1 in). Hinge screws, strikeplate screws and blocking requirements are set out, and outswing doors need non-removable hinge pins. A door assembly rated ASTM F476 Grade 10 or better is exempt from most of these.",
+  "commonScenarios": [
+   "Installing a new front door.",
+   "Upgrading a door from the garage to the house.",
+   "Replacing a hollow-core exterior door."
+  ],
+  "tips": [
+   "Use 25 mm screws in hinges and 30 mm into solid wood at strikeplates.",
+   "Add solid blocking at lock height beside the door frame."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.5.3": {
+  "summary": "In dwelling units, windows with any part within 2 m of adjacent ground must meet forced-entry resistance under Clause 5.3.6 of the A440 standard.",
+  "details": "Any window in a dwelling unit that has any part located within 2 m (about 6 ft 7 in) of adjacent ground level must meet the forced-entry resistance requirements in Clause 5.3.6 of the North American Fenestration Standard (A440). For example, basement windows and main floor windows at ground level need to be rated for this, but second-storey windows well above the ground generally are not covered by this article.",
+  "commonScenarios": [
+   "Installing basement windows.",
+   "Replacing ground-floor windows."
+  ],
+  "tips": [
+   "Ask the manufacturer for a forced-entry rating.",
+   "Measure from the adjacent ground to the highest part of the window."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.6.1": {
+  "summary": "Installation must follow CSA A440.4, with treated plywood shims allowed and Section 9.27 weather protection applying. Pre-assembled units follow manufacturer instructions, and windows, doors and skylights must be sealed to air barriers.",
+  "details": "Windows, doors and skylights must be installed to CSA A440.4. Shims may be treated plywood, and rain protection of walls and roofs around the openings must also meet Section 9.27. Factory-made units and field-assembled window and door combinations follow the manufacturer's instructions. The unit must be sealed to the air barrier. For example, when replacing a window, tape or seal the air barrier membrane to the window frame so that wall air leakage doesn't bypass it.",
+  "commonScenarios": [
+   "Replacing windows in an existing wall.",
+   "Installing a new skylight."
+  ],
+  "tips": [
+   "Follow the manufacturer's installation guide and keep a copy.",
+   "Seal the air barrier to the frame before trim goes on."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.7.6.2": {
+  "summary": "Insulating glass sealants must be compatible, flashing must meet Articles 9.27.3.7 and 9.27.3.8, sealants go between frames or trim and cladding per 9.27.4, and aluminum touching masonry or stucco needs an alkali-resistant coating.",
+  "details": "The sealant that holds the glass to the sash in an insulating glass unit must be compatible with the edge seal. Flashing must meet Articles 9.27.3.7 and 9.27.3.8. Sealants go between window frames or trim and exterior cladding or masonry per Subsection 9.27.4. Unfinished aluminum frames or parts in contact with the edges of masonry, concrete, stucco or plaster need an alkali-resistant coating. For example, an aluminum window set in a stucco wall needs the frame edges coated or protected.",
+  "commonScenarios": [
+   "Installing aluminum windows in stucco.",
+   "Flashing windows in a new wall."
+  ],
+  "tips": [
+   "Use compatible sealants from the window manufacturer.",
+   "Coat unfinished aluminum before stucco work."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

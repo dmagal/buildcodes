@@ -1,0 +1,408 @@
+{
+ "3.8.1.1": {
+  "summary": "Section 3.8 applies to all buildings except houses, duplexes, triplexes, townhouses, small rooming houses, Group F Division 1 buildings, buildings not occupied daily or full time, and workers' camps.",
+  "details": "Barrier-free design applies by default. The excluded buildings are detached and semi-detached houses, houses with a secondary suite, duplexes, triplexes, townhouses, row houses, boarding or rooming houses with fewer than 8 boarders or roomers, Group F Division 1 (high-hazard industrial) buildings, buildings not intended to be occupied on a daily or full-time basis (such as automatic telephone exchanges, pumphouses and substations), and camps for housing workers. Apartment buildings, offices, restaurants, schools and shops are all covered. For example, a stacked-apartment building is covered, but a row of townhouses is not.",
+  "commonScenarios": [
+   "An apartment building, which falls under 3.8.",
+   "A row of townhouses, which is excluded.",
+   "A utility substation that is not occupied daily, which is excluded."
+  ],
+  "tips": [
+   "Check the exclusion list before assuming a small building is exempt; a rooming house with 8 or more roomers is covered.",
+   "Other 3.8 articles may still limit what is required inside a covered building."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.1.2": {
+  "summary": "Pedestrian entrances to a barrier-free storey must be barrier-free (except service entrances) and connect to a barrier-free exterior path. Separate shops and restaurants also need at least one barrier-free entrance.",
+  "details": "All pedestrian entrances to a barrier-free storey, except service entrances, must be barrier-free and connect to an exterior barrier-free path under 3.8.2.2.(1), apart from the exception in 3.13.8.1.(2). A separate assembly, business and personal services, or mercantile suite on the first storey (or an accessible storey) that has no access to the rest of the building needs at least one barrier-free entrance of its own. The entrance must meet 3.8.3.3 and lead from sidewalk level or a ramp from a sidewalk; if it has several doorways, only one need meet 3.8.3.3. Walkways or bridges linking two barrier-free storeys in different buildings must also be barrier-free. Example: a street-front restaurant in a mixed-use building.",
+  "commonScenarios": [
+   "A street-front restaurant in a mixed-use building.",
+   "An office tower main entrance with several doors.",
+   "A pedestrian bridge between two buildings."
+  ],
+  "tips": [
+   "Make at least one door at each entrance meet 3.8.3.3, with its power operator.",
+   "Check that the sidewalk connection itself is barrier-free, not just the door."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.1.3": {
+  "summary": "A barrier-free path must be at least 1 100 mm (about 43 in) wide, with firm, slip-resistant surfaces and openings no larger than 13 mm (about 1/2 in). Paths narrower than 1 600 mm need 1 800 mm turning spaces every 30 m or less.",
+  "details": "Barrier-free paths of travel need an unobstructed width of at least 1 100 mm (about 43 in), except where 3.8.3 allows otherwise. Surfaces must be stable, firm and slip-resistant, with no opening passing a sphere over 13 mm (about 1/2 in), elongated openings roughly perpendicular to travel, bevels at a maximum 1 in 2 for changes in level up to 13 mm, and sloped floors or ramps for larger changes. Paths under 1 600 mm (about 63 in) wide need a clear 1 800 by 1 800 mm (about 71 in) space at intervals of no more than 30 m (about 98 ft). Where headroom is under 1 980 mm (about 78 in), a barrier with leading edge at or below 680 mm (about 27 in) is needed. Example: an office corridor with a low stair soffit above.",
+  "commonScenarios": [
+   "A corridor 1 400 mm wide in an office needing passing spaces.",
+   "A grated floor in a lobby.",
+   "A low stair soffit over a corridor."
+  ],
+  "tips": [
+   "Show the 1 800 mm turning spaces on the plan if the corridor is under 1 600 mm.",
+   "Use grating with slots perpendicular to travel."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.1.4": {
+  "summary": "If an escalator or inclined moving walk gives access to a floor above or below the entrance level, an interior barrier-free path to that floor must be provided, with signs showing the route.",
+  "details": "Escalators and inclined moving walks do not count as accessible. Where one serves a floor above or below the entrance floor, the building must also provide an interior barrier-free route to that floor, typically an elevator, and signs must indicate the route from the escalator to it. Moving walks that connect areas on the same floor level require a barrier-free path between those areas. For example, a shopping centre with an escalator to the second floor needs a signed elevator route.",
+  "commonScenarios": [
+   "A mall with escalators.",
+   "An airport-style moving walk between concourses.",
+   "A department store."
+  ],
+  "tips": [
+   "Put signs at the escalator pointing to the elevator.",
+   "Do not rely on the escalator as part of the barrier-free route."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.1.5": {
+  "summary": "Controls in a barrier-free path are mounted 900 to 1 100 mm (about 35 to 43 in) high (thermostats and manual stations at 1 200 mm), operable with a closed fist and no more than 22.2 N, and have a clear floor space of 810 by 1 370 mm.",
+  "details": "Occupant-operated controls such as light switches, thermostats and intercoms in a barrier-free path of travel must be mounted 900 to 1 100 mm (about 35 to 43 in) above the floor, except thermostats and manual stations, which are mounted at 1 200 mm (about 47 in). They sit adjacent to and centred on a clear floor space 810 by 1 370 mm (about 32 by 54 in) and must be operable with a closed fist and no more than 22.2 N (manual stations: one hand, no tight grasping, pinching or twisting). Elevator and power door controls have their own rules. Security-system signals that control entry need both audible and visual indication. Example: an intercom panel at a residential building entrance.",
+  "commonScenarios": [
+   "An apartment building intercom.",
+   "A thermostat in an office corridor.",
+   "A light switch in a school classroom entry."
+  ],
+  "tips": [
+   "Specify mounting heights on the electrical drawings.",
+   "Avoid twist or pinch controls."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.1.6": {
+  "summary": "All portions of a barrier-free path of travel must have lighting meeting the illumination level in Sentence 3.2.7.1.(1).",
+  "details": "Every part of a barrier-free path of travel must be lit to the level required by Sentence 3.2.7.1.(1). This article does not restate that level, so look it up in 3.2.7.1 when designing the lighting layout. The rule covers the whole path, not only interior corridors. For example, the accessible route from designated parking to the front entrance of a medical office needs the same lighting consideration as the lobby and the corridor to the washrooms.",
+  "commonScenarios": [
+   "An exterior path from accessible parking.",
+   "An interior accessible corridor.",
+   "A ramp at a building entrance."
+  ],
+  "tips": [
+   "Check the illumination figure in 3.2.7.1.(1).",
+   "Include exterior paths in the lighting layout."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.2.1": {
+  "summary": "A barrier-free path is required from accessible entrances throughout the entrance storey and to all normally occupied floors and rooftop amenity spaces, with listed exceptions. At least 15% of apartment suites need a barrier-free path to key rooms.",
+  "details": "The barrier-free path runs from the required accessible entrances through the entrance storey and into all normally occupied floor areas and rooftop amenity spaces. Exceptions include certain Group B Division 2 or 3 areas, Group C or D floors in buildings of 3 storeys or fewer and 600 m2 (about 6 460 sq ft) or less, duplicated restaurant areas, and some child care areas. Sentence (3) exempts service and mechanical spaces and others, including the floor above or below the entrance in buildings up to 2 storeys, unless that level has a lift, elevator or escalator, is 600 m2 or more, holds facilities integral to the entrance level, or has an assembly area over 100 m2. Fixed-seat assembly seating follows Table 3.8.2.1. In Group C apartment buildings, at least 15% of suites need a barrier-free path to a bedroom, bathroom, kitchen and living space.",
+  "commonScenarios": [
+   "A 6-storey apartment building where 15% of suites are made barrier-free.",
+   "A 2-storey office under 600 m2.",
+   "A 300-seat theatre."
+  ],
+  "tips": [
+   "Work through the exceptions in order; many small buildings qualify for the two-storey exemption.",
+   "Spread the 15% suites across storeys and bedroom counts as Sentences (7) and (8) require."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.2.2": {
+  "summary": "A direct barrier-free path must link barrier-free entrances to accessible parking, passenger loading zones and the public sidewalk. Loading zones need a 2 440 by 7 400 mm access aisle and 3 600 mm clearance.",
+  "details": "A direct barrier-free path is required between a barrier-free entrance and any designated barrier-free parking, any exterior passenger-loading zone, and the public thoroughfare. Parking levels and areas used by wheelchair-accessible vehicles need at least 2 100 mm (about 83 in) of vertical clearance. A loading zone needs an access aisle not less than 2 440 mm wide and 7 400 mm long (about 8 ft by 24 ft) next to the pull-up space, a curb ramp where there are curbs, and 3 600 mm (about 12 ft) of clearance height. In storage garages, each level with barrier-free parking needs a barrier-free path to the parts of the building it serves. Example: a hotel drop-off canopy.",
+  "commonScenarios": [
+   "A hotel drop-off canopy.",
+   "An underground parkade with accessible stalls.",
+   "A medical office with a passenger loading zone."
+  ],
+  "tips": [
+   "Check parkade ramp and duct clearances against 2 100 mm.",
+   "Make sure canopies reach 3 600 mm at the pull-up space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.2.3": {
+  "summary": "Washrooms: provide universal washrooms per Table 3.8.2.3.-A (1 for 1 to 3 storeys, 2 for 4 to 6, 3 for over 6 plus 1 per 3 extra storeys), and barrier-free stalls in regular washrooms per Table 3.8.2.3.-B.",
+  "details": "A universal washroom count applies per building: 1 for 1 to 3 storeys, 2 for 4 to 6 storeys, and 3 for over 6 storeys, plus 1 for each additional 3 storeys over 6. In a required washroom on an accessible storey, barrier-free stalls are needed per Table 3.8.2.3.-B: for 1 to 3 water closets, none if a universal washroom is on the same floor within 45 m (about 148 ft), otherwise 1; 4 to 9, 1; 10 to 16, 2; 17 to 20, 3; 21 to 30, 4; more than 30, 5 plus 1 per additional 10. Extra washrooms must also be barrier-free unless inside residential suites, another is within 45 m, or they are in an isolated suite under 300 m2. Washrooms on non-accessible storeys need an ambulatory stall. Example: an 8-storey office needs 3 universal washrooms.",
+  "commonScenarios": [
+   "An 8-storey office building.",
+   "A restaurant washroom with 6 water closets.",
+   "A 2-storey office with a universal washroom on the ground floor."
+  ],
+  "tips": [
+   "Count storeys for Table A and water closets per washroom for Table B separately.",
+   "Check the 45 m distance along the path of travel."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.2.4": {
+  "summary": "At least 10% of hotel suites, up to a maximum of 20 suites, must be barrier-free, with accessible bathrooms, power-operated entry doors, a door viewer at or below 1 100 mm, and an emergency power outlet if a generator is installed.",
+  "details": "In a hotel, at least 10% of suites need a barrier-free path inside each room and to any balcony required by 3.3.1.7.(2), distributed across accessible storeys. No more than 20 suites need to comply. Their bathrooms follow 3.8.3.12.(1)(a) to (h) and (j), with a 1 200 mm (about 47 in) clear diameter and a conforming tub or shower. Controls follow 3.8.1.5.(1). Entrance doors need a power operator and a door viewer at or below 1 100 mm (about 43 in). Any door to an adjoining suite follows 3.8.3.3.(1) and (3). If a generator supplies emergency power, at least one such suite needs a receptacle marked EMERGENCY POWER OUTLET. Example: a 120-room hotel needs 12 barrier-free suites.",
+  "commonScenarios": [
+   "A 120-room hotel needing 12 suites.",
+   "A 300-room hotel capped at 20.",
+   "Retrofitting a hotel floor."
+  ],
+  "tips": [
+   "Round up carefully and cap at 20 for large hotels.",
+   "Spread suites over storeys and room types."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.1": {
+  "summary": "Signs must mark barrier-free entrances, ramps, washrooms, showers, elevators, parking and listening systems, using the International Symbol of Access. Door signs need visual and tactile forms mounted 1 500 mm (about 59 in) high.",
+  "details": "Visual signs must show barrier-free entrances, ramps, loading zones, washrooms, showers, elevators, parking and assistive listening systems. Washrooms, elevators, telephones and parking use the International Symbol of Access (or Access for Hearing Loss) plus graphics or text. If a washroom is not barrier-free on an accessible storey, signs with visual and tactile information must point to the barrier-free facilities. Signs at doors need the same information in visual and tactile forms, except service space and in-suite doors. Tactile signs have Braille and tactile characters per CSA B651, go on the latch-side wall, are centred 1 500 mm (about 59 in) above the floor and no more than 300 mm (about 12 in) from the door. Directional signs need visual information. Example: signs at a washroom door.",
+  "commonScenarios": [
+   "Signs at a universal washroom door.",
+   "Exit stair door signs.",
+   "A parkade accessible stall sign."
+  ],
+  "tips": [
+   "Mount tactile signs on the latch side, centred 1 500 mm up.",
+   "Check CSA B651 for character details."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.2": {
+  "summary": "Exterior barrier-free walks need a firm, slip-resistant surface at least 1 100 mm (about 43 in) wide with a gradient not over 1 in 20, and 1 980 mm headroom. Curb ramps are allowed for drops up to 200 mm.",
+  "details": "Exterior walks in a barrier-free path need a continuous plane without steps, a firm slip-resistant surface, a width of at least 1 100 mm (about 43 in) and a slope no steeper than 1 in 20; steeper slopes must be ramps. A 1 600 mm wide strip of contrasting texture is needed where the line of travel is level with adjacent surfaces. Headroom is 1 980 mm (about 78 in), and handrails may project 100 mm. A tactile indicator is needed where the walk enters a vehicle area with no curb. Where levels differ by up to 200 mm (about 8 in), a curb ramp at least 1 500 mm (about 59 in) wide may be used, with slopes per Table 3.8.3.2: 1:10 to 1:12 for rises of 75 to 200 mm, 1:8 to 1:10 under 75 mm.",
+  "commonScenarios": [
+   "A sidewalk crossing at a drive aisle.",
+   "A curb ramp at a school entrance.",
+   "A path from parking to a building."
+  ],
+  "tips": [
+   "Use the Table 3.8.3.2 slope that matches the actual curb height.",
+   "Provide the textured strip and indicators at vehicle crossings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.3": {
+  "summary": "Barrier-free doorways need 850 mm (about 33 in) clear width. Entrances and public washroom doors need power operators; closers need 38 N exterior or 22 N interior opening force; latch-side clearances and glass-door contrast strips apply.",
+  "details": "Doorways in a barrier-free path need an 850 mm (about 33 in) clear width with the door open. Hardware must work with a closed fist at 900 to 1 100 mm (about 35 to 43 in). Barrier-free entrance doors, vestibule doors, doors to public washrooms and Group A rooms in apartment buildings need power door operators, with controls at 900 to 1 100 mm and a sign. Closers need no more than 38 N exterior or 22 N interior, with a closing period of at least 3 seconds on interior doors. Latch-side clear space is 600 mm (about 24 in) if the door swings toward you, 300 mm if away. Vestibules need 1 500 mm between doors. Glass doors need a contrasting strip at 1 350 to 1 500 mm. Residential suites have separate bathroom and bedroom door widths. The article has further requirements.",
+  "commonScenarios": [
+   "A lobby door with a push-button operator.",
+   "A public washroom door.",
+   "A frameless glass door."
+  ],
+  "tips": [
+   "Confirm clear width with the door open, not the nominal door size.",
+   "Place operator buttons per 3.8.3.3.(17), including the sign."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.4": {
+  "summary": "Barrier-free ramps need at least 1 000 mm (about 39 in) between handrails, a maximum slope of 1 in 12, 1 700 by 1 700 mm level areas at top and bottom, and a landing at least every 9 m (about 30 ft) of run.",
+  "details": "A ramp in a barrier-free path needs at least 1 000 mm (about 39 in) between handrails and a maximum gradient of 1 in 12. A 1 700 by 1 700 mm (about 67 in) level area is needed at top and bottom and at doors on the ramp. A level area at least 1 700 mm long is needed at no more than 9 m (about 30 ft) intervals and at turns of 90 degrees or more. Handrails go on both sides, with walls or guards at least 1 070 mm high, a 50 mm curb where open, and an intermediate handrail if wider than 2 200 mm. Anything steeper than 1 in 20 is designed as a ramp. Seating-aisle ramps are partly exempt. The article has more detail, and part of the handrail clause is cut off in the source.",
+  "commonScenarios": [
+   "An entrance ramp to a clinic.",
+   "A ramp with a 90-degree turn.",
+   "A seating-aisle ramp in an assembly hall."
+  ],
+  "tips": [
+   "A 600 mm rise needs at least 7.2 m of run at 1 in 12, plus landings.",
+   "Add landings every 9 m."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.5": {
+  "summary": "Passenger elevating devices in a barrier-free path must meet CSA B355, have a clear floor of at least 1 500 by 1 000 mm (about 59 by 39 in), and entry doors or gates 850 or 1 000 mm wide.",
+  "details": "A platform lift or similar passenger elevating device in a barrier-free path must conform to CSA B355. The clear floor space must be at least 1 500 mm long by 1 000 mm wide (about 59 by 39 in). Entry doors or gates must be at least 850 mm (about 33 in) clear if on the short side, or 1 000 mm (about 39 in) if at either end of the long side. For example, a vertical platform lift serving a small raised stage or a mezzanine in a school gym must meet these dimensions.",
+  "commonScenarios": [
+   "A platform lift to a school stage.",
+   "A lift at a split-level entrance.",
+   "A lift in a renovated heritage building."
+  ],
+  "tips": [
+   "Check the gate width based on which side of the platform the gate is on.",
+   "Confirm CSA B355 compliance with the supplier."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.6": {
+  "summary": "Wheelchair spaces must be at least 900 mm (about 35 in) wide and 1 525 mm (side entry) or 1 220 mm (front or rear entry) long, with companion seats. Fixed-seat venues also need wheelchair and mobility device storage.",
+  "details": "Wheelchair spaces required by Table 3.8.2.1 are clear and level, at least 900 mm wide and 1 525 mm (about 60 in) long for side approach or 1 220 mm (about 48 in) for front or rear approach. At least two spaces must be side by side, with a companion seat beside each group or single space. They must adjoin a barrier-free path without blocking egress, and offer a choice of viewing locations with a clear view. Adaptable seats need a removable armrest on the path side. Storage of at least 810 by 1 370 mm (about 32 by 54 in) is needed: one space up to 200 fixed seats, two over 200, on the same level near the spaces. Example: a 300-seat auditorium.",
+  "commonScenarios": [
+   "A 300-seat auditorium.",
+   "A school gym with bleachers.",
+   "A restaurant with a fixed-seat lounge."
+  ],
+  "tips": [
+   "Spread spaces around the room rather than at one location.",
+   "Count seats first to use Table 3.8.2.1."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.7": {
+  "summary": "Assembly buildings need an assistive listening system covering the whole seating area in classrooms, auditoria, meeting rooms and theatres over 100 m2 (about 1 076 sq ft), plus equipped service counters.",
+  "details": "In assembly occupancy buildings, every classroom, auditorium, meeting room and theatre over 100 m2 (about 1 076 sq ft) must have an assistive listening system covering the entire seating area. At each location where the public is served at counters in assembly buildings, at least one counter needs an assistive listening system or adaptive technology, and an amplification system where a barrier such as a glass screen is present. They must allow clear communication. Example: a 150 m2 conference room in a community centre.",
+  "commonScenarios": [
+   "A 150 m2 meeting room.",
+   "A theatre.",
+   "A ticket counter behind a glass screen."
+  ],
+  "tips": [
+   "Cover the whole seating area, not just front rows.",
+   "Add amplification where there is glazing at counters."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.8": {
+  "summary": "The source text for water closet stalls is incomplete; it shows a stall needing a 1 500 mm (about 59 in) turning space and the same clear floor space in front. The rest of the article is missing.",
+  "details": "Only part of this article is available in the data: barrier-free stalls in washrooms under 3.8.2.3.(3) or (4) need a clear turning space of at least 1 500 mm (about 59 in) in diameter within the stall and a clear floor space of the same size in front. Other requirements, such as grab bars and transfer space, are referenced by other articles but not shown. Check the official code text.",
+  "commonScenarios": [
+   "Designing a barrier-free stall in an office washroom.",
+   "Checking a universal washroom layout.",
+   "Reviewing a school washroom."
+  ],
+  "tips": [
+   "Read the full article in the official code.",
+   "Check the 1 500 mm circles on the plan."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.9": {
+  "summary": "Barrier-free water closets need a seat 430 to 485 mm (about 17 to 19 in) high, an automatic flush or control at 500 to 900 mm (about 20 to 35 in) operable by closed fist at 22.2 N, and a back support if no lid or tank.",
+  "details": "A barrier-free water closet must have its seat between 430 and 485 mm (about 17 to 19 in) above the floor. It must flush automatically or have a control between 500 and 900 mm (about 20 to 35 in), on the transfer side, operable with a closed fist and no more than 22.2 N. A back support is needed where there is no seat lid or tank. Example: a wall-hung toilet in a school washroom must be mounted so that the seat falls within the 430 to 485 mm range.",
+  "commonScenarios": [
+   "A wall-hung toilet in a school.",
+   "A universal washroom.",
+   "A hospital accessible stall."
+  ],
+  "tips": [
+   "Check seat height with the seat installed.",
+   "Put the flush control on the transfer side."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.10": {
+  "summary": "If a washroom has more than one urinal, at least one must have its rim no more than 430 mm (about 17 in) high, 800 mm clear floor width, no step, an easy flush control, and grab bars on each side.",
+  "details": "Where more than one urinal is provided, at least one needs a rim not higher than 430 mm (about 17 in), an 800 mm (about 31 in) wide clear floor space centred on it and free of privacy screens, and no step in front. It flushes automatically or has a control at 900 to 1 100 mm operable by closed fist at 22.2 N. Vertical grab bars each side, at least 600 mm long and centred 1 000 mm above the floor, within 380 mm of the urinal centre. Screens must be at least 460 mm from the centre line and 50 mm clear of grab bars. Washrooms on non-accessible storeys with more than one urinal also need one that conforms.",
+  "commonScenarios": [
+   "A restaurant men's room with 3 urinals.",
+   "An office washroom.",
+   "A stadium washroom."
+  ],
+  "tips": [
+   "Keep privacy screens away from the accessible urinal's 800 mm floor space.",
+   "Check grab bar position against the urinal centre line."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.11": {
+  "summary": "Barrier-free lavatories need a rim height of no more than 865 mm (about 34 in), knee clearance, faucets within 485 mm of the edge, soap and towel dispensers in reach, and 1 370 mm (about 54 in) floor space for forward approach.",
+  "details": "A barrier-free lavatory has its centre line at least 460 mm from the side wall, rim no higher than 865 mm (about 34 in), and clearance beneath of 920 mm wide and 735 mm high at the front. Hot pipes must be insulated or water limited to 43 degrees C. Faucets operate automatically or by easy controls and sit within 485 mm of the edge. Forward approach space is 1 370 mm (about 54 in) deep. Soap dispensers are within 1 100 mm of the floor, towel dispensers no higher than 1 200 mm. At least one mirror, bottom edge at most 1 000 mm up. Other accessories are mounted at 900 to 1 200 mm. A shelf over the lavatory is limited. The article has more details.",
+  "commonScenarios": [
+   "An office washroom.",
+   "A school accessible washroom.",
+   "A restaurant universal washroom."
+  ],
+  "tips": [
+   "Specify wall-hung lavatories with knee clearance.",
+   "Place dispensers near the lavatory."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.12": {
+  "summary": "Universal washrooms need a 1 700 mm (about 67 in) turning circle and minimum internal dimension, a power door operator, an emergency call system, and a clear space of 810 by 1 830 mm for an adult change table, with exceptions.",
+  "details": "A universal washroom is served by a barrier-free path, with a door that meets 3.8.3.3, has a latch 900 to 1 000 mm up, locks inside and releases from outside. It has one lavatory, one water closet, grab bars, a coat hook, a shelf, a mirror, a power door operator, motion-sensor lighting, no internal dimension under 1 700 mm (about 67 in) and a 1 700 mm turning circle. An emergency call system with signals inside and outside and a sign are required. A clear space of 810 by 1 830 mm (about 32 by 72 in) for an adult change table is needed, with wall reinforcement. The change table need not be provided in small individual suites under 300 m2 or if another universal washroom is within 45 m on the same floor.",
+  "commonScenarios": [
+   "A restaurant washroom.",
+   "A mid-rise office floor.",
+   "A school."
+  ],
+  "tips": [
+   "Plan the 1 700 mm turning circle clear of the door swing.",
+   "Check the change table exemption."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.13": {
+  "summary": "Barrier-free showers are needed per Table 3.8.3.13 (1 for 2 to 7 showers, plus 1 per 7 more). They are at least 1 500 by 900 mm with a seat, grab bars, and hand-held shower head. Public showers need a universal dressing room.",
+  "details": "Outside residential suites, barrier-free showers follow Table 3.8.3.13: 1 where 2 to 7 are provided, plus 1 for each additional 7. Each is at least 1 500 by 900 mm (about 59 by 35 in) with a clear space of 900 mm at the entrance, a slip-resistant floor, a threshold of no more than 13 mm, a seat, two grab bars, a mixing valve, a hand-held shower with at least 1 800 mm hose, and recessed soap holders. Public or common-use shower facilities need at least one universal dressing and shower room with a bench at least 1 830 by 760 mm (about 72 by 30 in). Patients' or residents' showers and tubs in Group B Division 2 or 3 buildings have further rules. The text of some clauses is truncated here.",
+  "commonScenarios": [
+   "A health club locker room.",
+   "A hospital patient shower.",
+   "A staff shower room at a factory."
+  ],
+  "tips": [
+   "Count showers in each group to apply the Table.",
+   "Check the grab bar layout in the full code."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.14": {
+  "summary": "Where there is a service counter, at least one section must be at least 800 mm (about 31 in) long, no more than 865 mm (about 34 in) high, with a knee space where forward-facing interaction is needed.",
+  "details": "At least one section of a service counter must be barrier-free: not less than 800 mm (about 31 in) long, centred over any knee space, with a surface no higher than 865 mm (about 34 in). Where forward-facing interaction with a person or device is required, there must be a knee space at least 800 mm wide, 685 mm (about 27 in) high and 485 mm (about 19 in) deep. Example: a reception desk in an office or a bank teller counter needs one lowered section.",
+  "commonScenarios": [
+   "A reception desk.",
+   "A bank counter.",
+   "A restaurant takeout counter."
+  ],
+  "tips": [
+   "Build the low section into the millwork design from the start.",
+   "Keep the knee space free of cabinets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.15": {
+  "summary": "Where more than one public telephone is provided, at least one needs a level shelf or counter at least 500 by 350 mm, 775 to 875 mm (about 30 to 34 in) high, with a clear floor space of 810 by 1 370 mm.",
+  "details": "If more than one telephone is provided for public use, at least one needs a built-in shelf. It is level, at least 500 mm wide and 350 mm deep, with a clear space of 810 by 1 370 mm (about 32 by 54 in) centred on the telephone. Top height is 775 to 875 mm (about 30 to 34 in) with a knee space at least 740 mm high. A wall-hung phone above it has its receiver and slot no higher than 1 200 mm. The same applies on floors not required to be barrier-free. Example: a bank of public phones in a hospital lobby.",
+  "commonScenarios": [
+   "A hospital lobby.",
+   "A transit station.",
+   "A school hallway."
+  ],
+  "tips": [
+   "Check this applies only when more than one phone is provided.",
+   "Include knee space in the millwork."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.16": {
+  "summary": "Where more than one drinking fountain is provided, at least one must be barrier-free: spout no more than 915 mm (about 36 in) high, one-hand controls under 22 N, and 810 by 1 370 mm of floor space.",
+  "details": "At least one fountain among several must be barrier-free: spout near the front and no more than 915 mm (about 36 in) above the floor, one-hand controls with a force of no more than 22 N or automatic, water projecting at least 100 mm high at the stated angles, and detectable by a cane at or below 680 mm (about 27 in). Cantilevered units have clearance requirements beneath. A clear floor space of 810 by 1 370 mm (about 32 by 54 in) is needed in front or beside. The same applies on floors not required to be barrier-free. Example: a school corridor with two fountains. The text of clause (2)(f) is truncated.",
+  "commonScenarios": [
+   "A school corridor with two fountains.",
+   "An office lobby.",
+   "A hospital corridor."
+  ],
+  "tips": [
+   "Choose a unit with a body or guard a cane can detect at or below 680 mm.",
+   "Show the 810 by 1 370 mm floor space on the plan."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.16A": {
+  "summary": "Where water-bottle filling stations are provided, at least one needs automatic or easy-to-use controls. On barrier-free floors they need an 800 by 1 350 mm floor space, operation at no more than 1 200 mm (about 47 in).",
+  "details": "At least one filling station at each location needs controls that activate automatically or can be operated by one hand with no tight grasping and no more than 22.2 N (3.8.1.5.(1)(c)). On a storey requiring a barrier-free path, stations must be on that path, have a clear floor space of 800 by 1 350 mm (about 31 by 53 in), knee clearance if approached from the front (as in 3.8.3.11.(1)(c)), be operable at no more than 1 200 mm (about 47 in), and have conforming controls. Example: a filling station in a school corridor.",
+  "commonScenarios": [
+   "A school corridor.",
+   "An office kitchen area.",
+   "A recreation centre."
+  ],
+  "tips": [
+   "Choose automatic or sensor controls.",
+   "Place the station along the accessible route."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.17": {
+  "summary": "A tactile attention indicator is needed along any unguarded platform edge higher than 250 mm (about 10 in) or sloped steeper than 1 in 3, except front edges of stages.",
+  "details": "Install a tactile attention indicator along any platform edge that has no guard and is higher than 250 mm (about 10 in) above the floor or ground, or sloped steeper than 1 in 3. The indicator must meet 3.8.3.18. Front edges of stages are excepted. Example: a raised platform in a lobby or a transit-style platform with an open edge needs a tactile strip.",
+  "commonScenarios": [
+   "A raised lobby platform.",
+   "A loading dock edge in a public area.",
+   "A transit platform."
+  ],
+  "tips": [
+   "Check whether a guard is present; guarded edges are exempt.",
+   "Stage fronts are exempt."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "3.8.3.18": {
+  "summary": "Tactile attention indicators must meet ISO 23599 (Clauses 5.1.1 and 5.1.2) and be between 300 mm (about 12 in) and 610 mm (about 24 in) deep.",
+  "details": "Where the Code calls for a tactile attention indicator (at stair tops, platform edges, vehicle crossings), it must conform to Clauses 5.1.1 and 5.1.2 of ISO 23599. Depth must be at least 300 mm and not more than 610 mm (about 12 to 24 in). Example: a strip of tactile paving at the top of a public stair in a school or transit station.",
+  "commonScenarios": [
+   "Stair tops.",
+   "Platform edges.",
+   "Vehicle crossings."
+  ],
+  "tips": [
+   "Choose a product tested to ISO 23599.",
+   "Keep the depth within the 300 to 610 mm range."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

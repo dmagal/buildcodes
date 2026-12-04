@@ -18,6 +18,11 @@ export function sectionSlug(sectionId: string, title: string): string {
   return full.length > 80 ? full.slice(0, 80).replace(/-+$/, '') : full;
 }
 
+// "9.8.8.3" + "Height of Guards" → "9-8-8-3-height-of-guards" (same 80-char rule)
+export function articleSlug(articleId: string, title: string): string {
+  return sectionSlug(articleId, title);
+}
+
 // "9-8-stairs-ramps-handrails-and-guards" → "9.8"
 // Extracts the leading numeric prefix (stops at the first hyphen-letter transition).
 // Also handles legacy format "section-9-8" as a fallback.

@@ -1,0 +1,212 @@
+{
+ "9.17.1.1": {
+  "summary": "Covers columns under beams for up to 2 wood-frame floors (joists to 5 m, 2.4 kPa), up to 2 deck levels or 1 plus roof (4.8 kPa, single suite), and carport roofs. Other columns need Part 4 design.",
+  "details": "These rules cover columns under beams that carry up to 2 wood-frame floors, where joists bearing on the beam are 5 m (about 16 ft 5 in) or less and floor live load is no more than 2.4 kPa (about 50 psf). They also cover columns under beams or header joists for up to 2 levels of decks or similar platforms, or 1 level plus the roof, where joists are 5 m or less, snow plus occupancy load is no more than 4.8 kPa (about 100 psf), and the platform serves only one residential suite. Carport roofs are covered too. Anything else must be designed under Part 4. For example, a basement lally column under a typical house beam is covered.",
+  "commonScenarios": [
+   "A steel lally column under a basement beam.",
+   "Posts for a deck beam or porch.",
+   "Posts holding up a carport roof."
+  ],
+  "tips": [
+   "Check your joist length and load against the limits before using these rules.",
+   "Use an engineer for unusual loads, longer spans or shared platforms."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.2.1": {
+  "summary": "Columns must be centrally located on a footing that conforms to Section 9.15.",
+  "details": "A column should sit in the middle of its footing, so the load spreads evenly into the ground and doesn't tip the footing. The footing itself must meet Section 9.15, which covers footing size, thickness and soil support. For example, if you are installing a basement post and pouring a pad for it, centre the post on the pad, rather than off to one side near a wall. An off-centre column can overload one edge of the footing and cause settlement or cracking.",
+  "commonScenarios": [
+   "Pouring a footing pad for a basement post.",
+   "Placing deck post footings.",
+   "Replacing a column in an existing basement."
+  ],
+  "tips": [
+   "Mark the column centre before forming the footing.",
+   "Check the footing size against Section 9.15."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.2.2": {
+  "summary": "Columns must be securely fastened to the supported member and laterally supported against racking, directly or through the supported members. The exception is columns up to 600 mm tall under a deck with no superstructure.",
+  "details": "A column must be fastened to the beam or member above to reduce lateral differential movement. It must also be laterally supported to resist racking, either directly or by connection to the supported members. Lateral support can be skipped only where the column length from finished ground to the underside of the supported member is 600 mm (about 24 in) or less and the column supports a deck with no superstructure. For example, a tall deck post needs bracing or a connection that stops it from swaying, but short posts under a low deck do not. The article refers to Article 9.23.6.2 for fastening.",
+  "commonScenarios": [
+   "Posts for a raised deck.",
+   "A basement column fastened to the beam.",
+   "A short post under a low deck."
+  ],
+  "tips": [
+   "Use proper connectors at both top and bottom of tall posts.",
+   "Add knee braces or other bracing when posts are tall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.3.1": {
+  "summary": "Steel pipe columns must have an outside diameter of at least 73 mm and a wall thickness of at least 4.76 mm, unless other sizes are shown to have adequate loadbearing capacity.",
+  "details": "A steel pipe column must be at least 73 mm (about 2 7/8 in) in outside diameter with a wall at least 4.76 mm (about 3/16 in) thick. Other sizes are allowed if their loadbearing capacities are shown to be adequate. For example, the common steel pipe or lally column used under basement beams generally meets this size, but a thin-walled pipe from a hardware store might not. Check the wall thickness before you buy, since it is easy to mistake a light-gauge pipe for a structural column. Adjustable steel columns are covered separately in Article 9.17.3.4.",
+  "commonScenarios": [
+   "Buying a steel column for a basement.",
+   "Replacing a rusted column.",
+   "Using a pipe of a different size."
+  ],
+  "tips": [
+   "Measure the pipe outside diameter and wall thickness.",
+   "Ask for a manufacturer's load table if you use a non-standard size."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.3.2": {
+  "summary": "Steel columns need bearing plates of at least 100 x 100 x 6.35 mm at each end. A top plate on a wood beam must extend across the full beam width, but is not needed under a steel beam if the column is attached.",
+  "details": "Each end of a steel column must have a steel plate at least 100 mm by 100 mm by 6.35 mm (about 4 x 4 x 1/4 in) thick. Where the column supports a wooden beam, the top plate must extend across the full width of the beam, so the beam is supported fully. The top plate can be left out when the column supports a steel beam and provision is made for attaching the column to the beam. For example, a lally column under a built-up 2x10 beam needs a top plate as wide as the beam, not just a 100 mm square.",
+  "commonScenarios": [
+   "Installing a basement support column under a wood beam.",
+   "Connecting a column to a steel beam.",
+   "Replacing a column with a new plate."
+  ],
+  "tips": [
+   "Check the top plate width against your beam width.",
+   "Fasten the column to a steel beam when you skip the top plate."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.3.3": {
+  "summary": "Exterior steel columns that can corrode must be treated on the outside with at least one coat of rust-inhibitive paint.",
+  "details": "Steel columns outdoors, for example under a porch, are exposed to moisture and can rust. Where an exterior steel column is susceptible to corrosion, it must be treated on its outside surface with at least one coat of rust-inhibitive paint. The Code doesn't name a paint product, only the function. For example, a steel post holding up a porch roof should be primed with a rust-inhibiting primer and painted, and the touch-up needs to be redone if the paint gets scratched. Interior columns are not covered by this article.",
+  "commonScenarios": [
+   "Steel posts on a porch or carport.",
+   "Replacing exterior columns.",
+   "Touching up scratched paint on posts."
+  ],
+  "tips": [
+   "Use a rust-inhibitive primer or paint rated for metal.",
+   "Paint the bottom of the column too, where moisture collects."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.3.4": {
+  "summary": "Adjustable steel columns carrying up to 36 kN must conform to CAN/CGSB-7.2. Adjustable columns carrying more must be designed under Part 4.",
+  "details": "Adjustable steel columns, the screw-jack type commonly used in basements, can be used where the imposed load doesn't exceed 36 kN (about 8,100 lbf), and they must conform to CAN/CGSB-7.2. For loads higher than that, the column must be designed in accordance with Part 4. For example, if a column carries a heavy load because it supports a long beam with several floors above, you need to check that the load is under 36 kN or get an engineer to design it. Check the markings on the column to confirm it meets the standard.",
+  "commonScenarios": [
+   "Installing a screw-jack column in a basement.",
+   "Replacing a temporary jack post with a permanent column.",
+   "Choosing a column for a long beam."
+  ],
+  "tips": [
+   "Look for CAN/CGSB-7.2 on the column label.",
+   "Have the load worked out before selecting an adjustable column."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.4.1": {
+  "summary": "A wood column must be at least as wide (or in diameter) as the member it supports.",
+  "details": "A wood post cannot be narrower than the beam or member it carries. The width or diameter of the column must be not less than the width of the supported member. For example, if your beam is made of three 2x10s, which is about 114 mm (4 1/2 in) wide in actual size, a 4x4 post, which is about 89 mm (3 1/2 in), would be too narrow. You would need a post at least as wide as the beam, such as a 6x6. This keeps the beam bearing fully on the post.",
+  "commonScenarios": [
+   "Choosing posts for a deck beam.",
+   "Supporting a built-up beam.",
+   "Replacing a post under a porch roof beam."
+  ],
+  "tips": [
+   "Compare the post's actual width with the beam width, not the nominal size.",
+   "Go up a size if in doubt."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.4.2": {
+  "summary": "Wood columns must be solid, glued-laminated or built-up. Built-up columns need full-length members at least 38 mm thick, bolted with 9.52 mm bolts at 450 mm or nailed with 76 mm nails at 300 mm. Glulam must conform to Section 4.3.",
+  "details": "Wood columns can be solid, glued-laminated or built-up. A built-up column is made of full-length members at least 38 mm (about 1 1/2 in) thick, fastened together either with bolts of at least 9.52 mm (about 3/8 in) diameter spaced no more than 450 mm (about 18 in) on centre, or with nails at least 76 mm (about 3 in) long spaced no more than 300 mm (about 12 in) on centre. Glued-laminated columns must conform to Section 4.3. For example, a post made of three 2x6s nailed together would need nails of at least 76 mm every 300 mm along its length, with full-length boards.",
+  "commonScenarios": [
+   "Building a post out of nailed 2x lumber.",
+   "Buying a glulam post.",
+   "Making a larger post for a porch."
+  ],
+  "tips": [
+   "Use full-length boards, not spliced pieces, in built-up posts.",
+   "Follow the nail or bolt spacing along the entire length."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.4.3": {
+  "summary": "Wood columns must be separated from concrete in contact with the ground by 0.05 mm polyethylene film or Type S roll roofing.",
+  "details": "Concrete in contact with the ground wicks moisture, and wood sitting on it will rot over time. To stop this, wood columns must be separated from ground-contact concrete by polyethylene film at least 0.05 mm (about 2 mil) thick or by Type S roll roofing. For example, if you have a wood post on a basement floor slab or footing, put a piece of poly or roll roofing under the post base. This is a simple, cheap step that adds years to the post's life. A metal standoff base is another way builders do it, but this article only lists the two materials.",
+  "commonScenarios": [
+   "Setting a wood post on a footing.",
+   "Putting a wood post on a basement slab.",
+   "Replacing a rotted post base."
+  ],
+  "tips": [
+   "Cut the poly or roofing slightly larger than the post base.",
+   "Check that the film is at least 0.05 mm thick."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.4.4": {
+  "summary": "Where termites are known to exist, exterior wood columns must be pressure-treated with a termite-toxic chemical per Article 9.3.2.9, or sit on non-cellulosic material 150 mm above ground and 50 mm from an adjacent building's exterior wall.",
+  "details": "In termite areas, exterior wood columns such as porch supports have two options. Option one is to pressure-treat them with a chemical that is toxic to termites, as set out in Article 9.3.2.9. Option two is to support them on non-cellulosic material (such as concrete or steel) that extends at least 150 mm (about 6 in) above the finished ground, and locate them at least 50 mm (about 2 in) from the exterior wall of an adjacent building. For example, a porch post next to a house in a termite area could sit on a concrete pier that is 150 mm above grade and set 50 mm away from the house wall.",
+  "commonScenarios": [
+   "Building a porch in a termite area.",
+   "Replacing porch posts.",
+   "Setting wood posts near the house wall."
+  ],
+  "tips": [
+   "Check with your building department whether termites are a known issue in your area.",
+   "Keep the post at least 50 mm away from the wall if using the pier option."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.5.1": {
+  "summary": "Unit masonry columns must be built of block that conforms to CSA A165.1 and has a net-area compressive strength of at least 15 MPa.",
+  "details": "Masonry columns must use concrete block that conforms to CSA A165.1 and has a compressive strength of at least 15 MPa (about 2,175 psi) over the net area of the block. This is the same strength as is required for block in foundation walls. For example, if you are building a block pier or column to support a beam, ask the supplier for block that meets this standard, and keep the delivery documents. Ordinary decorative or lightweight block may not meet the required strength, so check the label or specification.",
+  "commonScenarios": [
+   "Building a block column in a basement.",
+   "Building a masonry pier for a porch.",
+   "Buying block for a structural column."
+  ],
+  "tips": [
+   "Ask for block that meets CSA A165.1 and 15 MPa.",
+   "Do not use decorative block for structural columns."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.5.2": {
+  "summary": "Unit masonry columns must be at least 290 mm by 290 mm or 240 mm by 380 mm.",
+  "details": "A masonry column must not be smaller than 290 mm by 290 mm (about 11 1/2 in square) or 240 mm by 380 mm (about 9 1/2 by 15 in). These sizes line up with standard block dimensions. For example, you might build a column from two block side by side (as in the 240 by 380 mm size) or from a larger square arrangement. A smaller block pier, even if it seems strong, doesn't meet this article. This is often relevant for porch supports or basement columns that are built from block instead of steel.",
+  "commonScenarios": [
+   "Building a block pier under a beam.",
+   "Constructing a masonry porch column.",
+   "Replacing a steel column with masonry."
+  ],
+  "tips": [
+   "Lay out the block pattern to check it reaches the minimum size.",
+   "Check both dimensions, not just one."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.6.1": {
+  "summary": "Concrete used in columns must conform to Section 9.3.",
+  "details": "This article doesn't set concrete requirements itself. It says that concrete for columns must conform to Section 9.3, which covers mix, strength and related items. For example, if you are casting a concrete column for a porch or basement, tell the concrete supplier that it is for a structural column and check the strength and other requirements in Section 9.3. Keep the delivery ticket as a record of what was supplied.",
+  "commonScenarios": [
+   "Pouring a concrete porch column.",
+   "Casting a pier for a beam.",
+   "Ordering concrete for a structural post."
+  ],
+  "tips": [
+   "Read Section 9.3 before ordering the mix.",
+   "Keep the delivery ticket."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.17.6.2": {
+  "summary": "Concrete columns must be at least 200 mm by 200 mm if rectangular, or 230 mm in diameter if circular.",
+  "details": "A concrete column can't be smaller than 200 mm by 200 mm (about 8 in square) when rectangular, or 230 mm (about 9 in) in diameter when round. For example, a round concrete column formed with a cardboard tube needs a tube of at least 230 mm diameter. A smaller tube would not meet the minimum, even if it is reinforced. These sizes are minimums for the Part 9 rules. Larger or more heavily loaded columns may need engineered design.",
+  "commonScenarios": [
+   "Forming a concrete column with a tube form.",
+   "Pouring a square concrete pier.",
+   "Building a porch support in concrete."
+  ],
+  "tips": [
+   "Check the inside diameter of the tube form before ordering.",
+   "Go larger if the column is tall or heavily loaded, and ask an engineer."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

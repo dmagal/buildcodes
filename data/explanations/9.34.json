@@ -1,0 +1,170 @@
+{
+  "9.34.1.2": {
+    "summary": "Where electrical service is available, every building must be provided with electrical facilities that meet Section 9.34.",
+    "details": "If electricity is available at the site, the building must have the electrical facilities this Section describes, such as the required lighting outlets and switches. It does not require you to bring power to a site that has none. The wiring itself is regulated separately by the electrical safety rules, so this Section mostly sets out where lights and controls must be. For example, a new house on a lot with utility power must have the lighting outlets listed in the rest of this Section.",
+    "commonScenarios": [
+      "Building a new house on a serviced lot.",
+      "Finishing a detached garage with power available.",
+      "Converting an outbuilding into a workshop."
+    ],
+    "tips": [
+      "Use this Section as a lighting-and-switch checklist alongside the electrical permit.",
+      "Ask your electrician which parts they are covering."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.1.3": {
+    "summary": "Entrance switches, meters, panel boxes, splitter boxes, time clocks and similar equipment must not be in a public area unless precautions prevent interference with them.",
+    "details": "Main electrical equipment such as the service switch, meter, panels, splitter boxes and time clocks should not be placed where the public can reach them unless something protects them from tampering, such as a locked cabinet or room. In a house, this rarely matters, but in a multi-unit building, putting panels in a shared hallway with no protection would be a problem. For example, a meter bank in a shared entry should be in a lockable enclosure.",
+    "commonScenarios": [
+      "Locating panels in a shared hallway of a house with several units.",
+      "Placing a meter near a front walkway.",
+      "Installing a time clock for exterior lighting."
+    ],
+    "tips": [
+      "Put panels inside the unit or in a locked electrical room.",
+      "Use lockable enclosures if equipment must be in a shared area."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.1.4": {
+    "summary": "Recessed lighting fixtures must not be in insulated ceilings unless the fixtures are designed for that installation.",
+    "details": "Pot lights and other recessed fixtures give off heat, and insulation around them can trap it. Only use fixtures designed for installation in an insulated ceiling, which are typically marked for direct insulation contact. For example, putting standard recessed cans in an attic ceiling and then blowing insulation over them is not allowed unless the fixture is designed for that. The fixture's label and instructions tell you how it can be installed.",
+    "commonScenarios": [
+      "Adding pot lights to a ceiling below an insulated attic.",
+      "Renovating a kitchen with recessed lighting.",
+      "Retrofitting LED lights in an old ceiling."
+    ],
+    "tips": [
+      "Check the label for insulated-ceiling suitability before buying.",
+      "Do not cover fixtures with insulation unless the label allows it."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.1.5": {
+    "summary": "Outside dwelling units, in buildings that can be combustible construction, cables and wires must be FT1-rated or enclosed in noncombustible raceways, masonry, concrete or certain enclosed non-metallic raceways. Plenum wiring must meet Clause 3.6.4.3.(1)(a).",
+    "details": "Outside dwelling units, in combustible buildings, optical fibre and electrical cables must either not carry flame or burn on for more than 1 minute in the FT1 vertical flame test, or be in totally enclosed noncombustible raceways, masonry walls, concrete slabs or certain totally enclosed non-metallic raceways. Dwelling units themselves are excused. Where a concealed floor or ceiling space is used as a plenum, wiring in it must meet Clause 3.6.4.3.(1)(a), so check that clause. Practically, this matters for common areas in a multi-unit house or small building.",
+    "commonScenarios": [
+      "Wiring the shared hall or utility room in a house with a secondary suite.",
+      "Running cable in a small commercial building.",
+      "Wiring a plenum ceiling space."
+    ],
+    "tips": [
+      "Ask your electrician to confirm the cable type used in common areas.",
+      "Use the cable rating printed on the jacket to show compliance."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.1": {
+    "summary": "Every entrance to a residential building needs an exterior light controlled by a wall switch inside the building. Certain multi-unit entrances may use a switch or panel accessible only to authorized people.",
+    "details": "Each entrance to a residential building needs an exterior lighting outlet with a fixture, controlled by a wall switch inside. For entrances serving multiple residential suites, multiple dwelling unit entrances, hotels and motels, the control can instead be a wall switch or panel accessible to authorized personnel only. For a typical house, that means a light at the front and back doors with a switch inside each.",
+    "commonScenarios": [
+      "Putting a light over a new back door.",
+      "Adding a side entrance to a basement suite.",
+      "Lighting a shared entrance in a multi-unit building."
+    ],
+    "tips": [
+      "Place the switch inside near the door it serves.",
+      "Use a motion sensor or photocell in addition if you wish, but keep a switch."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.2": {
+    "summary": "Kitchens, bedrooms, living rooms, utility and laundry rooms, dining rooms, bathrooms, water-closet rooms, vestibules and hallways in dwelling units need a wall-switched lighting outlet with a fixture. Bedrooms and living rooms may use a switched receptacle instead.",
+    "details": "Every listed room in a dwelling unit needs a lighting outlet with a fixture controlled by a wall switch. The rooms are kitchens, bedrooms, living rooms, utility rooms, laundry rooms, dining rooms, bathrooms, water-closet rooms, vestibules and hallways. In bedrooms and living rooms, a wall-switched receptacle, meaning a plug controlled by a wall switch for a lamp, can replace the ceiling fixture. For example, a living room can have a switched outlet for floor lamps instead of a ceiling light.",
+    "commonScenarios": [
+      "Wiring a new bedroom.",
+      "Finishing a basement living room.",
+      "Renovating a hallway."
+    ],
+    "tips": [
+      "Plan a ceiling fixture in each room unless you use a switched receptacle in a bedroom or living room.",
+      "Include hallways and vestibules in your lighting plan."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.3": {
+    "summary": "Every stairway must be lit. In dwelling units and suite houses, stairways with 4 or more risers need 3-way switches at the top and bottom, except some basement stairs may use one switch at the top.",
+    "details": "Every stairway must have lighting. In dwelling units and houses with a secondary suite, including common spaces, a stairway of 4 or more risers needs 3-way switches at the head and foot controlling at least one light, so you can turn it on or off from either end. A single switch at the head of the stairs is allowed for basement stairs that serve only one dwelling unit and have no finished space and no outside entrance or built-in garage access.",
+    "commonScenarios": [
+      "Wiring a new interior staircase.",
+      "Lighting an unfinished basement stairway.",
+      "Wiring the shared stairs to a basement suite."
+    ],
+    "tips": [
+      "Install 3-way switches at both ends of main stairs.",
+      "Consider whether finished basement space or a walk-up exit removes the single-switch option."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.4": {
+    "summary": "Unfinished basements need a lighting outlet with fixture for each 30 m2 of floor area or part of it, with the one nearest the stairs controlled by a switch at the head of the stairs.",
+    "details": "In an unfinished basement, provide at least one lighting outlet with fixture for every 30 m2 (about 320 sq ft) of floor area or fraction of it. The outlet nearest the stairs must be controlled by a wall switch at the head of the stairs. For example, a 70 m2 (about 750 sq ft) basement needs at least three outlets, since 70 divided by 30 rounds up to three.",
+    "commonScenarios": [
+      "Wiring an unfinished basement in a new house.",
+      "Adding lights to an older basement.",
+      "Checking a basement with a large floor area."
+    ],
+    "tips": [
+      "Count part-areas as a full 30 m2.",
+      "Put the first switch at the top of the stairs so you never enter the basement in the dark."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.5": {
+    "summary": "Storage rooms need a lighting outlet with fixture.",
+    "details": "Every storage room needs at least one lighting outlet with a fixture installed. Don't leave a storage room with no light source. The Article does not specify a switch location or number of fixtures beyond requiring the outlet and fixture. For example, a basement storage room or a separate storage room off a garage should have a light fitted, even if you only use it occasionally and could carry a flashlight.",
+    "commonScenarios": [
+      "Building a basement storage room.",
+      "Adding a storage room to a garage.",
+      "Finishing a utility storage area."
+    ],
+    "tips": [
+      "Install a fixture rather than only a bare outlet.",
+      "Locate the fixture so it lights the whole room, not just the doorway."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.6": {
+    "summary": "A garage or carport needs a lighting outlet with fixture, normally controlled by a wall switch near the doorway. A carport lit by an entrance light to the dwelling needs no additional light.",
+    "details": "Attached, built-in and detached garages and carports each need a lighting outlet with fixture. It is normally controlled by a wall switch near the doorway. If the fixture is ceiling-mounted above an area not normally occupied by a parked car, or is wall-mounted, a fixture with a built-in switch such as a pull chain is permitted. If a carport is lit by a light at the entrance to a dwelling unit, you do not need extra carport lighting.",
+    "commonScenarios": [
+      "Wiring a new attached garage.",
+      "Adding power to a detached garage.",
+      "Building a carport next to the house door."
+    ],
+    "tips": [
+      "Put the switch beside the entry door.",
+      "Mount fixtures where a car roof or open door won't block them."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.2.7": {
+    "summary": "Public and service areas need wall-switched or panel-controlled lighting. Where incandescent lights are used they must meet Table 9.34.2.7, and other light types must give equivalent illumination.",
+    "details": "Public and service areas in buildings, including recreational camps and camps for housing workers, must have lighting outlets with fixtures controlled by a wall switch or panel. If incandescent lighting is used, it must meet Table 9.34.2.7; with other lighting types, you must provide illumination equivalent to the table. The table values are not readable in the input provided, so check the published Code for the minimum lux and power density for each room type.",
+    "commonScenarios": [
+      "Lighting a shared laundry area.",
+      "Lighting a recreation room in a camp.",
+      "Lighting service hallways in a small building."
+    ],
+    "tips": [
+      "Check the table for your room type in the published Code.",
+      "Choose fixtures that deliver the required illumination, regardless of bulb type."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.34.3.1": {
+    "summary": "Emergency lighting must conform to Subsection 9.9.12.",
+    "details": "Where emergency lighting is required, it must meet Subsection 9.9.12. That Subsection, not this one, spells out the details such as when it is needed and what it must do. This Article just points to it. If your building or project falls under those requirements, refer directly to Subsection 9.9.12 or ask your designer about it.",
+    "commonScenarios": [
+      "Checking whether a small building needs emergency lighting.",
+      "Designing exits in a multi-unit house.",
+      "Renovating exit routes."
+    ],
+    "tips": [
+      "Read Subsection 9.9.12 to see whether it applies.",
+      "Ask your electrician to confirm the equipment."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

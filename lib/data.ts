@@ -4,16 +4,61 @@
 import fs from 'fs';
 import path from 'path';
 import { Part, Section, Article, ArticleSearchResult } from './types';
-import { sectionSlug } from './slugs';
-export { sectionSlug, slugToSectionId, partNumFromSectionSlug } from './slugs';
+import { Explanation, Subsection } from './types';
+import { sectionSlug, articleSlug } from './slugs';
+export { sectionSlug, articleSlug, slugToSectionId, partNumFromSectionSlug } from './slugs';
 
 // ── Load raw data ─────────────────────────────────────────────────────────────
+
+// Plain-English explanations live in data/explanations/<sectionId>.json, each
+// a map of article id → explanation. Files may be missing, partial or invalid
+// (other processes write them); anything unparsable is skipped with a warning.
+function loadExplanations(): Map<string, Explanation> {
+  const out = new Map<string, Explanation>();
+  const dir = path.join(process.cwd(), 'data/explanations');
+  let files: string[] = [];
+  try {
+    files = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
+  } catch {
+    return out;
+  }
+  const strs = (v: unknown): string[] =>
+    Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && x.trim() !== '') : [];
+  for (const file of files) {
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf-8'));
+      if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('not an object');
+      for (const [id, e] of Object.entries(data as Record<string, Partial<Explanation>>)) {
+        if (!e || typeof e.summary !== 'string' || !e.summary.trim()) continue;
+        out.set(id, {
+          summary: e.summary.trim(),
+          details: typeof e.details === 'string' ? e.details.trim() : '',
+          commonScenarios: strs(e.commonScenarios),
+          tips: strs(e.tips),
+          lastReviewed: typeof e.lastReviewed === 'string' ? e.lastReviewed : '',
+        });
+      }
+    } catch (err) {
+      console.warn(`[explanations] skipping ${file}: ${(err as Error).message}`);
+    }
+  }
+  return out;
+}
 
 function loadParts(): Part[] {
   const filePath = path.join(process.cwd(), 'data/volume1-parsed.json');
   const raw = fs.readFileSync(filePath, 'utf-8');
   const data = JSON.parse(raw);
-  return data.parts as Part[];
+  const parts = data.parts as Part[];
+  const explanations = loadExplanations();
+  for (const part of parts)
+    for (const sec of part.sections)
+      for (const sub of sec.subsections)
+        for (const art of sub.articles ?? []) {
+          const e = explanations.get(art.id);
+          if (e) art.explanation = e;
+        }
+  return parts;
 }
 
 // Cached at module level — loaded once per build/server start
@@ -103,6 +148,64 @@ export function articleAnchor(articleId: string): string {
 }
 
 
+// URL of an article's own page (only exists when it has an explanation).
+export function articleUrl(partNum: string, sec: Section, article: Article): string {
+  return `/part-${partNum}/${sectionSlug(sec.id, sec.title)}/${articleSlug(article.id, article.title)}/`;
+}
+
+// ── Explained articles (each gets its own page) ──────────────────────────────
+
+export interface ArticleContext {
+  article: Article;
+  part: Part;
+  section: Section;
+  subsection: Subsection;
+  sectionSlug: string;
+  slug: string;
+  url: string;
+}
+
+let _explained: ArticleContext[] | null = null;
+
+// All articles that have an explanation, in document order.
+export function getExplainedArticles(): ArticleContext[] {
+  if (_explained) return _explained;
+  const list: ArticleContext[] = [];
+  for (const part of getParts())
+    for (const section of part.sections)
+      for (const subsection of section.subsections)
+        for (const article of subsection.articles ?? []) {
+          if (!article.explanation) continue;
+          list.push({
+            article, part, section, subsection,
+            sectionSlug: sectionSlug(section.id, section.title),
+            slug: articleSlug(article.id, article.title),
+            url: articleUrl(part.part, section, article),
+          });
+        }
+  _explained = list;
+  return list;
+}
+
+export function getArticleContextBySlug(slug: string): ArticleContext | undefined {
+  return getExplainedArticles().find((c) => c.slug === slug);
+}
+
+// Previous / next explained article within the same section.
+export function getAdjacentArticles(ctx: ArticleContext): { prev?: ArticleContext; next?: ArticleContext } {
+  const inSection = getExplainedArticles().filter((c) => c.section.id === ctx.section.id);
+  const i = inSection.findIndex((c) => c.article.id === ctx.article.id);
+  return { prev: i > 0 ? inSection[i - 1] : undefined, next: i >= 0 ? inSection[i + 1] : undefined };
+}
+
+export function sectionArticleCount(section: Section): number {
+  return section.subsections.reduce((a, sub) => a + (sub.articles?.length ?? 0), 0);
+}
+
+export function sectionHasExplanations(section: Section): boolean {
+  return section.subsections.some((sub) => (sub.articles ?? []).some((a) => a.explanation));
+}
+
 // ── Flat article list for search ──────────────────────────────────────────────
 
 let _searchList: ArticleSearchResult[] | null = null;
@@ -127,7 +230,9 @@ export function getSearchList(): ArticleSearchResult[] {
             subsectionTitle: sub.title,
             tags: article.tags ?? [],
             textSnippet: firstSentence.slice(0, 200),
-            url: `/part-${part.part}/${sectionSlug(sec.id, sec.title)}#${articleAnchor(article.id)}`,
+            url: article.explanation
+              ? articleUrl(part.part, sec, article)
+              : `/part-${part.part}/${sectionSlug(sec.id, sec.title)}/#${articleAnchor(article.id)}`,
           });
         }
       }
@@ -167,12 +272,14 @@ function getRefMap(): Map<string, RefTarget> {
           title: sub.title,
         });
         for (const article of sub.articles ?? []) {
-          const articleUrl = `${base}#${articleAnchor(article.id)}`;
-          map.set(article.id, { url: articleUrl, title: article.title });
+          const aUrl = article.explanation
+            ? articleUrl(part.part, sec, article)
+            : `${base}#${articleAnchor(article.id)}`;
+          map.set(article.id, { url: aUrl, title: article.title });
           for (const table of article.tables ?? []) {
             const tableId = (table.id ?? '').replace(/^Table\s+/i, '').replace(/\.$/, '');
             if (tableId) {
-              map.set(`table:${tableId}`, { url: articleUrl, title: table.title || article.title });
+              map.set(`table:${tableId}`, { url: aUrl, title: table.title || article.title });
             }
           }
         }

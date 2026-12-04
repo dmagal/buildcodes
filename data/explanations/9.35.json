@@ -1,0 +1,156 @@
+{
+  "9.35.1.1": {
+    "summary": "Section 9.35 applies to garages and carports serving not more than one dwelling unit.",
+    "details": "This Section covers the garage or carport belonging to a single dwelling unit, such as a typical single-family house garage. It does not cover garages serving more than one dwelling unit. For example, the double garage attached to your house falls under 9.35, while a larger parking structure shared by several units would be dealt with elsewhere in the Code.",
+    "commonScenarios": [
+      "Building an attached garage for a house.",
+      "Adding a detached garage in the backyard.",
+      "Constructing a carport beside a house."
+    ],
+    "tips": [
+      "Confirm that the garage serves just one dwelling unit.",
+      "Use the rest of this Section together with the general Part 9 construction rules."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.1.2": {
+    "summary": "Garages and carports must be built to the same Part 9 requirements as other buildings, except where Section 9.35 provides otherwise.",
+    "details": "A garage or carport is not exempt from the general construction rules in Part 9. Framing, roofing, foundations and other work follow the usual requirements, unless this Section changes them. For example, a garage roof still needs proper structural design and sheathing like any other roof, but this Section allows some relaxations, such as no interior finish on the walls and smaller wood columns.",
+    "commonScenarios": [
+      "Framing a garage roof.",
+      "Choosing roofing and siding for a garage.",
+      "Checking whether a rule applies to a carport."
+    ],
+    "tips": [
+      "Use the general Part 9 rules as the default.",
+      "Check this Section for the specific exceptions before assuming something is exempt."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.2.1": {
+    "summary": "A roofed enclosure for parking or storing vehicles is considered a garage if more than 60 percent of its perimeter is enclosed by walls, doors or windows.",
+    "details": "The line between carport and garage is the share of the perimeter that is enclosed. If more than 60 percent of the total perimeter is closed in by walls, doors or windows, the structure is treated as a garage. For example, a carport with walls on three sides of a four-sided perimeter (75 percent enclosed) is considered a garage and must meet garage requirements, while one with a wall on only one side is not.",
+    "commonScenarios": [
+      "Adding a wall to an existing carport.",
+      "Enclosing the sides of a carport with panels.",
+      "Building a carport against the house."
+    ],
+    "tips": [
+      "Count doors and windows as enclosure when calculating the perimeter.",
+      "Plan as a garage if you are close to the 60 percent line."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.2.2": {
+    "summary": "In an attached or built-in garage, the floor must slope to drain liquids to the outdoors.",
+    "details": "The floor of an attached or built-in garage must be sloped so spilled liquids, such as meltwater from a vehicle, drain outside rather than pooling or flowing toward the house. For example, pour the slab with a fall toward the overhead door rather than level or toward the house door. The Article does not give a slope value, so follow your designer's or contractor's practice.",
+    "commonScenarios": [
+      "Pouring a new garage slab.",
+      "Replacing a garage floor.",
+      "Building a built-in garage under a living space."
+    ],
+    "tips": [
+      "Set slab forms with a fall toward the garage door.",
+      "Check drainage with a bucket of water before the slab hardens too far."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.3.1": {
+    "summary": "Garage and carport foundations must follow Sections 9.12 and 9.15, including under garage doors. Detached garages under 55 m2 and one storey, not masonry, may sit on wood mud sills or a concrete slab at least 100 mm thick.",
+    "details": "Carports and garages need foundations that meet Sections 9.12 and 9.15, including the part beneath garage doors. An exception applies to detached garages of less than 55 m2 (about 590 sq ft), no more than 1 storey, and not masonry or masonry veneer. They may be supported on wood mud sills or on a concrete floor slab at least 100 mm (4 in) thick. For example, a 6 m by 6 m detached wood-frame garage with a thick slab could use that option, but an attached garage must have a proper foundation.",
+    "commonScenarios": [
+      "Building a small detached wood-frame garage on a slab.",
+      "Building an attached garage.",
+      "Adding a masonry-clad garage."
+    ],
+    "tips": [
+      "Check the 55 m2 and single-storey limits before choosing a slab-only foundation.",
+      "Remember the exception does not apply to attached garages."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.3.2": {
+    "summary": "In clay soils prone to movement, a connected garage or carport foundation should be about as deep as the main building's. Slabs need a construction joint at the house, and foundations of attached unheated garages must be below frost level.",
+    "details": "In clay soils that move significantly as moisture changes, foundations for garages and carports connected to the house directly or by a breezeway should be about the same depth as the house foundation. If slab-on-ground is used, a construction joint must separate the house slab from the garage, breezeway or carport slab. Foundations for attached unheated garages and carports must go below frost level, except as permitted in Section 9.12. This stops the garage from heaving and pulling away from the house.",
+    "commonScenarios": [
+      "Building an attached garage on clay soil.",
+      "Adding a slab beside an existing house slab.",
+      "Building a carport next to the house."
+    ],
+    "tips": [
+      "Have the soil type confirmed before you decide on footing depth.",
+      "Place a joint or isolation material between house and garage slabs."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.3.3": {
+    "summary": "Small detached one-storey, non-masonry garages under 55 m2 need not meet foundation drainage rules in Section 9.14 where the ground is near floor level and slopes away from the building.",
+    "details": "A detached garage of less than 55 m2 (about 590 sq ft), one storey at most, and not masonry or masonry veneer, can skip the foundation drainage requirements of Section 9.14, but only if the finished ground is at or near the garage floor elevation and the ground slopes away from the building. If the ground is much lower or slopes toward the garage, the exemption does not apply. For example, a slab-on-grade garage on a level, well-graded lot would qualify.",
+    "commonScenarios": [
+      "Building a small backyard garage on level ground.",
+      "Placing a garage at the bottom of a slope.",
+      "Adding a detached workshop."
+    ],
+    "tips": [
+      "Grade the ground to slope away from the garage.",
+      "Do not use the exemption if water collects around the building."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.3.4": {
+    "summary": "Piers for carport columns must extend at least 150 mm above ground, project at least 25 mm beyond the column base, and be at least 190 mm by 190 mm.",
+    "details": "Carport column piers must rise at least 150 mm (about 6 in) above ground level, project at least 25 mm (1 in) beyond the base of the column on every side, and be no smaller than 190 mm by 190 mm (about 7½ in square). Raising the pier keeps wood columns away from ground moisture. For example, an 89 mm (3½ in) post base plus 25 mm on each side gives only 139 mm, so the 190 mm minimum is the size that governs.",
+    "commonScenarios": [
+      "Building a freestanding carport.",
+      "Replacing rotted carport posts.",
+      "Adding posts to a carport roof."
+    ],
+    "tips": [
+      "Set the pier top above grade with a margin for landscaping.",
+      "Use the larger of the two size limits."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.4.1": {
+    "summary": "Interior finish need not be applied to garage and carport walls.",
+    "details": "The walls of a garage or carport do not need drywall or other interior finish under this Article. You can leave framing exposed or apply only the finish you choose. This does not remove other rules, such as fire separation requirements between an attached garage and the house, which are covered elsewhere in the Code. If you do want to finish the garage walls, that is up to you.",
+    "commonScenarios": [
+      "Leaving a detached garage unfinished inside.",
+      "Finishing a workshop garage.",
+      "Building a carport with open framing."
+    ],
+    "tips": [
+      "Check the separate requirements for walls between the garage and the house.",
+      "Add finish for insulation and appearance only if you want it."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.4.2": {
+    "summary": "Garage and carport columns follow Section 9.17, except that 89 mm by 89 mm wood columns may be used.",
+    "details": "Columns in garages and carports must meet Section 9.17, but the Code allows wood columns as small as 89 mm by 89 mm (3½ in by 3½ in), which is a standard 4x4. For example, a carport roof carried on 4x4 posts is permitted under this Article. Larger loads or spans still need to be checked, since the column must still carry the load it supports.",
+    "commonScenarios": [
+      "Building a carport with 4x4 posts.",
+      "Using columns in a garage opening.",
+      "Replacing a damaged post."
+    ],
+    "tips": [
+      "Confirm the post size works for the roof load.",
+      "Use pressure-treated or protected wood where it can get wet."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.35.4.3": {
+    "summary": "Garage and carport walls and columns must be anchored to the foundation against wind uplift as in Subsection 9.23.6. If the garage sits on the ground surface, ground anchors are required.",
+    "details": "Walls and columns of garages and carports must be anchored to the foundation to resist wind uplift according to Subsection 9.23.6. If a garage is supported on the surface of the ground instead of a foundation, you must install ground anchors to resist uplift. Carports have open sides and large roofs, so they act like sails in strong wind. Anchor bolts, straps or hold-downs tie posts to the footing or pier.",
+    "commonScenarios": [
+      "Anchoring a carport posts to piers.",
+      "Securing a ground-supported garage.",
+      "Building a garage wall on a slab."
+    ],
+    "tips": [
+      "Use post bases and anchors rated for uplift.",
+      "Follow Subsection 9.23.6 for fastener type and spacing."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

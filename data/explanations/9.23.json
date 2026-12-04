@@ -1,0 +1,1262 @@
+{
+  "9.23.1.1": {
+    "summary": "Section 9.23 covers wood-frame construction with repeated small members spaced no more than 600 mm apart, floor live loads up to 2.4 kPa, and spans up to 12.20 m. Beyond those limits, design to Subsection 4.3.1.",
+    "details": "These are the entry conditions for all of Section 9.23. The framing must be small, repeating members (like studs and joists) or engineered components, spaced no more than 600 mm (about 24 in) on centre. Walls and roofs must be clad, sheathed or braced on at least one side. The framing can't act as a foundation, floor live loads can't exceed 2.4 kPa (about 50 psf), and no member can span more than 12.20 m (about 40 ft). If any limit is exceeded, the prescriptive rules in this Section no longer apply and the framing and fastening must be designed under Subsection 4.3.1, which in practice means an engineer.",
+    "commonScenarios": [
+      "A house with 2x6 studs at 400 mm spacing and ordinary floors falls inside these limits.",
+      "A large open-plan addition with a floor beam spanning over 12.20 m exceeds the limit and needs a design under 4.3.1.",
+      "A framed storage loft built for heavy loads above 2.4 kPa live load."
+    ],
+    "tips": [
+      "Check span, spacing and floor live load against all five conditions before using any prescriptive table in this Section.",
+      "If one limit is exceeded, expect to need an engineered design for that part of the framing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.2.1": {
+    "summary": "All framing members must be framed, anchored, fastened, tied and braced so the structure has the strength and stiffness it needs.",
+    "details": "This is the general performance rule behind the detailed requirements in this Section. It doesn't give numbers itself. It says every member has to be connected and braced well enough to carry its loads without excessive movement. In practice, you meet it by following the specific nailing, bearing, bracing and span rules in the rest of Section 9.23. An inspector can point to this Article if framing is missing connections or bracing even where no more specific clause covers the problem, for example a joist left hanging with no proper support or a wall that racks because it was never tied or braced.",
+    "commonScenarios": [
+      "A floor joist installed with nothing holding it at one end.",
+      "A tall wall framed with no blocking or bracing that visibly sways.",
+      "A renovation that removes a tie or brace without replacing its function."
+    ],
+    "tips": [
+      "Follow the specific nailing, bearing and bracing rules rather than relying on this general statement.",
+      "When you modify existing framing, make sure the load path and bracing it provided still work."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.2.2": {
+    "summary": "Wood joists and beams framing into masonry or concrete must be preservative-treated if their bottom is at or below ground level, or else have a 12 mm air space at the end and sides. Don't block that air space.",
+    "details": "Wood that sits in damp masonry or concrete rots. Where a joist, beam or similar member ends in a masonry or concrete pocket and its bottom is at or below ground level, either use preservative-treated wood or leave a 12 mm (about 1/2 in) air space at the end and sides of the member. Sentence 2 adds that the air space can't be filled in with insulation, vapour barrier or any airtight material. An example is a beam pocket in a foundation wall: leave a gap around the beam end, and don't pack spray foam or poly into it afterward.",
+    "commonScenarios": [
+      "Floor joists resting in pockets of a basement foundation wall below grade.",
+      "A wood beam bearing in a concrete pocket in a basement wall.",
+      "Insulating a basement and being tempted to foam the beam pockets."
+    ],
+    "tips": [
+      "Choose treated wood or the 12 mm gap at design time, not after the beam is in place.",
+      "Tell insulators to leave beam pockets open; don't seal over the air space."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.2.3": {
+    "summary": "Untreated wood framing sitting on concrete that touches ground or fill needs a barrier of at least 0.05 mm polyethylene or Type S roll roofing. No barrier is needed if the wood is at least 150 mm above the ground.",
+    "details": "Concrete in contact with soil wicks moisture, which then rots untreated wood sitting on it. Put at least 0.05 mm (2 mil) polyethylene film or Type S roll roofing between the wood and the concrete. This applies to wood that isn't pressure-treated with preservative. The exception: if the wood member is at least 150 mm (about 6 in) above the ground, no separating layer is required. An example is a bottom plate on a basement slab or a post base on a footing pad. Use poly or a gasket under an untreated plate, or use pressure-treated lumber for the plate instead.",
+    "commonScenarios": [
+      "Untreated bottom plate of an interior wall on a basement slab on grade.",
+      "A wood post set on a concrete pier that is only a short distance above the soil.",
+      "A sill plate on top of a foundation wall that is well above the ground."
+    ],
+    "tips": [
+      "Pressure-treated plates avoid the need for a separate barrier.",
+      "Measure the height above ground before skipping the barrier; 150 mm is the cutoff."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.2.4": {
+    "summary": "Connectors touching preservative-treated wood must be hot-dip galvanized steel (Z550 or better), stainless steel, or equally corrosion-resistant. Their fasteners must be hot-dip galvanized or an equal, compatible material. Dry interior borate-treated wood may use uncoated carbon steel.",
+    "details": "Chemicals in preservative-treated wood corrode ordinary steel hardware quickly. Joist hangers, brackets and similar connectors touching treated wood must be hot-dipped galvanized steel with a coating of at least Z550, stainless steel, or another material with equivalent corrosion protection. Nails and screws used with those connectors must be hot-dip zinc coated or an equivalent material compatible with the connector. The exception is wood treated with SBX (DOT) or zinc borate that is installed in a dry interior environment, where uncoated carbon steel is allowed. For a deck ledger or treated beam, buy hangers and fasteners marked for treated lumber.",
+    "commonScenarios": [
+      "Joist hangers on a treated-lumber deck frame.",
+      "Brackets and screws holding a pressure-treated post base.",
+      "Framing in a dry interior with borate-treated lumber."
+    ],
+    "tips": [
+      "Look for hanger labels that state use with treated wood and a Z550 or stainless rating.",
+      "Match fasteners to the hanger; mixing plain screws with galvanized hangers invites corrosion."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.2.5": {
+    "summary": "Lumber used in wood framing must meet the lumber requirements in Subsection 9.3.2.",
+    "details": "This Article simply points to Subsection 9.3.2, which sets the grading, species and quality requirements for lumber. It doesn't repeat any of those requirements here. In practice, framing lumber should come with the grade stamp from a recognised grading agency, and you should use the grade and species that Subsection 9.3.2 accepts. For a typical house, that means buying stamped dimensional lumber from a yard rather than using unmarked or salvaged pieces for structural members, unless you can show it meets the same requirements.",
+    "commonScenarios": [
+      "Buying studs and joists for a new addition.",
+      "Reusing salvaged beams in a renovation.",
+      "Substituting a different species or grade for a framing member."
+    ],
+    "tips": [
+      "Check for a grade stamp on structural lumber.",
+      "Ask your inspector about unmarked or reclaimed lumber before you build with it."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.3.1": {
+    "summary": "Nails for framing must be common steel wire or common spiral nails meeting ASTM F1667 or CSA B111. Nails used for Table 9.23.3.4 must be at least the diameter given in Table 9.23.3.1. Wood screws must meet ANSI/ASME B18.6.1.",
+    "details": "This sets the standard for fasteners used in framing. Unless stated otherwise, nails are common steel wire nails or common spiral nails conforming to ASTM F1667 or CSA B111. When you follow the framing nailing schedule in Table 9.23.3.4, the nail diameter can't be smaller than what Table 9.23.3.1 lists for the nail length used. Wood screws specified in the Section must conform to ANSI/ASME B18.6.1. In practice, this means thin finish or box nails can't stand in for common nails in structural connections, even if the length is right.",
+    "commonScenarios": [
+      "Nailing studs to plates with a framing nailer and choosing the nails.",
+      "Using box nails for a joist connection.",
+      "Substituting screws for nails where screws are specified."
+    ],
+    "tips": [
+      "Check the diameter, not just the length, on the box of nails.",
+      "Use the diameters in Table 9.23.3.1 when matching nail length to the schedule."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.3.2": {
+    "summary": "Every nail must be long enough that at least half of its required length goes into the second member being fastened.",
+    "details": "When fastening one piece of lumber to another, at least half the required nail length has to be in the second piece, the one the nail points into. Nails that are too short grip poorly and can pull out. This rule works together with the nail lengths in the nailing tables. For example, if you're nailing a 38 mm (1½ in) plate to a stud, the nail must be long enough that its holding length goes well into the stud rather than just barely poking through the first piece.",
+    "commonScenarios": [
+      "Nailing a sole plate to the subfloor.",
+      "Attaching blocking between joists.",
+      "Fastening a ledger to the side of a beam."
+    ],
+    "tips": [
+      "Pick nail length from the nailing schedule, not by what's in the nail gun.",
+      "Check that nails aren't too short when fastening thin material to framing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.3.3": {
+    "summary": "Prevent wood splitting by staggering nails along the grain and keeping nails well in from the edges.",
+    "details": "Nails driven in a straight line along the grain, or too close to an edge or end, are likely to split the wood and lose their holding power. To avoid this, stagger nails so they are not in one line along the grain, and keep them well in from the edges. No specific distance is given in this Article, so use judgement and any spacing given in the nailing tables. An example is nailing a built-up beam or a joist end: offset the nails up and down instead of lining them up along the same grain line.",
+    "commonScenarios": [
+      "Nailing joist ends into a header.",
+      "Fastening a ledger board or blocking near a board edge.",
+      "Nailing close to the end of a stud or plate."
+    ],
+    "tips": [
+      "Zigzag nails rather than lining them in a row.",
+      "If lumber splits, pull the nail and relocate it."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.3.4": {
+    "summary": "Framing nailing must follow Table 9.23.3.4. An exterior wall not nailed to joists or blocking as the table requires may instead be fastened with extended sheathing or galvanized strips, 50 mm wide, spaced 1.2 m max, with two 63 mm nails each end.",
+    "details": "Table 9.23.3.4 lists nail lengths and counts or spacing for each framing connection, such as studs to plates and joists to headers. If an exterior wall's bottom plate is not nailed to joists or blocking per the table, there are two alternatives. First, plywood, OSB or waferboard sheathing can extend down over the floor framing and be fastened to it with nails or staples that meet Article 9.23.3.5. Second, tie the wall to the floor framing with galvanized metal strips that are 50 mm (about 2 in) wide, at least 0.41 mm thick, spaced no more than 1.2 m (about 4 ft) apart, and fastened at each end with at least two 63 mm nails.",
+    "commonScenarios": [
+      "A wall parallel to the joists with no blocking directly below the plate.",
+      "Sheathing that runs down over the rim joist to tie wall to floor.",
+      "Using metal strips to tie a wall to the floor framing."
+    ],
+    "tips": [
+      "Keep the nailing table handy on site for plates, studs and headers.",
+      "If using metal strips, check width, thickness, spacing and the two 63 mm nails at each end."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.3.5": {
+    "summary": "Sheathing and subfloor fastening follows Table 9.23.3.5.-A, or Table B or C where wind and seismic values are higher. Above 1.2 kPa wind or Sa(0.2) above 1.8, Part 4 applies. Staple, roofing nail and screw minimums also apply.",
+    "details": "Which fastener table applies depends on your location's wind and seismic values. Table A is the default. Table B applies where the 1-in-50 hourly wind pressure is 0.8 kPa to under 1.2 kPa with Sa(0.2) up to 0.90, or Sa(0.2) is over 0.70 up to 0.90. Table C applies up to Sa(0.2) of 1.8. At 1.2 kPa wind or more, or Sa(0.2) over 1.8 for braced wall panels, design under Part 4. Staples must be at least 1.6 mm with a 9.5 mm crown; fibreboard/gypsum roofing nails at least 3.2 mm; flooring screws at least 3.2 mm. Roof supports over 400 mm o.c. need fasteners at 150 mm max. Braced wall panel edges need blocking where Sa(0.2) is over 1.2 or the panel supports more than a lightweight roof.",
+    "commonScenarios": [
+      "Choosing nail lengths and spacing for roof sheathing in a typical low-wind area.",
+      "Sheathing a house in a higher wind or seismic zone.",
+      "Stapling wall sheathing."
+    ],
+    "tips": [
+      "Look up your site's wind and seismic values first; they decide which table you use.",
+      "Block braced wall panel edges where Sa(0.2) exceeds 1.2 or the panel carries more than a lightweight roof."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.4.1": {
+    "summary": "The floor spans in this Subsection apply only to residential floors, or floors whose live load does not exceed the residential load in Table 4.1.5.3. Other floors must be sized under Subsection 4.1.3.",
+    "details": "The joist, beam and lintel span tables in this Subsection are based on residential floor loads. They can be used where the floors serve residential areas as described in Table 4.1.5.3, or where the uniform live load on the floor doesn't exceed that residential load. If the supported floor serves anything other than residential use, or carries a larger uniform live load, you can't use these tables and must determine spans under Subsection 4.1.3. For example, a bedroom floor in a house works with the tables, but a floor holding a small shop or heavy storage may not.",
+    "commonScenarios": [
+      "Framing the bedroom floors of a new house using span tables.",
+      "An upstairs area planned for heavy storage or a workshop.",
+      "A mixed-use building with a commercial space on the first floor."
+    ],
+    "tips": [
+      "Confirm the floor's use before picking spans from the tables.",
+      "Get a designer involved when loads exceed residential levels."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.4.2": {
+    "summary": "Wood joists, rafters and beams must meet the spans in Span Tables 9.23.4.2.-A to -L for the loads shown. The tables cover joists and rafters (A to G), floor beams (H to K) and roof ridge beams (L, by snow load).",
+    "details": "These tables are where you find how far a joist, rafter or beam can span. Joists and rafters use Tables A to G for the uniform live loads listed. Built-up wood and glulam floor beams use Tables H to K, and roof ridge beams use Table L based on the snow load. Floor joists not selected from Tables A and B, but needing the same loading conditions, can't exceed the design requirements for uniform loading and vibration. Article 9.23.14.10 gives separate requirements for ceiling joists supporting roof load. The tables themselves aren't reproduced in this explanation; use the actual tables with your species, grade, spacing and load.",
+    "commonScenarios": [
+      "Choosing 2x10 floor joists and checking the maximum span.",
+      "Sizing a built-up beam under a main floor.",
+      "Picking a ridge beam size for a roof with a given snow load."
+    ],
+    "tips": [
+      "Use the table that matches your load and member type.",
+      "If you use engineered joists, follow the manufacturer's span tables instead."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.4.3": {
+    "summary": "Steel beams with laterally supported top flanges must follow the spans in Table 9.23.4.3 (floors) or Span Tables 9.23.4.3.-A to -J, and meet at least CSA G40.21 Grade 350 W steel. Support rules for the top flange apply.",
+    "details": "Steel beams used in wood-frame houses must have their spans chosen from Table 9.23.4.3 for floors, or Span Tables 9.23.4.3.-A to -J for roofs and floors. The steel must at least meet Grade 350 W in CSA G40.21. The spans assume a laterally supported top flange. A beam counts as laterally supported if joists bear on its top flange at intervals of 600 mm (about 24 in) or less along its whole length, the load is delivered through the joists, and 19 mm by 38 mm wood strips touching the top flange are nailed on both sides to the bottom of the supported joist.",
+    "commonScenarios": [
+      "A steel beam under main-floor joists in a basement.",
+      "Replacing a bearing wall with a steel beam in a renovation.",
+      "Checking whether joists provide lateral support to the beam."
+    ],
+    "tips": [
+      "Confirm steel grade on the mill certificate or marking.",
+      "Install the 19 x 38 mm strips on both sides to count the beam as laterally supported."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.4.4": {
+    "summary": "A floor carrying concrete topping needs shorter joist spans or closer spacing, or Table B if the topping is 38 to 51 mm thick, normal weight, on the subfloor and at least 20 MPa. Beam spans in Tables H to K are multiplied by 0.8.",
+    "details": "Concrete topping adds a lot of dead load to a floor. Normally, you shorten the Table 9.23.4.2.-A joist spans or reduce joist spacing to carry it. You can use Table 9.23.4.2.-B instead if the topping is 38 to 51 mm (about 1½ to 2 in) thick, normal weight, placed directly on the subfloor, and has at least 20 MPa strength at 28 days. For beams under a topping up to 51 mm thick, multiply the allowable spans from Tables H to K by 0.8, or shorten the supported joist length. For example, a gypsum or concrete floor topping in a bathroom or radiant heat system needs this adjustment.",
+    "commonScenarios": [
+      "Pouring a concrete floor topping over wood joists for radiant heat.",
+      "A tiled floor with a thick mortar bed.",
+      "Checking beams under a topped floor."
+    ],
+    "tips": [
+      "Tell your designer about any topping before the framing is sized.",
+      "Check topping thickness, weight class and strength against all four conditions."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.4.5": {
+    "summary": "Heavy roofing such as concrete or clay tile adds dead load, so reduce rafter and joist spans or spacing in Tables D to G, and reduce spans for ridge beams and lintels in the referenced tables.",
+    "details": "The roof span tables assume ordinary roofing. If the roof carries extra uniform dead load, such as concrete tiles, or materials other than those in Section 9.26 like clay tiles, the framing must allow for it. That means reducing the spans for roof joists and rafters in Tables 9.23.4.2.-D to -G, or reducing their spacing, and reducing the spans of ridge beams and lintels in Tables 9.23.4.2.-L and 9.23.12.3.-A to -D. The Article does not give a reduction factor, so the amount comes from calculation. An example is replacing asphalt shingles with clay tile on an existing house.",
+    "commonScenarios": [
+      "Installing concrete roof tile on a new house.",
+      "Replacing shingles with clay tile on an older home.",
+      "Adding a heavy green-roof layer."
+    ],
+    "tips": [
+      "Get the framing checked before switching to heavy roofing.",
+      "Don't assume tables apply without reduction when the roofing is heavier than shingles."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.5.1": {
+    "summary": "Holes drilled in roof, floor or ceiling framing members can't be larger than one-quarter of the member's depth, and must be at least 50 mm from the edges, unless the member is made deeper by the hole size.",
+    "details": "Drilling weakens joists and rafters. A hole can be no larger than one-quarter of the member depth and must sit at least 50 mm (about 2 in) from the top and bottom edges. For a 235 mm (nominal 2x10) joist, that means a hole of roughly 59 mm (about 2¼ in) at most. The exception is where the member is made deeper by the size of the hole, which means choosing a larger joist to make up the loss. Plumbers and electricians should drill through the middle of the depth, not near the edges.",
+    "commonScenarios": [
+      "A plumber running a drain pipe through floor joists.",
+      "An electrician drilling for cables through joists.",
+      "Running HVAC lines through rafters."
+    ],
+    "tips": [
+      "Drill in the middle third of the depth, not near the edge.",
+      "Plan for a deeper member if you need a bigger hole."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.5.2": {
+    "summary": "Floor, roof and ceiling members may be notched only on top, within half the joist depth of the bearing edge, and no deeper than one-third of the joist depth, unless the member is deepened by the notch size.",
+    "details": "Notches can seriously weaken joists, especially at the bottom. A notch is allowed only on the top of the member, located within half the joist depth of the edge of bearing, and no deeper than one-third of the joist depth. For a 235 mm (nominal 2x10) joist, one-third is about 78 mm (about 3 in). If you need a deeper notch or one elsewhere, the member must be made deeper by the size of the notch. An example is a small top notch near the support for a pipe. Don't notch the bottom edge or the middle of the span.",
+    "commonScenarios": [
+      "Notching a joist for a drain pipe near the wall.",
+      "Notching rafters for a beam seat.",
+      "Cutting a notch for a duct in a ceiling joist."
+    ],
+    "tips": [
+      "Notch only near the supports and only on the top edge.",
+      "Avoid notches mid-span; choose holes or reroute services."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.5.3": {
+    "summary": "Wall studs can't be notched or drilled so the remaining solid part is less than two-thirds of the stud depth for loadbearing studs, or 40 mm for non-loadbearing studs, unless the weakened stud is reinforced.",
+    "details": "When you cut or drill into a wall stud for pipes or wires, enough solid wood must remain. For a loadbearing stud, at least two-thirds of the stud depth must be undamaged. For a non-loadbearing stud, at least 40 mm (about 1½ in) must remain. For a 140 mm (nominal 2x6) loadbearing stud, that means about 93 mm of solid wood left. If you cut more, the stud must be suitably reinforced. For example, a large vent or drain cut into a loadbearing stud usually needs a steel strap or a doubled stud beside it.",
+    "commonScenarios": [
+      "Running a plumbing vent through an exterior loadbearing stud.",
+      "Cutting a notch for a pipe in an interior partition.",
+      "Wiring through studs in a renovation."
+    ],
+    "tips": [
+      "Check whether the wall is loadbearing before cutting.",
+      "Reinforce or double the stud if you can't keep the required wood."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.5.4": {
+    "summary": "Top plates can't be notched, drilled or weakened so less than 50 mm of undamaged width remains, unless the plate is suitably reinforced.",
+    "details": "A top plate ties the wall together and carries loads from above. Drilling or notching it to run pipes, ducts or wires can't leave less than 50 mm (about 2 in) of undamaged width. If the cut goes beyond that, reinforce the plate, typically with a metal strap that bridges the cut and is nailed on both sides. For example, a vent stack passing through the top plate of a 2x4 wall (89 mm wide) must leave at least 50 mm of solid wood, which only allows a small hole.",
+    "commonScenarios": [
+      "A plumbing vent passing up through a wall top plate.",
+      "Running a duct through the top plate of an interior wall.",
+      "Electrical conduit cut through a plate."
+    ],
+    "tips": [
+      "Use a strap to reinforce when a plate is cut.",
+      "Keep services away from plate splices and corners."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.5.5": {
+    "summary": "Roof truss members can't be notched, drilled or weakened unless the truss design allows for it.",
+    "details": "Trusses are engineered, and every member is sized for its load. Cutting, notching or drilling truss members can cause failure. The only exception is where the truss design itself allows for that notching or drilling. In practice, if a plumber or electrician needs to pass something through a truss, they should route around members, and any modification must come from the truss designer or manufacturer. An example is cutting a web member to fit a duct. Don't do it without written approval from the truss supplier or an engineer.",
+    "commonScenarios": [
+      "Cutting a truss web to run a duct through an attic.",
+      "Drilling truss chords for wiring.",
+      "Altering trusses for an attic hatch."
+    ],
+    "tips": [
+      "Contact the truss manufacturer before altering any member.",
+      "Plan service routes before trusses are ordered."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.6.1": {
+    "summary": "Building frames must be anchored to the foundation, normally by embedding first-floor joists in concrete or bolting the sill plate with 12.7 mm bolts at 2.4 m o.c. max. Stricter rules apply for 2+ floors and higher seismic or wind; Part 4 above Sa(0.2) 1.8 or 1.2 kPa.",
+    "details": "Frames must be anchored to the foundation unless a structural analysis shows anchorage isn't needed. The basic method is to embed the ends of the first-floor joists in concrete, or to fasten the sill plate with anchor bolts at least 12.7 mm (½ in) in diameter spaced no more than 2.4 m (about 8 ft) o.c. For buildings of two or more floors, and in some wind or seismic ranges, you need at least two bolts per braced wall panel with diameter and spacing options listed in the Article. Higher seismic or wind levels use Table 9.23.6.1 or Part 4 design. Bolts need nuts and washers, 100 mm embedment, and must be tightenable without withdrawing.",
+    "commonScenarios": [
+      "Bolting the sill plate on a new house foundation.",
+      "A two-storey house in a moderate seismic or wind area.",
+      "An extreme wind or seismic location."
+    ],
+    "tips": [
+      "Place anchor bolts within 0.5 m of foundation ends where required.",
+      "Check your site's Sa(0.2) and wind value to know which sentence governs."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.6.2": {
+    "summary": "Exterior columns and posts must be anchored against uplift and sideways movement. For low platforms (under 600 mm to the joist underside), anchor posts or anchor the joists to the ground. No anchorage is needed for small, single-storey, unroofed, unattached platforms up to 55 m².",
+    "details": "Exterior posts must resist uplift and lateral movement. For balconies, decks and verandas where the ground to joist underside distance is 600 mm (about 24 in) or less, you can either anchor posts to the foundation or anchor the joists or beams directly to the ground. Anchorage isn't required if the platform is no more than one storey high, no more than 55 m² (about 590 sq ft), doesn't support a roof, and isn't attached to another structure, unless you can show differential movement won't harm that structure. A freestanding low deck therefore may need no anchors, but a deck attached to the house is different.",
+    "commonScenarios": [
+      "A low freestanding backyard deck on piers.",
+      "A porch with a roof supported by posts.",
+      "A deck attached to the house."
+    ],
+    "tips": [
+      "Check all four conditions before skipping anchorage.",
+      "Attached or roofed platforms generally need anchored posts."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.6.3": {
+    "summary": "Buildings not more than 4.3 m wide and one storey that aren't anchored per Sentence 9.23.6.1.(1) must be anchored as set out in CSA Z240.10.1.",
+    "details": "For small one-storey buildings that are 4.3 m (about 14 ft) wide or less, there's an alternative anchoring method. If the building isn't anchored to its foundation under Sentence 9.23.6.1.(1), then it must be anchored following CSA Z240.10.1, the standard for site preparation, foundation and installation of buildings. The details of that standard aren't in this Article. This typically applies to small sheds, cabins, or modular or factory-built units sitting on piers or pads, where the building is narrow and low.",
+    "commonScenarios": [
+      "A small cabin or bunkie on piers.",
+      "A narrow, single-storey modular unit.",
+      "A small accessory building not tied to a foundation wall."
+    ],
+    "tips": [
+      "Get a copy of CSA Z240.10.1 for these installs.",
+      "Confirm width and height limits before choosing this route."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.7.1": {
+    "summary": "Where a sill plate provides bearing for the floor system, it must be at least 38 mm by 89 mm lumber.",
+    "details": "Sill plates are the wood members bolted on top of the foundation wall. When they carry the floor system, they must be at least 38 mm by 89 mm (a nominal 2x4). Many houses use a wider sill plate to match the wall thickness, which is fine because the rule is a minimum. For example, on a typical 2x6 wall, a 2x6 sill plate sits on the foundation under the floor framing. Plates narrower or thinner than the minimum aren't allowed.",
+    "commonScenarios": [
+      "Choosing the sill plate for a new foundation.",
+      "Replacing a rotted sill during a renovation.",
+      "Framing a house addition."
+    ],
+    "tips": [
+      "Use treated lumber or a barrier under the sill where required.",
+      "A wider plate is fine; a thinner one isn't."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.7.2": {
+    "summary": "Sill plates must be levelled on a full mortar bed or set directly on a level foundation top. The joint between an exterior-wall sill plate and the foundation must be sealed per Subsection 9.25.3.",
+    "details": "Sill plates need to be level and sealed. Level them either by setting them on a full bed of mortar, or lay them directly on the foundation if its top is already level. Don't use random shims at spots. The joint between the sill plate of an exterior wall and the foundation also has to be sealed as required in Subsection 9.25.3, which is about air leakage control. In practice, a foam sill gasket or caulking is common under the plate to meet that sealing requirement.",
+    "commonScenarios": [
+      "Setting the sill plate on a new poured foundation.",
+      "Replacing a sill and levelling an old wall.",
+      "Sealing the gap between sill and foundation."
+    ],
+    "tips": [
+      "Check the foundation top with a level before placing the plate.",
+      "Install the sill sealer before the plate goes down."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.8.1": {
+    "summary": "Beams need even, level bearing and at least 89 mm of bearing length at end supports, except as noted in the Span Tables 9.23.4.2.-H to -K.",
+    "details": "A beam must sit on a flat, level support. At each end, the bearing length can't be less than 89 mm (about 3½ in), unless the notes to Span Tables 9.23.4.2.-H to -K say otherwise. For example, a built-up beam resting on a foundation wall pocket needs at least 89 mm of the beam on the support, so a 38 mm (1½ in) bearing isn't enough. Uneven bearing concentrates load and can crush wood or crack masonry, so use shims or grout to get a level, solid seat.",
+    "commonScenarios": [
+      "A beam end sitting in a foundation pocket.",
+      "A beam resting on a post cap.",
+      "A steel beam seated on a masonry wall."
+    ],
+    "tips": [
+      "Make sure the support is wide enough for 89 mm of bearing.",
+      "Use non-compressible shims or grout to level the seat."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.8.2": {
+    "summary": "Exterior steel beams must be shop primed with rust-inhibitive paint.",
+    "details": "Steel beams that are exposed to the outdoors, for example in a carport, porch or open structure, must come from the shop already primed with rust-inhibitive paint. Priming in the shop gives a more reliable coating than field-applied paint alone. The Article only requires primer. It doesn't specify a finish coat. An example is an exposed steel beam supporting a covered porch roof. Order it primed, and touch up any scratches after installation to keep rust from starting.",
+    "commonScenarios": [
+      "A steel beam supporting a porch roof.",
+      "A garage door header beam of steel.",
+      "An exposed steel beam under a carport."
+    ],
+    "tips": [
+      "Specify shop primer when ordering exterior steel.",
+      "Touch up damaged primer before it rusts."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.8.3": {
+    "summary": "Built-up wood beams use pieces at least 38 mm thick installed on edge, with butt joints over supports (limited exceptions), nailed with a double row of 89 mm nails at 450 mm max, or bolted with 12.7 mm bolts at 1.2 m max.",
+    "details": "Built-up beams are made of nailed lumber. Pieces must be at least 38 mm (1½ in) thick and set on edge. Joints in the pieces normally have to fall over a support. A continuous beam over more than one span may have joints at or within 150 mm of end quarter points, if rules about adjacent members and effective width are followed, with no more than one butt joint per member per span. Nail 38 mm pieces together with two rows of nails at least 89 mm long, spaced 450 mm (about 18 in) maximum in each row, with end nails 100 to 150 mm from the ends. Otherwise use 12.7 mm bolts with washers at 1.2 m max, end bolts within 600 mm.",
+    "commonScenarios": [
+      "Building a three-ply 2x10 beam under a floor.",
+      "Splicing built-up beam pieces over a post.",
+      "Bolting a built-up beam instead of nailing."
+    ],
+    "tips": [
+      "Stagger joints and keep them over posts wherever possible.",
+      "Use the full nail length and spacing; short nails weaken the beam."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.1": {
+    "summary": "Floor joists need at least 38 mm of end bearing, except when supported on ribbon boards. A ribbon board must be at least 19 mm by 89 mm lumber let into the studs.",
+    "details": "Joist ends need enough support to avoid slipping off or crushing. The minimum is 38 mm (1½ in) of bearing at each end. The exception is joists supported on a ribbon board, also called a ledger strip let into the studs. A ribbon board must be at least 19 mm by 89 mm lumber, cut into the studs so it sits flush. This commonly appears in balloon-framed walls or where joists land beside studs. A joist only partly resting on a plate, with less than 38 mm contact, does not meet the rule.",
+    "commonScenarios": [
+      "Joists resting on a wall top plate.",
+      "Joists supported on a ribbon board in a wall.",
+      "Checking bearing on a renovation floor."
+    ],
+    "tips": [
+      "Measure the actual contact length at the joist ends.",
+      "Let ribbon boards into studs; don't just nail them on the face."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.2": {
+    "summary": "Floor joists may sit on top of beams or frame into the sides. Into wood beams use hangers or 38 x 64 mm ledger strips; into steel beams use the bottom flange or bolted lumber, with a spliced joist and 12 mm shrinkage gap.",
+    "details": "Joists may rest on top of a beam or frame into its side. For a wood beam, use joist hangers or other acceptable mechanical connectors, or ledger strips at least 38 mm by 64 mm nailed to the beam side. A 38 mm by 38 mm ledger is allowed only if each joist is also nailed to the beam with at least four 89 mm nails. For a steel beam, joists bear on the bottom flange or on 38 mm by 38 mm lumber bolted to the web with bolts of at least 6.3 mm at 600 mm max. Joists are spliced above the beam with 38 x 38 mm lumber at least 600 mm long, leaving 12 mm for shrinkage.",
+    "commonScenarios": [
+      "Hanging joists from the side of a built-up beam.",
+      "Joists framing into a steel beam in a basement.",
+      "Using ledger strips instead of hangers."
+    ],
+    "tips": [
+      "Leave the 12 mm gap above steel beams for wood shrinkage.",
+      "Hangers must be rated for the joist size and nailed fully."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.3": {
+    "summary": "The bottoms of floor joists must be kept from twisting at each end, by toe-nailing to supports, end-nailing to headers, or by strapping, blocking or cross-bridging near the supports.",
+    "details": "Joists tend to roll over at their ends under load. To prevent that, restrain the bottoms of floor joists at each end. You can do it by toe-nailing the joists to their supports, end-nailing them to a header joist, or using continuous strapping, blocking between joists, or cross-bridging near the supports. The exception is where Sentence 9.23.9.4.(1) applies to span-table floors with strapping. For example, on a typical floor, nailing joists to the rim joist at one end and toe-nailing on the beam at the other restrains twisting.",
+    "commonScenarios": [
+      "Joists landing on a beam in a basement.",
+      "Joists running into a rim joist.",
+      "Floors with a ceiling attached below."
+    ],
+    "tips": [
+      "Nail each joist end properly into its support.",
+      "Add blocking at supports if joists can't be nailed into a header."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.4": {
+    "summary": "Where Span Tables A and B call for strapping, bridging or ceiling furring, strapping is at least 19 x 64 mm, bridging and blocking at most 2 100 mm from supports, and some ceiling finishes can replace strapping. Ceiling finish and furring minimums apply for Table B.",
+    "details": "This Article details the extras assumed by the floor joist span tables. Strapping is at least 19 mm by 64 mm, nailed to the underside of joists, no more than 2 100 mm (about 6 ft 11 in) from a support or another row, and fastened at each end to a sill or header. Bridging is 19 x 64 mm or 38 x 38 mm cross bridging, or 38 mm solid blocking, with the same 2 100 mm spacing. Strapping isn't required where furring strips (Table 9.29.3.1) or a panel-type ceiling finish are attached directly to the joists. Table B ceilings on furring need 12.7 mm gypsum board, plywood or OSB, on 19 x 89 mm furring at 600 mm o.c. or 19 x 64 mm at 400 mm.",
+    "commonScenarios": [
+      "Installing a ceiling under long-span floor joists.",
+      "Adding cross bridging in a basement.",
+      "Furring out a basement ceiling for drywall."
+    ],
+    "tips": [
+      "Match strapping, bridging and furring to what your span table row lists.",
+      "Check bridging spacing: no more than 2 100 mm from a support."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.5": {
+    "summary": "Header joists around floor openings must be doubled when longer than 1.2 m. Headers longer than 3.2 m must be sized by calculation.",
+    "details": "A header joist is the joist that crosses the end of a floor opening, such as a stair or chimney opening. When it is longer than 1.2 m (about 4 ft), double it. When it is longer than 3.2 m (about 10½ ft), its size must be determined by calculations instead of using the usual tables. An example is a 1.5 m wide stairwell opening: the header at the opening needs two members. A wide opening such as 3.5 m needs engineering or a design calculation for the header.",
+    "commonScenarios": [
+      "Framing a stair opening in a floor.",
+      "Cutting an opening for a skylight shaft.",
+      "Framing around a chimney."
+    ],
+    "tips": [
+      "Double the header once it passes 1.2 m.",
+      "Get headers over 3.2 m calculated before ordering lumber."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.6": {
+    "summary": "Trimmer joists around floor openings must be doubled when the header joist is longer than 800 mm. If the header exceeds 2 m, size the trimmers by calculation.",
+    "details": "Trimmer joists run along the sides of a floor opening and carry the load from the header. Double them when the header joist is longer than 800 mm (about 31½ in). When the header exceeds 2 m (about 6½ ft), the trimmer size must be determined by calculations. For instance, a stairwell with a 1 m header needs doubled trimmers, but one with a header over 2 m calls for a designed size. Note that the thresholds differ from the header rule in Article 9.23.9.5, so check both.",
+    "commonScenarios": [
+      "Framing a stairwell opening.",
+      "Creating a floor opening for a new staircase.",
+      "Cutting a hole for an attic ladder in a floor."
+    ],
+    "tips": [
+      "Remember the different thresholds for headers and trimmers.",
+      "Calculate trimmer sizes for headers over 2 m."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.7": {
+    "summary": "Tail joists and header joists supported by floor framing must be held by suitable joist hangers or by nailing per Table 9.23.3.4.",
+    "details": "Where tail joists (the short joists framing into a header) and header joists are supported by the floor framing, they need a proper connection. Use suitable joist hangers, or nail them as the nailing schedule in Table 9.23.3.4 requires. Toe-nailing alone with too few nails or nails that are too short isn't acceptable. An example is a stair opening in which tail joists land against a header: either hang them with hangers or end-nail through the header into the joist ends with the number and length of nails in the table.",
+    "commonScenarios": [
+      "Tail joists meeting a doubled header at a stairwell.",
+      "Headers framed into trimmers.",
+      "Floor openings in a renovation."
+    ],
+    "tips": [
+      "Use hangers sized for the joist and fill every hole with the right nail.",
+      "Follow the table if you nail instead of using hangers."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.8": {
+    "summary": "Walls parallel to joists need support from joists or blocking. Non-loadbearing walls need 38 x 89 mm blocking at 1.2 m max; loadbearing interior walls at right angles must sit within 900 mm of the support (600 mm if supporting a floor), unless joists are designed for it.",
+    "details": "Non-loadbearing walls parallel to the joists must sit on a joist or on blocking of at least 38 mm by 89 mm spaced no more than 1.2 m apart (closer if needed to fasten braced wall panels). Non-loadbearing walls at right angles to joists can go anywhere. Loadbearing interior walls parallel to joists must be supported by beams or walls that can carry the loads. Loadbearing walls at right angles to joists must be within 900 mm (about 35½ in) of the joist support if they don't support a floor, or 600 mm (about 23½ in) if they support one or more floors, unless the joists are designed for it. Walls with braced wall panels need continuous support from joists, blocking or rim joists.",
+    "commonScenarios": [
+      "Adding a partition wall parallel to floor joists.",
+      "Building a loadbearing wall across the joists on the second floor.",
+      "Framing a wall that contains a braced panel."
+    ],
+    "tips": [
+      "Add 38 x 89 mm blocking under walls that fall between joists.",
+      "Check distance from joist support for loadbearing cross walls."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.9.9": {
+    "summary": "Floor joists carrying roof loads may cantilever at most 400 mm for 38 x 184 mm joists, or 600 mm for 38 x 235 mm or larger. Cantilevers can't carry floor loads from other storeys without calculations.",
+    "details": "If cantilevered floor joists support roof loads, the maximum projection past the support is 400 mm (about 16 in) for 38 x 184 mm joists and 600 mm (about 24 in) for 38 x 235 mm or larger joists. The cantilevered portion can't support floor loads from other storeys unless calculations show the joists aren't overstressed. Where cantilevered joists run at right angles to the main joists, the tail joists must extend inward at least six times the cantilever length and be end-nailed to an interior doubled header per Table 9.23.3.4. A bay window or a small bump-out is a typical case.",
+    "commonScenarios": [
+      "A small bump-out for a bay window.",
+      "An upper-floor overhang.",
+      "A cantilevered balcony framing off the house."
+    ],
+    "tips": [
+      "Keep cantilevers within the limits for your joist size.",
+      "Get calculations if the cantilever supports a wall above."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.1": {
+    "summary": "Stud size and spacing follow Table 9.23.10.1. Walls not in that table and carrying roof loads use Span Tables 9.23.10.1.-A to -D if sheathing, bridging at 1.2 m, nailing and plate conditions listed in the Article are met.",
+    "details": "Table 9.23.10.1 gives the minimum stud size, maximum spacing and maximum unsupported height for each wall type and load. Where a wall isn't listed and supports roof loads, use Span Tables 9.23.10.1.-A to -D, but only if all conditions are met. These include at least 9.5 mm exterior sheathing and 12.5 mm interior gypsum board, solid bridging at 1.2 m o.c. or less, three 82 mm toe nails at each stud end, double top plates nailed with 76 mm nails at 200 mm o.c. maximum, roof framing nailed with four 82 mm toe nails, and the bottom plate nailed with 82 mm nails at 200 mm o.c.",
+    "commonScenarios": [
+      "Framing a typical exterior wall with 2x6 studs.",
+      "Framing a tall wall with greater than standard height.",
+      "A wall type not listed in the main table."
+    ],
+    "tips": [
+      "Check unsupported height as well as size and spacing.",
+      "Use the span table route only if every condition is met."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.2": {
+    "summary": "Each exterior wall of each storey needs a 19 x 89 mm diagonal brace at about 45° unless the wall has an interior finish per Section 9.29, panel siding, diagonal lumber sheathing, or plywood/OSB/waferboard/gypsum/fibreboard sheathing. Loadbearing interior walls need mid-height blocking.",
+    "details": "Each exterior wall in each storey needs at least one diagonal brace unless it has a Section 9.29 interior finish, is clad in panel-type siding, is diagonally sheathed with lumber, or is sheathed with plywood, OSB, waferboard, gypsum or fibreboard. Where required, the brace is at least 19 mm by 89 mm, runs at about 45° to the horizontal, extends the full height of the wall, and is nailed to each stud and plate with at least two 63 mm nails. In practice, most houses are sheathed, so no extra diagonal brace is needed. Loadbearing interior walls not finished as in 0.2 need blocking or strapping at mid-height.",
+    "commonScenarios": [
+      "Framing an unsheathed shed wall.",
+      "A typical house with sheathing and drywall.",
+      "A loadbearing interior wall with no finish yet."
+    ],
+    "tips": [
+      "If the wall is sheathed or has drywall, check that it meets the exceptions.",
+      "Install mid-height blocking in unfinished loadbearing walls."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.3": {
+    "summary": "Studs must be at right angles to the wall face, except on the flat in unfinished gable ends, non-loadbearing interior walls within Table limits, or for walls carrying only a non-accessible attic load, sheathed and glued, with a roof portion up to 2.1 m wide.",
+    "details": "Studs normally stand with their narrow edges to the wall face. Exceptions allow studs on the flat in gable ends containing only unfinished space and in non-loadbearing interior walls within the limits of Article 9.23.10.1. Studs supporting only a load from an attic not accessible by a stairway may also lie on the flat if they are clad on at least one side with plywood, OSB or waferboard fastened with structural adhesive, and the roof portion they support doesn't exceed 2.1 m (about 7 ft) in width. A 2x4 laid flat in a non-loadbearing closet wall is a common example.",
+    "commonScenarios": [
+      "A non-loadbearing partition built with studs flat.",
+      "The gable end wall above an unfinished attic.",
+      "A short wall under a narrow roof section."
+    ],
+    "tips": [
+      "Make sure the flat-stud walls fit the listed limits.",
+      "Use structural adhesive where the attic exception applies."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.4": {
+    "summary": "Wall studs must run continuously for the full storey height except at openings, and can only be spliced by finger-jointing with structural adhesive.",
+    "details": "Studs shouldn't be pieced together. Each stud must run the entire storey height except where interrupted by an opening. The only allowed splice is finger-jointing with a structural adhesive, which is how engineered or finger-jointed studs are made. Nailing two short pieces together, or lap-splicing a stud mid-height, isn't permitted. For example, in a tall wall, buy longer studs or finger-jointed ones instead of splicing shorter pieces. Short cripple studs above or below an opening are fine, since the Article exempts openings.",
+    "commonScenarios": [
+      "Framing a tall wall with long studs.",
+      "Using finger-jointed studs in a tall room.",
+      "Framing around windows and doors."
+    ],
+    "tips": [
+      "Order studs long enough for the wall height.",
+      "Don't splice studs with nailed scabs."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.5": {
+    "summary": "Corners and wall intersections must give adequate support for the edges of interior finish, sheathing and cladding. Exterior corners need at least the equivalent of two studs. Blocking or furring supports follow Section 9.29 distances.",
+    "details": "At corners and where walls meet, there must be solid framing to nail the edges of drywall, sheathing and siding. Exterior corners must have at least the equivalent of two studs. Where the vertical edges of interior finish at wall intersections rely on blocking or furring at intervals, the vertical distance between those supports can't exceed the maximum distance between supports given in Section 9.29. For example, a three-stud corner or a corner with a stud plus backing blocks provides nailing surfaces on both sides for drywall.",
+    "commonScenarios": [
+      "Framing the corner of an exterior wall.",
+      "Where an interior wall meets another wall.",
+      "Planning drywall nailing surfaces."
+    ],
+    "tips": [
+      "Use a corner layout that leaves backing for the drywall.",
+      "Check Section 9.29 support spacing if you use blocking."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.6": {
+    "summary": "Studs at openings must be tripled on each side if the lintel is longer than 3 m, or doubled if the lintel is 3 m or shorter, with listed exceptions for single studs.",
+    "details": "Openings concentrate loads on the studs beside them. Where the lintel spanning the opening is more than 3 m (about 10 ft) long, use three studs on each side: the two inner ones run from the bottom of the lintel to the bottom plate, and the outer one runs from the top plate to the bottom plate. For a lintel up to 3 m, use two studs on each side with the same arrangement. Single studs are allowed on either side of openings in non-loadbearing interior walls without fire-resistance ratings, or where the opening is narrower than and within the stud spacing and no two such openings are in adjacent stud spaces.",
+    "commonScenarios": [
+      "Framing a window in an exterior wall.",
+      "A wide patio door opening.",
+      "A small opening between studs for a vent."
+    ],
+    "tips": [
+      "Count lintel span first to decide double or triple studs.",
+      "Run inner studs fully down to the bottom plate."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.10.7": {
+    "summary": "Stud posts must be designed under Part 4, except studs under a girder truss or roof beam may follow Tables 9.23.10.7-A to -D if fastened as a post, in a sheathed wall at least 1.2 m long, with sheathing fastened at 150 mm o.c. max.",
+    "details": "A stud post is a group of studs acting as a column inside a wall, for example under a roof beam or girder truss. In general, design it under Part 4. The exception allows the number of studs below a girder truss or roof beam to be taken from Tables 9.23.10.7-A to -D, provided the studs are fastened together as a post per Sentence 9.17.4.2.(2), the wall is at least 1.2 m (about 4 ft) long and sheathed on at least one side with plywood, OSB, waferboard or gypsum sheathing, and the sheathing is fastened to the post with at least one row of fasteners at 150 mm o.c. or less. The post must be as wide as the girder or beam it supports.",
+    "commonScenarios": [
+      "A girder truss bearing in an exterior wall.",
+      "A roof beam landing on a stud pack.",
+      "A post built into a wall under a ridge beam."
+    ],
+    "tips": [
+      "Use the table method only if all three conditions are met.",
+      "Make the stud pack at least as wide as the beam it carries."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.11.1": {
+    "summary": "Wall plates must be at least 38 mm thick and at least as wide as the studs. The bottom plate can be 19 mm thick in non-loadbearing walls or where studs sit directly over framing members.",
+    "details": "Wall plates, the horizontal pieces at the top and bottom of a wall, must be at least 38 mm (1½ in) thick and not narrower than the required stud width. A 2x6 wall needs 2x6 plates. The exception: the bottom plate may be 19 mm thick in non-loadbearing walls, and in loadbearing walls where the studs sit directly over framing members such as joists below. In most house construction, a standard 2x4 or 2x6 plate is used, so the 19 mm exception only matters for special cases like some interior partitions.",
+    "commonScenarios": [
+      "Framing an interior partition on a subfloor.",
+      "Choosing plates for a new 2x6 exterior wall.",
+      "A loadbearing wall with studs lined up over joists."
+    ],
+    "tips": [
+      "Match plate width to stud width.",
+      "Use the 19 mm bottom plate only where the Article allows."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.11.2": {
+    "summary": "Every wall needs a bottom plate. In exterior walls the bottom plate can't project more than one-third of the plate width over the support.",
+    "details": "A bottom plate is required in all cases. For exterior walls, the plate can't overhang its support by more than one-third of its width. For a 140 mm (nominal 2x6) plate, that means an overhang of at most about 47 mm (about 1⅞ in). The plate needs enough bearing on the floor framing or foundation to carry the wall loads. An example is a wall built slightly off the edge of the floor platform because of a measurement error. If the plate hangs out more than one-third, move the wall or add support.",
+    "commonScenarios": [
+      "Setting an exterior wall on a floor platform.",
+      "Building on a slab edge.",
+      "Laying out walls on a slightly narrow floor."
+    ],
+    "tips": [
+      "Snap chalk lines on the floor to keep plates on the support.",
+      "Check overhang when walls sit near the floor edge."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.11.3": {
+    "summary": "Loadbearing walls need at least two top plates, with exceptions: a single plate over a lintel that ties across it, where loads are within 50 mm of studs, in all non-loadbearing walls, or no top plate over a lintel tied with a steel or wood splice.",
+    "details": "Loadbearing walls normally have a double top plate. A single top plate can be used in the section of the wall with a lintel if the plate ties across the lintel, where concentrated loads from ceilings, floors and roofs are no more than 50 mm (2 in) to one side of the supporting studs, and in all non-loadbearing walls. Over a lintel you can also omit the top plate if the lintel is tied to the adjacent wall sections with at least 75 mm by 150 mm by 0.91 mm galvanized steel, or a 19 x 89 x 300 mm wood splice nailed with at least three 63 mm nails to each section.",
+    "commonScenarios": [
+      "Framing a typical double top plate on an exterior wall.",
+      "A wall with a header at a wide window.",
+      "A single top plate on an interior partition."
+    ],
+    "tips": [
+      "Use a double top plate unless you meet an exception.",
+      "Line up trusses or joists over studs to use the single-plate option."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.11.4": {
+    "summary": "Top plate joints in loadbearing walls must be staggered at least one stud spacing, and plates tied at corners, intersections and single-plate joints with 75 x 150 x 0.91 mm galvanized steel and three 63 mm nails. Sa(0.2) over 0.70 adds Table 9.23.11.4 splice nailing.",
+    "details": "In loadbearing walls, joints in the top plates must be staggered at least one stud spacing apart. Top plates must be lapped or tied at corners and intersecting walls, and joints in single top plates must be tied. The tie is the equivalent of at least 75 mm by 150 mm by 0.91 mm thick galvanized steel, nailed to each wall with at least three 63 mm nails. Where Sa(0.2) is over 0.70 and up to 1.8, doubled top plates in braced wall bands must be fastened on each side of a splice with 76 mm common steel wire or spiral nails per Table 9.23.11.4. Lapping plates at corners is the normal way to tie them.",
+    "commonScenarios": [
+      "Framing a wall corner with lapped top plates.",
+      "Splicing a plate on a long wall.",
+      "Framing in a higher seismic zone."
+    ],
+    "tips": [
+      "Don't place plate joints directly above each other.",
+      "Check Table 9.23.11.4 if your site is in a higher seismic area."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.12.1": {
+    "summary": "Openings in non-loadbearing walls need at least 38 mm material the same width as the studs, nailed to adjacent studs. Door openings in fire-rated non-loadbearing walls need two 38 mm members the width of the plates.",
+    "details": "For non-loadbearing walls, frame openings with material at least 38 mm (1½ in) thick and as wide as the studs, securely nailed to adjacent studs. A door opening in a non-loadbearing wall that has to be a fire separation with a fire-resistance rating is different. It must be framed with the equivalent of at least two 38 mm thick members the same width as the wall plates. A typical interior bedroom door in an ordinary partition falls under the first rule, while a door in a rated wall, such as between a house and an attached garage where a rating applies, needs the heavier framing.",
+    "commonScenarios": [
+      "Framing a door in an interior partition.",
+      "A door in a fire-rated wall.",
+      "Cutting a pass-through in a partition."
+    ],
+    "tips": [
+      "Check whether the wall requires a fire-resistance rating.",
+      "Use full-width framing members at the opening."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.12.2": {
+    "summary": "Openings in loadbearing walls wider than the stud spacing need lintels designed to carry loads to adjacent studs. Multi-member lintels are nailed with 82 mm nails in a double row at 450 mm max. Filler pieces may separate members.",
+    "details": "If an opening in a loadbearing wall is wider than the stud spacing, it must have a lintel designed to carry the loads above into the studs beside the opening. When a lintel is made of two or more members, fasten them together with at least 82 mm nails in a double row, with nails no more than 450 mm (about 18 in) apart in each row, except as Sentence 9.23.12.3.(2) allows. Members may be separated by filler pieces, which lets the lintel match the wall thickness. For example, a window header in an exterior wall made of two 2x10s with a spacer.",
+    "commonScenarios": [
+      "Building a header over a large window.",
+      "Sizing a lintel for a patio door.",
+      "Making a wide opening in a loadbearing wall."
+    ],
+    "tips": [
+      "Nail multi-ply lintels in two rows as specified.",
+      "Use filler pieces to bring the header flush with the wall."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.12.3": {
+    "summary": "Wood lintels follow Span Tables 9.23.4.2.-L and 9.23.12.3.-A to -D for residential buildings with studs over 38 x 64 mm, joist spans to 4.9 m and trusses to 9.8 m. 38 x 64 mm walls get special lintel rules, 50 mm extra depth and a 2.24 m limit.",
+    "details": "Wood lintel spans and sizes come from Span Tables 9.23.4.2.-L and 9.23.12.3.-A to -D when the building is residential, studs are larger than 38 by 64 mm, joist spans don't exceed 4.9 m (about 16 ft) and truss spans don't exceed 9.8 m (about 32 ft). For loadbearing walls of 38 by 64 mm framing, lintels are 64 mm thick members on edge, or 38 mm and 19 mm members nailed with a double row of nails at least 63 mm long at 450 mm max. These lintels must be at least 50 mm (2 in) deeper than the table depth for the maximum spans shown and can't be longer than 2.24 m (about 7 ft 4 in).",
+    "commonScenarios": [
+      "Sizing a window header in a 2x6 wall.",
+      "A lintel in a basement partition framed with 2x3.",
+      "A wide garage door opening needing a designed beam."
+    ],
+    "tips": [
+      "Check joist and truss spans against the 4.9 m and 9.8 m limits.",
+      "Use the larger depth for 2x3 wall lintels."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.1": {
+    "summary": "Where Sa(0.2) is 0.70 or less and wind pressure is under 0.80 kPa, exterior walls are braced if clad with panel siding, sheathed with approved panels or diagonal lumber (fastened per Table 9.23.3.5.-A), or interior-finished with panels, or use Articles 9.23.13.4 to .7, Part 4 or good engineering practice.",
+    "details": "This applies in low to moderate seismic and wind areas: Sa(0.2) not more than 0.70 and 1-in-50 hourly wind pressure under 0.80 kPa. Bracing against lateral loads can be provided by exterior walls clad with panel-type cladding under Section 9.27, sheathed with plywood, OSB, waferboard, fibreboard, gypsum board or diagonal lumber sheathing fastened per Table 9.23.3.5.-A, or finished inside with panel-type material under Section 9.29. Alternatively, brace by Articles 9.23.13.4 to 9.23.13.7, Part 4, or good engineering practice such as CWC 2014 guide. In practice, most houses here are braced by their normal sheathing.",
+    "commonScenarios": [
+      "A house in a low seismic region with plywood sheathing.",
+      "Using drywall as the interior bracing finish.",
+      "Designing bracing by the CWC engineering guide."
+    ],
+    "tips": [
+      "Look up Sa(0.2) and wind pressure for your municipality first.",
+      "Follow the fastening table when relying on sheathing for bracing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.2": {
+    "summary": "For Sa(0.2) over 0.70 up to 1.8 (with limits on floors supported) and wind under 1.20 kPa, bracing must follow Articles 9.23.13.4 to .7, Part 4, or good engineering practice such as the CWC 2014 guide.",
+    "details": "This covers locations with higher seismic or wind forces than the basic case. It applies where Sa(0.2) is over 0.70 up to 1.8 and the lowest exterior frame wall supports no more than one floor in heavy construction, or no more than two floors in other construction, and where the 1-in-50 hourly wind pressure is under 1.20 kPa. Bracing must be designed under Articles 9.23.13.4 to 9.23.13.7 (braced wall bands and panels), under Part 4, or by good engineering practice such as the CWC 2014 Engineering Guide for Wood Frame Construction. Article 9.23.13.1 takes precedence where it applies.",
+    "commonScenarios": [
+      "A two-storey house in a moderate seismic zone.",
+      "A heavy-construction building with one floor above the foundation.",
+      "A site with moderate wind exposure."
+    ],
+    "tips": [
+      "Count floors on the lowest exterior wall to check which Article applies.",
+      "Plan braced wall bands early; they affect layout."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.3": {
+    "summary": "For extreme seismic (Sa(0.2) over 1.8, or over 0.70 with too many floors) or wind of 1.20 kPa or more, bracing must be designed under Part 4 or by good engineering practice such as the CWC 2014 guide.",
+    "details": "This is the highest tier. It applies, outside the cases of 9.23.13.1 and 9.23.13.2, where Sa(0.2) is over 1.8, or over 0.70 with the lowest exterior frame wall supporting more than 2 floors in light construction or more than 1 floor in heavy construction, or where the 1-in-50 hourly wind pressure is 1.20 kPa or more. The prescriptive braced wall band method isn't available. Bracing must be designed under Part 4 or by good engineering practice such as the CWC 2014 Engineering Guide for Wood Frame Construction. Expect an engineer or designer to be involved.",
+    "commonScenarios": [
+      "Building in a high-wind exposed location.",
+      "A tall multi-floor frame in a seismic zone.",
+      "A heavy-construction building above the floor limits."
+    ],
+    "tips": [
+      "Hire a structural designer early.",
+      "Confirm site wind and seismic values with the municipality."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.4": {
+    "summary": "Braced wall bands must be full storey height, no more than 1.2 m wide, lapped at both ends with another band, aligned with bands above and below, and follow Table 9.23.13.5. The building perimeter must lie in bands.",
+    "details": "A braced wall band is a strip of wall, full storey height and not wider than 1.2 m (about 4 ft), that carries bracing. Bands must lap at both ends with another band, line up with bands on the storeys above and below, and follow the spacing and dimensions in Table 9.23.13.5. The perimeter of the building has to be located within braced wall bands. In a split-level building, a band must be located where the floor level changes by more than the depth of one floor joist. For example, plan a continuous band along each exterior wall and connect them with interior bands.",
+    "commonScenarios": [
+      "Laying out bracing for a two-storey house.",
+      "Framing a split-level home.",
+      "Aligning walls between storeys."
+    ],
+    "tips": [
+      "Align bands on every floor when drawing the plans.",
+      "Place a band at each split-level change."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.5": {
+    "summary": "Braced wall panels must sit in braced wall bands, run from supporting footing, slab or subfloor to the underside of framing above, and follow Table 9.23.13.5. Exceptions cover basements spacing (15 m), open roofed spaces, garages and accessory buildings.",
+    "details": "Braced wall panels must be within braced wall bands, run from the top of the supporting footing, slab or subfloor to the underside of the floor, ceiling or roof framing above, and meet Table 9.23.13.5. In basements or crawl spaces with full-height perimeter foundation walls, bands with panels are spaced no more than 15 m (about 49 ft) from the foundation walls and from each other. Detached garages, accessory buildings serving one dwelling, and the front wall of an attached garage serving one dwelling need not comply where they don't support a floor. Special conditions allow relief at open roofed spaces and at attached garage fronts: back wall 50% panels, side walls 25%, no more than one floor above, 7.6 m depth.",
+    "commonScenarios": [
+      "Bracing a basement or crawl space.",
+      "An attached garage with a living space above.",
+      "A detached garage or shed."
+    ],
+    "tips": [
+      "Check Table 9.23.13.5 for panel lengths in your seismic zone.",
+      "Count floors above the garage before using the relief."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.6": {
+    "summary": "Required braced wall panels use panel cladding, wood-based sheathing or interior panel finish in line with Table 9.23.13.6. Interior panels need both sides sheathed or gypsum-finished. Gypsum can't brace exterior walls. At 15 m intervals, panels must be OSB, plywood or diagonal lumber.",
+    "details": "Required braced wall panels must be clad with panel-type cladding (Section 9.27, Table 9.23.3.4), sheathed with plywood, OSB, waferboard or diagonal lumber fastened per Article 9.23.3.5, or finished inside with panel-type material (Section 9.29) per Table 9.23.13.6. Interior panels must be sheathed or finished on both sides with wood-based material, or finished both sides with gypsum board. Wood-based panels may be on one side only if plywood, OSB or waferboard with fastener edge spacing at half the Table 9.23.3.5.-B maximum. Gypsum board interior finish can't provide the required bracing in exterior walls. At spacing intervals up to 15 m, panels must be OSB, plywood or diagonal lumber.",
+    "commonScenarios": [
+      "Sheathing an exterior braced wall panel with OSB.",
+      "An interior braced wall finished with drywall.",
+      "Stacked bands across two storeys."
+    ],
+    "tips": [
+      "Use wood-based sheathing on exterior braced panels.",
+      "Check Table 9.23.13.6 for thickness at your Sa(0.2) and support spacing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.13.7": {
+    "summary": "This Article allows alternatives to the basic bracing layout: upper-storey setbacks, a 7.3 m panel gap, band spacing up to 10.6 m, and reducing exterior panel length from 40% to 25%, each with required interior wood-based bands extending to the foundation.",
+    "details": "These are optional relaxations. An upper-storey exterior wall may be set back if the adjacent interior braced wall band below is within 10.6 m (about 35 ft), is wood-based, extends to the foundation, and isn't counted toward the 15 m wood-based spacing. The roof and floor under the setback wall must be sheathed in wood-based material, and perpendicular walls need half the top plate nail spacing and doubled splice nailing. Maximum distance between panels in a band can rise to 7.3 m if panels are at least 1.2 m long. Band spacing can go from 7.6 m to 10.6 m, and exterior panel length can drop from 40% to 25% with an extra interior band. The panel ratio can't exceed 2.",
+    "commonScenarios": [
+      "Designing a second storey set back from the first.",
+      "Opening up a large room with fewer bracing walls.",
+      "Reducing garage front panels with an extra interior band."
+    ],
+    "tips": [
+      "Treat each option as a package; all listed conditions must be met.",
+      "Get a designer to lay out setbacks and reduced panel lengths."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.1": {
+    "summary": "Roof rafters, roof joists and ceiling joists must be continuous or spliced over vertical supports that reach suitable bearing.",
+    "details": "Rafters and joists can't be spliced in open span. If a rafter or joist isn't one continuous piece, the splice has to land over a vertical support that goes down to suitable bearing, such as a loadbearing wall. For example, ceiling joists that lap over an interior bearing wall in the middle of the house are acceptable, but a splice in the middle of the span, away from any support, isn't. Use longer lumber or add a bearing support under the splice.",
+    "commonScenarios": [
+      "Ceiling joists lapped over a central bearing wall.",
+      "Rafters that need a splice in a long roof.",
+      "Extending an old roof during a renovation."
+    ],
+    "tips": [
+      "Put splices on bearing walls, never mid-span.",
+      "Order lumber long enough to avoid splices."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.2": {
+    "summary": "Roof and ceiling framing members must be doubled on each side of openings wider than 2 rafter or joist spacings.",
+    "details": "Openings in roof or ceiling framing, such as for a skylight, chimney or attic hatch, need stronger framing around them when they are wide. If an opening is wider than two rafter or joist spacings, double the framing members on each side. For example, with joists at 400 mm (about 16 in) spacing, an opening wider than 800 mm (about 31½ in) needs doubled members at its sides. Smaller openings don't trigger this requirement under this Article.",
+    "commonScenarios": [
+      "Framing a large skylight in a rafter roof.",
+      "A chimney opening through ceiling joists.",
+      "A wide attic access."
+    ],
+    "tips": [
+      "Count the spacings across the opening to decide whether to double.",
+      "Use hangers at headers around openings."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.3": {
+    "summary": "Joists and rafters must have at least 38 mm of end bearing.",
+    "details": "The ends of joists and rafters need at least 38 mm (1½ in) of bearing on their support. Less bearing risks the member slipping or crushing the wood at the support. For example, rafters sitting on a top plate need the full 38 mm contact, so a rafter cut too short or a plate too narrow may not meet the rule. Check the bearing after any birdsmouth cuts are made at the wall.",
+    "commonScenarios": [
+      "Rafters bearing on an exterior wall plate.",
+      "Ceiling joists on interior walls.",
+      "Replacing a rafter end that was cut short."
+    ],
+    "tips": [
+      "Measure actual contact length at the support.",
+      "Keep birdsmouth cuts from reducing bearing below 38 mm."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.4": {
+    "summary": "Rafters must meet opposite each other and be tied at the peak, or be offset by their thickness on a ridge board at least 17.5 mm thick. Peak connections use gussets or nailing per Table 9.23.3.4.",
+    "details": "At the peak, rafters should line up directly opposite each other and be tied together. They may be offset by their own thickness if nailed to a ridge board at least 17.5 mm thick. Peak connections use gusset plates or nailing per Table 9.23.3.4. Where the roof framing on each side is assembled separately, as in factory-built houses, the two sides can be fastened with galvanized steel strips at least 200 mm by 75 mm by 0.41 mm thick, spaced at 1.2 m (about 4 ft) at most, nailed at each end to the framing with at least two 63 mm nails.",
+    "commonScenarios": [
+      "Stick framing a gable roof.",
+      "Joining roof halves in a factory-built house.",
+      "Replacing a ridge board."
+    ],
+    "tips": [
+      "Use a ridge board at least 17.5 mm thick if rafters are offset.",
+      "Follow the nailing table at the peak."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.5": {
+    "summary": "Rafters must be shaped at supports to give even bearing surfaces and be supported directly above the exterior walls.",
+    "details": "Rafters have to sit flat on their supports, so cut them (typically a birdsmouth) to give an even bearing surface. They also have to be supported directly above the exterior walls, not out past the wall line. For example, a rafter notched with a birdsmouth that sits on the top plate directly over the exterior wall meets this rule. A rafter resting on the plate edge with an uneven cut, or bearing away from the wall, doesn't.",
+    "commonScenarios": [
+      "Cutting birdsmouths on common rafters.",
+      "Setting rafters on an exterior wall plate.",
+      "Replacing damaged rafter ends."
+    ],
+    "tips": [
+      "Check each cut seats fully on the plate.",
+      "Keep the bearing point over the wall."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.6": {
+    "summary": "Hip and valley rafters must be at least 50 mm deeper than common rafters and at least 38 mm thick (actual).",
+    "details": "Hip and valley rafters carry more load than common rafters. They must be at least 50 mm (2 in) deeper than the common rafters and at least 38 mm (1½ in) thick, using the actual dimension. For example, if common rafters are 38 x 140 mm (nominal 2x6), the hip needs to be at least 190 mm deep, which in practice means stepping up to a nominal 2x10, since a 2x8 is only about 184 mm deep. A single 2x6 for a hip over 2x6 commons doesn't comply.",
+    "commonScenarios": [
+      "Framing a hip roof.",
+      "A valley where two roof planes meet.",
+      "Replacing a valley rafter in an addition."
+    ],
+    "tips": [
+      "Step up at least one lumber size from the common rafters.",
+      "Use actual dimensions, not nominal, to check depth."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.7": {
+    "summary": "Ceiling joists and collar ties at least 38 x 89 mm can reduce rafter spans on roofs of 1 in 3 slope or steeper. Struts at 45 degrees or more, or dwarf walls, can also give intermediate support.",
+    "details": "Rafter and joist spans can be reduced by intermediate supports. Ceiling joists and collar ties of at least 38 mm by 89 mm may be assumed to provide that support where the roof slope is 1 in 3 or greater. Collar ties longer than 2.4 m (about 8 ft) need lateral support near their centres from at least 19 x 89 mm continuous members at right angles. Struts must be at least 38 x 89 mm, run from each rafter to a loadbearing wall at 45° or more to horizontal. Dwarf walls are framed like loadbearing walls, fastened top and bottom, and need solid blocking between floor joists below if they enclose finished rooms.",
+    "commonScenarios": [
+      "Using collar ties to shorten rafter span.",
+      "Adding struts to a long rafter run.",
+      "A dwarf wall in a finished attic."
+    ],
+    "tips": [
+      "Brace long collar ties near the middle.",
+      "Add blocking under dwarf walls over finished space."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.8": {
+    "summary": "Rafters must be supported at the ridge by a loadbearing wall or a ridge beam with 89 mm bearing. On roofs of 1 in 3 or steeper, ridge support isn't needed if the rafter feet are tied against spreading.",
+    "details": "Rafters must be supported at the ridge by a loadbearing wall or a ridge beam with at least 89 mm (3½ in) bearing. The ridge beam follows Span Table 9.23.4.2.-L if the rafter length is 4.9 m or less and there are no concentrated loads; otherwise a beam at least 38 x 140 mm supported at 1.2 m max by 38 x 89 mm vertical members works. On roofs 1 in 3 or steeper, no ridge support is needed if rafter ends are tied against outward movement using tie rods or ceiling joists nailed per Table 9.23.14.8. Ceiling joists must be tied to every rafter base, and spliced joists get at least one more nail than the connection.",
+    "commonScenarios": [
+      "A cathedral ceiling with a ridge beam.",
+      "A steep gable roof tied with ceiling joists.",
+      "Raising ceiling joists above the rafter bases."
+    ],
+    "tips": [
+      "Tie rafter feet properly if you skip a ridge beam.",
+      "Follow Table 9.23.14.8 for number of nails."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.9": {
+    "summary": "Roof joists supporting a finished ceiling other than plywood, OSB or waferboard must be restrained from twisting at the bottom edges with furring, blocking, cross bridging or strapping as in Article 9.23.9.3.",
+    "details": "Joists that carry a finished ceiling tend to twist at their bottom edges. Where the ceiling finish is anything other than plywood, OSB or waferboard, such as drywall, restrain the bottom edges using furring, blocking, cross bridging or strapping conforming to Article 9.23.9.3. For example, a drywall ceiling attached to 2x8 roof joists in a cathedral ceiling needs restraint. Plywood, OSB or waferboard ceilings are exempt, as their panels brace the joists themselves.",
+    "commonScenarios": [
+      "A drywall cathedral ceiling.",
+      "A flat roof with a finished ceiling underneath.",
+      "Roof joists in a converted attic."
+    ],
+    "tips": [
+      "Add strapping or blocking before hanging drywall.",
+      "Check whether the ceiling finish counts as a panel exception."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.10": {
+    "summary": "Ceiling joists carrying part of the roof load from the rafters must be at least 25 mm deeper than ceiling joists that carry no roof load. On roofs of 1 in 4 slope or less, size them from Tables C to F and L.",
+    "details": "When ceiling joists also support part of the roof load from the rafters, they must be at least 25 mm (1 in) deeper than they would need to be if they carried only the ceiling. The exception: where the roof slope is 1 in 4 or less, the joist sizes are determined from Span Tables 9.23.4.2.-C to -F and -L for roof joists. For example, if a ceiling-only joist is 38 x 140 mm, joists tied to rafters and sharing the roof load would need at least 165 mm of depth, so you'd round up to the next lumber size.",
+    "commonScenarios": [
+      "Ceiling joists acting as rafter ties on a pitched roof.",
+      "A low-slope roof with joists doubling as rafters.",
+      "Upgrading ceiling joists during a re-roof."
+    ],
+    "tips": [
+      "Go up a lumber size where ceiling joists tie rafters.",
+      "Use the roof joist tables on slopes of 1 in 4 or less."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.14.11": {
+    "summary": "Wood roof trusses must be designed per good engineering practice such as TPIC 2019, with joints designed under Subsection 4.3.1. All member bracing must follow truss drawings, and continuous lateral bracing anchored to roof and ceiling at 6.10 m o.c. maximum.",
+    "details": "Wood roof trusses must be designed in line with good engineering practice such as TPIC 2019, with joint connections designed to Subsection 4.3.1. On site, all member bracing must be installed as shown on the truss design drawings. Continuous lateral bracing must be adequately anchored to the roof and ceiling diaphragms at intervals no greater than 6.10 m (about 20 ft) o.c. For a typical house, the truss supplier provides design drawings with a bracing layout. Trusses installed without the specified bracing can bow, lean or collapse, so builders should follow the drawings exactly.",
+    "commonScenarios": [
+      "Setting trusses on a new house.",
+      "Adding bracing for a long run of trusses.",
+      "Reviewing truss drawings before installation."
+    ],
+    "tips": [
+      "Keep truss drawings on site for the inspector.",
+      "Install lateral bracing as shown, anchored at 6.10 m or closer."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.1": {
+    "summary": "Subflooring must be provided under finish flooring wherever the finish flooring is not strong enough to carry the design loads on its own.",
+    "details": "A subfloor sits between the joists and the finish floor. It is required where the finish flooring can't carry the design loads by itself. Most finish materials like carpet, vinyl, laminate or tile need a subfloor. Some thick hardwood or plank flooring can span joists on its own, in which case the subfloor may not be needed. For example, a typical house with hardwood strip flooring or carpet gets plywood or OSB subflooring first, while heavy timber decking might not need it.",
+    "commonScenarios": [
+      "Laying a floor over new joists.",
+      "Choosing between plywood and OSB subfloor.",
+      "Thick plank flooring that spans joists."
+    ],
+    "tips": [
+      "Assume you need a subfloor unless the finish floor is rated to span joists.",
+      "Check manufacturer span ratings for any floor that goes straight onto joists."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.2": {
+    "summary": "Subfloor panels must meet CSA O121, O151, O153, O325 or O437.0. Particleboard is allowed only in factory-built buildings, grade D-2 or D-3, with the surface and edges treated against water in wet areas.",
+    "details": "Wood-based subfloor panels must conform to CSA O121 (Douglas fir plywood), O151 (Canadian softwood plywood), O153 (poplar plywood), O325 (construction sheathing) or O437.0 (OSB and waferboard). Particleboard subflooring may be used only where a building is constructed in a factory so the subfloor isn't exposed to weather, and it must be grade D-2 or D-3 under ANSI A208.1. In bathrooms, kitchens, laundry rooms or other areas subject to periodic wetting, its upper surface and all edges must be treated to restrict water absorption. For site-built houses, use plywood or OSB.",
+    "commonScenarios": [
+      "Buying subfloor sheets for a new house.",
+      "A factory-built home with particleboard subfloor.",
+      "A bathroom subfloor."
+    ],
+    "tips": [
+      "Look for CSA marks on the panel stamp.",
+      "Don't use particleboard on a site-built job."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.3": {
+    "summary": "Where subfloor panel edges need support, use tongue-and-groove edges or at least 38 x 38 mm blocking securely nailed between framing members.",
+    "details": "When panel-type subflooring edges must be supported (as referenced in Sentence 9.30.2.1.(2)), the support has to be either tongue-and-groove panel edges or blocking at least 38 mm by 38 mm securely nailed between the framing members. Edge support stops the panel edges from moving up and down relative to each other, which can cause squeaks and cracking of finishes. In practice, buying tongue-and-groove panels avoids the need for blocking along the long edges, while square-edge panels need blocking under the joints.",
+    "commonScenarios": [
+      "Installing tongue-and-groove OSB subfloor.",
+      "Using square-edge plywood under tile.",
+      "Adding blocking along panel ends."
+    ],
+    "tips": [
+      "Choose tongue-and-groove panels to skip blocking.",
+      "Block square edges at joints that fall between joists."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.4": {
+    "summary": "Plywood subfloor goes with surface grain across the joists, and OSB or waferboard with face orientation at right angles to joists. Joints parallel to the joists must be staggered.",
+    "details": "Panels must be laid across the joists. For plywood, the surface grain runs at right angles to the joists. For OSB conforming to CSA O325 or grades O-1 and O-2 of CSA O437.0, and for R-1 grade waferboard, the direction of face orientation must be at right angles to the joists. In all cases, joints parallel to the floor joists are staggered, which means panel end joints don't line up in a row. For example, start the second row with a half sheet so the end joints fall in different places.",
+    "commonScenarios": [
+      "Laying the first sheets of a new subfloor.",
+      "Starting a second row with a half sheet.",
+      "Replacing a section of subfloor."
+    ],
+    "tips": [
+      "Look for the arrow or strength axis marking on OSB.",
+      "Offset end joints from row to row."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.5": {
+    "summary": "Subfloors must follow Table 9.23.15.5.-A or -B. For at least 19 mm matched strip flooring across joists at up to 600 mm o.c., or a separate underlay or topping on joists up to 400 mm o.c., thinner subfloors of 12.5 to 12.7 mm are allowed.",
+    "details": "Subfloor thickness comes from Table 9.23.15.5.-A or rating from Table B (for CSA O325 panels). There are two exceptions. Where the finish floor is at least 19 mm matched wood strip flooring laid across joists spaced no more than 600 mm o.c., the subfloor can be at least 12.5 mm plywood, 12.5 mm O-2 OSB, 12.7 mm O-1 OSB, 12.7 mm R-1 waferboard, or OSB graded 2R32 / 2F16. The same minimums apply where a separate panel underlay or concrete topping goes over a subfloor on joists no more than 400 mm o.c., except under ceramic tile applied with adhesive.",
+    "commonScenarios": [
+      "Choosing subfloor thickness for 16 in joists.",
+      "Hardwood strip flooring over joists.",
+      "Underlay for vinyl over subfloor."
+    ],
+    "tips": [
+      "Check support spacing before picking panel thickness.",
+      "Don't use the thinner option under adhesive-set ceramic tile."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.6": {
+    "summary": "When resilient flooring is applied directly to an OSB, waferboard, particleboard or plywood subfloor, the subfloor must be fastened to the supports with annular grooved nails.",
+    "details": "Resilient flooring, such as vinyl or linoleum, shows nail pops and movement. Where it is applied directly to an OSB, waferboard, particleboard or plywood subfloor, the subfloor must be fastened to the joists with annular grooved nails. Annular grooved nails (ring-shank) hold much better than smooth nails and resist backing out. For example, if you plan vinyl sheet flooring directly on OSB, use ring-shank nails when installing the subfloor.",
+    "commonScenarios": [
+      "A kitchen with sheet vinyl directly over OSB.",
+      "A laundry room with resilient flooring.",
+      "Re-fastening a squeaky subfloor before vinyl."
+    ],
+    "tips": [
+      "Buy ring-shank nails at the start of the job.",
+      "Check nail length against the subfloor thickness."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.15.7": {
+    "summary": "Lumber subflooring must be laid at least 45° to the joists, fully supported at the ends on solid bearing, and be uniform in thickness and not more than 184 mm wide.",
+    "details": "Board-type subflooring has three requirements. It must run diagonally, at an angle of at least 45° to the joists. Its ends must be fully supported on solid bearing, so they land on a joist. The boards must be of uniform thickness and no more than 184 mm (about 7¼ in) wide. Wide boards cup and shrink more, which opens gaps. This mostly arises in older homes or renovations that use plank subfloors instead of sheet panels. For new work, plywood or OSB is more usual.",
+    "commonScenarios": [
+      "Repairing an older plank subfloor.",
+      "Using milled boards for a floor deck.",
+      "Matching existing diagonal subflooring."
+    ],
+    "tips": [
+      "Land every board end on a joist.",
+      "Keep boards no wider than 184 mm."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.1": {
+    "summary": "Continuous lumber or panel roof sheathing is required, unless the 1-in-50 hourly wind pressure is under 0.8 kPa and Sa(0.2) is 0.70 or less.",
+    "details": "Roof sheathing has to be continuous, either lumber or panels, to support the roofing. The only exception is for places with low wind and seismic values, where the 1-in-50 hourly wind pressure is under 0.8 kPa and Sa(0.2) is 0.70 or less. In those low-risk locations, continuous sheathing isn't required by this Article. In most house roofs with asphalt shingles, the roofing needs a continuous surface, so continuous sheathing is standard.",
+    "commonScenarios": [
+      "Sheathing a typical shingled roof.",
+      "A roof in a low-wind, low-seismic location where this Article doesn't require continuous sheathing.",
+      "Re-roofing and checking existing sheathing."
+    ],
+    "tips": [
+      "Check your site's wind and seismic values.",
+      "Check the roofing manufacturer's requirements for the deck."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.2": {
+    "summary": "Wood-based roof sheathing panels must meet CSA O121, O151, O153, O325 or O437.0.",
+    "details": "Roof sheathing panels must conform to one of five Canadian standards: CSA O121 (Douglas fir plywood), O151 (Canadian softwood plywood), O153 (poplar plywood), O325 (construction sheathing) or O437.0 (OSB and waferboard). In practice, that means buying plywood or OSB sheets that carry a CSA mark or grade stamp showing one of these standards. Unmarked panels, or panels made to a foreign standard without equivalence, may not be accepted. Check the stamp on the sheets before the roof deck goes down.",
+    "commonScenarios": [
+      "Buying OSB for roof sheathing.",
+      "Using leftover plywood from another job.",
+      "Imported sheathing panels."
+    ],
+    "tips": [
+      "Look for a CSA stamp on every sheet.",
+      "Save the stamp or a receipt for inspection."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.3": {
+    "summary": "Plywood roof sheathing goes with surface grain at right angles to the roof framing. OSB meeting CSA O325 or O-1 and O-2 grades goes with face orientation at right angles to the framing.",
+    "details": "Roof sheathing panels must be laid across the rafters or trusses. For plywood, the surface grain runs at right angles to the framing members. For OSB conforming to CSA O325, or to the O-1 and O-2 grades of CSA O437.0, the direction of face orientation also runs at right angles to the roof framing. In practice, the long dimension of the 4x8 sheet runs perpendicular to the rafters or trusses. Laying sheets the wrong way weakens the deck and can cause sagging between supports.",
+    "commonScenarios": [
+      "Installing roof sheets on trusses.",
+      "A re-sheathing job on an older rafter roof.",
+      "Checking sheet orientation at inspection."
+    ],
+    "tips": [
+      "Run the 8 ft length across the rafters.",
+      "Use the strength-axis marking on the panels as a guide."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.4": {
+    "summary": "Where panel sheathing is laid with grain parallel to the ridge and edges must be supported, joints perpendicular to the ridge must be staggered. Leave at least a 2 mm gap between plywood, OSB or waferboard sheets.",
+    "details": "If panel roof sheathing is laid with the surface grain parallel to the ridge, and its thickness means the edges need support, the joints perpendicular to the ridge have to be staggered. In all cases, leave a gap of at least 2 mm (about 1/16 in) between sheets of plywood, OSB or waferboard, so the panels have room to expand when they get damp. Panel clips or a nail head can be used as a gap spacer. Panels pushed tightly together can buckle and show ridges through shingles.",
+    "commonScenarios": [
+      "Laying roof sheets in rows up a roof slope.",
+      "Fitting sheets tight against each other.",
+      "Checking for buckles after rain."
+    ],
+    "tips": [
+      "Use a nail or spacer for the 2 mm gap.",
+      "Stagger end joints from row to row."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.5": {
+    "summary": "Lumber roof sheathing must be no more than 286 mm wide and applied with all ends supported and end joints staggered.",
+    "details": "For board roof sheathing, each board can't be wider than 286 mm (about 11¼ in). Every end must land on a support, and the end joints must be staggered rather than lined up in a column. Wide boards shrink and cup more, which can damage roofing. This rule matters mostly for older homes with plank sheathing or for builders using milled boards for a rustic roof deck. For new standard roofs, sheet panels are more common.",
+    "commonScenarios": [
+      "Re-decking an older house with boards.",
+      "A cottage with plank roof sheathing.",
+      "Repairing part of a board deck."
+    ],
+    "tips": [
+      "Cut boards to land on rafters.",
+      "Stagger end joints along the roof."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.6": {
+    "summary": "Panel roof sheathing that needs edge support must have metal H clips or at least 38 x 38 mm blocking nailed between framing members. Tongue-and-groove panels don't need that support.",
+    "details": "When panel roof sheathing edges require support, use metal H clips or blocking of at least 38 mm by 38 mm securely nailed between the framing members. The exception is tongue-and-groove panels, which don't need extra edge support. H clips are small metal clips that sit between sheets at the midspan between rafters, keeping adjacent edges level. They also provide the gap between sheets. For example, a roof with 600 mm (about 24 in) truss spacing and thinner OSB will often need H clips.",
+    "commonScenarios": [
+      "Using H clips between roof sheets.",
+      "Blocking along a panel edge on a rafter roof.",
+      "Choosing tongue-and-groove sheets."
+    ],
+    "tips": [
+      "Buy clips sized for your panel thickness.",
+      "Use tongue-and-groove panels to skip edge support."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.16.7": {
+    "summary": "Roof sheathing on a walking-deck flat roof follows subfloor Tables 9.23.15.5.-A or -B; other roofs follow Table 9.23.16.7.-A or -B. Fibreboard at least 11.1 mm thick over supports at 400 mm max is allowed under continuous steel (0.33 mm) or aluminum (0.61 mm) roofing, with edges supported.",
+    "details": "A flat roof used as a walking deck must have sheathing thickness or rating that meets subfloor Tables 9.23.15.5.-A or -B. For other roofs, use Table 9.23.16.7.-A or -B. Asphalt-coated or impregnated fibreboard at least 11.1 mm thick, conforming to CAN/ULC-S706.1, may be used over supports at 400 mm (about 16 in) o.c. or less, but only if the roofing is a continuous galvanized steel sheet at least 0.33 mm thick or a continuous aluminum sheet at least 0.61 mm thick. All edges of that fibreboard sheathing must be supported by blocking or framing.",
+    "commonScenarios": [
+      "A flat roof deck used as a terrace.",
+      "A pitched roof with OSB sheathing.",
+      "A metal roof over fibreboard sheathing."
+    ],
+    "tips": [
+      "Decide early whether the roof will be walked on.",
+      "Block all edges when using fibreboard sheathing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.17.1": {
+    "summary": "Exterior walls and gable ends must be sheathed where the cladding needs intermediate fastening between supports or solid backing.",
+    "details": "Some siding or cladding can't be nailed only into studs, and needs something behind it. If the cladding requires fastening between supports, or a solid backing, the exterior walls and gable ends must be sheathed. For example, vinyl or aluminum siding is typically nailed into sheathing at points between studs, and stucco needs a continuous solid backing. If the cladding can be attached right to the studs at the stud spacing, sheathing isn't required by this Article, though other Articles such as bracing may still call for it.",
+    "commonScenarios": [
+      "Installing vinyl siding on a new house.",
+      "Stucco or wood siding that needs backing.",
+      "Cladding a gable end."
+    ],
+    "tips": [
+      "Check the cladding manufacturer's fastening instructions.",
+      "Sheathing may also be needed for bracing even if cladding doesn't need it."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.17.2": {
+    "summary": "Required wall sheathing must meet Table 9.23.17.2.-A thickness and material standards, or Table 9.23.17.2.-B ratings for CSA O325 panels. The tables set thickness by support spacing (400 or 600 mm).",
+    "details": "Where this Section requires wall sheathing, it must conform to Table 9.23.17.2.-A or Table 9.23.17.2.-B. Table A lists sheathing types with minimum thicknesses for supports at 400 mm and 600 mm o.c., and the material standards. Table B gives panel marks for CSA O325 panels. In the source provided here, Table B appears without data rows, so use the official table for ratings. See also Article 9.25.5.1. For example, if your studs are at 600 mm (about 24 in) spacing, you'd use the 600 mm thickness column for your sheathing type.",
+    "commonScenarios": [
+      "Choosing OSB thickness for 16 in stud spacing.",
+      "Using CSA O325 rated panels.",
+      "Switching sheathing type on a renovation."
+    ],
+    "tips": [
+      "Check stud spacing before picking sheathing thickness.",
+      "Use the official Table B for O325 panel marks."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.17.3": {
+    "summary": "Gypsum sheathing, rigid insulation and fibreboard can't be used to attach siding. Nails used for those materials must be at least 3.2 mm diameter with a head diameter of at least 11 mm.",
+    "details": "Some soft sheathing materials don't hold fasteners. Gypsum sheathing, rigid insulation and fibreboard shall not be used for attaching siding materials, so siding fasteners need to go through to the studs or other solid backing. Nails used in attaching these materials themselves must be at least 3.2 mm in diameter with a head diameter of at least 11 mm. For example, if you put rigid foam outside the sheathing, plan long siding fasteners that reach framing, or furring strips fastened through the foam.",
+    "commonScenarios": [
+      "Adding exterior rigid insulation in a retrofit.",
+      "Siding over fibreboard sheathing.",
+      "Nailing gypsum sheathing to studs."
+    ],
+    "tips": [
+      "Fasten siding through into studs or furring.",
+      "Use large-head nails when attaching soft sheathing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.17.4": {
+    "summary": "Lumber wall sheathing must have all ends supported. Where it provides bracing under Article 9.23.10.2, it must have end joints staggered.",
+    "details": "For board wall sheathing, every board end has to land on a support, typically a stud. Where the lumber sheathing is relied on to give the bracing required by Article 9.23.10.2, end joints must also be staggered along the wall. This avoids a weak line where all joints line up. The rule is mostly relevant for older style construction and some rustic or cottage builds that use boards for sheathing instead of panels.",
+    "commonScenarios": [
+      "Board sheathing on a cottage.",
+      "Matching existing sheathing in a renovation.",
+      "Using boards for wall bracing."
+    ],
+    "tips": [
+      "Cut boards so ends land on studs.",
+      "Stagger joints when boards are part of the bracing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.17.5": {
+    "summary": "Leave a gap of at least 2 mm between sheets of plywood, OSB, waferboard or fibreboard wall sheathing.",
+    "details": "Wall sheathing panels expand when they absorb moisture. If they are installed tight against each other, they can buckle. Leave a gap of at least 2 mm (about 1/16 in) between adjacent sheets of plywood, OSB, waferboard or fibreboard. A nail shank or the edge of a 16d nail is a common spacer. For example, when you finish a row of OSB wall panels, leave that narrow gap at each vertical and horizontal joint before nailing the next sheet.",
+    "commonScenarios": [
+      "Sheathing a wall with OSB.",
+      "Installing fibreboard sheathing.",
+      "Re-sheathing part of a wall."
+    ],
+    "tips": [
+      "Use a nail as a spacer between sheets.",
+      "Don't force sheets tight when they fit snugly."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.23.17.6": {
+    "summary": "Where the bottom of a mansard roof is vented, the vertical framing behind its sloping part must be treated like exterior wall studs and meet Articles 9.27.3.2 to 9.27.3.6.",
+    "details": "A mansard roof has a steep lower slope that looks like a wall. If the bottom portions are vented, the vertical framing members behind those sloping portions are considered on the same basis as exterior wall studs. They must conform to the appropriate requirements in Articles 9.27.3.2 to 9.27.3.6, which cover the support and backing for cladding. The Article does not repeat those requirements. In practice, frame the steep roof section like a wall, with backing for the cladding.",
+    "commonScenarios": [
+      "Building a mansard-style roof on a house.",
+      "Cladding a steep roof portion with siding.",
+      "Venting the lower roof section."
+    ],
+    "tips": [
+      "Read Articles 9.27.3.2 to 9.27.3.6 before framing.",
+      "Treat the steep slope as wall framing for cladding support."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

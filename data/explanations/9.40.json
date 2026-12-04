@@ -1,0 +1,58 @@
+{
+  "9.40.1.1": {
+    "summary": "Section 9.40 covers reinforced concrete slabs over basement cold rooms supported by perimeter foundation walls, and slabs spanning 2.5 m or less in the shortest direction. Other slabs follow Part 4, and driveway-type slabs for vehicles are excluded.",
+    "details": "This Section is for small structural concrete slabs, such as the slab over a basement cold room under a porch or stoop. Both conditions in the list apply: the slab is suspended over a cold room and rests on foundation walls around its edges with no interior supports, and the clear span between supporting walls is not more than 2.5 m (about 8 ft 2 in) in the shortest direction. Slabs outside those conditions must be designed under Part 4. The Section does not apply to slabs meant to carry vehicles, so a slab over a cold room beneath a driveway needs engineering.",
+    "commonScenarios": [
+      "Building a concrete porch slab over a cold cellar.",
+      "Pouring a stoop over a basement room.",
+      "Checking a slab that will carry a parked car."
+    ],
+    "tips": [
+      "Measure the clear span between walls before using the prescriptive rules.",
+      "Get an engineer for slabs that are bigger or carry vehicles."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.40.1.2": {
+    "summary": "Concrete for these slabs must conform to Section 9.3.",
+    "details": "The concrete used for a reinforced slab under this Section must meet Section 9.3, which covers the concrete materials and mix requirements. That Section is not reproduced here, so refer to it for details such as strength. For example, order the mix from your supplier by referring to the requirements in Section 9.3 for this type of use.",
+    "commonScenarios": [
+      "Ordering concrete for a cold room slab.",
+      "Pouring a porch slab.",
+      "Checking a supplier's mix."
+    ],
+    "tips": [
+      "Give your concrete supplier the Section 9.3 requirement.",
+      "Keep the delivery tickets for the file."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.40.1.3": {
+    "summary": "Reinforcing steel must be Grade 400 to CSA G30.18.",
+    "details": "The rebar in these slabs must be Grade 400 steel as described in CSA G30.18, the standard for carbon steel bars for concrete reinforcement. Check the grade stamped or marked on the bars or the mill documents from your supplier. For example, don't substitute lower-grade or unmarked steel just because it is cheaper or on hand.",
+    "commonScenarios": [
+      "Buying rebar for a porch slab.",
+      "Reusing leftover bars.",
+      "Checking delivered steel."
+    ],
+    "tips": [
+      "Ask the supplier for Grade 400 bars.",
+      "Check the bar markings before placing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.40.1.4": {
+    "summary": "The slab must be cast against formwork, at least 125 mm thick, with 10M bars at 200 mm o.c. each way, 30 mm bottom cover, bearing at least 75 mm on walls, and anchored with 10M dowels at 600 mm o.c. Exposed slabs must slope away from the wall.",
+    "details": "Cast concrete against formwork per CSA A23.1. The slab must be at least 125 mm (5 in) thick and reinforced with 10M bars spaced no more than 200 mm (8 in) on centre each way, with 30 mm (about 1¼ in) clear cover from the bottom to the first layer and the second layer laid directly on top in the opposite direction. It must bear at least 75 mm (3 in) on the foundation walls and be anchored with 600 mm by 600 mm (about 24 in) 10M bent dowels at no more than 600 mm o.c. Exposed slabs must be sloped to shed water away from the exterior wall.",
+    "commonScenarios": [
+      "Forming and pouring a cold room roof slab.",
+      "Placing rebar for a porch.",
+      "Setting dowels into the foundation wall."
+    ],
+    "tips": [
+      "Use bar chairs to hold the 30 mm cover.",
+      "Set the slope in the forms so water runs away from the house."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

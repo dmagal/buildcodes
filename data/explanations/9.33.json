@@ -1,0 +1,604 @@
+{
+  "9.33.1.1": {
+    "summary": "Section 9.33 covers heating and air-conditioning for a single dwelling unit, plus radiant heating in houses with a secondary suite. Larger or other systems follow Part 6, and a suite's ducts cannot connect to the rest of the house.",
+    "details": "This Section is the rulebook for the furnace, boiler, radiant heat or central air in an ordinary house. Systems that fall outside that description, such as those in larger buildings, must meet Part 6 instead. If you repair or replace a part of an existing heating, ventilating or air-conditioning system in a way that changes its capacity, its safety or how it operates, the work must meet the current Code. In a house with a secondary suite, the duct system serving one dwelling unit must not be directly connected to other parts of the house, so each unit needs its own separate ductwork.",
+    "commonScenarios": [
+      "Swapping a furnace for a larger or different type in an existing house.",
+      "Adding a basement apartment where the upstairs furnace ducts would otherwise be tied into the suite.",
+      "Installing central air for a single-family home."
+    ],
+    "tips": [
+      "Confirm whether the work is a like-for-like replacement or changes capacity or operation, because only the latter triggers the Code requirement.",
+      "Plan separate duct systems early when adding a secondary suite."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.2.1": {
+    "summary": "Homes and other residential buildings used through the winter on a continuing basis must have heating facilities that meet Section 9.33.",
+    "details": "If people are meant to live in a building during the cold months year-round, it needs a proper heating system built to this Section. A house with only a fireplace or a few portable heaters as its heat source does not satisfy this. The rule is about permanent, designed heating, so a new house, an addition used as living space or a converted building used year-round all need heating facilities that follow the rest of 9.33. A seasonal cabin used only in summer is a different situation.",
+    "commonScenarios": [
+      "Building a new house intended for year-round living.",
+      "Converting a former seasonal cottage into a permanent home.",
+      "Finishing an addition that will be lived in all winter."
+    ],
+    "tips": [
+      "Decide at the start whether the building is year-round, since that drives the heating requirement.",
+      "Do not rely on plug-in heaters as the main heat source."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.3.1": {
+    "summary": "Heating must be able to hold at least 22°C in living spaces and 18°C in unfinished basements at the outside design temperature. Heated crawl spaces need 15°C, and suite common areas and exits need 18°C.",
+    "details": "Your heating system has to be sized so that, on the coldest design day for your location, it can keep living spaces at 22°C (about 72°F). Unfinished basements need 18°C (about 64°F), and heated crawl spaces need 15°C (59°F). In a house with a secondary suite, shared service rooms, ancillary spaces and exits also need 18°C. For example, a furnace sized only to keep the main floor comfortable but leaving a basement at 10°C on a design-cold day would not meet this. These temperatures are design targets used in the heat-loss calculation.",
+    "commonScenarios": [
+      "Sizing a furnace for a new two-storey house with an unfinished basement.",
+      "Adding a heated crawl space to an older home.",
+      "Designing heat for the shared laundry room and exit in a house with a basement suite."
+    ],
+    "tips": [
+      "Give your heating contractor these target temperatures when asking for the heat-loss calculation.",
+      "Include the basement and crawl space in the heat load if you plan to heat them."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.3.2": {
+    "summary": "Heating, ventilating and air-conditioning systems must be designed using the outdoor design temperatures for your location in Supplementary Standard SB-1, at the 2.5 percent criteria.",
+    "details": "The outdoor conditions used to size heating and cooling equipment cannot be guessed. They come from the table of climatic data in Supplementary Standard SB-1 for your town, using the 2.5 percent design temperature values. Your designer or HVAC contractor looks up your municipality and uses those numbers in the heat-loss and heat-gain calculation. For example, a house in a colder northern community will be designed for a much lower outside temperature than one in southern Ontario, which affects the size of the furnace.",
+    "commonScenarios": [
+      "Having a heat-loss calculation done for a new house.",
+      "Replacing a furnace and checking the right sizing temperature for your town.",
+      "Building in a different municipality from where your contractor usually works."
+    ],
+    "tips": [
+      "Ask the contractor which SB-1 location and temperature they used.",
+      "If your town is not listed, ask your building department which location to use."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.1": {
+    "summary": "Heating, ventilating and air-conditioning systems must follow good engineering practice, such as the ASHRAE, CSA F280, CSA F326, NFPA, HRAI, Hydronics Institute and SMACNA references listed. Winter design temperatures must come from SB-1.",
+    "details": "This Article says the systems must be designed and installed to recognized standards rather than by rule of thumb. It lists examples: ASHRAE handbooks, CSA F280 for sizing residential heating and cooling equipment, CSA F326 for residential ventilation, NFPA standards, the HRAI Digest, Hydronics Institute manuals and SMACNA manuals. Outside winter design temperatures must match Supplementary Standard SB-1. In practice, this is why a contractor should do a proper heat-loss and heat-gain calculation (often using CSA F280 methods) before choosing equipment, instead of simply matching the old furnace.",
+    "commonScenarios": [
+      "Getting a F280 heat-loss calculation for a new custom home.",
+      "Designing a ventilation system for a renovated house.",
+      "Choosing a boiler and radiant layout for a basement."
+    ],
+    "tips": [
+      "Ask your HVAC contractor for the written load calculation, not just the equipment model.",
+      "Keep the design documents for the building permit file."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.2": {
+    "summary": "Hydronic (hot-water) heating systems must be designed and installed to CSA B214, or to good engineering practice as described in Article 9.33.4.1.",
+    "details": "A hot-water or radiant floor heating system, with its boiler, pipes, pumps and controls, has to follow CSA B214, the installation code for hydronic heating systems. As an alternative, the design and installation may follow good engineering practice from the sources listed in Article 9.33.4.1. For example, a homeowner adding in-floor heating in a basement slab should have an installer who works to B214 or equivalent design practice, rather than improvising pipe layout and controls.",
+    "commonScenarios": [
+      "Installing in-floor radiant heat in a new slab.",
+      "Replacing a boiler with a new hot-water system.",
+      "Adding baseboard hot-water heating to an addition."
+    ],
+    "tips": [
+      "Ask your installer which standard they follow and have it noted on the permit documents.",
+      "Pressure-test piping before it is covered by concrete or finishes."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.3": {
+    "summary": "Each dwelling unit must have a temperature control that meets Article 12.3.1.3.",
+    "details": "Every dwelling unit needs its own temperature control, such as a thermostat, that meets the requirements in Article 12.3.1.3. That Article is not reproduced here, so check it for the specific features required. In practice this means a house with a basement apartment should have separate controls for each unit so each household can set its own temperature, rather than one thermostat for the whole building.",
+    "commonScenarios": [
+      "Installing a thermostat in a new house.",
+      "Adding separate controls when creating a basement suite.",
+      "Replacing an old furnace and its control."
+    ],
+    "tips": [
+      "Check Article 12.3.1.3 for the control requirements before buying a thermostat.",
+      "Plan thermostat locations on an interior wall away from drafts and heat sources."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.4": {
+    "summary": "Heating and air-conditioning equipment must be installed with access for inspection, maintenance, repair and cleaning. Pipes or ducts embedded in construction are exempt.",
+    "details": "You must be able to get at the furnace, air handler, coil, filter, boiler, pump and similar equipment to inspect, service, repair and clean it. Only embedded pipes or ducts, such as pipes cast in a slab, are excused. For example, boxing a furnace into a tight closet with no room to pull out the blower, or burying a cleanout behind drywall, would defeat this rule. Leave clear working space and removable panels or doors.",
+    "commonScenarios": [
+      "Framing a furnace room in a finished basement.",
+      "Putting an air handler in an attic.",
+      "Boxing in a boiler or pump."
+    ],
+    "tips": [
+      "Leave enough room in front of equipment to open panels and remove parts.",
+      "Do not permanently seal filter or service openings behind finishes."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.5": {
+    "summary": "Heating and air-conditioning equipment that freezing could damage must be protected from freezing if it is in an unheated area.",
+    "details": "If part of your heating or cooling system could be harmed by freezing temperatures and sits somewhere unheated, such as an attic, garage, crawl space or exterior wall cavity, it must be protected. That might mean insulating, keeping the space above freezing, or using freeze-resistant arrangements. For example, a hydronic circulator or condensate drain line in an unheated garage could freeze and fail in winter if left unprotected.",
+    "commonScenarios": [
+      "Running hot-water piping through an unheated crawl space.",
+      "Locating a furnace condensate line in a cold basement corner.",
+      "Installing an air handler in a vented attic."
+    ],
+    "tips": [
+      "Insulate and, where needed, heat-trace condensate lines and exposed pipes.",
+      "Think about the coldest night when choosing equipment locations."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.6": {
+    "summary": "Heating and cooling systems must allow for expansion and contraction of the heat transfer fluid and keep pressure within the rated limit of every component.",
+    "details": "As the fluid in a hot-water or refrigerant system heats up and cools down, it changes volume. The system must be designed to handle that, for instance with an expansion tank, and to keep pressure within the rated working pressure of every part. Choosing a component rated below the system pressure, or leaving out the expansion provision on a boiler loop, is the sort of mistake this Article is aimed at.",
+    "commonScenarios": [
+      "Installing a new boiler and hydronic loop.",
+      "Adding a radiant zone to an existing system.",
+      "Replacing a pump or valve with a lower-rated part."
+    ],
+    "tips": [
+      "Check the pressure rating on each component against the relief valve setting.",
+      "Size the expansion tank for the total system volume."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.7": {
+    "summary": "Mechanical systems must accommodate the structure's movement. Where Sa(0.2) is greater than 0.55, heating and air-conditioning equipment with fuel or power connections must be secured against overturning and displacement.",
+    "details": "Ducts, pipes and equipment must be installed so that normal movement of the building, such as settling, does not damage them. In areas where the spectral acceleration Sa(0.2) from SB-1 is greater than 0.55, which indicates higher earthquake risk, furnaces, air conditioners and other equipment with fuel or power connections must also be secured to the structure so they cannot tip or slide. Look up the Sa(0.2) value for your location to see whether this applies.",
+    "commonScenarios": [
+      "Strapping a gas furnace in a high-seismic area.",
+      "Installing a rooftop or outdoor air conditioner.",
+      "Running rigid piping through a floor that will deflect."
+    ],
+    "tips": [
+      "Look up Sa(0.2) for your town in SB-1 before assuming the anchoring rule applies.",
+      "Use flexible connectors where pipes or ducts cross structural joints."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.8": {
+    "summary": "Asbestos must not be used in air distribution systems or equipment.",
+    "details": "Do not use asbestos in ducts, plenums, gaskets, insulation, wraps or other parts of an air distribution system. If you are renovating an older house, you may find asbestos on old duct wrap or furnace parts. New work must not add any, and old material needs to be dealt with according to the separate rules for handling asbestos. This Article only addresses what can be installed in new or replaced systems.",
+    "commonScenarios": [
+      "Replacing old ductwork wrapped with asbestos tape.",
+      "Buying salvaged furnace parts or duct materials.",
+      "Renovating an older home's mechanical room."
+    ],
+    "tips": [
+      "If you suspect asbestos in an older house, have it tested before cutting or removing it.",
+      "Choose modern materials labelled as asbestos-free."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.4.9": {
+    "summary": "Systems serving a garage, and systems serving the house that pass through a garage, must not provide any way for contaminants to move from the garage into the dwelling.",
+    "details": "Garage air can carry exhaust fumes and fuel vapours, so ducts and equipment must be arranged so there is no path for them into the living space. A supply or return duct running from the house through the garage, for example, must be built so it cannot draw in garage air. In practice, that means tight, sealed ductwork and no openings or leaks in any ducts that cross or serve the garage.",
+    "commonScenarios": [
+      "Running a duct through an attached garage ceiling.",
+      "Heating an attached garage from the house furnace.",
+      "Placing a furnace in a garage."
+    ],
+    "tips": [
+      "Keep ductwork through a garage fully sealed and avoid connecting the garage to the house system.",
+      "Use a separate heater for the garage where heat is needed."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.5.1": {
+    "summary": "Heating and cooling capacity must be based on the calculated heating and cooling loads, and oversizing and undersizing limits follow CSA F280.",
+    "details": "Equipment size is not a guess or a copy of the old unit. The heating system capacity must be based on the heating load calculated under Sentence 9.33.4.1.(1), and the cooling system, if you install one, on the cooling load. How far equipment can be oversized or undersized is set by CSA F280. For example, a house that has had a lot of air sealing and new windows may need a smaller furnace than the original one.",
+    "commonScenarios": [
+      "Replacing an old furnace after a window and insulation upgrade.",
+      "Adding central air to an existing house.",
+      "Sizing equipment for a new home."
+    ],
+    "tips": [
+      "Get a heat-loss calculation before you buy equipment.",
+      "Do not just match the old furnace's output."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.5.2": {
+    "summary": "Earth energy (geothermal) systems for houses, or buildings with up to 1 400 m2 of conditioned space, must follow CAN/CSA-C448.2. Larger buildings, other than houses, follow C448.1.",
+    "details": "A ground-source heat pump that uses groundwater, submerged heat exchangers or ground loops must be designed and installed to CAN/CSA-C448.2 if it serves a house (with or without a secondary unit) or another building whose conditioned space is not more than 1 400 m2 (about 15,000 sq ft). For buildings other than houses over 1 400 m2, CAN/CSA-C448.1 applies instead. Houses always fall under C448.2.",
+    "commonScenarios": [
+      "Installing a geothermal heat pump for a new house.",
+      "Retrofitting a ground loop at a small commercial building.",
+      "Adding geothermal to a house with a basement suite."
+    ],
+    "tips": [
+      "Use an installer certified to the C448 standard.",
+      "Ask the installer to confirm which part of C448 applies to your building."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.5.3": {
+    "summary": "Solid-fuel appliances, including wood stoves and space heaters, must be installed to CSA B365, including combustion air. Non-coal stoves, furnaces and boilers must meet CSA B415.1 or U.S. EPA particulate emission limits.",
+    "details": "A wood stove, pellet stove, solid-fuel furnace or similar appliance must be designed, built and installed, including the combustion air supply, to CSA B365. Stoves, furnaces and hydronic heaters that burn solid fuels other than coal must also meet particulate emission limits in CSA B415.1 or the U.S. EPA wood heater standard as it read on March 16, 2015. In practice, buy an appliance with a certification label showing it meets one of these and follow the installation instructions and clearances.",
+    "commonScenarios": [
+      "Installing a new wood stove in a living room.",
+      "Adding a wood-fired outdoor boiler.",
+      "Replacing an old unlabelled stove."
+    ],
+    "tips": [
+      "Check the certification label on the appliance before purchase.",
+      "Plan the combustion air supply and clearances before cutting any openings."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.5.4": {
+    "summary": "Fireplaces must conform to Section 9.22.",
+    "details": "Fireplaces are covered by Section 9.22, not by the heating rules in 9.33. Whether you are building a masonry fireplace or installing a factory-built unit, follow the requirements in Section 9.22 for construction, clearances, hearths and chimneys. This Article only points you there and sets no requirements of its own, so use Section 9.22 for details such as clearances to combustibles, hearth size and chimney connection, and check any manufacturer instructions for a factory-built unit.",
+    "commonScenarios": [
+      "Building a masonry fireplace in a new home.",
+      "Installing a prefabricated fireplace.",
+      "Adding a fireplace in a renovation."
+    ],
+    "tips": [
+      "Read Section 9.22 first, and check the manufacturer's instructions for factory-built units.",
+      "Confirm chimney requirements with your building department."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.1": {
+    "summary": "The duct rules in this Subsection apply to air duct systems serving a single dwelling unit. Systems with a rated heat input over 120 kW must follow Part 6 and Subsection 3.6.5.",
+    "details": "Subsection 9.33.6 sets the rules for ductwork in heating, ventilating and air-conditioning systems that serve one dwelling unit in a Part 9 building. If the duct system has a rated heat input above 120 kW (about 410,000 BTU/h), it is outside this Subsection and must meet Part 6 and Subsection 3.6.5. A typical house furnace is far below that number, so the duct rules that follow apply to it.",
+    "commonScenarios": [
+      "Installing ducts in a new single-family house.",
+      "Reworking ducts during a renovation.",
+      "Checking a very large system serving a big custom home."
+    ],
+    "tips": [
+      "Check the furnace's rated heat input against the 120 kW limit.",
+      "Use the following Articles as a checklist for duct materials and installation."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.2": {
+    "summary": "Ducts, fittings and plenums must be steel, aluminum alloy, copper, clay or similar noncombustible material, with limited exceptions for combustible ducts and for ventilation or return-air ducts wholly within a dwelling unit.",
+    "details": "The default rule is noncombustible duct material. Combustible ducts, such as some flexible duct, are allowed only if they meet Class 1 requirements in CAN/ULC-S110, meet the referenced Part 3 rules, are not used in vertical runs serving more than 2 storeys and are not used where air may exceed 120°C. Duct sealants must have a flame-spread rating of 25 or less and smoke developed of 50 or less. Combustible duct connectors to outlets are limited to 4 m (about 13 ft), horizontal runs only, and cannot pass through required fire separations. Ventilation-only ducts and most return-air ducts entirely inside a dwelling unit are exempt. Materials must suit the air temperature, humidity and moisture.",
+    "commonScenarios": [
+      "Using flexible duct to connect a register boot.",
+      "Choosing sealant for duct joints.",
+      "Running return-air ducts within a dwelling unit."
+    ],
+    "tips": [
+      "Check that flexible duct carries a Class 1 label (ULC S110).",
+      "Keep combustible connectors short and out of fire separations."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.3": {
+    "summary": "Tape used to seal air duct joints must meet the flame-resistance requirements of CAN/ULC-S109.",
+    "details": "Duct tape is not just any tape. Tape used to seal joints in ducts, plenums and other parts of air systems must meet the flame-resistance requirements in CAN/ULC-S109. Ordinary cloth \"duct tape\" often does not. Look for a tape whose packaging states it meets the standard, and keep the packaging or data sheet in case the inspector asks. The same flame-resistance requirement applies whether the tape is used on new ducts or on repairs to an existing system.",
+    "commonScenarios": [
+      "Sealing seams on new sheet-metal ducts.",
+      "Repairing leaky joints in an existing system.",
+      "Taping flexible duct connections."
+    ],
+    "tips": [
+      "Check the product label for ULC-S109 compliance.",
+      "Use approved sealant or tape rather than general-purpose duct tape."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.4": {
+    "summary": "Foamed plastic insulation is not allowed in or on air ducts except in limited cases, such as insulating metal ducts that stay 3 m from the furnace bonnet and no hotter than 50°C. Duct linings must not interfere with dampers.",
+    "details": "Foamed plastic insulation generally cannot be part of an air duct or insulate one. It is permitted on galvanized steel, stainless steel or aluminum ducts only if it meets Article 9.25.2.2 and all of these apply: supply ductwork insulation is at least 3 m (about 10 ft) from the furnace bonnet; air temperature in that duct is not above 50°C (122°F); joints are taped with an approved tape; return air plenums are separated from it; and it is protected as required by Article 9.10.17.10. It is also allowed in a ceiling space acting as a return plenum if protected from the plenum air. Linings cannot interfere with dampers or fire stop flaps.",
+    "commonScenarios": [
+      "Insulating cold-air supply ducts in an attic.",
+      "Using rigid foam board near a furnace.",
+      "Lining ductwork with insulation near balancing dampers."
+    ],
+    "tips": [
+      "Keep foam insulation well away from the furnace outlet.",
+      "Use fibreglass duct wrap near the furnace unless all the conditions are met."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.5": {
+    "summary": "Galvanized steel or aluminum supply ducts must meet the minimum metal thicknesses in Table 9.33.6.5, and fittings must follow ANSI/SMACNA 006.",
+    "details": "The metal used for supply ducts has to be at least as thick as Table 9.33.6.5 requires, which depends on the duct type, size and material, whether it is round or rectangular, and whether it is enclosed. Fittings must follow the ANSI/SMACNA 006 duct construction standard, except that metal thicknesses come from the table. The table as supplied here is hard to read, so check the published Code for the exact values before ordering duct.",
+    "commonScenarios": [
+      "Fabricating sheet-metal supply trunks.",
+      "Buying prefabricated round pipe.",
+      "Comparing aluminum and galvanized ducts."
+    ],
+    "tips": [
+      "Check the gauge or thickness on duct stock against the published table.",
+      "Ask your supplier for duct meeting the Code thickness."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.6": {
+    "summary": "Ducts in walls and floors must be firestopped at each end, supported by metal hangers, joined tightly (round joints lapped at least 25 mm), and have no unneeded openings.",
+    "details": "Where supply ducts run in walls or floors and leave a gap around them, that gap must be firestopped with noncombustible material at each end. Ducts must be supported by metal hangers, straps, lugs or brackets (wooden brackets only where zero clearance is permitted). Round duct joints must be tight and lapped at least 25 mm (1 in). Rectangular ducts use S and drive cleats or equivalent mechanical connections, and rectangular panels wider than 300 mm (about 12 in) must be shaped for stiffness. The duct system must have no openings other than those needed for operation and maintenance.",
+    "commonScenarios": [
+      "Running a duct inside a wall cavity.",
+      "Hanging trunk ducts under floor joists.",
+      "Joining round pipe sections."
+    ],
+    "tips": [
+      "Use metal strap or hangers, not wire or wood, unless zero clearance is allowed.",
+      "Seal and screw round joints with at least 25 mm overlap."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.7": {
+    "summary": "Garage ducts must not connect to the rest of the dwelling. Ducts through unheated spaces need airtight joints, and combustible ducts in slabs must be at least 600 mm from the plenum and its riser or register connection.",
+    "details": "Air ducts serving a garage must not be tied into the house system. Trunk supply ducts must not be nailed directly to wood members, and branch ducts must be supported so they stay aligned and do not sag. Any duct passing through an unheated space must have all joints taped or sealed so it is airtight along its length. Combustible ducts in concrete slabs-on-ground connected to a furnace supply plenum must be at least 600 mm (about 23½ in) from the plenum and from the connection to a riser or register.",
+    "commonScenarios": [
+      "Running ducts through an unheated crawl space.",
+      "Installing in-slab ducts in a slab-on-grade house.",
+      "Hanging a long branch duct in a basement."
+    ],
+    "tips": [
+      "Seal every joint in unheated areas, then insulate.",
+      "Space hangers closely enough to stop branch ducts sagging."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.8": {
+    "summary": "Supply duct clearances to combustible material depend on the required plenum clearance. Distances range from 12 mm up to 150 mm, with specific zones within 450 mm, 1 m or 1.8 m of the plenum.",
+    "details": "How far a supply duct must stay from wood and other combustibles depends on the clearance required for the plenum. If the plenum clearance is 75 mm (3 in) or less, the duct keeps the plenum clearance for 450 mm (about 17¾ in) and then at least 12 mm (½ in). If it is over 75 mm up to 150 mm (6 in), the plenum clearance applies for 1.8 m (6 ft) then 12 mm. If it is over 150 mm, the plenum clearance applies for 1 m, then at least 150 mm up to 1.8 m, then at least 25 mm (1 in). Beyond a shielding bend or offset, these can be reduced. Floor registers over pipeless furnaces may use a double-walled register box.",
+    "commonScenarios": [
+      "Running a hot supply duct beside floor joists near the furnace.",
+      "Boxing in the first section of trunk duct.",
+      "Installing a floor register over a pipeless furnace."
+    ],
+    "tips": [
+      "Measure from the plenum along the duct to see which clearance zone you are in.",
+      "Check the furnace's rating plate for its required plenum clearance."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.9": {
+    "summary": "Branch supply ducts must have volume control dampers at the boot, or a diffuser with an adjustable, lockable volume control, so the system can be balanced.",
+    "details": "Every branch supply duct in a residential system must let you adjust airflow. That means a balancing damper at the boot, or a diffuser fitted with an adjustable volume control that can be locked in position. Without them, rooms near the furnace get too much heat and distant rooms too little. For example, a long run to a bedroom at the far end of the house should be throttled back or opened up during commissioning.",
+    "commonScenarios": [
+      "Installing ducts to bedrooms in a new house.",
+      "Fixing uneven heating in an older house.",
+      "Adding a duct branch during a renovation."
+    ],
+    "tips": [
+      "Have the system balanced after installation.",
+      "Choose diffusers with lockable dampers where a boot damper is not accessible."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.10": {
+    "summary": "Combustible grilles, diffusers and other supply or return air devices in walls and ceilings must have a flame-spread rating of 200 or less in bathrooms and 150 or less in other rooms.",
+    "details": "If a register, grille or diffuser installed in a wall or ceiling is made of combustible material, its flame-spread rating must be no more than 200 in bathrooms and no more than 150 elsewhere. Metal grilles are noncombustible, so this mainly affects plastic or wood devices. Check the product data before installing decorative wooden or plastic grilles.",
+    "commonScenarios": [
+      "Choosing decorative wood return grilles.",
+      "Installing plastic diffusers in a bathroom ceiling.",
+      "Buying low-cost plastic registers for bedrooms."
+    ],
+    "tips": [
+      "Ask the supplier for the flame-spread rating of combustible grilles.",
+      "Stick with metal grilles if you are unsure."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.10A": {
+    "summary": "Air openings in rooms must have grilles that block a 15 mm sphere. Outdoor intakes and exhausts must avoid contaminated air, be shielded from rain and snow, and have corrosion-resistant screens with openings of 15 mm or less, accessible for maintenance.",
+    "details": "Supply, return and exhaust openings in rooms need grilles with openings small enough that a 15 mm (about 5/8 in) sphere cannot pass. Outdoor air intakes and exhaust outlets must be located or designed so incoming air is no more contaminated than normal outdoor air. Exterior openings must be shielded from rain and snow and fitted with corrosion-resistant screens, with openings no larger than 15 mm unless the climate requires larger. Those screens must be accessible for maintenance, so don't put an intake where you cannot reach it.",
+    "commonScenarios": [
+      "Installing a fresh-air intake on an exterior wall.",
+      "Putting a bathroom exhaust outlet through a soffit.",
+      "Replacing a missing screen on a vent."
+    ],
+    "tips": [
+      "Keep intakes away from exhaust outlets, vents and dryer exhausts.",
+      "Choose hoods with a screen you can remove and clean."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.11": {
+    "summary": "Each finished room next to unheated space needs a warm-air supply outlet. Basements need one per 40 m2 and heated crawl spaces one per 80 m2. Outlets are limited to 3 kW each, and supply air must not exceed 70°C.",
+    "details": "Finished rooms next to unheated space, such as over a garage or against exterior walls, need a warm-air supply outlet, placed to warm an exterior wall or window where practical. Unfinished basements need at least one outlet per 40 m2 (about 430 sq ft) and heated crawl spaces one per 80 m2 (about 860 sq ft), placed for good distribution. Outlet capacity must be at least the design heat loss of the area served and no more than 3 kW (about 10,000 BTU/h) per outlet, except for pipeless and floor furnaces. Supply air must not exceed 70°C (158°F). Outlets in finished areas need diffusers and adjustable openings and cannot be on the furnace plenum.",
+    "commonScenarios": [
+      "Laying out registers in a finished basement.",
+      "Adding a register to a new room over a garage.",
+      "Heating a crawl space."
+    ],
+    "tips": [
+      "Put registers under windows or at exterior walls where you can.",
+      "Use more, smaller outlets rather than one large outlet when a room has high heat loss."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.12": {
+    "summary": "Return-air inlets must not be in a room or crawl space that supplies furnace combustion air. Each floor level in a dwelling unit needs a return, except levels less than 900 mm from an adjacent level with one, and all rooms need a return path.",
+    "details": "Do not put a return-air inlet in an enclosed room or crawl space that provides combustion air to the furnace, since it could pull combustion gases or starve the burner. At least one return-air inlet is needed on each floor level in a dwelling unit, except a level less than 900 mm (about 35½ in) above or below an adjacent level that has one, such as a split-level landing. Every room needs a return path, with gaps under doors, louvred doors or return duct inlets.",
+    "commonScenarios": [
+      "Adding a return in a finished basement.",
+      "Fixing a bedroom with a tight door and no return.",
+      "Laying out returns in a split-level house."
+    ],
+    "tips": [
+      "Undercut doors or add transfer grilles for bedrooms with closed doors.",
+      "Keep returns out of the furnace room."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.13": {
+    "summary": "The return-air system must handle the entire air supply and not affect furnace combustion air or draw flue gases. Return ducts near the furnace must be noncombustible within 600 mm of the casing, and return air must not go to other dwelling units.",
+    "details": "The return system must be sized for all the supply air. Return ducts must have a flame-spread rating of 150 or less, except that parts exposed to furnace radiation, directly above or within 600 mm (about 23½ in) of the furnace casing, must be noncombustible. Returns for solid-fuel furnaces must be noncombustible. Combustible return ducts must be lined with noncombustible material below floor registers, at the bottom of vertical ducts and under furnaces with a bottom return. Joist or stud spaces used as returns must be separated by tight metal stops or blocking. A vertical return duct can serve only one floor. The negative pressure from the fan must not affect combustion air or pull combustion products, and return air must not go to another dwelling unit.",
+    "commonScenarios": [
+      "Using a joist space as a return air path.",
+      "Connecting a bottom return to a furnace.",
+      "Sealing a return plenum next to a furnace."
+    ],
+    "tips": [
+      "Seal return ducts tightly so they do not draw from the furnace room.",
+      "Do not share returns between a main unit and a suite."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.14": {
+    "summary": "Air filters must meet CAN/ULC-S111 Class 2. Electrostatic filters must de-energize when access doors open, and adsorption odour units must be accessible and protected by inlet-side filters.",
+    "details": "Air filters must conform to the requirements for Class 2 air filter units in CAN/ULC-S111. Electrostatic filters must be arranged so the electrical circuit shuts off automatically when the access door is opened or, in dwelling units, when the furnace fan is not running. Adsorption-type odour removal equipment needs access so the material can be reactivated or replaced, and an air filter on the inlet side to keep dust out.",
+    "commonScenarios": [
+      "Installing an electronic air cleaner at a furnace.",
+      "Choosing replacement filters.",
+      "Adding odour removal to a system."
+    ],
+    "tips": [
+      "Check that the filter is marked as Class 2 under ULC-S111.",
+      "Have an electrician or installer confirm electrostatic units shut off when opened."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.6.14A": {
+    "summary": "Exhaust ducts through or next to unheated space must be insulated, outlets must resist back draft, dryer exhausts must be independent, and exhaust must discharge directly outdoors.",
+    "details": "Exhaust ducts running through or adjacent to unheated space, such as an attic, must be insulated to prevent condensation inside. Exhaust outlets must be designed to prevent backdraft in wind. A duct directly connected to laundry drying equipment must be independent of other exhaust ducts, so it cannot be shared with the bathroom fan. All exhaust systems must discharge directly to the outdoors, not into an attic, soffit space or crawl space.",
+    "commonScenarios": [
+      "Venting a bathroom fan through an attic.",
+      "Installing a clothes dryer duct.",
+      "Replacing a kitchen exhaust duct."
+    ],
+    "tips": [
+      "Vent to a proper exterior hood and not into the attic.",
+      "Use a separate duct for the dryer."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.7.1": {
+    "summary": "Steam or hot-water radiators and convectors in recesses, concealed spaces or against combustible walls need a noncombustible lining or backing.",
+    "details": "If a radiator or convector sits in a recess, a concealed space or is attached to the face of a combustible wall, there must be a noncombustible lining or backing behind it, such as cement board or sheet metal as appropriate. This protects the wood framing from heat over time. For example, recessing a hot-water radiator into a stud wall in a renovation requires a noncombustible backing in the recess.",
+    "commonScenarios": [
+      "Recessing a radiator in a wall.",
+      "Mounting a baseboard convector on a wood wall.",
+      "Boxing a radiator behind a cabinet."
+    ],
+    "tips": [
+      "Check the radiator manufacturer's clearance instructions too.",
+      "Install the backing before finishing the wall."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.7.2": {
+    "summary": "The exposed surface of a steam or hot-water radiator must not exceed 70°C unless measures prevent human contact.",
+    "details": "Radiator surfaces must not be hotter than 70°C (158°F) where people can touch them, unless you add protection such as a cover or guard. Older steam radiators are often hotter than this, so in a renovation or a home with young children, covers or guards are worth considering. Newer low-temperature hot-water radiators usually stay below this limit.",
+    "commonScenarios": [
+      "Keeping an old steam radiator in a renovated home.",
+      "Installing a radiator in a child's bedroom.",
+      "Placing a heater in a hallway."
+    ],
+    "tips": [
+      "Add a radiator cover or guard where surfaces are hotter than 70°C.",
+      "Check the system supply temperature at design conditions."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.8.1": {
+    "summary": "Heating and cooling piping must withstand system temperatures and pressures, allow for expansion and contraction, and be supported so it does not stress the structure.",
+    "details": "Pipe in a heating or air-conditioning system must be made of material that can take the temperatures and pressures it will see. It must be installed so it can expand and contract as temperatures change, and its supports and anchors must not place undue stress on the structure. For example, long straight hot-water pipe runs need expansion loops or sliding supports, and pipe hangers should be secured to framing designed to carry the load.",
+    "commonScenarios": [
+      "Running long hot-water pipes through a basement.",
+      "Choosing pipe for a radiant system.",
+      "Anchoring piping to joists."
+    ],
+    "tips": [
+      "Use pipe and fittings rated above the system's maximum temperature and pressure.",
+      "Allow movement at supports rather than clamping pipes rigidly."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.8.2": {
+    "summary": "Pipe insulation must suit the operating temperature and resist softening, melting, mildew and mould. Insulation on hot pipes over 120°C must be noncombustible, and pipes people can touch must not exceed 52°C at the surface.",
+    "details": "Pipe insulation must be suitable for the temperature and resist breakdown, mildew and mould. If the fluid exceeds 120°C (248°F), insulation must be noncombustible or pass ASTM C411 without flaming, glowing, smouldering or smoking. Combustible pipe insulation in service spaces is limited to flame-spread ratings of 25 in noncombustible buildings and 75 in combustible buildings; elsewhere it must not exceed the rating required for the room's ceiling finish. Pipes people can touch must be insulated so the surface stays at or below 52°C (about 126°F). No rating limits apply to pipe in a concealed wall space, in a floor slab or in a noncombustible raceway or conduit.",
+    "commonScenarios": [
+      "Insulating boiler piping in a basement.",
+      "Wrapping hot water pipes in a mechanical room.",
+      "Running piping in a wall."
+    ],
+    "tips": [
+      "Check the insulation product's flame-spread rating and temperature range.",
+      "Insulate exposed hot pipes in reach of children."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.8.3": {
+    "summary": "Clearance between bare steam or hot-water pipes and combustible material is set by Table 9.33.8.3. No clearance is required if the fluid is 95°C or less.",
+    "details": "Bare pipes carrying steam or hot water must be kept away from combustible material according to Table 9.33.8.3, which depends on the fluid temperature. At 95°C (203°F) or less, no clearance is required. The values for higher temperature bands (above 95°C up to 120°C, and above 120°C) are blank in the supplied table, so check the published Code for the required distance.",
+    "commonScenarios": [
+      "Running hot-water pipes beside wood joists.",
+      "Routing a steam pipe through a framed wall.",
+      "Installing high-temperature boiler piping."
+    ],
+    "tips": [
+      "Confirm the operating temperature of the system first.",
+      "Use insulation or noncombustible shielding where clearances are tight."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.8.4": {
+    "summary": "A steam or hot-water pipe over 120°C through a combustible floor, ceiling or wall needs a noncombustible sleeve at least 50 mm larger than the pipe. Unprotected pipes through storage need 25 mm of noncombustible insulation.",
+    "details": "Where a pipe carrying steam or hot water above 120°C (248°F) passes through a combustible floor, ceiling or wall, protect the construction with a metal or other noncombustible sleeve at least 50 mm (2 in) larger in diameter than the pipe. Unprotected steam or hot-water pipes that pass through a storage space must be covered with at least 25 mm (1 in) of noncombustible insulation so stored goods cannot touch them directly.",
+    "commonScenarios": [
+      "Passing a steam line through a wood floor.",
+      "Running pipes through a storage room.",
+      "Installing a boiler flue-side pipe through a wall."
+    ],
+    "tips": [
+      "Size the sleeve to the pipe plus insulation if used.",
+      "Insulate pipes in storage rooms even when not high-temperature."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.9.1": {
+    "summary": "A cooling unit combined with a fuel-fired furnace in the same duct system must be in parallel, upstream (if the furnace is designed for it) or downstream (if the cooling unit is designed against excess temperature or pressure).",
+    "details": "When central air-conditioning shares ductwork with a fuel-fired furnace, the cooling coil has to be arranged one of three ways: parallel with the furnace; upstream of the furnace, if the furnace is designed for that; or downstream of the furnace, if the cooling unit is designed so the refrigeration system cannot see excessive temperature or pressure. Which arrangement is acceptable depends on the furnace and cooling unit designs, so check both manufacturers' instructions.",
+    "commonScenarios": [
+      "Adding central A/C to an existing gas furnace.",
+      "Installing a new furnace and coil together.",
+      "Replacing an A/C coil."
+    ],
+    "tips": [
+      "Check the furnace and coil manufacturer instructions for allowed positions.",
+      "Have a licensed installer connect refrigeration and gas components."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.10.1": {
+    "summary": "Combustion products from oil, gas and solid-fuel appliances, including stoves, cooktops, ovens and space heaters, must be vented in line with the appliance installation standards listed, except for the chimney cases in Articles 9.33.10.2 and 9.33.10.3.",
+    "details": "Combustion gases from oil, gas and solid-fuel appliances must be vented outside following the applicable installation standard referenced in Sentences 9.33.5.2.(1) and 9.33.5.3.(1). That includes stoves, cooktops, ovens and space heaters. Factory-built chimneys and masonry or concrete chimneys are covered by their own Articles. In practice, venting must follow the appliance's installation instructions and the standard it is listed to.",
+    "commonScenarios": [
+      "Venting a new gas furnace.",
+      "Installing a wood stove flue.",
+      "Replacing a water heater or space heater."
+    ],
+    "tips": [
+      "Follow the appliance manual's vent size and clearance limits.",
+      "Use only vent components listed for the appliance."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.10.2": {
+    "summary": "Factory-built chimneys serving solid-fuel appliances, and their installation, must comply with Sentence 9.21.1.3.(1).",
+    "details": "A prefabricated (factory-built) chimney used with a wood stove, fireplace or other solid-fuel appliance must meet Sentence 9.21.1.3.(1), which is in Section 9.21 and not reproduced here. Use a chimney listed for the appliance type and install it according to the manufacturer's instructions. For example, a chimney sold for a wood stove should not be assumed suitable for a different fuel without checking its listing. Pay attention to clearances and support details in the instructions.",
+    "commonScenarios": [
+      "Installing a prefab chimney for a wood stove.",
+      "Replacing a damaged factory-built chimney.",
+      "Venting a new fireplace insert."
+    ],
+    "tips": [
+      "Use only the chimney system specified for your appliance.",
+      "Do not mix components from different manufacturers."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.33.10.3": {
+    "summary": "Masonry or concrete chimneys must conform to Section 9.21.",
+    "details": "Chimneys built of masonry or concrete are governed by Section 9.21, not by the heating rules in this Section. For flue size, construction, clearances and height, follow Section 9.21. This Article only directs you there and sets no extra requirements of its own, so a mason or chimney builder should work from that Section when building or rebuilding a chimney.",
+    "commonScenarios": [
+      "Building a new masonry chimney.",
+      "Rebuilding the top of an old brick chimney.",
+      "Relining a chimney for a new furnace."
+    ],
+    "tips": [
+      "Read Section 9.21 before design.",
+      "Have an old chimney inspected before connecting a new appliance."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

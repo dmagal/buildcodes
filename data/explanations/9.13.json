@@ -1,0 +1,226 @@
+{
+ "9.13.1.1": {
+  "summary": "Section 9.13 covers keeping water, moisture and soil gas out. Dampproofing (9.13.2) applies where drainage is provided, waterproofing (9.13.3) where there is hydrostatic pressure, and soil gas control (9.13.4) to all assemblies touching the ground.",
+  "details": "This is the roadmap for the section. Dampproofing, in Subsection 9.13.2, applies to below-ground walls and floors-on-ground when drainage under Section 9.14 runs along the entire below-ground portion of the foundation wall. Waterproofing, in 9.13.3, applies to below-ground walls, floors-on-ground and roofs of underground structures that face hydrostatic pressure, meaning standing groundwater pushing against them. Soil gas control, in 9.13.4, applies to walls, roofs and floors in contact with the ground. For example, a normal basement on well-drained soil with proper drainage needs dampproofing and soil gas control, while one that sits in a high water table is a waterproofing case.",
+  "commonScenarios": [
+   "Deciding whether a new basement needs dampproofing or full waterproofing.",
+   "Building a below-grade structure such as a buried garage with a roof under landscaping.",
+   "Planning radon and soil gas measures for a slab-on-grade addition."
+  ],
+  "tips": [
+   "Ask a geotechnical report or local building department whether hydrostatic pressure is expected on your site.",
+   "Read all three subsections, as soil gas control applies even where dampproofing is enough."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.1": {
+  "summary": "Dampproof the exterior of foundation walls below ground where outside grade is higher than the inside floor, and dampproof floors-on-ground. Garage floors, unenclosed floors and floors over granular fill under 9.16.2.1 are exempt. Waterproofed walls need no dampproofing.",
+  "details": "Where the finished ground outside is higher than the ground level inside the foundation walls, the below-ground exterior surfaces of the walls must be dampproofed. Floors-on-ground must also be dampproofed. Exceptions: garage floors, floors in unenclosed portions of a building, and floors installed over granular fill as set out in Article 9.16.2.1 do not need dampproofing, and wall dampproofing is not needed if the walls are waterproofed instead. Where hydrostatic pressure exists, Article 9.13.3.1 (waterproofing) takes over. For example, a basement wall of a new house gets a coat of dampproofing from grade down to the top of the footing.",
+  "commonScenarios": [
+   "Coating the exterior of a new poured concrete basement wall.",
+   "Building a garage slab, which is exempt from floor dampproofing.",
+   "Choosing waterproofing for a wall instead of dampproofing."
+  ],
+  "tips": [
+   "Check the floor-on-ground exception in 9.16.2.1 before assuming you need a separate dampproofing layer.",
+   "If you waterproof the wall, you can skip the dampproofing coat on it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.2": {
+  "summary": "Dampproofing materials must resist ground moisture, suit adjoining materials and withstand expected deterioration. Exterior products must meet a listed standard or have permeance of 43 ng/(Pa×s×m2) or less and be a listed material type.",
+  "details": "Any dampproofing material must be capable of protecting against moisture from the ground, be compatible with the materials next to it, and resist the deterioration it will reasonably face. For exterior dampproofing, the material must either conform to one of four listed standards (ASTM D1227 Type III Class I, ASTM D4479 Type III, CAN/CGSB-51.34-M polyethylene, or CAN/CSA-A123.4 asphalt), or have a water vapour permeance of no more than 43 ng/(Pa×s×m2) by the ASTM E96 wet cup test and be a vapour-resistant coating, a cold-fluid-applied or hot-rubberized bituminous membrane, a liquid or spray asphalt emulsion, or Type III hot-applied asphalt. For example, a common bituminous spray-on foundation coating will usually list its standard on the product data sheet.",
+  "commonScenarios": [
+   "Buying a foundation coating at a building supply store.",
+   "Substituting one dampproofing product for another on site.",
+   "Showing an inspector the product data sheet."
+  ],
+  "tips": [
+   "Keep the product data sheet showing the standard or the permeance test.",
+   "Check that the product is compatible with any insulation or form material it touches."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.3": {
+  "summary": "Keep the area free of water while dampproofing is applied and cured. Surfaces must be clean, dry and free of frost, dirt and cracks. Block walls need a parge of at least 6 mm coved over the footing, and concrete holes must be sealed.",
+  "details": "Dampproofing only works if it sticks. The work area must be kept free of water during application and curing, and the surface must be prepared per the manufacturer's instructions (or the ICF manufacturer's instructions on insulating concrete form walls). The surface must be clean and dry, free of ice, snow, frost, dust, dirt, oil, grease, cracks, projections, depressions, loose particles and debris. Unit masonry (block) walls need at least 6 mm (about 1/4 in) of mortar parging on the exterior below ground, coved over the footing. Holes and recesses in concrete walls must be sealed with cement mortar, or a mastic or sealant suitable for vertical use and compatible with the dampproofing. For example, patch form-tie holes on a poured wall before you spray it.",
+  "commonScenarios": [
+   "Patching form-tie holes in a poured basement wall.",
+   "Parging a concrete block foundation before coating.",
+   "Dampproofing in cold weather when frost is on the wall."
+  ],
+  "tips": [
+   "Wait for a dry, frost-free day, or heat and dry the wall.",
+   "Cove the parge at the footing joint so the coating can bridge it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.4": {
+  "summary": "Apply exterior dampproofing from finished ground level down to the top of the footing, following manufacturer instructions. Joints, cracks and penetrations must be sealed where the material cannot bridge them.",
+  "details": "Exterior dampproofing must run from finished ground level to the top of the exterior of the footing. Unless this Subsection says otherwise, follow the manufacturer's instructions for surface priming, conditions during application, application quantity and rate, and curing times. Joints, cracks and penetrations (such as pipes through the wall) must be sealed where the dampproofing material cannot bridge them, so the coating stays continuous. For example, if you are spraying a coating and the manufacturer calls for a specific thickness or two coats, applying a thin single pass does not comply, and a pipe sleeve through the wall needs sealant around it.",
+  "commonScenarios": [
+   "Spraying or rolling a coating on a new basement wall.",
+   "Sealing around a water service pipe through the wall.",
+   "Coating over a cold joint in the foundation wall."
+  ],
+  "tips": [
+   "Follow the product's coverage rate and cure time, and check the wet film thickness if the product specifies it.",
+   "Seal every penetration before coating, not after."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.5": {
+  "summary": "Where an interior finish or wood framing touches a concrete or masonry wall in contact with soil, protect against moisture coming through the wall. The source text for the membrane requirement appears incomplete, so only the main rule is stated here.",
+  "details": "If a separate interior finish is applied to a concrete or masonry foundation wall in contact with soil, or wood members are placed against such a wall for insulation or finish, the interior surface of the wall must be protected so that moisture from the wall does not move into interior spaces. Where the protection is a membrane or coating, it must extend from the basement floor surface up to the highest extent of the interior insulation or finish, but not higher than the exterior finished ground level. The rest of the text for this requirement is cut off in the source, so check the Code itself for the remaining conditions. For example, when framing and insulating a basement wall, a membrane may be needed behind the wood framing.",
+  "commonScenarios": [
+   "Finishing a basement by framing a stud wall against the foundation.",
+   "Gluing insulation boards to a concrete wall.",
+   "Adding furring strips to a block wall."
+  ],
+  "tips": [
+   "Plan the moisture protection before the framing goes up.",
+   "Confirm the full wording of this sentence in the official Code text."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.6": {
+  "summary": "Dampproofing under a floor-on-ground must be 0.15 mm polyethylene or Type S roll roofing lapped at least 100 mm, or rigid polystyrene. Between slab and finished floor, use polystyrene or 0.05 mm polyethylene lapped 100 mm.",
+  "details": "Two options exist depending on where the dampproofing goes. Below the floor, use polyethylene at least 0.15 mm (about 6 mil) thick with joints lapped at least 100 mm (about 4 in), Type S roll roofing with 100 mm laps, or rigid extruded or expanded polystyrene with sealed or shiplapped joints that is strong enough to support the floor and meets the permeance limit in Clause 9.13.2.2.(2)(a). Between a floor-on-ground and a finished floor, use rigid polystyrene with sealed or shiplapped joints that is strong enough to support the floor and meets Clause 9.13.2.2.(2)(b), or polyethylene at least 0.05 mm thick with joints lapped at least 100 mm. For example, under a basement slab on gravel, lap 0.15 mm poly 100 mm at the seams.",
+  "commonScenarios": [
+   "Placing poly under a basement slab before the concrete pour.",
+   "Laying a moisture barrier over a slab before installing a floating floor.",
+   "Using rigid foam under a slab as dampproofing."
+  ],
+  "tips": [
+   "Check the thickness printed on the poly roll; thin sheeting is only allowed above the slab.",
+   "Tape or shiplap foam joints so they are sealed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.2.7": {
+  "summary": "Preserved wood foundation walls must be dampproofed as described in CSA S406.",
+  "details": "Preserved wood foundations, which are built from pressure-treated lumber and plywood instead of concrete, have their own dampproofing method. This article simply requires that such walls be dampproofed as described in CSA S406, the standard for permanent wood foundations for housing and small buildings. The details are in that standard, not in this article, so follow its instructions for the type of membrane and the extent of coverage. This is rare in practice. Most Ontario houses use poured concrete or block foundations, so this will apply only if you are specifically building a treated-wood foundation.",
+  "commonScenarios": [
+   "Building a permanent wood foundation for a small addition or cottage.",
+   "Reviewing an engineered plan that specifies a wood foundation.",
+   "Inspecting a wood basement wall detail."
+  ],
+  "tips": [
+   "Get a copy of CSA S406 before starting.",
+   "Use only lumber and fasteners that the standard approves for permanent wood foundations."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.3.1": {
+  "summary": "Waterproofing is required where hydrostatic pressure occurs, and for the roofs of underground structures, to stop water getting into the assemblies and interior spaces.",
+  "details": "Dampproofing is not enough when groundwater pushes against the structure. Where hydrostatic pressure occurs, assemblies separating interior space from the ground must be waterproofed so water does not get into the building assemblies or interior spaces. Roofs of underground structures also need waterproofing. For example, a basement dug into a site with a high water table, or a buried garage with soil and landscaping on its roof, needs a waterproofing membrane and not just a damp-proofing coat. The article does not define how to tell if there is hydrostatic pressure, so soil and groundwater information for your site matters.",
+  "commonScenarios": [
+   "A basement on a lot with a high water table.",
+   "A below-grade structure with a roof covered by soil.",
+   "A house at the bottom of a slope where water collects."
+  ],
+  "tips": [
+   "Check the site's groundwater conditions before choosing between dampproofing and waterproofing.",
+   "Include the roof of any underground structure in your waterproofing plan."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.3.2": {
+  "summary": "Waterproofing materials must suit adjoining materials and resist expected deterioration. Exterior waterproofing must conform to one of the listed ASTM, CGSB or CSA standards, some of which also require reinforcing, a primer or specific installation.",
+  "details": "Waterproofing materials must be compatible with the materials next to them and resistant to the deterioration they can reasonably be expected to face. Materials used for exterior waterproofing must conform to one of 14 listed standards covering products such as emulsified asphalt, asphalt roll roofing with lap cement, EPDM, nonvulcanized rubber sheet, thermoplastic polyolefin sheet, hot-applied rubberized asphalt, PVC membrane, modified bituminous membranes, cold-applied liquid elastomeric membranes, asphalt-coated sheets and glass felt. Some of those need reinforcing material or must be installed under Sentence 9.13.3.3.(3). For example, a self-adhered modified bitumen sheet membrane would fall under CGSB 37-GP-56M.",
+  "commonScenarios": [
+   "Choosing a sheet membrane for a high-water-table basement.",
+   "Checking whether a liquid-applied product is acceptable.",
+   "Confirming a primer is the type the standard calls for."
+  ],
+  "tips": [
+   "Ask the manufacturer which listed standard its product meets.",
+   "Note which standards require added reinforcing, as skipping it makes the product non-compliant."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.3.3": {
+  "summary": "Prepare surfaces to be waterproofed per manufacturer instructions. Block walls need at least 6 mm of mortar parge coved over the footing, concrete holes must be filled, and surfaces must be clean, dry and free of frost, dirt and cracks.",
+  "details": "Surface preparation for waterproofing follows the manufacturer's instructions, or the ICF manufacturer's instructions on insulating concrete form walls. Unit masonry walls must be parged on exterior surfaces below ground with at least 6 mm (about 1/4 in) of mortar to Section 9.20, coved over the footing. All holes and recesses in concrete walls must be sealed with mortar or waterproofing material. Surfaces must be clean and dry, free of ice, snow, frost, dust, dirt, oil, grease, cracks, projections and depressions, loose particles and debris that could hurt the waterproofing. For example, grind off any concrete fins and fill tie holes before applying a membrane to a poured wall.",
+  "commonScenarios": [
+   "Prepping a poured wall for a sheet membrane.",
+   "Parging a block wall before waterproofing.",
+   "Waterproofing in late fall when frost is a risk."
+  ],
+  "tips": [
+   "Do a walk-through of the wall for fins and holes before the waterproofing crew starts.",
+   "Do not apply membranes on damp or frosty surfaces, even if the schedule is tight."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.3.4": {
+  "summary": "Install waterproofing per manufacturer instructions, continuous across joints and junctions between building elements. Protect the membrane during backfilling, and keep the area free of water during application and curing.",
+  "details": "Follow the manufacturer's instructions on priming, application conditions, the number of reinforcing fabric layers on foundations, footings, floors, walls and structural slabs, application rate, and curing time. The waterproofing must be continuous across joints and at junctions between different building elements, for example where the wall meets the footing or the floor. The waterproofed surface must be protected with a suitable material to minimize mechanical damage during backfilling, and the area must be kept free of water while applying and curing. For example, a protection board or drainage mat over the membrane stops rocks and equipment from tearing it when you backfill.",
+  "commonScenarios": [
+   "Waterproofing the wall-to-footing junction.",
+   "Protecting a membrane before backfilling.",
+   "Dewatering an excavation while the membrane cures."
+  ],
+  "tips": [
+   "Install protection board before any backfill goes in.",
+   "Check the membrane at corners and junctions for gaps before it is covered."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.3.5": {
+  "summary": "A waterproofed basement floor needs a membrane between two layers of concrete, each at least 75 mm thick, with the floor membrane continuous with the wall membrane to form a complete seal.",
+  "details": "For basement floors-on-ground that are waterproofed, the system is a sandwich: a waterproofing membrane between two layers of concrete, each not less than 75 mm (about 3 in) thick. The floor membrane must be made continuous with the wall membrane so the two form one complete seal. For example, in a house on a high water table, you would pour a 75 mm or thicker base slab, lay the membrane and lap it up and into the wall membrane, then pour a second slab of at least 75 mm on top. This protects the membrane from damage and holds it in place against water pressure from below.",
+  "commonScenarios": [
+   "Waterproofing a basement floor in a high water table area.",
+   "Connecting the floor membrane to the wall membrane at the footing.",
+   "Pouring a second slab over a membrane."
+  ],
+  "tips": [
+   "Plan the slab thickness: two 75 mm layers add up to at least 150 mm of concrete.",
+   "Make sure the membrane laps correctly at the wall before the top slab is poured."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.4.1": {
+  "summary": "Subsection 9.13.4 deals with soil gas leaking from the ground into the building. It covers assemblies between conditioned space and the ground, and rough-ins for future protection. Where radon is a known problem, the building must meet Article 9.1.1.7.",
+  "details": "This Subsection applies to wall, roof and floor assemblies separating conditioned space from the ground, and to the rough-in that allows for future protection of such space. Its focus is soil gas leaking in from the ground. In areas of the province where radon gas is known to be a problem, the building must be designed and built to meet the radon limitations in Article 9.1.1.7, which is not in the input, so the actual limits are not given here. For example, a homeowner building a new basement should treat soil gas control as part of the foundation work rather than an afterthought.",
+  "commonScenarios": [
+   "Building a new house or addition with a basement or slab.",
+   "Building in an area known for radon.",
+   "Roughing in a pipe for a future radon system."
+  ],
+  "tips": [
+   "Ask your local building department whether your area has known radon issues.",
+   "Read Article 9.1.1.7 if you are in a radon-prone area."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.4.2": {
+  "summary": "Walls, roofs and floors in contact with the ground must resist soil gas leakage per Subsection 9.25.3 or SB-9. Garages and unenclosed portions are exempt. Homes need a radon rough-in unless the space below is accessible for future depressurization.",
+  "details": "All wall, roof and floor assemblies in contact with the ground must be built to resist soil gas leakage under Subsection 9.25.3 or Supplementary Standard SB-9. Garages and unenclosed portions of buildings are exempt. If polyethylene is the barrier under a floor-on-ground, it must meet CAN/CGSB-51.34-M. Dwelling units and buildings with residential occupancies must have a radon extraction rough-in under Article 9.13.4.3, unless the space between the air barrier and the ground is designed to be accessible for a future subfloor depressurization system. Other occupancies can meet Article 9.13.4.3, or Parts 5 and 6. For example, a new house with a basement slab needs a radon rough-in pipe through the floor.",
+  "commonScenarios": [
+   "Building a new house with a basement slab.",
+   "Building a detached garage, which is exempt.",
+   "Adding a basement suite in a new home."
+  ],
+  "tips": [
+   "Install the radon rough-in before pouring the slab, as adding it later is much harder.",
+   "Use poly that is labeled to CAN/CGSB-51.34-M under the floor."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.13.4.3": {
+  "summary": "Floors-on-ground need a radon rough-in: either a gas-permeable layer with inlet and labelled outlet, or clean granular material with a capped pipe at least 100 mm in diameter through the floor, labelled as radon-only.",
+  "details": "There are two ways to rough in a subfloor depressurization system. Option one is a gas-permeable layer between the air barrier and the ground, an inlet that allows effective depressurization of that layer, and a sealed, clearly labelled outlet in the conditioned space for radon removal. Option two is clean granular material under the floor per Sentence 9.16.2.1.(1) plus a pipe of at least 100 mm (about 4 in) diameter through the floor. The pipe's bottom end opens into the granular layer at or near the centre of the floor with at least 100 mm of granular material beyond the pipe end, and its top has an airtight cap. The pipe must be labelled near the cap, and every 1.8 m (about 6 ft) and at each change of direction, for radon removal only.",
+  "commonScenarios": [
+   "Installing a 100 mm pipe through a new basement slab before the pour.",
+   "Labelling the pipe in a finished basement.",
+   "Using a gas-permeable mat or layer as the rough-in instead."
+  ],
+  "tips": [
+   "Place the pipe at or near the centre of the floor and keep 100 mm of gravel around its bottom end.",
+   "Label every 1.8 m and at each bend, and keep the cap airtight."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

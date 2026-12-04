@@ -1,0 +1,464 @@
+{
+  "9.21.1.1": {
+    "summary": "This Section covers rectangular masonry or concrete chimneys up to 12 m (about 39 ft) tall serving fireplaces or appliances totalling 120 kW or less, plus flue pipes for solid-fuel appliances. Other chimneys and vents follow Section 6.3.",
+    "details": "Section 9.21 applies to rectangular masonry or concrete chimneys not over 12 m (about 39 ft) tall that serve fireplaces, or appliances with a combined rated output of 120 kW (about 410,000 BTU/h) or less. It also covers flue pipes serving solid-fuel appliances. Other chimneys, gas vents and flue pipes serving gas, oil or solid-fuel appliances conform to Section 6.3, except for factory-built chimneys covered in Sentence 9.21.1.3.(1). A typical house masonry chimney on a fireplace or wood stove fits this Section.",
+    "commonScenarios": [
+      "Building a brick chimney for a living-room fireplace.",
+      "Installing a vent for a gas furnace.",
+      "Planning a concrete block chimney for a wood stove."
+    ],
+    "tips": [
+      "Check the chimney is under 12 m and rectangular to use this Section.",
+      "Use Section 6.3 for gas, oil and other chimney types."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.1.2": {
+    "summary": "Chimney and flue pipe walls must be smoke-tight and flame-tight.",
+    "details": "The walls of any chimney or flue pipe must keep smoke and flame inside. No cracks, open joints or gaps are allowed in the chimney wall or flue pipe. This applies to masonry chimneys, factory-built chimneys and the connecting pipes. Example: a flue pipe with open seams, or a chimney with cracked and missing mortar, would not meet this.",
+    "commonScenarios": [
+      "Inspecting an old masonry chimney with cracked mortar.",
+      "Connecting a stove pipe to a chimney.",
+      "Repairing a chimney after a fire."
+    ],
+    "tips": [
+      "Seal and secure all flue pipe joints.",
+      "Have damaged chimney walls repaired before use."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.1.3": {
+    "summary": "Factory-built chimneys for solid-fuel appliances and their installation must conform to CAN/ULC-S629 (650°C factory-built chimneys).",
+    "details": "If you use a prefabricated (factory-built) metal chimney with a wood stove, fireplace or other solid-fuel appliance, it must meet CAN/ULC-S629, the 650°C standard, and be installed in line with it. Look for the listing label and follow the manufacturer's installation instructions, including clearances and supports. A standard hardware store stove pipe is not a substitute for a listed factory-built chimney through a ceiling or roof.",
+    "commonScenarios": [
+      "Adding a prefabricated chimney for a new wood stove.",
+      "Replacing a masonry chimney with a factory-built one.",
+      "Installing a chimney for a prefab fireplace."
+    ],
+    "tips": [
+      "Buy a chimney labelled to CAN/ULC-S629.",
+      "Install it exactly per the manufacturer's instructions."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.1.4": {
+    "summary": "Flue pipes serving solid-fuel stoves, cooktops and space heaters must meet CSA B365.",
+    "details": "The connector pipe from a wood or other solid-fuel stove, cooktop or space heater to the chimney must follow CSA B365, the installation code for solid-fuel-burning appliances. That code sets things like pipe type and clearances. Example: the stove pipe from a basement wood stove running into the chimney follows B365, not just manufacturer guesswork.",
+    "commonScenarios": [
+      "Connecting a wood stove to a masonry chimney.",
+      "Replacing old stovepipe.",
+      "Routing a stove pipe through a wall."
+    ],
+    "tips": [
+      "Get a copy of CSA B365 requirements, or ask your installer.",
+      "Use pipe suited to the appliance."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.2.1": {
+    "summary": "A flue serving a fireplace or incinerator cannot serve any other appliance. A solid-fuel flue cannot connect to a natural gas or propane appliance, and only connects to an oil appliance if the solid-fuel unit is listed for that.",
+    "details": "Fireplace and incinerator flues must be dedicated to that appliance alone. A flue serving a wood or other solid-fuel appliance must not be connected to a natural gas or propane appliance. It may be connected to an oil-burning appliance only if the solid-fuel appliance is listed for that arrangement and both are installed to their own requirements. For example, you cannot vent a gas furnace and a wood fireplace into the same chimney flue.",
+    "commonScenarios": [
+      "Adding a wood stove to a chimney already used by a gas furnace.",
+      "Connecting a gas water heater to a fireplace flue.",
+      "Sharing a flue between oil and wood appliances."
+    ],
+    "tips": [
+      "Give a fireplace its own flue.",
+      "Check the appliance listing before sharing a flue with oil."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.2.2": {
+    "summary": "Several fuel-burning appliances may share a chimney flue if draft stays adequate and they are on the same storey, with the solid-fuel connection below connections for other fuels. Article 9.21.2.1 restrictions still apply.",
+    "details": "Two or more appliances may connect to one flue, except where Article 9.21.2.1 forbids it. Draft must stay adequate for all of them. The appliances must be on the same storey, and a solid-fuel appliance must connect below the connections for appliances burning other fuels. For example, oil furnace and a wood stove (if allowed under 9.21.2.1) on the same floor sharing a flue would need the wood stove connection lower than the furnace's.",
+    "commonScenarios": [
+      "Connecting a furnace and a water heater to one flue.",
+      "Connecting two appliances on different floors.",
+      "Adding a second appliance to an existing chimney."
+    ],
+    "tips": [
+      "Keep all connected appliances on the same floor.",
+      "Place the solid-fuel connection lowest."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.2.3": {
+    "summary": "Chimney flues must not lean more than 45° from vertical.",
+    "details": "A chimney flue is not required to be perfectly vertical, but it must not be inclined more than 45° from the vertical. In other words, any slope or offset has to be steeper than a 45° diagonal. If a flue has to jog around a roof framing member or a floor opening, the offset section must stay within that limit. Example: an offset in a masonry chimney that shifts the flue sideways over a short rise should be checked against this limit before building.",
+    "commonScenarios": [
+      "Offsetting a chimney around a joist.",
+      "Routing a flue around a roof valley.",
+      "Designing a chimney offset."
+    ],
+    "tips": [
+      "Keep any offset steeper than 45° from horizontal.",
+      "Plan the flue path before framing."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.2.4": {
+    "summary": "Flue size for non-fireplace chimneys must follow the solid-fuel appliance standards referenced in Sentence 6.2.1.4.(1) and Article 9.33.5.3. A flue serving one solid-fuel appliance must be at least as big as the flue pipe connected to it.",
+    "details": "Except for fireplace chimneys, the flue size must meet the solid-fuel appliance installation standards referenced in Sentence 6.2.1.4.(1) and Article 9.33.5.3. Those requirements are not in the provided text, so check the appliance installation standard. Where a flue serves just one solid-fuel appliance, the flue area must be at least equal to the area of the flue pipe connected to it. For example, a 150 mm (6 in) stove pipe needs a flue of at least that area.",
+    "commonScenarios": [
+      "Connecting a wood stove to an existing chimney.",
+      "Sizing a flue for a new stove.",
+      "Checking a chimney liner size."
+    ],
+    "tips": [
+      "Do not connect a bigger pipe to a smaller flue.",
+      "Check the stove's installation manual for flue size."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.2.5": {
+    "summary": "Flue size for a masonry fireplace chimney comes from Table 9.21.2.5.-A (round) or -B (rectangular), based on fireplace opening area and chimney height. Chimneys up to 12 m are covered.",
+    "details": "Flue sizes for masonry fireplace chimneys come from Tables 9.21.2.5.-A (round) and -B (rectangular). You find the row for your fireplace opening area in square metres, then the column for chimney height (3.0 to 4.5 m, up to 12 m), which gives the minimum and maximum flue size. The round table is blank in the source, so use the published table. Both tables are indexed by opening area and chimney height, so a taller chimney may allow a different flue size than a short one.",
+    "commonScenarios": [
+      "Designing a chimney for a masonry fireplace.",
+      "Choosing a flue liner size.",
+      "Checking an existing fireplace flue."
+    ],
+    "tips": [
+      "Measure the fireplace opening area and chimney height first.",
+      "Stay between the minimum and maximum in the table."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.2.6": {
+    "summary": "An oval chimney flue must be at least two-thirds as wide as it is long.",
+    "details": "For an oval flue, the width cannot be less than two-thirds of the breadth (the longer dimension). For example, a flue 300 mm (about 12 in) across the long side must be at least 200 mm (about 8 in) across the short side. This keeps the flue shape from being too flat to draft well.",
+    "commonScenarios": [
+      "Selecting an oval flue liner.",
+      "Retrofitting an existing chimney.",
+      "Checking oval liner dimensions."
+    ],
+    "tips": [
+      "Measure both oval dimensions before buying.",
+      "Use the 2:3 ratio as a check."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.1": {
+    "summary": "Every masonry or concrete chimney needs a liner of clay, concrete, firebrick or metal.",
+    "details": "Masonry or concrete chimneys cannot be left unlined. They need a liner made of clay, concrete, firebrick or metal. The liner protects the masonry from heat and flue gases. Metal liners are limited to certain appliances (Article 9.21.3.6), and each liner type has its own standards in the articles that follow. An unlined old brick chimney being reused with a new appliance is a common problem to watch for, so ask for an inspection first.",
+    "commonScenarios": [
+      "Building a new brick chimney.",
+      "Relining an old chimney.",
+      "Using an unlined chimney for a new stove."
+    ],
+    "tips": [
+      "Choose a liner type allowed for your appliance fuel.",
+      "Have old chimneys inspected before reuse."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.2": {
+    "summary": "Chimney liner joints must be sealed against flue gas and condensate, and clay, concrete or firebrick joints must be struck flush for a straight, smooth flue.",
+    "details": "Liner joints have to keep flue gases and condensation from getting into the space between the liner and the surrounding masonry. For clay, concrete and firebrick liners, joints must also be struck flush, so the inside of the flue is smooth and aligned. Rough joints with mortar sticking into the flue cause soot build-up and poor draft.",
+    "commonScenarios": [
+      "Laying clay liners in a new chimney.",
+      "Fixing a leaking liner joint.",
+      "Inspecting a flue after construction."
+    ],
+    "tips": [
+      "Wipe mortar flush from inside the liner.",
+      "Check joints for gaps before enclosing the liner."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.3": {
+    "summary": "Clay liners must meet CAN/CSA-A324-M, be at least 15.9 mm (about 5/8 in) thick, and resist 1 100°C without softening or cracking.",
+    "details": "Clay flue liners need to conform to CAN/CSA-A324-M and be at least 15.9 mm (about 5/8 in) thick. They must be able to resist a temperature of 1 100°C (about 2,010°F) without softening or cracking. Buy standard liner tile from a masonry supplier and check the markings. Example: standard rectangular clay flue tile for a brick chimney.",
+    "commonScenarios": [
+      "Buying liner tile for a new chimney.",
+      "Replacing a cracked clay liner.",
+      "Lining a fireplace chimney."
+    ],
+    "tips": [
+      "Use liners labelled to CAN/CSA-A324-M.",
+      "Check each piece for cracks before installation."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.4": {
+    "summary": "Firebrick liners must meet ASTM C27 and be laid with high-temperature air-setting refractory mortar (CAN/CGSB-10.3).",
+    "details": "Firebrick used as a flue liner must conform to ASTM C27, the classification of fireclay and high alumina refractory brick. It must be laid with high-temperature cement mortar meeting CAN/CGSB-10.3, called air-setting refractory mortar, not ordinary Portland cement mortar. Example: a firebrick-lined flue in a masonry chimney for a wood stove is bonded with refractory mortar. Firebrick liners also need more separation between flues than clay liners, as set out in Article 9.21.4.9.",
+    "commonScenarios": [
+      "Lining a chimney with firebrick.",
+      "Repairing firebrick liners.",
+      "Choosing mortar for firebrick."
+    ],
+    "tips": [
+      "Use refractory mortar, not standard masonry mortar.",
+      "Confirm the firebrick standard on the order."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.5": {
+    "summary": "Concrete flue liners must meet Clause 4.2.6.4 of CAN/CSA-A405-M.",
+    "details": "Concrete chimney liners must conform to Clause 4.2.6.4 of CAN/CSA-A405-M, the design and construction standard for masonry chimneys and fireplaces. The contents of that clause are not given in the provided text, so check the standard itself or ask the product supplier. Example: precast concrete flue liners sold for chimney construction should state that they conform. Keep the product data sheet for the inspector.",
+    "commonScenarios": [
+      "Using precast concrete liners.",
+      "Building a new chimney with concrete liners.",
+      "Replacing a liner section."
+    ],
+    "tips": [
+      "Ask the supplier for conformance to A405-M.",
+      "Check the product data sheet."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.6": {
+    "summary": "Metal chimney liners must be stainless steel at least 0.3 mm thick, and only used in chimneys for gas or oil appliances, apart from the exception in Sentence 9.22.10.2.(3).",
+    "details": "A metal liner must be stainless steel at least 0.3 mm thick. Except as provided in Sentence 9.22.10.2.(3), metal liners can only be used in chimneys serving gas- or oil-burning appliances. So a thin stainless liner added to an old chimney is generally for a gas or oil furnace or boiler, not a wood fireplace or stove. Example: relining a chimney for a new high-efficiency gas furnace.",
+    "commonScenarios": [
+      "Relining a chimney for a gas furnace.",
+      "Adding a stainless liner for an oil boiler.",
+      "Proposing a metal liner for a wood fireplace."
+    ],
+    "tips": [
+      "Use at least 0.3 mm stainless for gas and oil.",
+      "Check Sentence 9.22.10.2.(3) for fireplace insert cases."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.7": {
+    "summary": "Chimney liners must be installed as the surrounding masonry or concrete is placed.",
+    "details": "The liner goes in as the chimney is built, so the masonry or concrete is placed around it at the same time, rather than being added afterward. Example: a mason sets each liner section and builds the brick around it, course by course, leaving the required gap between the two. The article is written for new construction. For relining an existing chimney, check with your building department about what is accepted.",
+    "commonScenarios": [
+      "Building a new brick chimney.",
+      "Pouring a concrete chimney.",
+      "Coordinating a mason and liner delivery."
+    ],
+    "tips": [
+      "Have liners on site before starting the chimney.",
+      "Build the liner and masonry together."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.8": {
+    "summary": "Leave at least a 10 mm (about 3/8 in) gap between a chimney liner and the surrounding masonry, and do not fill it with mortar.",
+    "details": "The liner needs room to expand when it heats up. A space of at least 10 mm (about 3/8 in) must be left between the liner and the surrounding masonry. This space must not be filled with mortar, because it would lock the liner and crack it. Example: a mason keeps brick work a clear finger-width away from the clay tile.",
+    "commonScenarios": [
+      "Building brick around a clay liner.",
+      "Checking a newly built chimney.",
+      "Repairing mortar near a liner."
+    ],
+    "tips": [
+      "Keep mortar droppings out of the gap.",
+      "Check the gap during construction."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.9": {
+    "summary": "Liners for solid-fuel chimneys are laid in a full bed of refractory mortar (CAN/CGSB-10.3) or 1 part Portland cement to 3 parts sand by volume. Oil and gas chimney liners use only the 1:3 cement-sand mortar.",
+    "details": "For wood and other solid-fuel chimneys, liners go in a full bed of either high-temperature air-setting refractory mortar (CAN/CGSB-10.3) or a mix of 1 part Portland cement to 3 parts sand by volume. For oil and gas chimneys, the liner is set in a full bed of the 1:3 cement-sand mortar. A full bed means no gaps at the joint. Example: laying clay liner tile with 1:3 mortar for a gas furnace chimney.",
+    "commonScenarios": [
+      "Laying liner tile for a wood-burning chimney.",
+      "Laying liner tile for a gas furnace chimney.",
+      "Mixing mortar for liners."
+    ],
+    "tips": [
+      "Measure cement and sand by volume.",
+      "Make the mortar bed continuous."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.3.10": {
+    "summary": "Liners must start at least 200 mm (about 8 in) below the lowest flue pipe connection and end between 50 and 100 mm (2 to 4 in) above the chimney cap.",
+    "details": "The liner must run from at least 200 mm (about 8 in) below the lowest flue pipe connection up to a point 50 to 100 mm (about 2 to 4 in) above the chimney cap. It cannot stop short of the cap or stick up more than 100 mm. Example: with a stove pipe entering the chimney, the liner reaches down at least 200 mm below that opening.",
+    "commonScenarios": [
+      "Setting the top liner section.",
+      "Placing the base of the liner.",
+      "Checking liner height at the cap."
+    ],
+    "tips": [
+      "Measure from the lowest connection to set the liner base.",
+      "Keep the top 50 to 100 mm above the cap."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.1": {
+    "summary": "Unit masonry in chimneys must conform to Section 9.20.",
+    "details": "Brick or block used to build a chimney must follow the general masonry rules in Section 9.20 for materials, mortar and construction. This article does not repeat those rules. Chimney-specific rules, such as the minimum wall thickness of solid units and flue separation, are in this Section. Example: a brick chimney uses brick that meets the unit standards and mortar of the type listed in Section 9.20 for chimneys. Check Section 9.20 for specifics.",
+    "commonScenarios": [
+      "Building a brick chimney.",
+      "Using block for a chimney.",
+      "Choosing mortar for a chimney."
+    ],
+    "tips": [
+      "Check masonry units meet Section 9.20.",
+      "Use mortar types listed in Section 9.20 for chimneys."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.2": {
+    "summary": "Concrete in chimneys must conform to Section 9.3.",
+    "details": "Where a chimney is built of concrete, the concrete must meet Section 9.3, which covers concrete materials and properties. This article does not include specific values, so check Section 9.3 for strength, mix and related requirements. Example: a cast-in-place concrete chimney must be poured with concrete that meets those requirements. Tell the concrete supplier what the concrete is for when ordering, and keep the delivery tickets in case an inspector asks.",
+    "commonScenarios": [
+      "Pouring a concrete chimney.",
+      "Ordering concrete for a chimney.",
+      "Checking mix requirements."
+    ],
+    "tips": [
+      "Give the concrete supplier the Section 9.3 requirement.",
+      "Keep the delivery ticket."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.3": {
+    "summary": "Footings for masonry and concrete chimneys must conform to Section 9.15.",
+    "details": "A chimney needs its own proper footing, built to the footing rules in Section 9.15. The sizes, depths and bearing requirements are in that Section and not in this article. Example: a new exterior brick chimney on an addition needs a footing designed to Section 9.15, ideally placed together with the rest of the foundation. Do not build a masonry chimney on a slab or wood framing.",
+    "commonScenarios": [
+      "Building an exterior masonry chimney.",
+      "Adding a chimney to an addition.",
+      "Planning a chimney footing."
+    ],
+    "tips": [
+      "Place the chimney footing with the foundation if possible.",
+      "Check Section 9.15 for sizes."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.4": {
+    "summary": "A chimney flue must extend at least 900 mm (about 35½ in) above the highest point where the chimney meets the roof, and at least 600 mm (about 24 in) above any roof or structure within 3 m (about 10 ft).",
+    "details": "The flue must rise at least 900 mm (about 35½ in) above the highest point where it touches the roof. It must also be at least 600 mm (about 24 in) above the highest roof surface or structure within 3 m (about 10 ft) of the chimney. Both conditions apply. Example: a chimney near a taller dormer must clear that dormer by 600 mm if the dormer is within 3 m.",
+    "commonScenarios": [
+      "Building a chimney through a sloped roof.",
+      "Chimney next to a taller roof section.",
+      "Raising an existing chimney."
+    ],
+    "tips": [
+      "Check nearby roofs and dormers when setting height.",
+      "Take the greater of the two heights."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.5": {
+    "summary": "Chimneys must be braced for wind per Subsection 4.3.2, unless every horizontal outside dimension is at least 400 mm (about 16 in) and the chimney rises no more than 3.6 m (about 12 ft) above the roof or wall it is part of.",
+    "details": "Chimneys need bracing for wind loads under Subsection 4.3.2. The exception: no bracing is needed if no horizontal outside dimension is less than 400 mm (about 16 in) and the chimney extends no more than 3.6 m (about 12 ft) above the roof or masonry wall it forms part of. Example: a 400 × 600 mm chimney sticking 2 m above a roof is exempt. A tall, narrow chimney needs engineering.",
+    "commonScenarios": [
+      "Building a tall narrow chimney.",
+      "Extending a chimney above a roof.",
+      "Checking if bracing is needed."
+    ],
+    "tips": [
+      "Check both the size and height conditions.",
+      "Get an engineer if the chimney is taller or narrower."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.6": {
+    "summary": "Chimney tops need a waterproof cap of reinforced concrete, masonry or metal, sloped from the liner with a drip at least 25 mm (1 in) from the chimney wall. Cast-in-place caps need a bond break and seal at the liner. Jointed caps need flashing underneath.",
+    "details": "Cap the top with reinforced concrete, masonry or metal that is waterproof. It must slope away from the liner and have a drip at least 25 mm (1 in) out from the chimney wall. Cast-in-place concrete caps must be separated from the liner by a bond break and sealed there. Jointed precast concrete or masonry caps need flashing under them, running from the liner to the drip edge. Example: a sloped concrete cap with an overhanging drip edge.",
+    "commonScenarios": [
+      "Capping a new brick chimney.",
+      "Replacing a cracked chimney cap.",
+      "Pouring a concrete cap."
+    ],
+    "tips": [
+      "Slope the cap away from the flue.",
+      "Keep the cap from bonding to the liner."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.7": {
+    "summary": "Chimney flues (other than masonry fireplace flues) need a cleanout opening with a metal frame and tight-fitting metal door near the base.",
+    "details": "Except for flues built for masonry fireplaces, a cleanout opening is required near the base of the flue. It must have a metal frame and a tight-fitting metal door so soot can be removed. A cleanout door that is loose or missing is a fire and smoke leak risk. Example: a wood stove chimney with a cast-iron cleanout door in the basement. Clearance from combustibles is in Article 9.21.5.1.",
+    "commonScenarios": [
+      "Building a chimney for a wood stove.",
+      "Adding a cleanout to an existing chimney.",
+      "Replacing a damaged cleanout door."
+    ],
+    "tips": [
+      "Keep the cleanout 150 mm from combustibles.",
+      "Make sure the door closes tight."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.8": {
+    "summary": "Masonry chimney walls must be solid masonry units at least 70 mm (about 2¾ in) thick.",
+    "details": "A masonry chimney's walls must be built of solid masonry units at least 70 mm (about 2¾ in) thick. Hollow units are not allowed for chimney walls. The 70 mm figure is for the wall units themselves, and the flue liner is separate, as are the liner separation rules in Article 9.21.4.9. Example: standard solid brick is thick enough, while a hollow block is not allowed.",
+    "commonScenarios": [
+      "Building a brick chimney.",
+      "Using block for a chimney.",
+      "Repairing chimney walls."
+    ],
+    "tips": [
+      "Use solid brick or solid units.",
+      "Confirm unit thickness before ordering."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.9": {
+    "summary": "Liners of different flues in the same chimney must be separated by at least 70 mm (about 2¾ in) of masonry or concrete (clay liners) or 90 mm (about 3½ in) of firebrick, and held so they do not move sideways significantly.",
+    "details": "When one chimney has more than one flue, the liners must be separated by at least 70 mm (about 2¾ in) of masonry or concrete, not counting the liners, where clay liners are used. Where firebrick liners are used, the separation is at least 90 mm (about 3½ in) of firebrick. Liners must be installed so they cannot shift sideways significantly. Example: a double-flue chimney with a solid brick divider between the clay tiles.",
+    "commonScenarios": [
+      "Building a two-flue chimney.",
+      "Adding a flue to an existing chimney.",
+      "Checking liner separation."
+    ],
+    "tips": [
+      "Measure the divider between liners.",
+      "Brace liners so they stay put."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.4.10": {
+    "summary": "Junctions between a chimney and adjacent materials must be flashed to shed water.",
+    "details": "Where the chimney meets the roof, siding or other adjacent materials, flashing must be installed to shed water. The article does not give details, so use standard practice such as step and counter flashing, or the details supplied by the chimney manufacturer. Example: flashing around the chimney where it passes through roof shingles. Leaks here are common, since the junction is exposed to rain and moves with temperature.",
+    "commonScenarios": [
+      "Flashing a chimney through a roof.",
+      "Re-flashing a leaking chimney.",
+      "Flashing where a chimney meets siding."
+    ],
+    "tips": [
+      "Use step and counter flashing at roof junctions.",
+      "Inspect flashing regularly."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.5.1": {
+    "summary": "Keep combustible framing at least 50 mm (2 in) from interior chimneys and 12 mm (½ in) from exterior chimneys. Keep 150 mm (6 in) between a cleanout and combustibles, and 12 mm between combustible flooring or ceiling finishes and the chimney.",
+    "details": "Combustible framing needs at least 50 mm (2 in) clearance from interior masonry or concrete chimneys, and at least 12 mm (about ½ in) from exterior chimneys. A cleanout opening needs 150 mm (6 in) clearance from combustible material. Combustible flooring, subflooring and ceiling finishes need at least 12 mm clearance from the chimney. Example: when framing a floor opening around an interior chimney, leave a 50 mm gap to the joists.",
+    "commonScenarios": [
+      "Framing a floor opening around a chimney.",
+      "Installing flooring near a chimney.",
+      "Locating a cleanout door near wood."
+    ],
+    "tips": [
+      "Keep the gap clear of insulation or debris.",
+      "Mark the clearances on framing plans."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.5.2": {
+    "summary": "Gaps between masonry or concrete chimneys and combustible material must be sealed, at the top or bottom, with noncombustible material.",
+    "details": "The gap left for clearance around a chimney must be sealed at the top or bottom with noncombustible material. This stops drafts and keeps fire from travelling through the gap between floors. Example: sheet metal or other noncombustible material closing off the gap at each floor level. Do not use foam, wood or other combustible material to close it, since that defeats the point of the clearance.",
+    "commonScenarios": [
+      "Sealing around a chimney at a floor.",
+      "Firestopping where a chimney passes an attic floor.",
+      "Sealing a gap in a ceiling at a chimney."
+    ],
+    "tips": [
+      "Use sheet metal or other noncombustible blocking.",
+      "Do not use foam or wood to seal the gap."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.21.5.3": {
+    "summary": "Joists or beams may bear on masonry walls enclosing a flue only if there is at least 290 mm (about 11½ in) of solid masonry between the wood and the flue.",
+    "details": "Combustible members may rest on a masonry wall that encloses a chimney flue, but only if at least 290 mm (about 11½ in) of solid masonry separates the member from the flue. This keeps heat away from the wood. Example: a beam end sitting in a pocket in a chimney wall must have this much masonry on the flue side.",
+    "commonScenarios": [
+      "Resting a beam on a chimney wall.",
+      "Framing joists near a chimney.",
+      "Detailing a joist pocket."
+    ],
+    "tips": [
+      "Measure from the flue, not the outer wall.",
+      "Avoid bearing on thin chimney walls."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "9.41.1.1": {
+    "summary": "Section 9.41 applies when construction on an existing building changes its use in specific ways, such as a major occupancy change marked Y in Table 1.3.1.4, splitting a Group C suite, or converting a farm building. It adds to the other Code Parts.",
+    "details": "This Section is triggered when work on an existing building results in one of the listed changes of use: a change of major occupancy designated with a Y in Table 1.3.1.4 of Division C; a Group C suite converted into more than one Group C suite; a farm building changed to another occupancy other than Group G; a change to a post-disaster building; a change where the previous occupancy cannot be determined; or a farm building changed to Group G, Division 1. Changes in (b) to (f) count as a change of major occupancy for this Section. The requirements add to, and do not replace, other Parts that apply to the work.",
+    "commonScenarios": [
+      "Splitting a house into two apartments.",
+      "Converting a barn into a business or dwelling.",
+      "Changing a building whose past use is unknown."
+    ],
+    "tips": [
+      "Check with your building department early about whether your project counts as a change of use.",
+      "Expect to meet both this Section and the normal rules for the construction."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.41.2.1": {
+    "summary": "When a change of use under 9.41.1.1 occurs, extra construction is required so the space meets a list of Part 9 requirements for the new occupancy, including parts of Sections 9.5, 9.6, 9.7, 9.8, 9.9, 9.10, 9.31, 9.32 and 9.34.",
+    "details": "Where the work results in a listed change of use, you must add construction so the space conforms to the specified Part 9 requirements as they apply to the new occupancy. These include Subsections 9.5.1 and 9.5.3 to 9.5.10, Section 9.6, Article 9.7.2.3, Sentences 9.7.5.1.(2) and 9.7.6.2.(1) and (3), Articles 9.8.8.1 and 9.9.10.1, Subsection 9.10.17, and Sections 9.31, 9.32 and 9.34. Existing buildings are classified for construction and occupancy under Sentence 11.2.1.1.(1). The Article refers to changes in Clauses 9.40.1.1.(1)(a) to (f), which appears to be a cross-reference to the 9.41.1.1 list.",
+    "commonScenarios": [
+      "Adding a second suite to a house.",
+      "Converting a farm building to a dwelling.",
+      "Changing a commercial space to residential."
+    ],
+    "tips": [
+      "Get the list of affected Articles from your designer.",
+      "Budget for upgrades to the existing building, not just the new work."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.41.2.2": {
+    "summary": "After construction, the building's performance level must be no lower than before. Where work would reduce it, compensating construction is required under Part 11.",
+    "details": "The building must perform at least as well after the work as before. Whether performance drops is determined under Articles 11.4.2.1, 11.4.2.3 and 11.4.2.5. If the proposed work would reduce the performance level, you must add compensating construction under Articles 11.4.3.1, 11.4.3.2, 11.4.3.4 and 11.4.3.6, and Section 11.5 applies to Sentences 11.4.3.4.(1), (3) and (4). Part 11 is not reproduced here. For example, removing a fire separation as part of a conversion might require another upgrade to offset it.",
+    "commonScenarios": [
+      "Opening up walls during a conversion.",
+      "Removing a fire-rated assembly.",
+      "Adding a use to an older building."
+    ],
+    "tips": [
+      "Ask your designer to run the Part 11 evaluation early.",
+      "Document the existing conditions before demolition."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

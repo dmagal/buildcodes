@@ -1,0 +1,520 @@
+{
+ "9.29.1.1": {
+  "summary": "Interior wall and ceiling finishes must also meet the fire protection and sound control requirements in Sections 9.10 and 9.11, not just this Section.",
+  "details": "Section 9.29 covers how finishes are put up, but it is not the whole story. Whatever you use on a wall or ceiling must also satisfy Section 9.10 (fire protection) and Section 9.11 (sound transmission). This article contains no numbers itself. For example, if a wall between two units needs a fire-resistance rating or sound rating, choosing a finish and fastening it per 9.29 is not enough on its own; the assembly must also meet the rating requirements in those sections.",
+  "commonScenarios": [
+   "Finishing a wall between a garage and the house.",
+   "Finishing walls or ceilings in a secondary suite.",
+   "Choosing wood paneling for a ceiling where flame-spread limits apply."
+  ],
+  "tips": [
+   "Check Sections 9.10 and 9.11 before picking a finish for any separating wall or ceiling.",
+   "Ask your building department if the assembly needs a rating."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.2.1": {
+  "summary": "Waterproof finish is required at least 1.8 m (about 6 ft) above the floor in shower stalls, 1.2 m (about 4 ft) above the rim of a tub with a shower, and 400 mm (about 16 in) above the rim of a tub without a shower.",
+  "details": "Walls around wet fixtures need a waterproof surface to a minimum height. In a shower stall, it must reach at least 1.8 m (about 6 ft) above the floor. Around a bathtub with a shower, it must reach 1.2 m (about 4 ft) above the tub rim. Around a tub with no shower, 400 mm (about 16 in) above the rim is the minimum. For example, a bathtub-shower combo needs tile or other waterproof finish at least 1.2 m above the rim, measured from the top edge of the tub.",
+  "commonScenarios": [
+   "Tiling a tub and shower combination.",
+   "Building a new shower stall.",
+   "Installing a freestanding or soaker tub with no shower."
+  ],
+  "tips": [
+   "Measure from the tub rim for tubs, from the floor for shower stalls.",
+   "Take the finish a bit higher than the minimum if the shower head is high."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.2.2": {
+  "summary": "Waterproof finish must be ceramic, plastic or metal tile, sheet vinyl, tempered hardboard, laminated thermosetting decorative sheets, or linoleum.",
+  "details": "When a waterproof finish is required (around tubs and showers), it must be one of the listed materials: ceramic, plastic or metal tile, sheet vinyl, tempered hardboard, laminated thermosetting decorative sheets (such as high-pressure laminate), or linoleum. Ordinary painted drywall or untreated wood panelling is not on the list. For example, a tub surround made of one-piece plastic sheet or ceramic tile fits the list, but a painted drywall surround would not count as the waterproof finish.",
+  "commonScenarios": [
+   "Choosing a tub surround material.",
+   "Renovating a bathroom with new wall tile.",
+   "Using laminate panels in a shower."
+  ],
+  "tips": [
+   "Stick to the listed materials for the wet zone.",
+   "Check the product is rated for wet areas, not just decorative use."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.3.1": {
+  "summary": "Wood furring that carries wall and ceiling finishes must conform to Table 9.29.3.1, which sets the minimum size by furring spacing and support spacing. With continuous supports, 19 x 38 mm furring is the listed size.",
+  "details": "Furring strips (strapping) used to attach wall and ceiling finishes must meet the sizes in Table 9.29.3.1. The size you need depends on how far apart the furring is and how far apart its supports are. Where furring sits on continuous supports (for example, directly against a solid wall), the table lists 19 x 38 mm (about 3/4 x 1½ in). For furring on separated supports, the table sets larger sizes such as 19 x 64 mm as spacing increases; the table rows are hard to read in the source, so check the code for the exact combination. For example, strapping over a masonry wall is usually in the continuous-support case.",
+  "commonScenarios": [
+   "Strapping a basement masonry wall before drywall.",
+   "Strapping a ceiling to receive finish.",
+   "Choosing strapping size for 600 mm spacing."
+  ],
+  "tips": [
+   "Confirm the exact row in Table 9.29.3.1 for your spacing.",
+   "Use true 19 x 38 mm or larger, not thinner stock."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.3.2": {
+  "summary": "Furring must be fastened to the framing or to wood blocks with nails at least 51 mm (2 in) long.",
+  "details": "Furring strips must be nailed to framing members or wood blocks using nails at least 51 mm (2 in) long. That is the only requirement in this article. In practice, 2 in nails reach through 19 mm furring and into the framing. For example, if you strap a ceiling with 19 mm furring, 51 mm nails give you about 32 mm into the joist. Shorter nails, such as 38 mm, do not comply.",
+  "commonScenarios": [
+   "Strapping a ceiling under joists.",
+   "Furring out a wall to hang drywall.",
+   "Fastening furring to wood blocks between framing."
+  ],
+  "tips": [
+   "Buy at least 2 in nails or screws of equivalent holding.",
+   "Hit the framing, not just the sheathing or drywall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.4.1": {
+  "summary": "Plaster wall and ceiling finishes, including metal or gypsum lath, must be applied according to CSA A82.30-M, Interior Furring, Lathing and Gypsum Plastering.",
+  "details": "For plaster finishes inside the building, the code does not spell out the method. Instead, it points to the CSA standard A82.30-M, which covers furring, lathing and gypsum plastering. That includes how the lath is installed. For example, if you or a plasterer are putting up plaster over metal or gypsum lath on a renovated wall, the job needs to be done to that standard. You may need to get a copy of it.",
+  "commonScenarios": [
+   "New plaster wall over gypsum lath.",
+   "Repairing a plaster ceiling with new lath.",
+   "Hiring a plasterer for a heritage renovation."
+  ],
+  "tips": [
+   "Ask your plasterer to confirm they follow CSA A82.30-M.",
+   "Get the standard if the building department asks for it."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.1": {
+  "summary": "These gypsum board rules apply to a single layer on wood furring or framing using nails or screws. Other applications follow CSA A82.31-M, and gypsum board on flat ICF walls follows ASTM C840.",
+  "details": "Subsection 9.29.5 covers one layer of drywall fastened with nails or screws to wood furring or framing. If your installation does not match that, such as multiple layers or steel studs, it must follow CSA A82.31-M, Gypsum Board Application. Drywall on flat insulating concrete form (ICF) walls follows ASTM C840 instead. For example, a basement wall framed in wood with single-layer drywall and screws falls under this Subsection, but drywall on ICF is handled by ASTM C840.",
+  "commonScenarios": [
+   "Single-layer drywall on wood studs.",
+   "Double-layer drywall for a fire rating.",
+   "Drywall on an ICF basement wall."
+  ],
+  "tips": [
+   "Check if your installation is truly single layer on wood.",
+   "For anything else, get the referenced standard."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.2": {
+  "summary": "Gypsum products must meet CAN/CSA-A82.27-M, ASTM C1178 for coated glass mat water-resistant backing panel, or ASTM C1396, with flame-spread rating determined by CAN/ULC-S102.",
+  "details": "Drywall products must conform to one of three standards: CAN/CSA-A82.27-M (gypsum board), ASTM C1178/C1178M (coated glass mat water-resistant gypsum backing panel), or ASTM C1396/C1396M (gypsum board). With C1396, flame-spread is to be determined under CAN/ULC-S102. In practice, standard drywall sold in Canada is marked to one of these, and the board label or packaging will say. For example, glass mat backing board used behind tile in a shower can meet ASTM C1178.",
+  "commonScenarios": [
+   "Buying drywall for a renovation.",
+   "Choosing backing board for a shower.",
+   "Inspector asking for the board standard."
+  ],
+  "tips": [
+   "Check the board marking or packaging for the standard.",
+   "Keep packaging or spec sheets for special boards."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.3": {
+  "summary": "Maximum support spacing for single-layer gypsum board is set in Table 9.29.5.3, by board thickness, orientation to framing, and whether it is on walls or ceilings.",
+  "details": "How far apart the studs or joists can be depends on board thickness (9.5, 12.7 or 15.9 mm), whether the board runs parallel or perpendicular to framing, and whether it is on a wall or ceiling (with painted or water-based texture finishes). A separate set of rows covers boards under Section 12 of ASTM C1396. The values in the table did not come through in the source used here, so check the table in the code for the spacing. For example, thinner board on a ceiling generally needs closer supports than thicker board, but check the table for your case.",
+  "commonScenarios": [
+   "Hanging drywall on 600 mm o.c. ceiling joists.",
+   "Choosing board thickness for a wall.",
+   "Using water-based texture on a ceiling."
+  ],
+  "tips": [
+   "Read the exact row for your board thickness and orientation.",
+   "Use thicker board on ceilings if spacing is wide."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.4": {
+  "summary": "Gypsum board that supports insulation must be at least 12.7 mm (1/2 in) thick.",
+  "details": "If the drywall has insulation sitting on or against it, such as batts on top of a ceiling, it needs to be at least 12.7 mm (1/2 in) thick. Thinner board can sag under the weight. For example, a ceiling under an attic with blown-in or batt insulation should use 12.7 mm or thicker board, not 9.5 mm. This article gives only the thickness; spacing of supports is separate (see 9.29.5.3).",
+  "commonScenarios": [
+   "Drywall ceiling under attic insulation.",
+   "Finishing a ceiling in a vaulted assembly.",
+   "Replacing damaged ceiling drywall."
+  ],
+  "tips": [
+   "Use 12.7 mm or thicker for insulated ceilings.",
+   "Check support spacing too."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.5": {
+  "summary": "Fastener length for gypsum board must give the penetration into wood set in Table 9.29.5.5, unless a fire test shows lesser depth is adequate for a fire-rated assembly.",
+  "details": "Nails and screws must be long enough to go into the wood framing by the depth given in Table 9.29.5.5, which depends on whether the assembly has a fire-resistance rating (45 min, 1 h, 1.5 h or none) and whether it is wall or ceiling, nails or screws. The numbers did not come through in the source here, so check the table. Lesser depths are allowed only for fire-rated assemblies if fire tests prove they work. For example, fastener length equals board thickness plus the required penetration.",
+  "commonScenarios": [
+   "Choosing screw length for drywall on studs.",
+   "Fire-rated ceiling assembly.",
+   "Switching between nails and screws."
+  ],
+  "tips": [
+   "Add the board thickness to the required penetration.",
+   "Do not shorten fasteners on rated walls without test evidence."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.6": {
+  "summary": "Nails for fastening gypsum board to wood must conform to ASTM F1667 or CSA B111.",
+  "details": "Drywall nails must meet one of two standards: ASTM F1667 or CSA B111. The article does not list sizes; those come from the penetration requirements in 9.29.5.5. In practice, standard drywall nails sold at building supply stores comply and are usually labelled. For example, if you use a hammer-driven approach on a ceiling, choose ring-shank or cooler nails marked to one of these standards.",
+  "commonScenarios": [
+   "Nailing drywall to studs.",
+   "Buying nails for a small repair.",
+   "Inspector asking about the nails."
+  ],
+  "tips": [
+   "Buy nails from a building supplier with the standard on the box.",
+   "Check length against 9.29.5.5."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.7": {
+  "summary": "Screws for fastening gypsum board to wood supports must conform to ASTM C1002.",
+  "details": "Drywall screws used on wood supports must conform to ASTM C1002, which covers steel self-piercing tapping screws. Standard coarse-thread drywall screws sold for wood framing are made to this standard. For example, general-purpose wood screws or deck screws are not necessarily made for drywall and may have heads that do not countersink properly. Choose screws labelled for drywall.",
+  "commonScenarios": [
+   "Screwing drywall to wood studs.",
+   "Using leftover deck screws.",
+   "Buying screws for a basement finish."
+  ],
+  "tips": [
+   "Use screws labelled for drywall on wood.",
+   "Keep the box showing the standard."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.8": {
+  "summary": "For single-layer drywall nailed to a ceiling, space nails 180 mm (about 7 in) apart, or in pairs about 50 mm apart every 300 mm. On walls, 200 mm (about 8 in), or pairs every 300 mm. Keep nails at least 10 mm from edges.",
+  "details": "On ceilings, nail at no more than 180 mm o.c. on each support, or every 300 mm in pairs about 50 mm apart. Ceiling sheets supported by wall sheets at the perimeter count as nailed at that location. On walls, nail at no more than 200 mm o.c. on each stud, or every 300 mm in pairs about 50 mm apart. Where drywall provides required bracing, lateral support for studs, or fire protection, use 200 mm o.c. on studs and on top and bottom plates. The top nail must be within 200 mm of the ceiling, at least 10 mm from board edges, and not puncture the paper.",
+  "commonScenarios": [
+   "Nailing drywall to a ceiling.",
+   "Nailing drywall on a braced wall panel.",
+   "Fastening drywall to an exterior wall."
+  ],
+  "tips": [
+   "Mark nail spacing on your hammer or spacing guide.",
+   "Do not break the paper; dimple the head slightly."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.9": {
+  "summary": "For single-layer drywall screwed to a ceiling, space screws no more than 300 mm (about 12 in) apart. On walls, 400 mm (16 in) if studs are 400 mm o.c. or less, and 300 mm if studs are wider. Keep screws at least 10 mm from edges.",
+  "details": "On ceilings, screws are no more than 300 mm o.c. on supports. On walls, screws can be at 400 mm o.c. on studs spaced 400 mm or less, but must be 300 mm o.c. where studs are wider than 400 mm. Where the drywall serves as required bracing, lateral support for studs, or fire protection, use 300 mm o.c. on studs and on top and bottom plates; if the rating comes from Table 1 of Supplementary Standard SB-3, that stricter spacing is not required for fire protection. Screws go at least 10 mm from board edges and must not puncture the paper.",
+  "commonScenarios": [
+   "Screwing drywall on 16 in stud walls.",
+   "Screwing drywall on 24 in stud walls.",
+   "Drywall providing bracing."
+  ],
+  "tips": [
+   "Use a depth-setting screw gun.",
+   "Check if drywall is serving as bracing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.5.10": {
+  "summary": "In cold weather, drywall areas must be heated to at least 10°C (50°F) for 48 hours before taping and finishing, and kept there for at least 48 hours afterwards.",
+  "details": "Joint compound will not set properly in the cold. In cold weather, supply heat so the temperature stays at 10°C (50°F) or higher for 48 hours before taping and finishing, and keep it there for at least 48 hours after. For example, in a winter basement finish with no heat on yet, you would need to run a temporary heater for two days before taping, then for two more days after you finish.",
+  "commonScenarios": [
+   "Winter drywall finishing in a new build.",
+   "Basement finishing before the furnace is hooked up.",
+   "Late-fall addition taped before heating is on."
+  ],
+  "tips": [
+   "Start heating two days before taping.",
+   "Keep the heater running at least two days after the last coat."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.6.1": {
+  "summary": "Plywood interior finish must meet Table 9.29.6.1: 4.7 mm on supports at 400 mm o.c. (4.0 mm with blocking), or 8.0 mm on supports at 600 mm o.c. (4.7 mm with blocking). No minimum applies over continuous backing.",
+  "details": "At 400 mm o.c. supports, plywood must be at least 4.7 mm (about 3/16 in) thick, or 4.0 mm (about 5/32 in) if blocking is placed at vertical intervals of no more than 1.2 m. At 600 mm o.c., it must be at least 8.0 mm (about 5/16 in), or 4.7 mm with that blocking. A manufacturing tolerance of -0.4 mm is allowed. No minimum thickness applies when the plywood is applied over continuous backing. For example, thin paneling nailed to studs at 600 mm o.c. with no blocking needs to be at least 8.0 mm.",
+  "commonScenarios": [
+   "Plywood panelling on stud walls.",
+   "Plywood glued on a solid backing.",
+   "Adding blocking to use thinner plywood."
+  ],
+  "tips": [
+   "Check spacing first, then pick thickness.",
+   "Add blocking if you want to use thinner panels."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.6.2": {
+  "summary": "Grooves in plywood finish must not cut through the face ply into the plies below unless the groove is supported by framing or furring. Exception: if the face grain is across the supports, grooves may go deeper if the board is correspondingly thicker than Table 9.29.6.1 requires.",
+  "details": "V-groove plywood paneling is common. The general rule is that the groove must stay within the face ply, unless the groove sits over framing or furring. There is one exception: where the face-ply grain runs at right angles to the supports, grooves may cut into the lower plies, but then the plywood must be thicker than the Table 9.29.6.1 value by at least the groove's depth into the plies below the face ply. For example, if a groove cuts 1 mm into the second ply, the panel must be at least 1 mm thicker than the table minimum.",
+  "commonScenarios": [
+   "Installing V-groove plywood paneling.",
+   "Choosing grooved panels for a basement.",
+   "Panels with deep grooves between studs."
+  ],
+  "tips": [
+   "Line grooves up with framing where possible.",
+   "Check groove depth before buying."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.6.3": {
+  "summary": "Plywood finish nails must be at least 38 mm (1½ in) casing or finishing nails, at 150 mm (6 in) along edge supports and 300 mm (12 in) along intermediate supports. Plywood providing required bracing follows Sentence 9.23.3.5.(2).",
+  "details": "Nail plywood interior finish with casing or finishing nails at least 38 mm (about 1½ in) long. Space them no more than 150 mm o.c. along edges and 300 mm o.c. along intermediate supports. Staples are also acceptable if they give equivalent lateral resistance. If the plywood is required bracing in a braced wall panel, it must be fastened as set out for sheathing in Sentence 9.23.3.5.(2) instead. For example, panels on a regular partition use the 150/300 mm pattern, while panels on a braced wall use the sheathing pattern.",
+  "commonScenarios": [
+   "Nailing plywood panels to studs.",
+   "Plywood on a braced wall panel.",
+   "Using staples for plywood."
+  ],
+  "tips": [
+   "Check whether the wall is a braced wall panel before nailing.",
+   "Keep the 150 mm edge nail spacing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.6.4": {
+  "summary": "All plywood edges must be supported by furring, blocking or framing.",
+  "details": "Every edge of every plywood panel used as interior finish must land on something solid: furring, blocking or framing. Unsupported edges can bow, crack or come loose. For example, if a horizontal panel edge falls between studs, add blocking behind it. No numbers apply here; the requirement is just that no edge is left hanging.",
+  "commonScenarios": [
+   "Plywood panels cut to fit a wall.",
+   "Horizontal joints between panels.",
+   "Panels installed at a ceiling line."
+  ],
+  "tips": [
+   "Plan panel layout so joints fall on studs.",
+   "Add blocking where a horizontal edge is unsupported."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.7.1": {
+  "summary": "Hardboard must conform to CAN/CGSB-11.3-M, Hardboard.",
+  "details": "Hardboard used as an interior finish must conform to the standard CAN/CGSB-11.3-M. This article has no sizes or spacings; those are in the next articles (thickness, nails and edge support). For example, if you buy hardboard paneling or sheets for a wall or ceiling, choose a product labelled to this standard from a building supplier. It is not a rule that concerns installation, just the product.",
+  "commonScenarios": [
+   "Buying hardboard paneling.",
+   "Using hardboard as an interior wall finish.",
+   "Inspector checking product labelling."
+  ],
+  "tips": [
+   "Check the label for the CGSB standard.",
+   "Keep spec sheets handy."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.7.2": {
+  "summary": "Hardboard must be at least 3 mm thick over continuous backing, 6 mm (about 1/4 in) on supports at 400 mm o.c., or 9 mm (about 3/8 in) on supports at 600 mm o.c.",
+  "details": "Minimum hardboard thickness depends on what is behind it. Over continuous backing (a solid surface), 3 mm (about 1/8 in) is enough. On supports not more than 400 mm o.c., it must be at least 6 mm (about 1/4 in). On supports not more than 600 mm o.c., at least 9 mm (about 3/8 in). For example, thin 3 mm hardboard could be glued over plywood, but if you nail it directly to studs at 600 mm, you need 9 mm board.",
+  "commonScenarios": [
+   "Hardboard glued over a solid backing.",
+   "Hardboard nailed to studs.",
+   "Switching stud spacing to 400 mm."
+  ],
+  "tips": [
+   "Know your stud spacing before ordering.",
+   "Use 6 mm board only on 400 mm centres or closer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.7.3": {
+  "summary": "Hardboard nails must be casing or finishing nails at least 38 mm (1½ in) long, spaced no more than 150 mm (6 in) along edge supports and 300 mm (12 in) along intermediate supports.",
+  "details": "Use casing or finishing nails at least 38 mm (about 1½ in) long to fasten hardboard. Space them no more than 150 mm (about 6 in) apart along supports at the edges and no more than 300 mm (about 12 in) apart along intermediate supports. For example, on a 1220 mm wide sheet over studs, nail the two edge studs at 150 mm spacing and the middle studs at 300 mm. This is the same pattern as for plywood and particleboard finishes.",
+  "commonScenarios": [
+   "Nailing hardboard panels to studs.",
+   "Using brads or smaller nails.",
+   "Nailing over furring."
+  ],
+  "tips": [
+   "Use at least 38 mm nails.",
+   "Mark the stud lines before nailing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.7.4": {
+  "summary": "Where the backing is not continuous, all hardboard edges must be supported by furring, blocking or framing.",
+  "details": "When hardboard goes over studs or furring (not a solid backing), every edge needs support from furring, blocking or framing. If hardboard is over a continuous backing, this is not required. For example, hardboard over studs with a horizontal joint needs blocking behind the joint, but hardboard glued to full plywood does not.",
+  "commonScenarios": [
+   "Hardboard panels over studs.",
+   "Horizontal joints in hardboard.",
+   "Hardboard over a continuous backing."
+  ],
+  "tips": [
+   "Add blocking at unsupported joints.",
+   "Plan panel layout around studs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.8.1": {
+  "summary": "Insulating fibreboard must conform to CAN/ULC-S706.1, Standard for Wood Fibre Insulating Boards for Buildings.",
+  "details": "If you use insulating fibreboard as an interior finish, it must meet CAN/ULC-S706.1. This is a product standard only, with no installation numbers. Thickness, nails and edge support are in the following articles. For example, fibreboard ceiling tiles or wall sheets should be labelled to this standard when you buy them.",
+  "commonScenarios": [
+   "Fibreboard ceiling tile.",
+   "Fibreboard wall sheets.",
+   "Inspector checking the product."
+  ],
+  "tips": [
+   "Check the label for CAN/ULC-S706.1.",
+   "Keep the product spec."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.8.2": {
+  "summary": "Insulating fibreboard sheets must be at least 11.1 mm (about 7/16 in) thick on supports up to 400 mm o.c. Fibreboard tile must be at least 12.7 mm (1/2 in) thick on supports up to 400 mm o.c.",
+  "details": "On supports no more than 400 mm (about 16 in) apart, fibreboard sheets need to be at least 11.1 mm (about 7/16 in) thick, and fibreboard tile at least 12.7 mm (1/2 in). The article only gives thicknesses for supports up to 400 mm o.c. It does not set values for wider spacing. For example, on a ceiling with strapping at 400 mm centres, 11.1 mm sheets or 12.7 mm tiles are the minimum.",
+  "commonScenarios": [
+   "Fibreboard sheets on a wall.",
+   "Fibreboard tile on strapped ceiling.",
+   "Checking thickness before buying."
+  ],
+  "tips": [
+   "Keep supports at 400 mm or less.",
+   "Do not use thinner board than listed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.8.3": {
+  "summary": "Fibreboard sheet nails must be casing or finishing nails at least 2.6 mm diameter, penetrating at least 20 mm into supports, spaced no more than 100 mm along edge supports and 200 mm along intermediate supports.",
+  "details": "Use casing or finishing nails with a shank diameter of at least 2.6 mm, long enough to go at least 20 mm (about 3/4 in) into the supports. Space them no more than 100 mm (about 4 in) along edge supports and 200 mm (about 8 in) along intermediate supports. This is closer than for plywood or hardboard because fibreboard is softer. For example, on a ceiling, you would nail every 100 mm along the edge strapping.",
+  "commonScenarios": [
+   "Nailing fibreboard sheets.",
+   "Choosing nail length.",
+   "Fastening around the perimeter."
+  ],
+  "tips": [
+   "Add board thickness to 20 mm to get nail length.",
+   "Use tighter spacing at edges."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.8.4": {
+  "summary": "All fibreboard edges must be supported by blocking, furring or framing.",
+  "details": "Every edge of fibreboard finish needs solid support behind it: blocking, furring or framing. No numbers apply. For example, where two sheets meet between studs, add blocking so both edges are nailed down. Unsupported edges on soft fibreboard are likely to sag or break.",
+  "commonScenarios": [
+   "Fibreboard joints between studs.",
+   "Fibreboard tiles on strapping.",
+   "Cutting sheets to fit."
+  ],
+  "tips": [
+   "Plan joints over framing.",
+   "Add blocking where needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.9.1": {
+  "summary": "Particleboard must conform to ANSI A208.1. OSB or waferboard must conform to CSA O325 or CSA O437.0.",
+  "details": "Particleboard used as an interior finish must meet ANSI A208.1. OSB or waferboard must meet either CSA O325 (construction sheathing) or CSA O437.0 (OSB and waferboard). This is a material rule with no sizes. For example, if you plan to use OSB panels as a finished interior surface in a workshop, check they are marked to one of those standards.",
+  "commonScenarios": [
+   "OSB as a finished wall surface in a garage or shop.",
+   "Particleboard panels.",
+   "Reusing OSB sheathing as interior finish."
+  ],
+  "tips": [
+   "Check grade stamps on the panel.",
+   "Keep the stamp visible for inspection."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.9.2": {
+  "summary": "O-2 OSB follows the plywood thicknesses in Table 9.29.6.1. O-1 OSB, R-1 waferboard and particleboard must be at least 6.35 mm on supports up to 400 mm o.c., or 9.5 mm on supports up to 600 mm o.c. (6.35 mm with mid-height blocking).",
+  "details": "O-2 grade OSB follows the plywood table 9.29.6.1 (with -0.4 mm tolerance, and no minimum over continuous backing). O-1 OSB, R-1 waferboard and particleboard must be at least 6.35 mm (1/4 in) thick on supports at 400 mm o.c. or less, 9.5 mm (3/8 in) on supports at 600 mm o.c., or 6.35 mm at 600 mm in walls with blocking at mid-height. OSB under CSA O325 must carry a panel mark of W16 at 400 mm, W24 at 600 mm, or W16 at 600 mm with mid-wall blocking. Always check the grade stamp on the panel.",
+  "commonScenarios": [
+   "O-1 OSB on stud walls.",
+   "Particleboard on 600 mm studs.",
+   "Adding mid-wall blocking."
+  ],
+  "tips": [
+   "Check the grade stamp for O-1, O-2 or W marks.",
+   "Mid-wall blocking lets you use thinner board."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.9.3": {
+  "summary": "Nails for particleboard, OSB or waferboard must be at least 38 mm (1½ in) casing or finishing nails, at 150 mm (6 in) on edge supports and 300 mm (12 in) on intermediate supports. Bracing panels follow Sentence 9.23.3.5.(2).",
+  "details": "Use casing or finishing nails of at least 38 mm (about 1½ in), no more than 150 mm o.c. along edge supports and 300 mm o.c. along intermediate supports. Where the OSB or waferboard is required to act as bracing in a braced wall panel, follow the sheathing fastening rules in Sentence 9.23.3.5.(2) instead. For example, in a plain partition, you use the 150/300 mm pattern; on a braced wall panel, use the sheathing pattern.",
+  "commonScenarios": [
+   "Nailing OSB finish to studs.",
+   "OSB on a braced wall panel.",
+   "Particleboard paneling."
+  ],
+  "tips": [
+   "Check if the wall is a braced panel first.",
+   "Keep to 150 mm at edges."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.9.4": {
+  "summary": "All particleboard, OSB or waferboard edges must be supported by furring, blocking or framing.",
+  "details": "Every edge of particleboard, OSB or waferboard interior finish has to land on furring, blocking or framing. No dimension applies. For example, if a sheet edge falls between studs, add blocking behind it. This keeps joints flat and edges from breaking or lifting.",
+  "commonScenarios": [
+   "OSB walls in a workshop.",
+   "Horizontal sheet joints.",
+   "Cut panels at corners."
+  ],
+  "tips": [
+   "Lay out sheets so joints fall on studs.",
+   "Add blocking where needed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.10.1": {
+  "summary": "Ceramic tile must be set in a mortar base or applied with adhesive. Plastic tile must be applied with adhesive.",
+  "details": "Ceramic tile can be set in a mortar bed or stuck on with adhesive. Plastic tile must use adhesive only. For example, a tiled shower wall may use mortar over metal lath, or a thin-set adhesive over an approved backing, while a plastic tile backsplash must use adhesive. The next articles cover the mortar mix and adhesive substrates.",
+  "commonScenarios": [
+   "Tiling a bathroom wall with ceramic tile.",
+   "Installing plastic tile.",
+   "Choosing between mortar and adhesive."
+  ],
+  "tips": [
+   "Decide mortar versus adhesive early.",
+   "Use only adhesive for plastic tile."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.10.2": {
+  "summary": "Mortar for ceramic tile is 1 part Portland cement to no more than 1/4 part lime, mixed with 3 to 5 parts aggregate per part cementitious material, by volume, applied over metal lath or masonry. Tile must be soaked and pressed into wet mortar.",
+  "details": "The cementitious part is one part Portland cement to not more than a quarter part lime, by volume. Mix this with at least 3 and not more than 5 parts of aggregate per part of cementitious material, by volume. Apply the mortar over metal lath or masonry. Soak the tile, then press it into the mortar so it squeezes into the joints while the tile is still wet. For example, a bag mix with 1 part cement and 4 parts sand would fit within range.",
+  "commonScenarios": [
+   "Mortar-bed tile in a shower.",
+   "Tiling over masonry.",
+   "Mixing mortar on site."
+  ],
+  "tips": [
+   "Measure by volume with the same bucket.",
+   "Soak tile before setting."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.10.3": {
+  "summary": "Adhesive for ceramic and plastic tile must be applied to steel-trowelled plaster finish or brown coat, to gypsum board, or to masonry with an even surface.",
+  "details": "Tile adhesive needs a flat, suitable base. The listed surfaces are: plaster finish or brown coat that has been steel-trowelled to an even surface, gypsum board, or masonry with an even surface. No other bases are listed in this article. For example, a rough masonry wall would need to be levelled first before adhesive tiling. For wet areas around tubs and showers, see also 9.29.10.4 on moisture-resistant backing.",
+  "commonScenarios": [
+   "Tiling over drywall.",
+   "Tiling over plaster.",
+   "Tiling over masonry."
+  ],
+  "tips": [
+   "Check the surface is flat before tiling.",
+   "Use backing suited to wet areas near tubs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.10.4": {
+  "summary": "Ceramic and plastic tile on walls around bathtubs or showers must be installed over moisture-resistant backing.",
+  "details": "Wall tile around a tub or shower must go on a backing that resists moisture. The article does not name specific products. For example, regular drywall is not moisture-resistant; use a board labelled moisture-resistant or water-resistant, such as glass mat backing board that meets ASTM C1178 (see 9.29.5.2) or another suitable product.",
+  "commonScenarios": [
+   "Tiling a tub surround.",
+   "Building a tiled shower.",
+   "Renovating a wet wall."
+  ],
+  "tips": [
+   "Use backing board made for wet areas.",
+   "Do not tile on regular drywall in showers."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.29.10.5": {
+  "summary": "Joints between wall tiles and a bathtub or shower must be caulked with material conforming to CAN/CGSB-19.22-M, Mildew Resistant Sealing Compound for Tubs and Tiles.",
+  "details": "The joint where wall tile meets a tub or shower must be sealed with caulking that meets CAN/CGSB-19.22-M. Plain painter's caulk does not qualify; look for a product labelled mildew-resistant for tubs and tiles. For example, a 100% silicone or similar product that states it meets that standard on the label would be suitable.",
+  "commonScenarios": [
+   "Caulking the tub-to-tile joint.",
+   "Recaulking a worn bathroom.",
+   "Finishing a new shower."
+  ],
+  "tips": [
+   "Check for the CGSB standard on the tube.",
+   "Caulk after the tub is filled to reduce joint movement."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

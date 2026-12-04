@@ -1,6 +1,9 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { PART_DESCRIPTIONS } from '@/lib/parts';
+import { pageMetadata, breadcrumbJsonLd } from '@/lib/site';
+import JsonLd from '@/components/JsonLd';
 import { getPart, getSectionsList, getAllSectionSlugs, SectionSummary } from '@/lib/data';
 
 interface Props {
@@ -25,26 +28,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const partNum = params.partSlug.replace(/^part-/, '');
   const part = getPart(partNum);
   if (!part) return {};
-  return {
-    title: `Part ${part.part} — ${part.partTitle}`,
+  return pageMetadata({
+    title: `Part ${part.part} ${part.partTitle} — Ontario Building Code 2024`,
     description: `Browse all sections in Part ${part.part} of the 2024 Ontario Building Code: ${part.partTitle}.`,
-  };
+    path: `/part-${part.part}/`,
+  });
 }
-
-const PART_DESCRIPTIONS: Record<string, string> = {
-  '1':  'Definitions, compliance requirements, and the list of documents referenced throughout the code.',
-  '2':  'The underlying objectives the building code is designed to achieve.',
-  '3':  'Functional statements describing what each part of a building must do.',
-  '4':  'Structural design requirements including loads, foundations, and engineering.',
-  '5':  'Requirements for environmental separation: walls, roofs, windows, and moisture control.',
-  '6':  'Heating, ventilation, and air-conditioning (HVAC) system requirements.',
-  '7':  'Plumbing fixtures, piping, drainage, and water supply requirements.',
-  '8':  'On-site sewage systems (septic tanks, leaching beds, holding tanks).',
-  '9':  'The most-used part of the code. Covers houses, semi-detached homes, duplexes, triplexes, small apartments, and cottages — anything up to 3 storeys and 600 m² per floor.',
-  '10': 'Requirements that apply when a building changes its major occupancy classification.',
-  '11': 'Requirements for renovations, alterations, and additions to existing buildings.',
-  '12': 'Energy efficiency, water conservation, and environmental requirements.',
-};
 
 export default function PartPage({ params }: Props) {
   const partNum = params.partSlug?.replace(/^part-/, '');
@@ -56,6 +45,10 @@ export default function PartPage({ params }: Props) {
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
+      <JsonLd data={breadcrumbJsonLd([
+        { name: 'Home', path: '/' },
+        { name: `Part ${part.part}: ${part.partTitle}`, path: `/part-${part.part}/` },
+      ])} />
       <nav className="text-sm text-slate-500 mb-6 flex items-center gap-2">
         <Link href="/" className="hover:text-blue-600">Home</Link>
         <span>›</span>
@@ -72,9 +65,9 @@ export default function PartPage({ params }: Props) {
           </span>
         </div>
         <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">{part.partTitle}</h1>
-        {PART_DESCRIPTIONS[part.part] && (
+        {PART_DESCRIPTIONS[part.part]?.long && (
           <p className="text-slate-600 leading-relaxed max-w-2xl">
-            {PART_DESCRIPTIONS[part.part]}
+            {PART_DESCRIPTIONS[part.part].long}
           </p>
         )}
       </div>

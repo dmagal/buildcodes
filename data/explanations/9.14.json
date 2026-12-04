@@ -1,0 +1,268 @@
+{
+ "9.14.1.1": {
+  "summary": "Section 9.14 covers both subsurface drainage (around and under foundations) and surface drainage (grading, window wells, downspouts and similar).",
+  "details": "This article sets the scope of the section. Section 9.14 deals with two kinds of drainage: subsurface drainage, which is the system of tile, pipe, granular layers, sumps and similar items that carry groundwater away from the foundation, and surface drainage, which is how rainwater and runoff move across and off the site. For example, weeping tile around a basement footing is subsurface drainage, while grading the yard so water runs away from the house, or installing a catch basin in a driveway, is surface drainage. Both need to be considered on any project that involves a foundation.",
+  "commonScenarios": [
+   "Planning drainage for a new house foundation.",
+   "Fixing a wet basement by checking site grading.",
+   "Adding a window well to a basement bedroom."
+  ],
+  "tips": [
+   "Think of drainage in two parts: water under the ground and water on top of it.",
+   "Read the article for crawl spaces and slabs separately, as they point to other sections."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.1.2": {
+  "summary": "Drainage for crawl spaces must conform to Section 9.18.",
+  "details": "This article does not give crawl space drainage rules itself. It simply sends you to Section 9.18, which covers crawl spaces. If you are building a house or addition with a crawl space, go to that section to find out what drainage is required, and use Section 9.14 for the rest of the foundation drainage, such as weeping tile and surface grading. For example, if your addition has a crawl space instead of a full basement, the requirements for the crawl space ground cover and its drainage come from Section 9.18, not from the slab rules.",
+  "commonScenarios": [
+   "Building an addition on a crawl space foundation.",
+   "Finishing a crawl space under a porch or sunroom.",
+   "Planning drainage for a heated crawl space."
+  ],
+  "tips": [
+   "Read Section 9.18 first for any crawl space project.",
+   "Do not assume basement drainage details apply to crawl spaces."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.1.3": {
+  "summary": "Drainage beneath floors-on-ground must conform to Section 9.16.",
+  "details": "This article is a pointer. The requirements for drainage under a floor-on-ground, such as a basement slab or slab-on-grade garage, are found in Section 9.16, not here. Use Section 9.14 for foundation wall drainage and surface drainage, and Section 9.16 for what goes beneath the slab. For example, if you are pouring a basement floor and want to know what layer of gravel goes under it, this article tells you to look in Section 9.16.",
+  "commonScenarios": [
+   "Pouring a new basement slab.",
+   "Building a slab-on-grade addition.",
+   "Replacing a basement floor during a renovation."
+  ],
+  "tips": [
+   "Check Section 9.16 before ordering gravel for under a slab.",
+   "Coordinate slab drainage with the foundation drain so they connect properly."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.2.1": {
+  "summary": "Provide drainage at the bottom of every foundation wall enclosing the building interior, unless it can be shown unnecessary. Where insulation goes more than 900 mm below grade, add a drainage layer: 19 mm mineral fibre at 57 kg/m3 or 100 mm of free-draining granular material.",
+  "details": "Unless it can be shown to be unnecessary, drainage is required at the bottom of every foundation wall that encloses the building interior. Where wall insulation extends more than 900 mm (about 35 in) below the exterior ground level, a drainage layer is required next to the wall. That means at least 19 mm (about 3/4 in) of mineral fibre insulation with a density of at least 57 kg/m3, or at least 100 mm (about 4 in) of free-draining granular material, or a system shown to perform equivalently. The layer must extend down to the footing level so that groundwater reaches the drain. The drainage layer is not required if the wall is not required to be dampproofed or if it is waterproofed. Drainage must meet Subsection 9.14.3 (drain tile) or 9.14.4 (granular).",
+  "commonScenarios": [
+   "Installing weeping tile around a new basement.",
+   "Insulating a basement wall on the exterior with rigid foam.",
+   "Using clear stone backfill against a foundation wall."
+  ],
+  "tips": [
+   "With exterior insulation, put the drainage layer on the outside face of the insulation unless the insulation itself serves as the drainage layer.",
+   "Run the drainage layer all the way down to the footing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.3.1": {
+  "summary": "Drain tile and pipe for foundation drainage must conform to one of seven listed standards, covering clay, concrete, vitrified clay, polyethylene, plastic and corrugated steel products.",
+  "details": "Foundation drain tile and pipe must meet one of these standards: ASTM C4 (clay drain tile), ASTM C412M (concrete drain tile), ASTM C444M (perforated concrete pipe), ASTM C700 (vitrified clay pipe), BNQ 3624-115 (polyethylene pipe for soil and foundation drainage), CAN/CSA-B182.1 (plastic drain and sewer pipe), or CAN/CSA-G401 (corrugated steel pipe). For example, the perforated corrugated plastic pipe sold as weeping tile is normally labelled with the standard it meets. You should check that the label or packaging names one of the standards listed here before you buy or install it.",
+  "commonScenarios": [
+   "Buying weeping tile for a new foundation.",
+   "Replacing old drain tile during a basement waterproofing job.",
+   "Checking a supplier's pipe for compliance."
+  ],
+  "tips": [
+   "Look for a standard marking on the pipe or packaging.",
+   "Keep the packaging or receipt if the inspector asks about the product."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.3.2": {
+  "summary": "Drain tile or pipe for foundation drainage must be at least 100 mm in diameter.",
+  "details": "The minimum size for foundation drain tile or pipe is 100 mm (about 4 in) in diameter. Smaller pipe is not permitted for the foundation drain, even if it is perforated and installed properly. For example, the standard 4 in weeping tile used around most houses meets this minimum. You can use larger pipe if you want, but not smaller. When replacing an old drain, check the existing pipe size if you plan to reuse part of it.",
+  "commonScenarios": [
+   "Buying pipe for a new foundation drain.",
+   "Extending an existing drain to a new addition.",
+   "Replacing damaged weeping tile."
+  ],
+  "tips": [
+   "Check the nominal size on the roll; 100 mm is the minimum.",
+   "Avoid using smaller pipe for connecting runs to save cost."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.3.3": {
+  "summary": "Lay drain tile or pipe on undisturbed or well-compacted soil with its top below the bottom of the slab. Butt joints get 6 to 10 mm gaps covered on top. Cover the pipe with at least 150 mm of clean coarse stone.",
+  "details": "Drain tile or pipe must sit on undisturbed or well-compacted soil, with the top of the pipe below the bottom of the floor slab (or the crawl space ground cover). Tile with butt joints must be laid with open joints of 6 to 10 mm (about 1/4 to 3/8 in), and the top half of those joints must be covered with sheathing paper, 0.10 mm polyethylene or No. 15 asphalt or tar-saturated felt. The top and sides of the pipe must be covered with at least 150 mm (about 6 in) of crushed stone or other coarse clean granular material with no more than 10% passing a 4 mm sieve. For example, put a bed of clear stone around the weeping tile before backfilling.",
+  "commonScenarios": [
+   "Laying weeping tile around a new footing.",
+   "Covering perforated pipe with clear stone.",
+   "Installing clay tile with open joints."
+  ],
+  "tips": [
+   "Keep the pipe below the underside of the slab so the floor area can drain to it.",
+   "Use clean clear stone, not stone mixed with fines."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.4.1": {
+  "summary": "Granular material used to drain under a foundation must be a continuous layer of crushed stone or coarse clean granular material with no more than 10% passing a 4 mm sieve and no harmful pyritic material.",
+  "details": "As an alternative to drain tile, the bottom of a foundation can be drained with a granular layer. That layer must be continuous and made of crushed stone or other coarse, clean granular material, with no more than 10% passing a 4 mm sieve. It must also have no pyritic material in a concentration that would adversely affect its stability or the performance of assemblies separating dissimilar environments. For example, ordering clear crushed stone from a reputable quarry is generally better than using site material, and you should ask the supplier about pyrite if your region is known for it.",
+  "commonScenarios": [
+   "Draining a foundation with a gravel bed instead of tile.",
+   "Ordering stone for a footing drainage layer.",
+   "Checking stone for fines before placing it."
+  ],
+  "tips": [
+   "Order clean crushed stone and ask about the fines content.",
+   "Ask the supplier about pyrite when buying fill."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.4.2": {
+  "summary": "Granular drainage material goes on undisturbed or compacted soil, at least 125 mm deep beneath the footing, and extends at least 300 mm beyond the outside edge of the footings.",
+  "details": "Where a granular layer is used to drain the foundation, it must be placed on undisturbed or compacted soil. The depth is at least 125 mm (about 5 in) beneath the footing, and the layer extends at least 300 mm (about 12 in) beyond the outside edge of the footings. For example, for a footing that is 600 mm wide, the stone bed under and around it would need to be wider than the footing by at least 300 mm on each outside edge. The material described in Article 9.14.4.1 must be used for this layer.",
+  "commonScenarios": [
+   "Building a gravel drainage bed under a basement footing.",
+   "Excavating wider than the footing to make room for the stone.",
+   "Laying stone on compacted soil in a wet area."
+  ],
+  "tips": [
+   "Excavate wide enough to allow for the 300 mm extension past the footing.",
+   "Compact the soil below before placing the stone."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.4.3": {
+  "summary": "Where a granular layer drains the excavation bottom, grade it so the whole granular area drains to a sump that meets Article 9.14.5.2.",
+  "details": "When the foundation drains by a granular layer, the bottom of the excavation must be graded so that the entire granular layer, as defined in Article 9.14.4.2, drains to a sump. The sump must meet Article 9.14.5.2, which sets its size, cover and pump requirements. In practice, this means the excavation bottom has a slight fall toward the sump pit location, so water in the stone bed flows toward it rather than collecting in low spots. For example, you might slope the excavation bottom gently toward one corner where the sump pit is placed.",
+  "commonScenarios": [
+   "Designing a granular drainage bed with a single sump.",
+   "Grading the excavation bottom before placing stone.",
+   "Setting the sump pit location."
+  ],
+  "tips": [
+   "Pick the sump location early so you can grade toward it.",
+   "Check for low spots in the excavation before you add stone."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.4.4": {
+  "summary": "If wet site conditions mix soil into the granular drainage material, add enough extra granular material so the top 125 mm stays free of soil.",
+  "details": "On wet sites, soil can get churned into the stone layer, which clogs it and lowers its ability to drain. If that happens, you must add enough extra granular material so that the top 125 mm (about 5 in) of the layer is free of soil. For example, if the excavation is muddy and the first lift of stone gets pushed into the clay, you cannot just pour the footing over it. You need to add more clean stone on top so that there is a clean 125 mm layer.",
+  "commonScenarios": [
+   "Placing stone in a muddy excavation after rain.",
+   "Working in high-water table clay soil.",
+   "Heavy equipment driving over a stone layer."
+  ],
+  "tips": [
+   "Dewater the excavation as much as possible before placing stone.",
+   "Order a bit of extra stone for muddy conditions."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.5.1": {
+  "summary": "Foundation drains must drain to a sewer, a drainage ditch or a dry well.",
+  "details": "The water collected by the foundation drain has to go somewhere. Foundation drains must discharge to a sewer, a drainage ditch or a dry well. Other outlets are not listed in this article. For example, a house in a city might connect to a storm sewer where municipal rules allow it, while a rural property might drain to a ditch or a dry well. Dry wells have their own limits in Article 9.14.5.3. Check with your municipality about what discharge options are allowed locally, as local rules may restrict connecting to certain sewers.",
+  "commonScenarios": [
+   "Connecting weeping tile to a storm sewer.",
+   "Draining a rural foundation to a roadside ditch.",
+   "Using a dry well on a rural lot."
+  ],
+  "tips": [
+   "Check with your municipality for permitted discharge points.",
+   "Confirm with the municipality before connecting to any sewer."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.5.2": {
+  "summary": "A sump pit must be at least 750 mm deep, at least 0.25 m2 in area, and have a cover that resists removal by children and is airtight. If gravity drainage is not practical, use an automatic sump pump.",
+  "details": "If you install a sump pit, it must be at least 750 mm (about 30 in) deep and at least 0.25 m2 (about 2.7 sq ft) in area, and have a cover. The cover must be designed to resist removal by children and to be airtight as per Sentence 9.25.3.3.(7). Where gravity drainage is not practical, an automatic sump pump must discharge the water from the pit into a sewer, drainage ditch or dry well. For example, a basement in a low-lying lot with no gravity outlet needs a pit with a sealed lid and a pump with an automatic float switch that discharges to an allowed outlet.",
+  "commonScenarios": [
+   "Installing a sump pit in a new basement floor.",
+   "Replacing an old open sump with a sealed cover.",
+   "Adding a pump where there is no gravity outlet."
+  ],
+  "tips": [
+   "Buy a sump lid designed to be airtight and child-resistant.",
+   "Plan the pump discharge point before the basement slab is poured."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.5.3": {
+  "summary": "A dry well may be used only where the natural groundwater level is below its bottom. It must be at least 5 m from the foundation and located so drainage is away from the building.",
+  "details": "Dry wells are only allowed where the natural groundwater is below the bottom of the dry well, since a well sitting in groundwater cannot absorb more water. The dry well must be at least 5 m (about 16 ft) from the building foundation and located so that drainage is away from the building. For example, on a rural lot you could place a dry well in the backyard 6 m from the house on the downhill side, as long as the water table is below its bottom. Placing it closer than 5 m, or uphill of the house, would not comply.",
+  "commonScenarios": [
+   "Draining weeping tile on a rural property without a sewer.",
+   "Locating a dry well on a sloping lot.",
+   "Checking groundwater depth before digging a dry well."
+  ],
+  "tips": [
+   "Check the groundwater level before choosing a dry well.",
+   "Place the dry well downhill and at least 5 m from the house."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.6.1": {
+  "summary": "Locate the building or grade the site so water does not accumulate at or near the building and does not adversely affect neighbouring properties.",
+  "details": "Surface water must not pond near the building, and it must not be directed so that it causes problems for the neighbours. You can meet this by choosing where to put the building, or by grading the site. The article does not set a specific slope, so the requirement is performance-based. For example, a new addition should have soil sloping away from the walls, and any swale you build should carry water to a proper outlet and not onto your neighbour's lot. A drainage plan or lot grading plan may be needed by your municipality.",
+  "commonScenarios": [
+   "Grading around a new house or addition.",
+   "Building a deck or patio that blocks existing drainage.",
+   "Raising a lot with fill and affecting a neighbour."
+  ],
+  "tips": [
+   "Check that the final grade slopes away from the house on all sides.",
+   "Do not direct runoff onto a neighbour's property."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.6.2": {
+  "summary": "Surface drainage must be directed away from the location of a water supply well or leaching bed.",
+  "details": "Surface water that runs across or collects near a well or septic leaching bed can carry contaminants into the well or overload the bed. This article requires surface drainage to be directed away from the location of a water supply well or leaching bed. The article gives no set distance. For example, if your lot has a well uphill from the house, grade the ground so that runoff from roofs and driveways goes around the well and does not flow toward it or across the septic bed.",
+  "commonScenarios": [
+   "Grading a rural lot with a well and septic system.",
+   "Adding a driveway near a leaching bed.",
+   "Directing downspout discharge on a rural property."
+  ],
+  "tips": [
+   "Mark the well and leaching bed on your grading sketch.",
+   "Keep downspout discharge away from both."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.6.3": {
+  "summary": "Every window well must be drained to the footing level or another suitable location.",
+  "details": "Window wells hold rain and can fill up and leak into the basement. Each window well must be drained to the footing level or to another suitable location. In practice, this usually means placing stone in the bottom of the well and connecting it to the foundation drain at the footing, so water has somewhere to go. For example, a basement egress window well with a bottom full of clear stone connected down to the weeping tile will drain away rainwater. A well with a solid bottom and no drain can fill up like a bucket.",
+  "commonScenarios": [
+   "Installing an egress window well for a basement bedroom.",
+   "Adding a window well when enlarging a basement window.",
+   "Fixing a window well that fills with water."
+  ],
+  "tips": [
+   "Connect the well drain to the footing drain where possible.",
+   "Add stone at the bottom of the well and check it drains after installation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.6.4": {
+  "summary": "Where driveway runoff is likely to accumulate or enter a garage, install a catch basin to provide adequate drainage.",
+  "details": "A driveway that slopes toward a garage can send water inside. Where runoff from a driveway is likely to accumulate or enter a garage, a catch basin must be installed to give adequate drainage. The article does not specify the basin size or outlet. For example, a house with a driveway that slopes down to a basement garage door usually has a catch basin or trench drain across the driveway at the door, connected to a proper outlet so that rain and snowmelt do not run in.",
+  "commonScenarios": [
+   "A sloped driveway leading down to a garage.",
+   "A below-grade garage entry.",
+   "Water pooling at a garage door."
+  ],
+  "tips": [
+   "Install the catch basin before the driveway paving.",
+   "Make sure the basin connects to a proper outlet and does not just pool."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.14.6.5": {
+  "summary": "Downspouts must conform to Article 9.26.18.2.",
+  "details": "This article does not set the downspout requirements itself. It points to Article 9.26.18.2, where the rules for downspouts are given. Check that article for the details on where downspouts must discharge and any other conditions. For example, if you are installing new eavestroughs on an addition, the downspout placement and discharge should be checked against Article 9.26.18.2, since that is where the Code sets out what is required. The contents of that article are not in the input here, so no values are quoted.",
+  "commonScenarios": [
+   "Installing eavestroughs on a new addition.",
+   "Redirecting downspouts after a roof change.",
+   "Fixing a downspout that discharges at the foundation."
+  ],
+  "tips": [
+   "Read Article 9.26.18.2 before locating downspouts.",
+   "Keep downspout discharge away from the foundation."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

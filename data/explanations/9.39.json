@@ -1,0 +1,86 @@
+{
+  "9.39.1.1": {
+    "summary": "Section 9.39 applies to manufactured seasonal recreational residential buildings built to the CAN/CSA-Z241 Series for park model trailers.",
+    "details": "This Section is for park model trailers: factory-built buildings designed and constructed to the CAN/CSA-Z241 Series and used, or intended to be used, as seasonal recreational residential buildings. If your unit is built on site, or is not built to that standard, this Section does not apply to it. For example, a certified park model placed at a seasonal campground falls under this Section, while a site-built cabin does not.",
+    "commonScenarios": [
+      "Placing a park model at a seasonal resort.",
+      "Buying a Z241-certified unit for a lot.",
+      "Checking whether a trailer-style cabin qualifies."
+    ],
+    "tips": [
+      "Look for the Z241 certification label on the unit.",
+      "Ask the seller for the certification documents."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.39.2.1": {
+    "summary": "A park model trailer used as a seasonal recreational residential building is deemed to comply with the Code if built to the CAN/CSA-Z241 Series, except as provided in Subsection 9.39.3.",
+    "details": "A manufactured seasonal building that is designed and built to the CAN/CSA-Z241 Series for park model trailers is deemed to comply with this Code, so the factory-built unit itself does not need to be checked against Part 9 line by line. Exceptions are the items in Subsection 9.39.3, such as components added elsewhere, spatial separation, anchorage and overhead conductors. For example, the structure of the unit as delivered is covered by Z241, but your deck and the way you anchor it are not.",
+    "commonScenarios": [
+      "Installing a certified park model.",
+      "Adding a deck or porch.",
+      "Connecting services on site."
+    ],
+    "tips": [
+      "Keep the manufacturer's certification with your permit file.",
+      "Review Subsection 9.39.3 for the parts the Code still covers."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.39.3.1": {
+    "summary": "Building components designed and constructed outside the place of manufacture of a park model trailer, such as site-built additions, must meet this Code.",
+    "details": "Anything built or designed away from the factory that made the unit must comply with the Code. That covers items such as a site-built deck, porch, roof structure, stairs or addition attached to the park model. For example, a deck you build next to a certified trailer must follow the normal structural, guard and stair rules, even though the trailer itself is deemed compliant.",
+    "commonScenarios": [
+      "Building a deck beside a park model.",
+      "Adding a porch or stairs.",
+      "Constructing a roofed addition."
+    ],
+    "tips": [
+      "Treat site-built additions like any other construction.",
+      "Get a permit for additions as needed."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.39.3.2": {
+    "summary": "A park model that is used for seasonal tourist accommodation, or leased or intended to be leased, must comply with Section 9.10 on fire protection and spatial separation.",
+    "details": "If the park model is used for seasonal tourist accommodation, or is leased or meant to be leased, it must meet Section 9.10. This Article is titled Spatial Separation, so spacing from property lines and neighbouring buildings is part of that. For example, a resort owner renting park models to vacationers must comply with Section 9.10, whereas an owner using one personally is not caught by this Article.",
+    "commonScenarios": [
+      "Renting park models at a resort.",
+      "Leasing a unit on your property.",
+      "Setting units close together in a campground."
+    ],
+    "tips": [
+      "Ask your building department how Section 9.10 applies before placing rental units.",
+      "Plan spacing at the layout stage."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.39.3.3": {
+    "summary": "Park model buildings must be supported and anchored as the manufacturer's installation instructions require.",
+    "details": "The foundation or support and anchorage of a park model must follow the manufacturer's installation instructions. The Code does not give its own numbers here. For example, if the instructions call for particular piers, blocking or tie-downs, those are what you must install. Keep the instructions on file, since the inspector may ask for them.",
+    "commonScenarios": [
+      "Setting a park model on blocks or piers.",
+      "Tying down a unit.",
+      "Re-levelling a trailer."
+    ],
+    "tips": [
+      "Get the installation manual before the site work starts.",
+      "Follow it exactly or get written approval from the manufacturer."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.39.3.4": {
+    "summary": "Park model buildings must comply with Article 9.1.1.5 on proximity to above-ground electrical conductors.",
+    "details": "The park model must meet Article 9.1.1.5, which deals with how close a building can be to above-ground electrical conductors. That Article is not reproduced here, so check it for the actual distances. In practice, check for overhead power lines before choosing where to place the unit, and talk to your utility if lines are close.",
+    "commonScenarios": [
+      "Siting a park model near overhead lines.",
+      "Placing a unit under a service drop.",
+      "Planning a campground layout."
+    ],
+    "tips": [
+      "Look up before you position the unit.",
+      "Check Article 9.1.1.5 for the required distances."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

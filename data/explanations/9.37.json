@@ -1,0 +1,86 @@
+{
+  "9.37.1.1": {
+    "summary": "Section 9.37 applies to residential buildings used or intended for use as seasonal recreational buildings, such as cottages.",
+    "details": "This Section is the cottage section. It covers residential buildings meant for seasonal recreational use, and it relaxes some of the usual house requirements. If your building is lived in year-round, or is rented out to tourists, other rules apply, including Article 9.37.3.1, which brings some requirements back for rental or tourist accommodation. For example, a lake cottage used only in summer by one family falls under this Section, while a house you live in all winter does not.",
+    "commonScenarios": [
+      "Building a family cottage used in summer.",
+      "Checking whether a hunting camp qualifies.",
+      "Deciding if a cabin you may rent out is covered."
+    ],
+    "tips": [
+      "Be clear whether the building is seasonal or year-round before relying on this Section.",
+      "Read Article 9.37.3.1 if you plan to rent the building."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.37.2.1": {
+    "summary": "Seasonal recreational buildings are generally exempt from Sections 9.5 to 9.7 and 9.9 to 9.11, with exceptions for Subsection 9.10.15 and Articles 9.37.2.4 and 9.37.3.1. Insulation, plumbing, heating and electrical need not be provided, but if provided they must comply.",
+    "details": "For seasonal recreational buildings, the requirements of Sections 9.5 to 9.7 and 9.9 to 9.11 do not apply, except for Subsection 9.10.15, smoke alarms under Article 9.37.2.4, and the rental provisions of Article 9.37.3.1. Flooring need not meet Section 9.30 but must be tight-fitting and carry the loads. Insulation, vapour and air barriers, interior finishes, plumbing, heating, mechanical ventilation, air-conditioning and electrical need not be provided, but if you do provide any of them, they must comply with Part 9. If heating or air-conditioning is provided, Article 9.33.3.1 does not apply.",
+    "commonScenarios": [
+      "Building an uninsulated summer cottage.",
+      "Adding a wood stove or plumbing to a cottage.",
+      "Putting in a basic plank floor."
+    ],
+    "tips": [
+      "If you add insulation, plumbing or electrical, treat it as a full Part 9 installation.",
+      "Check Subsection 9.10.15 for the requirement that still applies."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.37.2.2": {
+    "summary": "Seasonal buildings need not have continuous perimeter foundation walls. Masonry columns are limited to 4, 10 or 18 times the least dimension depending on construction, and taller columns must be designed under Part 4.",
+    "details": "A cottage does not have to sit on a continuous perimeter foundation wall, though any foundation walls you do build must meet Part 9. If you use unit masonry columns, the maximum height is 4 times the least dimension of the units for hollow units, 10 times the least dimension of the column for solid units or hollow units with voids filled with concrete, and 18 times the least dimension where the column is reinforced with at least four 13 mm (½ in) bars and filled with concrete. For example, a solid 300 mm (about 12 in) square column could be up to 3 m (about 10 ft) high. Taller columns need a design under Part 4.",
+    "commonScenarios": [
+      "Supporting a cottage on masonry piers.",
+      "Building a cottage on a sloped lot.",
+      "Choosing between a perimeter wall and columns."
+    ],
+    "tips": [
+      "Measure column height against the least dimension before ordering block.",
+      "Get an engineer if a column will be taller than the limits."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.37.2.3": {
+    "summary": "Foundations below ground and concrete floors on ground in seasonal buildings must meet Section 9.13 on waterproofing and dampproofing.",
+    "details": "If a cottage has foundations below ground level or a concrete floor on the ground, those must follow Section 9.13, which deals with dampproofing and waterproofing. The relaxations in the rest of this Section do not excuse you from controlling moisture where you build a foundation or slab. For example, a cottage with a crawlspace or basement walls needs the same moisture protection as any other house.",
+    "commonScenarios": [
+      "Building a cottage with a basement.",
+      "Pouring a concrete slab floor.",
+      "Adding a crawl space."
+    ],
+    "tips": [
+      "Plan dampproofing before backfilling.",
+      "Check Section 9.13 for requirements specific to your soil conditions."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.37.2.4": {
+    "summary": "Every dwelling unit in a seasonal recreational building must have a smoke alarm meeting Subsection 9.10.19.",
+    "details": "Even though cottages get many exemptions, smoke alarms are required. Each dwelling unit must have smoke alarms installed in line with Subsection 9.10.19. For example, a basic summer cottage still needs working smoke alarms, even if it has no insulation or finished walls. Battery or hard-wired depends on what 9.10.19 allows, so check that Subsection.",
+    "commonScenarios": [
+      "Finishing a new cottage.",
+      "Buying an older cottage.",
+      "Adding a bunkie with sleeping space."
+    ],
+    "tips": [
+      "Check 9.10.19 for the type and locations required.",
+      "Test the alarms at the start of each season."
+    ],
+    "lastReviewed": "2026-12-04"
+  },
+  "9.37.3.1": {
+    "summary": "Seasonal buildings used for tourist accommodation or for rent must also comply with Sections 9.5 to 9.8, in addition to Section 9.37.",
+    "details": "If a seasonal building is used or intended for seasonal tourist accommodation or for rent, the exemption from Sections 9.5 to 9.7 does not apply, and the building must comply with Sections 9.5 to 9.8 in addition to this Section. For example, a family cottage that the owners start renting to vacationers takes on additional requirements covering the topics of those Sections.",
+    "commonScenarios": [
+      "Renting your cottage by the week.",
+      "Building rental cabins on a property.",
+      "Converting a family cottage to a tourist rental."
+    ],
+    "tips": [
+      "Decide at design stage whether the building will ever be rented.",
+      "Ask your building department what applies before advertising it for rent."
+    ],
+    "lastReviewed": "2026-12-04"
+  }
+}

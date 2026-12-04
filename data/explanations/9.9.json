@@ -1,0 +1,856 @@
+{
+ "9.9.1.1": {
+  "summary": "Stairways, handrails and guards that are part of a means of egress must meet Section 9.8 and also the extra requirements in Section 9.9.",
+  "details": "A means of egress is the path people take to get out of a building. Where stairs, handrails or guards are part of that path, you do not choose between Section 9.8 and Section 9.9. You follow both. For example, an exit stair in a small apartment building needs the tread, riser and handrail rules from 9.8, plus whatever 9.9 adds for exits, such as width, lighting and fire protection.",
+  "commonScenarios": [
+   "Designing a shared exit stair in a small multi-unit building.",
+   "Checking a stair that leads from an upper suite to the outdoors.",
+   "Renovating an existing exit stair and its guard."
+  ],
+  "tips": [
+   "Read 9.8 and 9.9 together when laying out any exit stair.",
+   "If rules seem to differ, meet the stricter one and confirm with your building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.1.2": {
+  "summary": "Flame-spread, fire-resistance and fire-protection ratings for means of egress must follow Section 9.10, in addition to the exit fire protection rules in Subsection 9.9.4.",
+  "details": "This article only points you to other rules. Section 9.9 covers how exits are laid out, and Subsection 9.9.4 covers fire protection of exits. The actual ratings for wall and ceiling finishes, fire separations and closures come from Section 9.10. For example, if a corridor serving several suites needs a rated wall, you find the rating in 9.10 and the exit-specific limits in 9.9.4. No numbers are set in this article itself.",
+  "commonScenarios": [
+   "Choosing wall finishes for a shared corridor.",
+   "Detailing a fire separation around an exit stair.",
+   "Selecting rated doors for an exit enclosure."
+  ],
+  "tips": [
+   "Keep a list of which 9.10 articles apply to your exit so nothing is missed.",
+   "Ask the building department early which ratings apply to your layout."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.1.3": {
+  "summary": "Occupant load is based on two persons per sleeping room or sleeping area in a dwelling unit or suite. For other uses, it is the number the area is designed for or the number from Table 3.1.17.1.",
+  "details": "Occupant load is the number of people the exit rules assume will be in a space. In a dwelling unit or suite, count two people for each bedroom or sleeping area, whatever the actual number of residents. So a 3-bedroom suite is counted as 6 people. For other uses, such as a shop or office, you use whichever applies: the number of people the space is designed for, or the figure from Table 3.1.17.1, which is not reproduced in this section.",
+  "commonScenarios": [
+   "Working out occupant load for a 3-bedroom apartment: 6 persons.",
+   "Sizing exits for a small commercial unit in a mixed-use building.",
+   "Checking the 60-person thresholds used elsewhere in 9.9."
+  ],
+  "tips": [
+   "Count sleeping areas, not furniture or actual residents.",
+   "Look up Table 3.1.17.1 for any non-residential space."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.2.1": {
+  "summary": "An exit must be an exterior doorway, passageway, ramp or stairway, a fire escape, a horizontal exit, or an interior passageway, ramp or stairway. New buildings cannot have fire escapes.",
+  "details": "These are the only things that count as an exit, used alone or together. A fire escape is allowed only on an existing building, and must meet Subsection 3.4.7. Fire escapes must not be installed on any new building. A horizontal exit, which leads to another fire compartment, must meet Sentence 3.4.1.6.(1) and Article 3.4.6.10. For example, a new house addition cannot use a steel fire escape as its exit, but an exterior stair to grade is fine.",
+  "commonScenarios": [
+   "Adding an exterior stair as the exit from a second-floor suite.",
+   "Repairing an existing fire escape on an older building.",
+   "Using an interior stair enclosed as an exit."
+  ],
+  "tips": [
+   "Do not plan a new fire escape. Use a regular exterior or interior stair.",
+   "Check that a horizontal exit meets the Part 3 articles referenced."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.2.2": {
+  "summary": "An exit may only be used for exiting, except that it may also give access to a floor area.",
+  "details": "An exit has to stay a clear escape route. You cannot design it to double as storage, a work area or a room. The one permitted extra use is serving as the way into a floor area, as a stair lobby does. For example, an exit stair enclosure should not be used as a closet, and a common exit corridor should not be fitted out as a mechanical room.",
+  "commonScenarios": [
+   "A shared stair hall that also gives access to each floor.",
+   "Someone wants to store items under or in an exit stair enclosure.",
+   "Planning a corridor that is partly an exit and partly a service area."
+  ],
+  "tips": [
+   "Keep exits free of storage and equipment.",
+   "If a space has another purpose, it is probably not the exit itself."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.2.3": {
+  "summary": "Elevators, slide escapes and windows are not part of a required means of egress. Limited exception: certain casement windows (at least 1 060 mm high, 560 mm wide, sill no higher than 900 mm) can give access to fire escapes where they are permitted.",
+  "details": "You cannot count an elevator, slide escape or window as the required way out. The one exception is for casement windows used to reach a fire escape, where fire escapes are permitted (existing buildings only; see 9.9.2.1). Such a window must be at least 1 060 mm (about 41¾ in) high and 560 mm (about 22 in) wide, with the sill no more than 900 mm (about 35½ in) above the inside floor. It does not apply to mercantile floor areas. Bedroom egress windows are a separate rule in 9.9.10.1.",
+  "commonScenarios": [
+   "Trying to count a window as the exit from an upper suite.",
+   "An older building with a fire escape reached through a window.",
+   "Planning an elevator as part of the escape route."
+  ],
+  "tips": [
+   "Always provide a real exit door or stair; a window does not replace it.",
+   "Do not confuse this with bedroom egress windows, which are covered in 9.9.10.1."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.2.4": {
+  "summary": "At least one door at each principal entrance from the exterior at ground level must be built to exit requirements, except doors serving a single dwelling unit or a house with a secondary suite, including their common spaces.",
+  "details": "Where a building has a main entrance, at least one door there must meet the rules for exit doors, such as swing direction and hardware. This does not apply to a single house, or a house with a secondary suite, including shared spaces like a common vestibule. For example, a small commercial building with a main front entrance needs an exit-type door there, but a detached house front door is exempt from this article.",
+  "commonScenarios": [
+   "A small office building with one main entrance.",
+   "A triplex where the main door is not a house with a secondary suite.",
+   "A house with a basement secondary suite and shared entry."
+  ],
+  "tips": [
+   "Confirm whether your building counts as a house with a secondary suite before applying this.",
+   "If it is not exempt, treat the main door as an exit door from the start."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.2.5": {
+  "summary": "Except for curved stairs, the front edge of stair treads in exits and access to exits must be at right angles to the direction of travel.",
+  "details": "Straight stair treads must be square to the way people walk. A tread whose front edge is angled can trip people in an emergency. For example, a straight exit stair should have treads with front edges perpendicular to the run of the stair. Curved stairs are exempt from this specific rule. Other tread rules, such as depth, are in Section 9.8.",
+  "commonScenarios": [
+   "Building a straight exit stair in a small apartment building.",
+   "Replacing treads on an exterior exit stair.",
+   "Designing a stair with a landing change in direction."
+  ],
+  "tips": [
+   "Check tread edges are square during framing, before finishes go on.",
+   "Use curved-stair rules in 9.8 if the stair is curved."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.2.6": {
+  "summary": "Treads and landings of exterior exit stairs that serve a hotel must be designed to stay free of ice and snow.",
+  "details": "This applies only to exterior exit stairs serving a hotel. Surfaces must be designed so ice and snow do not build up, so the stair is usable in a fire in winter. For example, the stair might be roofed, enclosed, or heated, or use open treads that drain. No specific method is prescribed in this article. It does not apply to ordinary houses.",
+  "commonScenarios": [
+   "A small hotel with an outdoor exit stair.",
+   "Renovating a motel exit stair.",
+   "Choosing a design that sheds snow."
+  ],
+  "tips": [
+   "Consider a roof or enclosure over exterior hotel stairs.",
+   "Discuss your chosen method with the building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.3.1": {
+  "summary": "The width and height rules in Subsection 9.9.3 apply to every means of egress except exits serving one dwelling unit or a house with a secondary suite (including their common spaces), and access to exits within those dwellings.",
+  "details": "This is the scope article. Subsection 9.9.3 sets minimum widths and clear heights for exits. Those rules do not apply to exits serving a single dwelling unit, or a house with a secondary suite, including their common spaces. They also do not apply to the access to exits within dwelling units and within houses with a secondary suite. So an ordinary house stair or basement stair is not subject to the 900 mm exit width rule here.",
+  "commonScenarios": [
+   "A typical house with a basement apartment.",
+   "A small apartment building with shared exits.",
+   "A detached house with a single exit."
+  ],
+  "tips": [
+   "Check first whether your building is a single house or house with secondary suite.",
+   "Apply 9.8 stair rules separately to house stairs."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.3.2": {
+  "summary": "Every exit facility must be at least 900 mm wide, except for doors and corridors, which have their own width rules.",
+  "details": "The minimum width for an exit stair, ramp or passageway is 900 mm (about 35½ in). Doors and corridors are excluded because they have separate rules: corridors are in 9.9.3.3 and door openings in 9.9.6.3. For example, an exit stair in a small apartment building must be at least 900 mm wide. This does not apply to exits serving a single dwelling unit or a house with a secondary suite (see 9.9.3.1).",
+  "commonScenarios": [
+   "An exit stair in a small multi-unit building.",
+   "An exterior passageway leading to an exit.",
+   "Checking an exit ramp width."
+  ],
+  "tips": [
+   "Measure the usable width, not the framing dimension.",
+   "Remember handrail rules in 9.8 may also limit the width."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.3.3": {
+  "summary": "Public corridors, corridors used by the public and exit corridors must be at least 1 100 mm wide.",
+  "details": "The minimum width for these corridors is 1 100 mm (about 43¼ in). For example, a shared corridor in a small apartment building that leads to an exit must be at least that wide, measured clear of obstructions. This applies to corridors people share or use as an exit. It does not apply to private corridors inside a suite, and not to exits serving a single dwelling unit or a house with a secondary suite.",
+  "commonScenarios": [
+   "A common hallway in a small walk-up apartment.",
+   "A corridor between shops that the public uses.",
+   "A corridor leading to an exit stair."
+  ],
+  "tips": [
+   "Allow for trim, radiators and fixtures reducing the width.",
+   "Confirm obstruction limits in 9.9.5."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.3.4": {
+  "summary": "The minimum clear height in exits and access to exits is 2.1 m, except in stairways, doorways and storage garages. In storage garages it is at least 2 m.",
+  "details": "In exits and the routes to them, the ceiling or lowest obstruction must be at least 2.1 m (about 6 ft 11 in) above the floor. Stairways and doorways have their own height rules, and storage garages are allowed 2 m (about 6 ft 7 in). For example, a shared corridor with a low duct or sprinkler pipe must still clear 2.1 m. Doors and stair headroom are covered elsewhere (9.9.6.2 and Section 9.8).",
+  "commonScenarios": [
+   "A corridor with ductwork under the ceiling.",
+   "An underground parking garage exit route.",
+   "A passageway under a mezzanine."
+  ],
+  "tips": [
+   "Check the lowest duct, pipe or light fixture, not just the ceiling.",
+   "Use 2 m only in storage garages."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.1": {
+  "summary": "Subsection 9.9.4 on fire protection applies to all exits except those serving one dwelling unit or fewer, subject to Articles 9.9.4.4 and 9.9.4.6.",
+  "details": "This is the scope article for exit fire protection. The rules apply to exits generally, but not to exits serving not more than one dwelling unit. Articles 9.9.4.4 and 9.9.4.6 are exceptions to that exemption, so they can still apply. For example, a stair serving one house is outside this subsection, but a stair serving several suites is covered.",
+  "commonScenarios": [
+   "A shared exit stair in a small apartment building.",
+   "A detached house exit stair, which is exempt.",
+   "An exterior stair serving a single suite near other openings."
+  ],
+  "tips": [
+   "Check 9.9.4.4 and 9.9.4.6 even for single-unit exits.",
+   "Read 9.9.4.2 for separation ratings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.2": {
+  "summary": "Each exit must be separated from adjacent areas by a smoke-tight fire separation rated at least like the floor above, and never under 45 min where there is no floor above. Openings are very limited.",
+  "details": "An exit stair must be enclosed in a fire separation rated at least as high as the floor assembly above the floor area. If there is no floor above, use the rating required for the floor assembly below under 9.10.8, but never less than 45 min. A wall shared by two exits must be smoke-tight, with no doors, ducts or pipes through it. Openings are limited to electrical wiring, noncombustible conduit and piping serving only the exit, standpipes, sprinkler piping, exit doors and permitted glazing. An exterior exit passageway with at least 50% of its exterior sides open and an exit stair at each end is exempt.",
+  "commonScenarios": [
+   "Enclosing an exit stair in a small apartment building.",
+   "Running ductwork near an exit enclosure.",
+   "Designing an open exterior passageway with stairs at each end."
+  ],
+  "tips": [
+   "Keep ducts and unrelated piping out of exit enclosures.",
+   "Find the floor rating in 9.10.8 before specifying the wall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.3": {
+  "summary": "Wired glass in doors, or wired glass or glass block in sidelights, between exit enclosures and floor areas is limited to a combined 0.8 m² of glazing, unless the exit connects through an enclosed vestibule or corridor with 45 min fire separations.",
+  "details": "Where glazing is installed in the fire separation between an exit stair and a floor area, the combined area of door and sidelight glazing must not exceed 0.8 m² (about 8.6 sq ft). That limit does not apply if the exit connects to the floor area through an enclosed vestibule or corridor separated from the floor area by fire separations rated at least 45 min. For example, a door with a small wired-glass vision panel is acceptable if the total glazing stays under 0.8 m².",
+  "commonScenarios": [
+   "Choosing a vision panel in a stair enclosure door.",
+   "Adding sidelights next to an exit door.",
+   "Using a vestibule to allow more glass."
+  ],
+  "tips": [
+   "Add up all glass in the door and sidelights.",
+   "Use rated glazing as required in 9.10.13."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.4": {
+  "summary": "Where an unenclosed exterior exit stair or ramp is a suite's only exit, nearby wall openings (within 3 m horizontally, under 10 m below or 5 m above) need wired glass in fixed steel frames or glass block.",
+  "details": "This protects the only escape stair from fire coming out of nearby windows. It applies where the unenclosed exterior stair or ramp is exposed to openings in another fire compartment, or another dwelling unit, ancillary space or common space in a house with a secondary suite. Openings within 3 m (about 9 ft 10 in) horizontally, and less than 10 m (about 33 ft) below or less than 5 m (about 16 ft) above the stair, must have wired glass in fixed steel frames or glass block meeting 9.10.13.5 and 9.10.13.7.",
+  "commonScenarios": [
+   "An exterior stair on a house with a secondary suite, next to a window of the main unit.",
+   "A walk-up apartment with an outdoor stair near other windows.",
+   "Planning window placement beside an exterior exit stair."
+  ],
+  "tips": [
+   "Measure the horizontal and vertical distances from windows to the stair early.",
+   "Move windows or add a second exit if protected glazing is not practical."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.5": {
+  "summary": "Openings in the exit's exterior walls, or in adjacent building walls, must be protected with wired glass in fixed steel frames or glass block where the walls meet at less than 135° and the openings are within 3 m horizontally and less than 2 m above the exit's openings.",
+  "details": "This applies when an exit enclosure's exterior wall meets the building's wall at an angle of less than 135° measured outside, and openings in the building wall are within 3 m (about 9 ft 10 in) horizontally and less than 2 m (about 6 ft 7 in) above the exit's openings. Either set of openings must then be protected with wired glass in fixed steel frames or glass block per 9.10.13.5 and 9.10.13.7. For example, an exit stair tower projecting from a corner.",
+  "commonScenarios": [
+   "An exit stair tower attached at an L-shaped corner.",
+   "A window directly above an exit stair window.",
+   "Planning building elevations around an enclosed stair."
+  ],
+  "tips": [
+   "Check wall angle and window distances in the design stage.",
+   "Increase separation distance where it avoids protected glazing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.6": {
+  "summary": "Where an exterior exit door is within 3 m horizontally of an unprotected opening in another fire compartment, and the exterior walls meet at an angle of less than 135°, the opening must be protected with wired glass or glass block, or a rated closure.",
+  "details": "This covers exit doors serving other than an individual dwelling unit, and exit doors serving a dwelling unit with no second and separate exit. If such a door is within 3 m (about 9 ft 10 in) of an unprotected opening in another fire compartment and the exterior walls meet at less than 135°, the opening needs protection: wired glass in fixed steel frames, glass block, or a closure rated per Table 9.10.13.1 for the separation between compartments.",
+  "commonScenarios": [
+   "A rear exit door beside a window of another unit.",
+   "An exit door at an inside corner of the building.",
+   "A single-exit dwelling unit near another compartment's window."
+  ],
+  "tips": [
+   "Keep windows at least 3 m from exit doors where possible.",
+   "Check the closure rating in Table 9.10.13.1."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.4.7": {
+  "summary": "In Group D or E buildings of up to 3 storeys, stairs serving a suite that spans two storeys need not be built as exit stairs if conditions are met, including 45 min separations, 100 m² per storey, and a 25 m maximum travel distance.",
+  "details": "Normally the stairs would need to be exit stairs. This article allows an exception when a Group D or E suite sits partly on the first and second storeys, or the second and third. Conditions: the building is no more than 3 storeys; the suite has a fire separation of at least 45 min; the suite is not more than 100 m² (about 1,076 sq ft) per storey, apart from the exit level storey; travel to an exterior exit is not more than 25 m (about 82 ft); floors are 45 min rated or noncombustible; the basement and first storey are separated by 45 min; and a smoke alarm is on every floor, including the basement.",
+  "commonScenarios": [
+   "A two-storey office suite in a small building.",
+   "A split-level commercial unit.",
+   "Avoiding a full exit stair enclosure inside a suite."
+  ],
+  "tips": [
+   "Check every condition (a) to (g); missing one removes the exception.",
+   "Install smoke alarms to Subsection 9.10.19."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.1": {
+  "summary": "Subsection 9.9.5 on obstructions and hazards applies to every means of egress except those within a dwelling unit or serving not more than one dwelling unit.",
+  "details": "This is the scope article. The obstruction rules do not apply inside a dwelling unit, or to egress routes that serve one dwelling unit only. They do apply to shared corridors, stairs and exits in buildings with several units. For example, a hallway shared by three apartments must keep clear of obstructions, while the hallway inside a single apartment is not covered.",
+  "commonScenarios": [
+   "A shared hall in a multi-unit building.",
+   "The interior hall of a single house.",
+   "A common exit stair."
+  ],
+  "tips": [
+   "Treat any shared route as covered by 9.9.5.",
+   "Keep shared hallways clear of stored items."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.2": {
+  "summary": "Where a corridor contains an occupancy, that occupancy must not reduce the unobstructed corridor width below the required width.",
+  "details": "If part of a corridor is used for something, such as a vending alcove or a seating area, the clear width left for walking must still meet the required corridor width. For example, a public corridor required to be 1 100 mm (about 43¼ in) wide must still have 1 100 mm clear even if a display or counter is built along one side.",
+  "commonScenarios": [
+   "A vending machine alcove off a public corridor.",
+   "A small seating area in a wide hall.",
+   "A reception desk in a corridor."
+  ],
+  "tips": [
+   "Measure the clear path past furniture and fixtures.",
+   "Widen the corridor if you want to add features."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.3": {
+  "summary": "Obstructions below 1 980 mm from the floor must not project more than 100 mm into exit passageways or public corridors, unless they extend less than 680 mm above the floor.",
+  "details": "This protects people with vision loss who follow walls. Fixtures such as wall-mounted displays or fire extinguisher cabinets between 680 mm (about 27 in) and 1 980 mm (about 78 in) above the floor can only stick out 100 mm (about 4 in) into the corridor. Anything that extends down to less than 680 mm above the floor can project further, because it can be detected with a cane.",
+  "commonScenarios": [
+   "Mounting a wall-hung cabinet in a public corridor.",
+   "Installing a drinking fountain on the wall.",
+   "Placing a low bench along the wall."
+  ],
+  "tips": [
+   "Keep wall-mounted items within 100 mm of the wall.",
+   "Make projecting items reach down to under 680 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.4": {
+  "summary": "No fixture, turnstile or construction may project into the required width of an exit, except as permitted in Subsection 9.9.6 and Article 9.8.7.6.",
+  "details": "The required width of an exit must stay clear. Fixtures, turnstiles and built elements may not stick into it. Exceptions are door swing allowances in 9.9.6 and handrail projections in 9.8.7.6. For example, a bench or radiator that narrows an exit stair below its required width is not allowed.",
+  "commonScenarios": [
+   "A radiator in an exit corridor.",
+   "A turnstile near an exit.",
+   "A handrail in an exit stair."
+  ],
+  "tips": [
+   "Allow for handrails and doors when setting widths.",
+   "Keep fixtures out of exit paths."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.5": {
+  "summary": "Posts or turnstiles must not reduce a required means of egress to less than 750 mm unless a plainly visible alternate unobstructed route is next to it. Counter gates need a similar alternate, with an exception for non-public parts of mercantile and personal services floors.",
+  "details": "Obstructions in the route out of a floor area must not narrow it below 750 mm (about 29½ in) unless there is an alternate clear route right beside it and easy to see. Obstructions that do not meet exit door requirements, like counter gates, also need an alternate clear route. Exception: in mercantile and business and personal services occupancies, such gates may be used if the part of the floor served is not generally open to the public.",
+  "commonScenarios": [
+   "A retail store checkout lane with a turnstile.",
+   "A counter gate in a service business.",
+   "Posts placed in a lobby."
+  ],
+  "tips": [
+   "Always provide an alternate clear path next to any restriction.",
+   "Check that the alternate is visible from the restricted path."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.6": {
+  "summary": "No mirror may be placed in or beside an exit in a way that confuses the direction of exit, and no mirror or draperies may be on or over exit doors.",
+  "details": "Mirrors can make people think a door is somewhere else, and curtains can hide the door. So no mirror may be placed where it confuses the exit direction, and no mirror or draperies may cover an exit door. For example, hanging a large mirror across from an exit stair door at the end of a corridor could mislead people, and a curtain over an exit door is not allowed.",
+  "commonScenarios": [
+   "Decorating a lobby near an exit.",
+   "Hanging curtains by a glass exit door.",
+   "A mirrored wall at a corridor end."
+  ],
+  "tips": [
+   "Keep decor away from exit doors.",
+   "Check sight lines from the corridor to the exit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.7": {
+  "summary": "Fuel-fired appliances must not be installed in an exit or in a corridor that serves as an access to exit.",
+  "details": "Furnaces, water heaters and other fuel-burning appliances cannot be placed in an exit stair or in a corridor used to reach an exit. This keeps escape routes free of fire and fumes. For example, a gas water heater cannot sit in a shared exit corridor of an apartment building, and must be placed in a service room instead. This rule applies to the exits covered by this subsection, not to the interior of a single dwelling unit.",
+  "commonScenarios": [
+   "Putting a gas boiler in a shared hall.",
+   "Locating a water heater in an exit stair enclosure.",
+   "Adding a fireplace in a common corridor."
+  ],
+  "tips": [
+   "Place appliances in a separate service room.",
+   "Keep exits and corridors free of equipment."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.8": {
+  "summary": "Service rooms with equipment that could explode, such as boilers designed to operate above 100 kPa and certain refrigerating and transformer equipment, must not be located under required exits.",
+  "details": "A service room containing equipment subject to possible explosion cannot sit below a required exit. The article gives boilers designed to operate at a pressure above 100 kPa (about 14.5 psi), and certain refrigerating and transformer equipment, as examples. For instance, a boiler room should not be under an exit stair of a small building. Locate it elsewhere or relocate the exit.",
+  "commonScenarios": [
+   "Planning a boiler room in the basement of a small apartment building.",
+   "Locating a transformer vault.",
+   "Placing refrigeration equipment under a stair."
+  ],
+  "tips": [
+   "Keep high-pressure equipment away from the area under exits.",
+   "Check the pressure rating of the boiler."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.5.9": {
+  "summary": "Ancillary rooms such as storage, washrooms, toilet rooms, laundry and service rooms must not open directly into an exit, except in houses with a secondary suite.",
+  "details": "Rooms like storage, washrooms, laundry and service rooms cannot have a door opening straight into an exit stair or exit passage. This keeps exits uncluttered and safe. The exception is houses with a secondary suite, where such rooms may open into the exit. For example, a janitor's closet should not open into a stairwell in an apartment building, but a laundry room opening into the shared stair hall of a house with a secondary suite is allowed.",
+  "commonScenarios": [
+   "A storage room door facing an exit stair.",
+   "A laundry room next to a shared hall in a house with a secondary suite.",
+   "A washroom door into an exit passage."
+  ],
+  "tips": [
+   "Open ancillary rooms into a corridor instead of the exit itself.",
+   "Confirm secondary-suite status before using the exception."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.1": {
+  "summary": "Open swinging doors may reduce exit width by at most 100 mm in exit corridors or 50 mm elsewhere, and must leave 750 mm on stairs. Single-dwelling and secondary-suite house doors are exempt.",
+  "details": "When fully open, such a door can reduce the required exit width by no more than 100 mm (about 4 in) in exit corridors, or 50 mm (about 2 in) in other exit facilities. During its swing, the door must not reduce the path of travel below the required exit width in exit corridors and passageways, or below 750 mm (about 29½ in) on exit stairs or landings. Doors serving a single dwelling unit or a house with a secondary suite need not comply.",
+  "commonScenarios": [
+   "A door opening into a shared corridor.",
+   "A door at a stair landing in a small apartment building.",
+   "A door in an exit passageway."
+  ],
+  "tips": [
+   "Leave enough landing depth so the door swing does not block the path.",
+   "Check width with the door fully open."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.2": {
+  "summary": "Exit doors and doors to public corridors or access-to-exit facilities must have a clear opening height of at least 2 030 mm, and 1 980 mm under door closers or devices. Doors serving a single dwelling unit or house with a secondary suite are exempt.",
+  "details": "For exit doors, doors opening into or within a public corridor, and doors opening into or within another facility providing access to exit from a suite, the clear opening height is at least 2 030 mm (about 80 in). Under closers and other devices, the minimum is 1 980 mm (about 78 in). Doors serving a single dwelling unit or a house with a secondary suite are exempt. A standard 80 in door typically supports this, but check hardware heights.",
+  "commonScenarios": [
+   "Choosing doors for a shared corridor.",
+   "Installing a closer on an exit door.",
+   "Replacing a frame at an exit."
+  ],
+  "tips": [
+   "Measure clear height after the closer and frame stop are installed.",
+   "Check hardware height on all exit doors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.3": {
+  "summary": "Exit and corridor doors need a clear width of at least 800 mm (single leaf) or 1 210 mm (two active leaves). Single-dwelling and secondary-suite house doors are exempt.",
+  "details": "For exit doors and doors in public corridors or other routes to exit from a suite, the clear opening must be: at least 800 mm (about 31½ in) with one door leaf; at least 800 mm with multiple leaves where only one is the active, latching leaf; at least 1 210 mm (about 47½ in) where two leaves are both active. In multiple-leaf doors, no single active leaf can be less than 810 mm (about 32 in) where only one is active, and no leaf less than 610 mm (about 24 in) where two are active. Doors serving a single dwelling unit or a house with a secondary suite are exempt.",
+  "commonScenarios": [
+   "Choosing a door for a shared stair.",
+   "A double door at a building entrance.",
+   "Replacing a corridor door."
+  ],
+  "tips": [
+   "Measure the clear opening, not the door slab.",
+   "Check for the exemption before sizing doors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.4": {
+  "summary": "Required exit doors must swing on a vertical axis (not sliding or overhead), with exceptions, including doors within dwelling units. Breakaway sliding doors must be labelled as swinging doors, and revolving doors follow Article 3.4.6.15.",
+  "details": "Required exit doors and doors in required means of egress must swing on the vertical axis, like ordinary hinged doors. Doors within a dwelling unit are exempt. Breakaway sliding doors must carry a label or decal identifying them as swinging doors. Revolving doors follow 3.4.6.15. Movable partitions between a public corridor and a business or mercantile occupancy are exempt if not in the only means of egress. Other exceptions include doors serving accessory buildings, garages for one dwelling unit, and some small storage suites.",
+  "commonScenarios": [
+   "An exit door in a small commercial unit.",
+   "A sliding door proposed as an exit.",
+   "A detached garage door serving a house."
+  ],
+  "tips": [
+   "Use hinged doors for required exits.",
+   "Label breakaway sliding doors as required."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.5": {
+  "summary": "Exit doors that must swing must swing in the direction of exit travel, except doors serving a single dwelling unit or house with a secondary suite, and rooms or floor areas of not more than 60 persons.",
+  "details": "Exit doors that swing must open in the direction people travel to leave. Exceptions include doors serving a single dwelling unit or a house with a secondary suite, and doors serving a room, suite or floor area with an occupant load of not more than 60 persons. Doors opening onto a corridor from a room with more than 60 persons must swing on a vertical axis in the direction of exit travel. Doors dividing a corridor must swing in the exit direction. A pair of doors in a two-way corridor must swing opposite ways with the right-hand door swinging in the exit direction, or swing both ways.",
+  "commonScenarios": [
+   "A door from a larger meeting room into a corridor.",
+   "A pair of doors in a corridor.",
+   "A small shop with fewer than 60 occupants."
+  ],
+  "tips": [
+   "Hang exit doors to swing outward toward the exit.",
+   "Calculate occupant load first to see if the 60-person exception applies."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.6": {
+  "summary": "A door's swing must stay at least 300 mm from a stair riser, except single-dwelling and secondary-suite house doors. Where snow or ice could block it, an exit door may open onto one step of up to 150 mm.",
+  "details": "A door cannot swing too close to the top or bottom of a stair, so people do not fall. The distance between a riser and the leading edge of the door during its swing must be at least 300 mm (about 12 in), except for doors serving a single dwelling unit or house with a secondary suite. Where ice or snow could block the door, it may open onto not more than one step, whose riser is no more than 150 mm (about 6 in). This one-step allowance includes doors serving a single dwelling unit.",
+  "commonScenarios": [
+   "An exterior exit door at the top of a stair.",
+   "A door in a stairwell landing.",
+   "A door that might be blocked by snow."
+  ],
+  "tips": [
+   "Provide a landing deep enough for the door swing.",
+   "Keep the single step at or under 150 mm."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.7": {
+  "summary": "Exit and principal entrance doors must be openable from the inside without keys or special knowledge (or use approved electromagnetic locks). Door release hardware must be 900 mm to 1 100 mm above the floor.",
+  "details": "Principal entrance doors, exit doors, suite doors (including exterior doors of dwelling units) and other doors on the way to exit must open from the inside without keys, special devices or specialized knowledge, or be controlled by electromagnetic locks per 3.4.6.16.(5). Release hardware on doors in a means of egress must be installed 900 mm to 1 100 mm (about 35½ to 43¼ in) above the finished floor. Except for single dwelling units, houses with a secondary suite, and certain accessory buildings and garages, it must be operable with one hand and one releasing operation. A door opening onto a public corridor must not lock automatically if it has a self-closer, except in hotels.",
+  "commonScenarios": [
+   "Installing a lock on a suite door.",
+   "Choosing hardware for an exit door.",
+   "A self-closing door onto a corridor."
+  ],
+  "tips": [
+   "Avoid double-cylinder deadbolts requiring keys from the inside.",
+   "Mount handles within the 900-1 100 mm range."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.6.8": {
+  "summary": "Exit doors (other than those serving a single dwelling unit or house with a secondary suite) must open in the direction of exit travel with a force of no more than 90 N on the release hardware once the latch is released.",
+  "details": "Once the latch is released, the door must open under a force of not more than 90 N (about 20 lbf) applied to the release hardware, so people of all strengths can get out. This does not apply to doors serving a single dwelling unit or a house with a secondary suite, and is subject to Sentence 3.8.3.3.(7). For example, a heavy door with a strong closer on a shared stair may need an adjustment or a power operator to meet the 90 N limit.",
+  "commonScenarios": [
+   "A heavy stair door with a strong closer.",
+   "An exterior exit door with weatherstripping.",
+   "A fire door in a corridor."
+  ],
+  "tips": [
+   "Adjust closer tension after installation.",
+   "Test opening force with a gauge."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.7.1": {
+  "summary": "Every occupied roof, podium, terrace, platform or contained open space must have access to exit. A roof for more than 60 persons needs at least 2 separate means of egress to exit stairs located remote from each other.",
+  "details": "If people are meant to use a roof, podium, terrace or platform, there must be an access to exit from it. Where a roof is intended for more than 60 persons, provide at least 2 separate means of egress to stairs built to exit-stair requirements and located remote from each other. For podiums, terraces, platforms and contained open spaces, egress follows the rules for rooms or suites in 9.9.7.4. For example, a rooftop patio for a small restaurant needs a stair leading down.",
+  "commonScenarios": [
+   "A rooftop patio on a small building.",
+   "A raised terrace used by tenants.",
+   "A podium deck on a mixed-use building."
+  ],
+  "tips": [
+   "Count the intended occupants of the roof early.",
+   "Place the two stairs far apart if over 60 persons."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.7.2": {
+  "summary": "Each suite on a floor with more than one suite must have an exterior exit doorway, a doorway to a public corridor, or a doorway to an exterior passageway. From the corridor or passageway you must be able to go two different directions to two separate exits, with exceptions.",
+  "details": "On a floor with more than one suite, each suite needs an egress door leading outside, to a public corridor, or to an exterior passageway. From the point where that door enters the corridor or passageway, people must be able to go in opposite directions to each of two separate exits, except where 9.9.7.3(1) or 9.9.8.2(2) allow otherwise. This avoids a single trapped route. The details for the first part also refer to 9.9.9.3(1).",
+  "commonScenarios": [
+   "A floor with four apartments off a hallway.",
+   "An exterior balcony access to suites.",
+   "A small multi-tenant commercial floor."
+  ],
+  "tips": [
+   "Plan exits at both ends of the corridor.",
+   "Check dead-end exceptions in 9.9.7.3."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.7.3": {
+  "summary": "A dead-end public corridor is allowed only within Table 9.9.7.3 distances with self-closing doors, or if each suite has a second egress door. Residential dead ends may have at most two suite doors to pass.",
+  "details": "A dead-end corridor is one with an exit in only one direction. It is allowed in occupancies listed in Table 9.9.7.3 where its length does not exceed the table distance and doors have self-closing devices, or where each room or suite has a second separate egress doorway not leading into the dead end. In residential and business and personal services occupancies the dead end may contain only suite doors, with no more than two to pass to reach the nearest exit. Wired glass in those doors must not exceed 645 cm² (about 100 sq in). The table limits themselves are not given here.",
+  "commonScenarios": [
+   "A short end-of-hall apartment layout.",
+   "A small office corridor ending at a wall.",
+   "Planning door glazing in a dead-end."
+  ],
+  "tips": [
+   "Look up the distance limit in Table 9.9.7.3.",
+   "Use self-closers on dead-end corridor doors."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.7.4": {
+  "summary": "Except for dwelling units, a room or suite needs two egress doors if it exceeds 200 m² (150 m² in Group C) or travel to the nearest door exceeds 25 m. The doors must be spaced apart.",
+  "details": "A room or suite (not a dwelling unit) must have two egress doors where its area exceeds 200 m² (about 2,150 sq ft) in Group D, E, F2 and F3 occupancies, or 150 m² (about 1,615 sq ft) in Group C occupancies, or where the distance from any point to the nearest egress door is more than 25 m (about 82 ft). The doors must be spaced so that if a fire makes one inaccessible, the other still provides safe egress. For example, a 220 m² office suite needs two doors, set well apart.",
+  "commonScenarios": [
+   "A large office suite.",
+   "A big retail or restaurant unit.",
+   "A long narrow shop."
+  ],
+  "tips": [
+   "Place the second door at the far end of the space.",
+   "Check the occupancy group before choosing the area limit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.7.5": {
+  "summary": "Required access to exit from suites must not go through any other dwelling unit, service room or other occupancy.",
+  "details": "The route a suite uses to reach an exit must be independent. People should not have to pass through another dwelling unit, a service room or another type of occupancy. For example, a second-floor apartment cannot rely on a path through the apartment below, or through a mechanical room, as its required access to exit.",
+  "commonScenarios": [
+   "Designing a back stair for an upper suite.",
+   "A suite whose only way out passes a utility room.",
+   "Combining units in a small building."
+  ],
+  "tips": [
+   "Give each suite its own path to a common corridor or exit.",
+   "Check layouts after any renovation."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.7.6": {
+  "summary": "Except for dwelling units, the travel distance from any point in a room or suite to the nearest egress door must not exceed the maximum travel distance in Article 9.9.8.2.",
+  "details": "Inside a room or suite (other than a dwelling unit), nobody should be farther from an egress door than the limit in 9.9.8.2. That article sets 40 m for business and personal services, 45 m where sprinklered and 30 m for other occupancies. Note 9.9.7.4 separately requires two doors if the distance exceeds 25 m. For example, in a large unsprinklered shop, the farthest point must be within 30 m of a door.",
+  "commonScenarios": [
+   "A large storage or retail space.",
+   "An open-plan office.",
+   "A workshop in a small building."
+  ],
+  "tips": [
+   "Measure along the actual walking path, not straight line.",
+   "See 9.9.8.2 for the distance limits."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.8.1": {
+  "summary": "Travel distance is measured from any point in the floor area to an exit along the path of travel. For a room or suite with a 45 min fire separation (or a non-rated one in a sprinklered building), it may be measured from the suite's egress door.",
+  "details": "Travel distance is the distance along the actual path of exit travel from any point in the floor area to an exit. If a room or suite is separated from the rest by a fire separation of at least 45 min, or by a non-rated fire separation in a sprinklered building, you can measure from its egress door to the nearest exit instead. Where a public corridor is at least 9 m wide and meets Subclauses 3.4.2.5.(1)(d)(i) to (iv), travel distance may follow those subclauses.",
+  "commonScenarios": [
+   "Measuring from the far corner of a floor.",
+   "A suite with a 45 min wall.",
+   "A very wide public corridor."
+  ],
+  "tips": [
+   "Follow the walking path around walls and furniture.",
+   "Use the suite door as the starting point only if the separation qualifies."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.8.2": {
+  "summary": "At least 2 exits are required from every floor area, with travel to the nearest exit of 30 m (45 m sprinklered, 40 m business). A single exit is allowed in 1 and 2 storey buildings serving not more than 60 persons.",
+  "details": "Each floor area needs 2 exits so that the travel distance to the nearest is no more than 40 m (about 131 ft) for business and personal services, 45 m (about 148 ft) for sprinklered floor areas, or 30 m (about 98 ft) for others. A single exit is permitted from each storey in buildings of 1 and 2 storeys if the floor area and travel distance meet Article 9.9.7.4 and the total occupant load served is not more than 60. In boarding, lodging or rooming houses, a single exit is allowed if sleeping accommodation is for not more than eight persons, or from a basement with no sleeping accommodation. Subsection 9.9.9 can change this for dwelling units.",
+  "commonScenarios": [
+   "A two-storey small commercial building with one stair.",
+   "A rooming house with eight or fewer residents.",
+   "A larger single-storey shop needing a second exit."
+  ],
+  "tips": [
+   "Check the 60-person limit before planning a single exit.",
+   "Confirm whether the floor is sprinklered for the 45 m limit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.8.3": {
+  "summary": "Where more than one exit is required, each exit counts as contributing no more than half the required exit width.",
+  "details": "This stops one very wide exit from replacing the second one. If two exits are required, each can count for at most half of the total required exit width. For example, if the required width is 1 800 mm (about 71 in) in total, neither exit can count for more than 900 mm (about 35½ in) of it, so you cannot build one 1 800 mm exit and a token second exit.",
+  "commonScenarios": [
+   "Sizing two exit stairs for a floor.",
+   "Deciding if a wide stair can substitute for two.",
+   "Checking exit capacity."
+  ],
+  "tips": [
+   "Provide the full required number of exits, each properly sized.",
+   "Do not rely on one oversized exit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.8.4": {
+  "summary": "Where more than one exit is required, at least 2 must be independent of each other and remote from each other along the path of travel.",
+  "details": "Two exits that sit side by side offer little protection if one fire blocks both. At least 2 of the required exits must be independent and located far apart along the route between them. For example, put exit stairs at opposite ends of a corridor rather than together near the middle. The article does not give a specific distance.",
+  "commonScenarios": [
+   "Placing two stairs in a small apartment building.",
+   "Designing a floor with two exit doors.",
+   "Reviewing an existing layout."
+  ],
+  "tips": [
+   "Locate exits at opposite ends where possible.",
+   "Discuss the separation with the building department."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.8.5": {
+  "summary": "Only one exit from a floor area may lead through a lobby, which must be not more than 4.5 m above grade, with a path to the outdoors no longer than 15 m, and must meet exit requirements (with some room-use exceptions).",
+  "details": "No more than one exit from a floor area may pass through a lobby. The lobby must not be more than 4.5 m (about 14 ft 9 in) above grade, and the path through it to the outdoors must not exceed 15 m (about 49 ft). The lobby must meet all exit requirements, except that rooms other than service, storage, and residential or industrial rooms may open directly onto it. If the lobby and adjacent occupancies are sprinklered, the separation need not be fire rated. Passenger elevators can open onto it with doors designed to stay closed except when loading. Interconnected floor space limits also apply (Sentences 3.1 and 6).",
+  "commonScenarios": [
+   "A small building with a street-level lobby.",
+   "A lobby with an elevator.",
+   "A sprinklered lobby next to shops."
+  ],
+  "tips": [
+   "Keep the path through the lobby short and direct.",
+   "Do not use a lobby for more than one exit."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.8.6": {
+  "summary": "A mezzanine needs at least two means of egress, with exceptions. One is allowed if the occupant load is no more than 60, area limits are met and distance limits are not exceeded. Maximum travel distance is 40 m (business), 45 m (sprinklered) or 30 m (other).",
+  "details": "The space above a mezzanine needs at least two means of egress leading to exits accessible at the mezzanine level, as for floor areas. One means of egress is allowed where the mezzanine does not need to end at a vertical fire separation, its occupant load is not more than 60, its area is within the limits of 9.9.7.4.(1)(a), and distance limits of 9.9.7.4.(1)(b) are met to an egress door or stair. Maximum travel distance from any point on the mezzanine to an exit is 40 m (about 131 ft) in business and personal services, 45 m (about 148 ft) in a fully sprinklered area (not high-hazard industrial), or 30 m (about 98 ft) otherwise.",
+  "commonScenarios": [
+   "A loft mezzanine in a workshop.",
+   "A storage mezzanine over a shop floor.",
+   "An office mezzanine."
+  ],
+  "tips": [
+   "Count the mezzanine occupant load first.",
+   "Check both area and distance limits before using one egress."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.9.1": {
+  "summary": "A dwelling unit with more than 1 storey must be arranged so you do not have to go up or down more than 1 storey to reach a level with an egress door or exit, with exceptions for openable windows or doors and for balconies.",
+  "details": "In a multi-storey dwelling unit, every level must be within one storey, up or down, of a level served by an egress door to a public corridor, enclosed exit stair or exterior passageway, or an exit doorway no more than 1.5 m (about 4 ft 11 in) above ground. The limit may be exceeded for a floor not above or below another suite if it has an openable window or door giving a clear opening at least 1 m by 0.55 m (about 39 by 22 in), with sill no more than 1 m above floor and 7 m (about 23 ft) above ground. It may also be exceeded if the floor has direct access to a balcony.",
+  "commonScenarios": [
+   "A three-storey townhouse unit in a larger building.",
+   "A loft level in a dwelling unit.",
+   "An upper floor with a balcony."
+  ],
+  "tips": [
+   "Check the window opening size and sill heights if you rely on the exception.",
+   "Plan egress doors on alternate levels."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.9.2": {
+  "summary": "Where a dwelling unit's egress door opens onto a public corridor or exterior passageway, you must be able to go two opposite directions to 2 separate exits, unless the unit has a second and separate means of egress. Dwelling units in a house with a secondary suite are excluded.",
+  "details": "If the door of a dwelling unit opens onto a public corridor or exterior passageway, people must be able to go in opposite directions from that door to two separate exits. If that is not possible, the unit needs a second, separate means of egress. This does not apply to dwelling units in a house with a secondary suite, and is subject to the dead-end exception in 9.9.7.3.(1). For example, an apartment at the end of a one-way corridor needs a second way out.",
+  "commonScenarios": [
+   "An apartment at a dead-end hall.",
+   "A balcony-access walk-up.",
+   "A unit with a second balcony exit."
+  ],
+  "tips": [
+   "Provide exits at both ends of the corridor where possible.",
+   "Otherwise give the unit a second egress route."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.9.3": {
+  "summary": "Except in a house with a secondary suite, a dwelling unit needs a second, separate means of egress if its door opens onto a shared exit stair, a single-exit corridor, or a raised single-exit passageway or balcony.",
+  "details": "Except in a house with a secondary suite, a dwelling unit needs a second and separate means of egress where its egress door opens onto: an exit stairway serving more than one suite; a public corridor serving more than one suite and served by a single exit; or an exterior passageway or balcony serving more than one suite, served by a single exit stairway or ramp, and more than 1.5 m (about 4 ft 11 in) above grade. For an upper unit above another unit or common space in a house with a secondary suite, a second means is needed where the exterior passageway has a floor assembly rated under 45 min, a single exit stair or ramp, and is over 1.5 m above grade.",
+  "commonScenarios": [
+   "A walk-up apartment with a balcony and one stair.",
+   "A second-floor unit in a house with a secondary suite with an exterior passageway.",
+   "An apartment on a single-exit corridor."
+  ],
+  "tips": [
+   "Plan a second exit early when using shared stairs.",
+   "Check the floor assembly rating for exterior passageways."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.10.1": {
+  "summary": "Each floor with a bedroom needs an outside window opening at least 0.35 m² with no dimension under 380 mm, openable without tools, unless a door on that floor leads outside. Sill max is 1 000 mm, except basements.",
+  "details": "Each floor containing a bedroom needs an outside window (unless a door on that floor leads directly outdoors). It must open from the inside without tools, give an unobstructed opening of at least 0.35 m² (about 3.8 sq ft) with no dimension less than 380 mm (about 15 in), and hold that opening without extra support. Except in basements, the sill can be at most 1 000 mm (about 39 in) above the floor. For a window well, leave at least 550 mm (about 21¾ in) clearance in front; any cover must open without keys or tools. For sliders, the dimension applies to the openable part.",
+  "commonScenarios": [
+   "Bedroom window in a basement suite.",
+   "A window well with a cover.",
+   "Choosing a slider for a bedroom."
+  ],
+  "tips": [
+   "Check the clear opening, not the frame size.",
+   "Keep window wells at least 550 mm clear."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.11.1": {
+  "summary": "Subsection 9.9.11 on signs applies to all exits except those serving not more than one dwelling unit or a house with a secondary suite.",
+  "details": "This is the scope article for exit visibility, signs and floor numbers. Houses, and houses with a secondary suite, do not need exit signs under this subsection. Shared exits in larger buildings do. For example, an apartment building's exit stair door must meet these sign rules, while a house with a basement apartment does not.",
+  "commonScenarios": [
+   "A small apartment building.",
+   "A house with a secondary suite.",
+   "A commercial building exit."
+  ],
+  "tips": [
+   "Confirm which category your building fits.",
+   "Apply 9.9.11.2 to 9.9.11.5 for other buildings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.11.2": {
+  "summary": "Exits must be clearly visible or their locations clearly indicated. An exit door at risk of being blocked by a parked vehicle or storage needs a permanent sign on the outside prohibiting obstruction.",
+  "details": "People must be able to see where the exit is, or be shown by signs. Where an exit door leading directly outside could be blocked by a parked vehicle or stored items because of its location, install a visible sign prohibiting this, permanently mounted on the exterior side of the door. For example, a rear exit door opening onto a parking area should have a permanent \"no parking\" or \"keep clear\" sign.",
+  "commonScenarios": [
+   "A rear exit onto a parking lot.",
+   "An alley-facing exit door.",
+   "An exit door near a loading area."
+  ],
+  "tips": [
+   "Use a durable, permanently fixed sign.",
+   "Keep the area outside exit doors clear."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.11.3": {
+  "summary": "Exit doors need a lit exit sign where the exit serves a 3-storey building, more than 150 occupants, or a fire escape. Signs must be continuously lit and meet ISO and CSA standards.",
+  "details": "Every exit door needs an exit sign if the exit serves a building of 3 storeys, a building with an occupant load over 150, or a room or floor area with a fire escape as part of a required means of egress. Hotels need signs at every exit except suite doors opening directly outside. Signs must be visible on approach, use a green pictogram with a white or lightly tinted symbol per ISO 3864-1, and follow ISO 7010 symbols. Signs must be continuously lit; electrical ones meet CSA C22.2 No. 141, and non-electrical ones meet CAN/ULC-S572 and be labelled with test duration. Wiring serves only emergency lighting and uses emergency power. Directional signs are needed where no exit is visible from public corridors or major routes.",
+  "commonScenarios": [
+   "A three-storey apartment building.",
+   "A meeting space for more than 150 people.",
+   "A hotel exit."
+  ],
+  "tips": [
+   "Order signs listed to CSA C22.2 No. 141 or ULC-S572.",
+   "Add arrow signs wherever the exit is not visible."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.11.4": {
+  "summary": "In 3-storey buildings, any part of an exit stair or ramp that continues past the lowest exit level must be clearly marked to show it does not lead to an exit, if it could be mistaken for the way out.",
+  "details": "Where a stair continues down below the level where people exit, for example to a basement, people might follow it by mistake. In buildings that are 3 storeys in building height, mark that continuing part clearly so it does not look like the way out. The text is brief and does not specify the sign design, so use clear wording such as \"Not an exit\". Place the marking where people arriving at the exit level would see it.",
+  "commonScenarios": [
+   "A stair continuing to a basement.",
+   "A ramp going past the main exit level.",
+   "An underground parking connection."
+  ],
+  "tips": [
+   "Mark the lower stair portion at the exit level.",
+   "Use plain wording that is easy to read."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.11.5": {
+  "summary": "Floor numbers in Arabic numerals must be permanently mounted at the stair side of exit stair doors, at least 60 mm high and raised about 0.8 mm, located 1 500 mm above the floor and within 300 mm of the door, and in a contrasting colour.",
+  "details": "Exit stair doors need floor-number signs so people know where they are. Numerals must be Arabic, permanently mounted on the stair side of the wall at the latch side of the doors to exit stair shafts (in hotels, on each side of the doors). They must be at least 60 mm (about 2⅜ in) high, raised approximately 0.8 mm (about 1/32 in), located 1 500 mm (about 59 in) from the finished floor and not more than 300 mm (about 12 in) from the door, and contrasting in colour with the surface.",
+  "commonScenarios": [
+   "Marking floors in an apartment stair.",
+   "Adding signs to a hotel stair.",
+   "Replacing worn floor numbers."
+  ],
+  "tips": [
+   "Choose raised numerals that contrast with the wall.",
+   "Mount them at 1 500 mm for consistency."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.12.1": {
+  "summary": "Subsection 9.9.12 on lighting applies to all means of egress except those within dwelling units or a house with a secondary suite.",
+  "details": "This is the scope article for egress lighting. It does not apply to means of egress within dwelling units or within a house with a secondary suite. It does apply to shared exits and corridors in other buildings. For example, a common corridor in an apartment building must have the lighting described in 9.9.12.2 and 9.9.12.3, but a staircase inside a single house does not.",
+  "commonScenarios": [
+   "A shared stair in an apartment building.",
+   "A house with a basement suite.",
+   "A commercial corridor."
+  ],
+  "tips": [
+   "Check scope before specifying lighting.",
+   "Follow 9.9.12.2 and 9.9.12.3 for shared egress."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.12.2": {
+  "summary": "Exits, public corridors and corridors used by the public must be lit to an average of at least 50 lx at floor or tread level, and never less than 10 lx at any point.",
+  "details": "Required lighting levels are an average of 50 lx at floor or tread level, including at angles, intersections and changes of level with stairs or ramps. The minimum value anywhere must not fall below 10 lx. For example, a common stair in an apartment building needs fixtures that give an average of 50 lx on the treads, with no dark spots below 10 lx. This does not apply inside dwelling units or houses with a secondary suite.",
+  "commonScenarios": [
+   "Lighting a shared stair.",
+   "A public corridor with dim areas.",
+   "Replacing fixtures in a hall."
+  ],
+  "tips": [
+   "Check light levels with a meter at tread level.",
+   "Avoid dark spots at landings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.9.12.3": {
+  "summary": "Emergency lighting is required in exits, principal routes in open floor areas, corridors used by the public, underground walkways and public corridors. It must be on a separate power source and run at least 30 min, giving an average of 10 lx and a minimum of 1 lx.",
+  "details": "Emergency lighting must come from a source separate from the building supply, turn on automatically for at least 30 min when normal lighting fails, and give an average of at least 10 lx at floor or tread level, with a minimum of 1 lx. Where incandescent lighting is used, 1 W/m² of floor area is considered to meet the average requirement. Self-contained units must meet CSA C22.2 No. 141. The source text shows \"1 1x\" for the 1 lx minimum, which is a typographical error.",
+  "commonScenarios": [
+   "Battery units in a shared stair.",
+   "Emergency lights in a public corridor.",
+   "An underground walkway."
+  ],
+  "tips": [
+   "Use CSA C22.2 No. 141 listed units.",
+   "Test the 30 min runtime."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

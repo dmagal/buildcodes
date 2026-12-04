@@ -1,0 +1,450 @@
+{
+ "9.15.1.1": {
+  "summary": "Section 9.15 applies to standard concrete, block, wood and flat ICF foundations on stable soil with allowable bearing pressure of 75 kPa or more and no surcharge. Other foundations need Section 9.4 design, and fill, peat or sensitive clay need Section 4.2 footing design.",
+  "details": "The prescriptive rules in Section 9.15 cover typical cases only: concrete or masonry walls on concrete footings, wood-frame foundations, and flat ICF walls, all with no surcharge (extra load from nearby soil, structures or traffic), on stable soil with allowable bearing pressure of 75 kPa (about 1,570 psf) or more. Flat ICF walls are limited to light-frame or ICF buildings up to 2 storeys with floor-to-floor height of 3 m (about 9 ft 10 in) or less. Anything else must be designed under Section 9.4. On filled ground, peat or sensitive clay (particles mostly under 0.002 mm, including leda clay), footing sizes must be designed under Section 4.2. For example, a house on a lot with known fill needs an engineer for footings.",
+  "commonScenarios": [
+   "Building a standard house foundation on stable native soil.",
+   "Building on a lot with leda clay or fill.",
+   "Using ICF walls on a three-storey building, which is outside this Section's scope."
+  ],
+  "tips": [
+   "Get soil information for your site before assuming the prescriptive tables apply.",
+   "If your soil is fill, peat or sensitive clay, involve an engineer early."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.1.2": {
+  "summary": "Buildings on permafrost need foundations designed by a designer competent in this field under the relevant Part 4 requirements.",
+  "details": "Frozen ground that stays frozen year-round behaves very differently from normal soil, and thawing can cause large movements. For that reason, foundations for buildings erected on permafrost can't be built from the prescriptive tables in this Section. They must be designed by a designer competent in this field, in accordance with the appropriate requirements of Part 4. For example, a cabin in northern Ontario on permafrost ground would need an engineer who knows the local conditions to design the foundation.",
+  "commonScenarios": [
+   "Building a cabin or house in a northern permafrost area.",
+   "Adding to an existing building on permafrost.",
+   "Reviewing a foundation plan for a remote site."
+  ],
+  "tips": [
+   "Hire an engineer with permafrost experience before designing anything.",
+   "Do not copy standard foundation details from southern Ontario houses."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.1.3": {
+  "summary": "For a detached building whose superstructure meets the CSA Z240.2.1 deformation resistance test, build the foundation either to the rest of Section 9.15 or to CSA Z240.10.1.",
+  "details": "Some buildings, such as manufactured homes, have a superstructure that has passed the deformation resistance test in CSA Z240.2.1. For a detached building like that, the foundation can be built in one of two ways: following the rest of Section 9.15, or following CSA Z240.10.1, the standard for site preparation, foundation and installation of buildings. For example, if you are placing a manufactured home on a foundation, you could use CSA Z240.10.1 instead of the concrete and block rules in this Section. Check with your building department about which route they will accept.",
+  "commonScenarios": [
+   "Placing a manufactured home on a permanent foundation.",
+   "Installing a factory-built detached building.",
+   "Choosing between the Code and CSA installation standards."
+  ],
+  "tips": [
+   "Get the manufacturer's documentation showing the CSA Z240.2.1 test.",
+   "Pick one route, either this Section or CSA Z240.10.1, and follow it consistently."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.2.1": {
+  "summary": "Concrete used in foundations must conform to Section 9.3.",
+  "details": "This article does not include concrete requirements itself. It simply says concrete must conform to Section 9.3, which covers concrete mix, strength and related requirements. For your foundation, that means checking Section 9.3 for what strength and other properties are needed, rather than choosing a mix by habit. For example, when ordering concrete for footings and walls, tell the supplier it is for a Part 9 foundation, and check the strength requirements that apply to your application in Section 9.3 and in the foundation tables.",
+  "commonScenarios": [
+   "Ordering concrete for footings and walls.",
+   "Checking mix requirements with the ready-mix supplier.",
+   "Pouring a foundation in cold weather."
+  ],
+  "tips": [
+   "Read Section 9.3 before you order concrete.",
+   "Keep the delivery tickets to show the mix you received."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.2.2": {
+  "summary": "Concrete block for foundations must meet CSA A165.1 with at least 15 MPa compressive strength over net area. Mortar, grout and corbelling follow Section 9.20. Reinforced block walls need Type S mortar and coarse grout.",
+  "details": "Concrete block must conform to CSA A165.1 and have a compressive strength of at least 15 MPa (about 2,175 psi) over the average net cross-sectional area. Mortar, grout, mortar joints, corbelling and protection of unit masonry follow Section 9.20. For concrete block foundation walls that must be reinforced, use Type S mortar conforming to CAN/CSA-A179, coarse grout conforming to CAN/CSA-A179, and place the grout in accordance with CAN/CSA-A371. For example, for a reinforced block basement wall, the mason must use Type S mortar and coarse grout, and the grout placement must follow the masonry construction standard.",
+  "commonScenarios": [
+   "Building a block foundation for an addition.",
+   "Specifying mortar and grout for a reinforced block wall.",
+   "Checking block strength markings from the supplier."
+  ],
+  "tips": [
+   "Confirm the block's strength rating with the supplier.",
+   "Tell your mason that the wall is reinforced so they use Type S mortar and coarse grout."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.2.3": {
+  "summary": "Piers must be designed to carry the applied loads. For 1-storey buildings, piers must support the main framing at no more than 3.5 m spacing, be no taller than 3 times their base width, and block piers must have cores vertical.",
+  "details": "Piers must be designed to support the loads from the building. In a 1-storey building, they must support the principal framing members and be spaced no more than 3.5 m (about 11 ft 6 in) apart along the framing, unless the piers and footings are designed for larger spacings. Pier height can't exceed 3 times the least dimension at the base. For example, a pier 300 mm wide at the base can be no more than 900 mm (about 3 ft) tall. When concrete block piers are used, lay them with the cores vertical, and where the building width is 4.3 m (about 14 ft) or less, place them with the longest dimension at right angles to the longest dimension of the building.",
+  "commonScenarios": [
+   "Building a cottage on block piers.",
+   "Supporting a 1-storey addition on piers.",
+   "Replacing old piers under a beam."
+  ],
+  "tips": [
+   "Check pier height against the 3-times-base rule before you set them.",
+   "Space piers under the beam at no more than 3.5 m unless an engineer designs larger spacing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.2.4": {
+  "summary": "Wood-frame foundations must conform to CSA S406 or to Part 4.",
+  "details": "Foundations built of wood, often called permanent wood foundations, must follow either CSA S406, the specification for permanent wood foundations for housing and small buildings, or Part 4 of the Code, which involves engineered design. For example, if you want a treated-wood basement for a small building, you must either follow the S406 prescriptive details for lumber, plywood, fasteners, and drainage, or have the foundation designed under Part 4. This article does not give the construction details itself. They are in the standard.",
+  "commonScenarios": [
+   "Building a permanent wood foundation for an addition.",
+   "Reviewing a plan for a treated-wood basement.",
+   "Choosing between a prescriptive standard and engineered design."
+  ],
+  "tips": [
+   "Get a copy of CSA S406 before you buy materials.",
+   "Use only treated lumber and fasteners that S406 allows."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.1": {
+  "summary": "Footings are required under walls, pilasters, columns, piers, fireplaces and chimneys that bear on soil or rock. They may be omitted under piers or monolithic concrete walls if the soil's safe bearing capacity is not exceeded.",
+  "details": "Anything that carries load to the ground, such as walls, pilasters, columns, piers, fireplaces and chimneys, needs a footing to spread that load into soil or rock. The one exception is that footings may be omitted under piers or monolithic concrete walls if the safe loadbearing capacity of the soil or rock is not exceeded. For example, a chimney in a new house needs its own footing, while a monolithic concrete wall on firm rock might not. Whether you can skip a footing depends on the soil capacity, which usually calls for a soil report or engineer's confirmation.",
+  "commonScenarios": [
+   "Adding a footing under a masonry fireplace and chimney.",
+   "Footings for posts supporting a beam.",
+   "Deciding whether a monolithic slab needs a thickened footing."
+  ],
+  "tips": [
+   "Do not forget a separate footing for chimneys and fireplaces.",
+   "Get soil bearing information before skipping any footing."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.2": {
+  "summary": "Footings must rest on undisturbed soil, rock or compacted granular fill. Granular fill must not contain damaging pyritic material.",
+  "details": "Footings must sit on solid, stable ground: undisturbed soil, rock, or compacted granular fill. Loose or disturbed soil is not acceptable. Granular fill under footings also must not contain pyritic material in a concentration that would harm its stability or the performance of assemblies separating dissimilar environments. Pyrite can swell and heave a slab or footing. For example, if you over-excavate a footing trench, you cannot just backfill it with loose soil. Fill it with compacted granular material, and make sure the supplier confirms it doesn't contain pyritic rock.",
+  "commonScenarios": [
+   "Over-digging a footing trench.",
+   "Building up a footing base with gravel.",
+   "Buying granular fill for a footing."
+  ],
+  "tips": [
+   "Compact granular fill in lifts rather than dumping it in one go.",
+   "Ask suppliers if their stone is free of pyrite."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.3": {
+  "summary": "The footing width and area rules in 9.15.3.4 to 9.15.3.7 apply where joist spans are 4.9 m or less and floor live load is 2.4 kPa or less. Beyond those limits, footings must be designed under Section 4.2.",
+  "details": "The standard footing sizes apply only where the footings support masonry, concrete or flat ICF foundation walls, above-ground walls of masonry, flat ICF or light wood-frame construction, and floors and roofs of light wood-frame construction. In addition, the supported joist span must not exceed 4.9 m (about 16 ft) and the live load on any supported floor must not exceed 2.4 kPa (about 50 psf). If the span is longer than 4.9 m, footings must be designed under Section 4.2, except for the strip footing formula in Sentence 9.15.3.4.(2) for light wood-frame buildings. If the live load is higher than 2.4 kPa, Section 4.2 applies. For example, a footing under a floor with 5.5 m joists is outside the simple table.",
+  "commonScenarios": [
+   "Sizing footings under a house with long joist spans.",
+   "Supporting a floor with heavy loads like a workshop.",
+   "Checking whether the footing table can be used."
+  ],
+  "tips": [
+   "Check your longest supported joist span against 4.9 m before using the table.",
+   "Get an engineer if the floor will carry unusually heavy loads."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.4": {
+  "summary": "Footing size comes from Table 9.15.3.4, with extra width for joist spans over 4.9 m, and double width or area on gravel, sand or silt with a high water table. The table text here is incomplete, so no table values are quoted.",
+  "details": "Minimum footing width or area comes from Table 9.15.3.4, subject to the adjustments in Articles 9.15.3.5 to 9.15.3.7. The table in the source appears incomplete and its units are unclear, so check the Code itself for the values. Where joist spans exceed 4.9 m (about 16 ft) in light wood-frame buildings, strip footing widths come from Section 4.2 or the formula W = w × [∑ sjs / (storeys × 4.9)]. Where a foundation rests on gravel, sand or silt and the water table is less than one footing width below the bearing surface, wall footing widths must be at least twice what would otherwise be required, and column footing areas at least twice the required area.",
+  "commonScenarios": [
+   "Sizing footings for a 2-storey house.",
+   "Sizing footings in sandy soil with a high water table.",
+   "Using the formula for a long joist span."
+  ],
+  "tips": [
+   "Check the actual table in the Code, as the source here is incomplete.",
+   "Find out the water table depth if you have sandy or gravelly soil."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.5": {
+  "summary": "Exterior wall strip footing widths from Table 9.15.3.4 must be increased by 65 mm per storey of masonry veneer over wood frame, 130 mm per storey of masonry, and 150 mm per storey of flat ICF wall.",
+  "details": "Heavier walls put more load on the footing, so the table widths for exterior walls are increased. Add 65 mm (about 2 1/2 in) for each storey of masonry veneer over wood-frame construction supported by the foundation wall, 130 mm (about 5 in) for each storey of masonry construction, and 150 mm (about 6 in) for each storey of flat insulating concrete form wall construction. For example, a 2-storey wood-frame house with brick veneer on both storeys would add 2 × 65 = 130 mm to the table width for exterior wall footings. The base table value is not in the input, so the final width must be taken from the table itself.",
+  "commonScenarios": [
+   "Sizing the footing for a brick-veneer house.",
+   "Sizing footings under a solid masonry wall.",
+   "Sizing footings for ICF walls above the foundation."
+  ],
+  "tips": [
+   "Count each storey of veneer or masonry when adding width.",
+   "Show the footing width calculation on your drawings."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.6": {
+  "summary": "Footings for interior loadbearing masonry walls are widened 100 mm per storey of masonry. Interior non-loadbearing masonry wall footings must be at least 200 mm wide for walls up to 5.5 m high, plus 100 mm per additional 2.7 m of height.",
+  "details": "For interior loadbearing masonry walls, the table width is increased by 100 mm (about 4 in) for each storey of masonry supported by the footing. For interior non-loadbearing masonry walls, the footing must be at least 200 mm (about 8 in) wide for walls up to 5.5 m (about 18 ft) high, and the width increases by 100 mm for each additional 2.7 m (about 9 ft) of height. For example, a two-storey loadbearing block wall inside the building would add 200 mm to the table width for interior walls. The base table value is not in the input here, so refer to the table for it.",
+  "commonScenarios": [
+   "Footing for an interior block wall in a basement.",
+   "Footing under a loadbearing masonry partition.",
+   "Footing for a tall non-loadbearing masonry wall."
+  ],
+  "tips": [
+   "Distinguish loadbearing from non-loadbearing masonry walls before sizing.",
+   "Add the extra width per storey, not once per wall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.7": {
+  "summary": "Where column spacing differs from the table's 3 m, adjust the column footing area in proportion to the distance between columns.",
+  "details": "Table 9.15.3.4 gives column footing areas for columns spaced 3 m (about 10 ft) on centre. When your columns are spaced differently, the footing area is changed in proportion to the distance between columns. For example, if columns are 4.5 m apart rather than 3 m, the footing area would be 1.5 times the table value, because 4.5 divided by 3 is 1.5. Closer spacing reduces the area in the same way. The table value itself is not in the input here, so use the Code table for the base area.",
+  "commonScenarios": [
+   "Footing for lally columns under a basement beam.",
+   "Columns spaced wider than 3 m.",
+   "Footing for columns in an addition."
+  ],
+  "tips": [
+   "Measure the actual column spacing, not the beam length.",
+   "Round the adjusted footing size up to a practical dimension."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.8": {
+  "summary": "Footing thickness must be at least 100 mm, or the width of the projection beyond the supported element if that is greater.",
+  "details": "A footing must be at least as thick as the greater of two values: 100 mm (about 4 in), or the width that the footing projects beyond the wall or column it supports. For example, if a footing projects 150 mm (about 6 in) beyond each side of the foundation wall, it must be at least 150 mm thick. A footing projecting only 75 mm would still need to be at least 100 mm thick. This keeps the footing from being too thin to spread the load without cracking.",
+  "commonScenarios": [
+   "Forming footings for a basement wall.",
+   "Forming a wide footing for a masonry wall.",
+   "Checking footing depth before the pour."
+  ],
+  "tips": [
+   "Measure the projection on each side and compare it to the footing depth.",
+   "Check the formwork depth before the pour."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.3.9": {
+  "summary": "Step footings may rise no more than 600 mm between horizontal sections, and the horizontal distance between risers must be at least 600 mm.",
+  "details": "When a footing steps up or down on a sloping site, each step has limits. The vertical rise between horizontal portions must not exceed 600 mm (about 24 in), and the horizontal distance between risers must be at least 600 mm. For example, if the ground drops 1.2 m across your lot, you would need at least two steps down, each no more than 600 mm high, and each level section of footing at least 600 mm long. Steps that are too tall or too close together can cause cracking in the footing or wall.",
+  "commonScenarios": [
+   "Footings on a sloped lot.",
+   "A walkout basement foundation.",
+   "Stepping a footing around a change in grade."
+  ],
+  "tips": [
+   "Plan the step locations on the footing layout before excavating.",
+   "Check both the rise and the run of every step."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.1": {
+  "summary": "Flat wall ICF units must conform to CAN/ULC-S717.1.",
+  "details": "Insulating concrete form (ICF) units used for flat wall foundations must meet CAN/ULC-S717.1, the standard for flat wall ICF units' material properties. The article does not include other requirements. For example, when buying ICF blocks for a basement, confirm the product is listed or labelled to meet that standard, and keep the manufacturer's documentation for your permit and the inspector.",
+  "commonScenarios": [
+   "Choosing an ICF product for a basement.",
+   "Submitting product documentation to the building department.",
+   "Substituting one ICF brand for another."
+  ],
+  "tips": [
+   "Ask the ICF supplier for proof of conformance to CAN/ULC-S717.1.",
+   "Keep the manufacturer's installation instructions on site."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.2": {
+  "summary": "Foundation wall thickness depends on wall type, height, backfill height and lateral support, per Tables 9.15.4.2.-A and -B. The ICF concrete core must be at least 150 mm, ICF walls need support top and bottom, and reinforced block walls have set rebar rules.",
+  "details": "For unreinforced block, solid concrete and ICF concrete core walls up to 3.0 m (about 10 ft) unsupported height, thickness follows Table 9.15.4.2.-A. The table in the source looks scrambled, so its values are not quoted. The ICF concrete core must be at least 150 mm (about 6 in) or the thickness of the concrete wall above, whichever is greater, and ICF walls must be laterally supported at top and bottom. Reinforced block walls under Table 9.15.4.2.-B conditions need continuous vertical bars at corners, ends, intersections, height changes, opening jambs and movement joints, a horizontal bond beam with at least one 15M bar at the top, at openings wider than 1.20 m and at connected floors, bars on the wall centre line, and ladder reinforcement of at least 3.8 mm in every second course.",
+  "commonScenarios": [
+   "Choosing thickness for a block basement wall.",
+   "Detailing rebar in a reinforced block wall.",
+   "Building an ICF basement with top and bottom support."
+  ],
+  "tips": [
+   "Check the actual tables in the Code, as the source tables here are unclear.",
+   "Place vertical rebar at the centre line of the block wall."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.3": {
+  "summary": "A foundation wall counts as laterally supported at the top if it carries solid masonry or an ICF wall, floor joists are embedded or anchor-bolted to it, or it rises no more than 300 mm above grade with backfill within 150 mm each side. Large openings reduce support.",
+  "details": "Several conditions count as lateral support at the top: the wall supports a solid masonry or flat ICF superstructure, the floor joists are embedded in the top of the wall, the floor system is anchored to the top with anchor bolts (joists may run parallel or perpendicular), or the wall extends from the footing to no more than 300 mm (about 12 in) above finished ground and is backfilled both sides with no more than a 150 mm (about 6 in) difference in ground levels. Under an opening, the wall counts as unsupported if the opening is more than 1.2 m (about 4 ft) wide or all openings take more than 25% of the wall length, unless reinforced for earth pressure. Flat ICF walls count as supported if joists are installed per Article 9.20.17.5.",
+  "commonScenarios": [
+   "Anchoring the floor to the top of a basement wall.",
+   "Cutting a wide window opening in a foundation wall.",
+   "Building a crawl space wall."
+  ],
+  "tips": [
+   "Install the anchor bolts so the floor system actually ties to the wall.",
+   "Limit openings in foundation walls to 1.2 m wide, or reinforce around them."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.4": {
+  "summary": "A flat ICF foundation wall counts as supported at the bottom if it holds backfill up to 1.2 m, has a footing shear key plus ground-floor support at the top, or is dowelled with 15M bars at 1.2 m or 10M bars at 600 mm.",
+  "details": "For flat ICF foundation walls, bottom support can be shown in three ways. First, the wall supports backfill not more than 1.2 m (about 4 ft) high. Second, the wall is supported at the footing by a shear key and at the top by the ground floor framing. Third, the wall is dowelled to the footing with either 15M bars spaced no more than 1.2 m on centre, or 10M bars spaced no more than 600 mm (about 24 in) on centre. For example, a typical ICF basement with a basement slab might use dowels placed in the footing before the wall is built, and the footing detail must be planned before the footing is poured.",
+  "commonScenarios": [
+   "Detailing the footing for an ICF basement.",
+   "Placing dowels in a footing before the wall goes up.",
+   "Building a shallow-backfill ICF wall."
+  ],
+  "tips": [
+   "Place the dowels or shear key while forming the footing.",
+   "Check the dowel size and spacing combination, as two options are allowed."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.5": {
+  "summary": "Flat ICF foundation walls need horizontal 10M bars (one within 300 mm of the top, then at 600 mm spacing) and vertical bars per Tables 9.15.4.5.-A, -B or -C, in the inside half of the wall with 30 mm cover. Cold joints need 15M bars.",
+  "details": "Horizontal reinforcement is one 10M bar within 300 mm (about 12 in) of the top of the wall, then 10M bars at no more than 600 mm (about 24 in) spacing, in the inside half of the wall with at least 30 mm (about 1 3/16 in) cover from the inside face. Vertical bars follow Table 9.15.4.5.-A (150 mm walls), -B (190 mm) or -C (240 mm), sit in the inside half with 30 mm cover, and go within 600 mm of each side of openings. For example, a 190 mm wall with 2.35 m of ground height and 2.75 m unsupported height needs 10M at 300 mm per Table B. Cold joints need at least one 15M bar at no more than 600 mm spacing, embedded at least 300 mm each side. Openings follow Article 9.20.17.3 or 9.20.17.4.",
+  "commonScenarios": [
+   "Placing rebar in an ICF basement wall.",
+   "Reinforcing around a basement window.",
+   "Pouring an ICF wall in more than one lift."
+  ],
+  "tips": [
+   "Use the table that matches your ICF wall thickness.",
+   "Keep rebar in the inside half and hold the 30 mm cover with chairs or ties."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.6": {
+  "summary": "Exterior foundation walls must extend at least 150 mm above finished ground level.",
+  "details": "The top of an exterior foundation wall must stand at least 150 mm (about 6 in) above the finished ground outside. This keeps wood framing, siding and sheathing away from soil and splashing water, which helps prevent rot and insects. For example, if you plan a final grade at the house, measure up from that grade, not from today's dirt. Landscaping that is added later and covers the foundation can cause problems, so keep the clearance in mind when choosing the finished grade.",
+  "commonScenarios": [
+   "Setting foundation wall height on a new house.",
+   "Adding soil or a patio near existing walls.",
+   "Checking clearance before siding is installed."
+  ],
+  "tips": [
+   "Measure from the final planned grade, not the rough excavation.",
+   "Keep mulch and soil from piling up against siding later."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.7": {
+  "summary": "A notched foundation wall top for joists may be no more than 350 mm high and at least 90 mm thick. For a masonry facing, the reduced section must be at least 90 mm thick, tied with metal ties, with the gap filled with mortar.",
+  "details": "Where the top of a foundation wall is reduced in thickness to seat floor joists, the reduced section can be no more than 350 mm (about 14 in) high and no less than 90 mm (about 3 1/2 in) thick. Where it is reduced to receive masonry exterior facing, the reduced section must be at least 90 mm thick and tied to the facing with metal ties meeting Sentence 9.20.9.4.(3), spaced no more than 200 mm (about 8 in) vertically and 900 mm (about 35 in) horizontally. The space between wall and facing must be filled with mortar. For example, a brick ledge on a poured wall needs ties at that spacing and a mortar fill behind the brick.",
+  "commonScenarios": [
+   "Forming a brick ledge on a foundation wall.",
+   "Notching a wall to seat floor joists.",
+   "Building a masonry-faced foundation."
+  ],
+  "tips": [
+   "Keep the reduced section at 90 mm or thicker.",
+   "Fill the space between brick and wall with mortar as you build."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.8": {
+  "summary": "Corbelling of masonry foundation walls supporting cavity walls must conform to Article 9.20.12.2.",
+  "details": "Corbelling means stepping masonry out in layers to widen a wall. For masonry foundation walls that support cavity walls, the allowed corbelling is set in Article 9.20.12.2, not here. That article's limits are not in the input, so none are quoted. For example, if you are using a block foundation under a brick cavity wall and want to step the masonry out to gain a ledge, check Article 9.20.12.2 for how far and how much you can corbel.",
+  "commonScenarios": [
+   "Widening a block foundation for a cavity wall.",
+   "Creating a ledge under brick veneer.",
+   "Reviewing masonry drawings for corbelling."
+  ],
+  "tips": [
+   "Read Article 9.20.12.2 before designing the corbel.",
+   "Ask your mason to confirm the corbel details before building."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.9": {
+  "summary": "Foundation walls longer than 25 m need crack control joints at intervals of no more than 15 m. The joints must resist moisture penetration and be keyed to prevent displacement.",
+  "details": "Long foundation walls can crack as they shrink and move. Where a wall is more than 25 m (about 82 ft) long, crack control joints must be provided at intervals of no more than 15 m (about 49 ft). These joints have to be designed to resist moisture penetration and must be keyed so the wall portions on each side of the joint cannot shift relative to each other. For example, a long foundation for a barn-style building or a multi-unit row would need a joint within each 15 m run. Most single-family houses are shorter than 25 m, so this rule rarely applies to them.",
+  "commonScenarios": [
+   "A long foundation for a large building.",
+   "A row of attached units.",
+   "A long straight wall in a garage or workshop."
+  ],
+  "tips": [
+   "Measure the longest straight wall run early in design.",
+   "Use a keyed joint with a waterstop or sealant."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.4.10": {
+  "summary": "Interior masonry foundation walls that don't carry lateral earth pressure must conform to Section 9.20.",
+  "details": "Interior masonry walls in the foundation, such as a block wall dividing a basement, that are not holding back soil follow the general masonry rules in Section 9.20 rather than the foundation wall tables in this Section. For example, a block partition in a basement that does not retain soil is built to Section 9.20 for materials, mortar, joints and similar details. Walls that are subject to lateral earth pressure are covered by the other articles in 9.15.4.",
+  "commonScenarios": [
+   "Building a block partition in a basement.",
+   "Dividing a basement into rooms with masonry.",
+   "Building a block wall around a utility room."
+  ],
+  "tips": [
+   "Check whether the wall is retaining soil, as that decides which rules apply.",
+   "Follow Section 9.20 for mortar and joints."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.5.1": {
+  "summary": "Hollow masonry walls supporting joists must be capped with 50 mm of concrete, 50 mm solid units, or a filled top course, unless no termites locally, joists on a 38 x 89 mm plate, and siding overlaps 12 mm.",
+  "details": "Where hollow masonry walls support floor joists, the top must be capped with at least 50 mm (about 2 in) of concrete, solid masonry units that are 100% solid and at least 50 mm high, or semi-solid or hollow units with the top course fully filled with mortar, grout or concrete. Capping can be skipped only if all three apply: termites are not known to occur in the area, the joists sit on a wood plate at least 38 mm by 89 mm (a 2x4), and the siding overlaps the foundation wall by at least 12 mm (about 1/2 in). For example, a block foundation in a termite area must be capped, with no exception available.",
+  "commonScenarios": [
+   "Finishing the top of a block foundation wall.",
+   "Setting a sill plate on block walls.",
+   "Building in an area with termites."
+  ],
+  "tips": [
+   "Cap the wall unless all three exception conditions are met.",
+   "Fill the top course solid before setting the sill plate."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.5.2": {
+  "summary": "Provide at least 190 mm depth of solid masonry beneath beams supported on masonry. If the beam sits below the top of the wall, protect its ends from the weather.",
+  "details": "Beams bearing on masonry walls need solid masonry under them, at least 190 mm (about 7 1/2 in) deep, so the load is carried without crushing hollow block. If the beam is supported below the top of the foundation walls, such as in a pocket, the ends of the beam must be protected from the weather. For example, a steel or wood beam that sits in a pocket in a block wall needs solid block or filled cores below the bearing point, and a wood beam end in a pocket needs protection from moisture, so it will not rot.",
+  "commonScenarios": [
+   "Setting a main beam in a block basement wall.",
+   "Forming a beam pocket in a foundation.",
+   "Replacing a basement beam."
+  ],
+  "tips": [
+   "Fill block cores solid below the beam bearing.",
+   "Leave an air gap or protection around wood beam ends in pockets."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.5.3": {
+  "summary": "Where beams frame into unit masonry foundation walls 140 mm or less thick, provide pilasters at least 90 x 290 mm, tied into the wall, with the top 200 mm solid or filled.",
+  "details": "A thin masonry wall can't carry a concentrated beam load on its own. Where a beam frames into a unit masonry foundation wall that is 140 mm (about 5 1/2 in) or less thick, a pilaster is required under the beam. The pilaster must be at least 90 mm by 290 mm (about 3 1/2 by 11 1/2 in) and bonded or tied into the wall. The top 200 mm (about 8 in) of the pilaster must be solid masonry, with the cells of hollow or semi-solid units filled with mortar, grout or concrete. For example, a beam bearing on an old 140 mm block wall needs a pilaster built under it.",
+  "commonScenarios": [
+   "Supporting a beam on a thin block wall.",
+   "Adding a beam in an older block foundation.",
+   "Building a pilaster under a beam end."
+  ],
+  "tips": [
+   "Tie the pilaster into the wall during construction.",
+   "Fill the top 200 mm solid."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.6.1": {
+  "summary": "Concrete block foundation walls must be parged on the exterior face below ground level as required in Section 9.13.",
+  "details": "Block walls have many joints and a rough surface, so they need a smooth coating before dampproofing or waterproofing. The exterior face of concrete block foundation walls below ground must be parged as Section 9.13 requires. Section 9.13 sets this at not less than 6 mm of mortar, coved over the footing. For example, once the block is laid and the mortar has set, the mason parges the below-grade face, including a smooth cove at the footing joint, before the dampproofing crew arrives.",
+  "commonScenarios": [
+   "Finishing a block foundation exterior.",
+   "Preparing for dampproofing.",
+   "Parging an addition's foundation."
+  ],
+  "tips": [
+   "Schedule parging before dampproofing.",
+   "Cove the parge at the footing joint."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.6.2": {
+  "summary": "The above-ground exterior surface of concrete block foundation walls must have tooled joints, or be parged or otherwise suitably finished.",
+  "details": "Above ground, exposed block walls need a finish that sheds water and protects the joints. You can tool the mortar joints, parge the surface, or use another suitable finish. The Code does not name a specific finish. For example, a block foundation that will be left exposed above grade, with no siding or veneer over it, should at minimum have tooled joints. Many owners parge or apply a stucco-type coating for a cleaner appearance and better weather protection.",
+  "commonScenarios": [
+   "Finishing the exposed top of a block foundation.",
+   "Choosing a finish for the visible foundation wall.",
+   "Repairing deteriorating block joints."
+  ],
+  "tips": [
+   "Tool the joints while the mortar is still workable.",
+   "If you parge, make sure it bonds well to the block."
+  ],
+  "lastReviewed": "2026-12-04"
+ },
+ "9.15.6.3": {
+  "summary": "All form ties must be removed at least flush with the concrete surface.",
+  "details": "After concrete forms are stripped, the form ties (the metal or plastic rods that hold the two sides of the forms together) must be removed at least flush with the surface of the concrete. Ties left sticking out can tear dampproofing or waterproofing membranes, trap moisture, and rust through. For example, cut or snap off the tie ends after stripping, then patch the holes as required by Section 9.13 before applying dampproofing or waterproofing. This is a simple step, but leaving protruding ties is a common cause of membrane damage.",
+  "commonScenarios": [
+   "Stripping forms from a poured basement wall.",
+   "Preparing a wall for dampproofing.",
+   "Inspecting a wall before backfill."
+  ],
+  "tips": [
+   "Break or cut ties flush right after stripping the forms.",
+   "Walk the wall to check for missed ties before coating."
+  ],
+  "lastReviewed": "2026-12-04"
+ }
+}

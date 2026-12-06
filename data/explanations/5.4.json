@@ -1,0 +1,32 @@
+{
+  "5.4.1.1": {
+    "summary": "Requires a continuous air barrier system meeting Table 5.4.1.1. air leakage classes to control drafts, condensation, rain penetration, roof ice damming, and radon or soil gas entry, unless uncontrolled leakage is proven harmless.",
+    "details": "Assemblies separating conditioned spaces from outdoors, the ground, or different indoor environments must control air leakage through a continuous air barrier system sealed across all joints, junctions, and penetrations, and structurally designed for air pressure loads under Article 5.1.4.1. and Subsection 5.2.2. Table 5.4.1.1. sets five maximum air leakage Performance Classes measured at a 75 Pa (about 0.30 in. of water, or 1.57 lb/sq ft) pressure differential: Class A at 0.05 L/(s × m²) (about 0.010 cfm/sq ft), Class B at 0.10 L/(s × m²) (about 0.020 cfm/sq ft), Class C at 0.15 L/(s × m²) (about 0.030 cfm/sq ft), Class D at 0.20 L/(s × m²) (about 0.039 cfm/sq ft), and Class E at 0.50 L/(s × m²) (about 0.098 cfm/sq ft). Higher leakage or omitting the barrier is permitted only if proven safe for occupants, building use, and services. For example, sealing wall-to-roof membranes and basement slab-to-wall joints blocks winter heat loss, attic ice dams, and soil radon entry.",
+    "commonScenarios": [
+      "Selecting the required Table 5.4.1.1. air barrier Performance Class (A through E) for a custom wall or roof assembly.",
+      "Detailing continuous air barrier transitions where walls meet foundations, window frames, floor slabs, and roof membranes.",
+      "Controlling radon and soil gas entry through basement slabs and foundation walls in Ontario communities."
+    ],
+    "tips": [
+      "Detail every air barrier junction on the drawings—especially rim joists, window perimeters, electrical boxes, and plumbing penetrations.",
+      "Specify compatible tapes, sealants, and membranes that stay adhered under wind pressure loads per Subsection 5.2.2.",
+      "Include continuous sub-slab and foundation air sealing to keep radon and soil gases out of occupied basements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.4.1.2": {
+    "summary": "Requires above-ground air barrier assemblies to meet CAN/ULC-S742 and Table 5.4.1.1. (or use a CAN/ULC-S741 material meeting the same leakage limit), fenestration and curtain walls to follow Subsections 5.9.2.–5.9.4., and below-grade barriers to minimize radon and soil gas entry.",
+    "details": "Above-ground air barrier assemblies have two main compliance paths. Under Sentence (1), an assembly not touching the ground must conform to CAN/ULC-S742 and meet the chosen Performance Class in Table 5.4.1.1. Under Sentence (2), if an assembly has not been tested as a full CAN/ULC-S742 system, it must still be built to meet or exceed the selected Table 5.4.1.1. Performance Class and must include at least one primary air barrier material certified to CAN/ULC-S741. Windows, doors, skylights, and curtain walls follow Subsections 5.9.2., 5.9.3., and 5.9.4. instead. Below grade, Sentence (4) requires air barriers in contact with soil to minimize airborne radon and soil gases. For example, an Ontario builder can install either a pre-tested CAN/ULC-S742 fluid-applied membrane wall system or a site-built assembly using a CAN/ULC-S741 sheet membrane properly taped at seams, paired with a sealed sub-slab radon barrier.",
+    "commonScenarios": [
+      "Choosing between a pre-tested CAN/ULC-S742 wall assembly and a site-assembled system using a CAN/ULC-S741 sheet membrane.",
+      "Verifying air leakage compliance for exterior windows, doors, and glazed curtain walls under Subsections 5.9.2. to 5.9.4.",
+      "Installing a sealed polyethylene or composite membrane beneath a basement floor slab to limit radon ingress."
+    ],
+    "tips": [
+      "Verify product spec sheets for CAN/ULC-S742 assembly listing or CAN/ULC-S741 primary material compliance before ordering.",
+      "Keep manufacturer installation instructions on site, since tapes, primers, and fasteners determine whether an assembly actually achieves its rated class.",
+      "Do not substitute ordinary uncertified building paper or untaped housewrap where a tested air barrier is required."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

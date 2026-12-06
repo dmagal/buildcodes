@@ -1,0 +1,478 @@
+{
+  "6.3.1.1": {
+    "summary": "All buildings require outdoor air supply and exhaust ventilation meeting ANSI/ASHRAE 62.1, except single-dwelling heating-season mechanical systems (Subsection 9.32.3) and garages (Article 6.3.1.3).",
+    "details": "Article 6.3.1.1 sets the baseline fresh-air and exhaust rules for buildings under Part 6. Outside of storage and repair garages (covered by Article 6.3.1.3), buildings must supply outdoor air using ANSI/ASHRAE 62.1 Section 6.2 (Ventilation Rate Procedure, excluding the Section 6.2.7.1.2 exception and Table 6.2.2.1 Note H), Section 6.3 (Indoor Air Quality Procedure), or—for non-residential occupancies only—Section 6.4 (Natural Ventilation Procedure), and must provide minimum exhaust ventilation under ASHRAE 62.1 Section 6.5. However, a self-contained heating-season mechanical ventilation system (such as a dedicated HRV) serving only one dwelling unit follows Part 9 Subsection 9.32.3 instead, while live/work units must be mechanically ventilated under Sentence (1). For example, an Ontario developer building a 4-storey mixed-use building with ground-floor retail and upper apartments sizes the retail and corridor ventilation to ASHRAE 62.1, while individual apartment HRVs follow Subsection 9.32.3.",
+    "commonScenarios": [
+      "Designing fresh-air supply and washroom exhaust for an office, restaurant, retail store, or apartment building.",
+      "Specifying ventilation for a new Ontario live/work townhouse combining ground-floor commercial and residential space.",
+      "Selecting an HRV system for a single detached home or individual condo suite under Subsection 9.32.3."
+    ],
+    "tips": [
+      "Remember that residential occupancies cannot use ASHRAE 62.1 Section 6.4 natural ventilation as a substitute.",
+      "Live/work units require full mechanical ventilation—confirm commercial and residential zones are properly ventilated."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.1.2": {
+    "summary": "Unconditioned, unoccupied crawl spaces, attics, and roof spaces must be ventilated naturally or mechanically in accordance with Part 5 of the Code.",
+    "details": "Even though attics, roof cavities, and unconditioned crawl spaces are unoccupied, trapped moisture from indoor air leakage or ground evaporation can rot roof sheathing, degrade insulation, and promote mould growth. Article 6.3.1.2 directs builders and designers of Part 6 buildings to Part 5 (Environmental Separation) for the exact natural or mechanical ventilation requirements governing unconditioned, unoccupied crawl spaces and attic or roof spaces. For example, an Ontario builder constructing a low-rise commercial plaza or multi-unit residential building with a cold vented attic truss roof must provide the Part 5 soffit-and-ridge or exhaust ventilation rather than sealing the unconditioned roof cavity without ventilation.",
+    "commonScenarios": [
+      "Venting an unconditioned wood-truss attic above a multi-unit residential or commercial building.",
+      "Providing natural or mechanical ventilation for an unheated, unoccupied crawl space under a building."
+    ],
+    "tips": [
+      "Cross-check Part 5 venting ratios and vapour-barrier details before framing unconditioned roof or crawl spaces.",
+      "Keep insulation baffles clear at eaves so soffit vents do not get blocked during air-sealing or insulation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.1.3": {
+    "summary": "Enclosed storage garages for five or more vehicles and all repair garages require mechanical ventilation to control carbon monoxide and nitrogen dioxide, maintain negative garage pressure, and supply minimum outdoor airflow.",
+    "details": "Vehicle exhaust fumes accumulate quickly inside enclosed garages, so Article 6.3.1.3 sets strict airflow and gas-limit standards. An enclosed storage garage holding five or more vehicles (excluding open-air storeys) needs mechanical ventilation designed to limit carbon monoxide to 100 ppm or less (automatically controlled by CO sensors), limit nitrogen dioxide to 3 ppm or less where most vehicles are diesel (controlled by NO2 or acceptable sensors), or continuously supply at least 3.9 L/s per m² (about 0.77 CFM per sq ft) of floor area during operating hours—which may be cut by one-half if vehicles are parked mechanically. Storage garages must stay at lower pressure than adjacent non-garage spaces, and attendant booths must be pressurized with uncontaminated air. Repair garages must limit worker exposure over an 8-hour workday or 40-hour week to below 25 ppm for carbon monoxide and below 0.72 ppm for diesel nitrogen dioxide, and any repair bay not directly beside an outside garage door requires 700 L/s (about 1,483 CFM) of continuous or CO-sensor-controlled general ventilation per internal bay unless tailpipes connect directly to outdoor mechanical exhaust hoses. For example, an Ontario auto shop with two interior lift bays away from overhead doors must install either a 1,400 L/s (about 2,966 CFM) general ventilation system or direct tailpipe exhaust reels.",
+    "commonScenarios": [
+      "Designing CO-controlled exhaust fans for an underground condo parking garage holding five or more cars.",
+      "Outfitting an auto-repair shop with interior service bays located away from exterior overhead doors.",
+      "Installing pressurized fresh-air supply inside a parking garage attendant or ticket booth."
+    ],
+    "tips": [
+      "Keep enclosed storage garages under slight negative pressure relative to lobbies, stairwells, and adjacent suites.",
+      "Direct tailpipe exhaust hoses terminating outdoors can eliminate the 700 L/s (about 1,483 CFM) per-bay general fan requirement.",
+      "Use calibrated CO and NO2 sensors interlocked with exhaust fans to reduce winter heating costs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.1.4": {
+    "summary": "Requires heat recovery ventilators (HRVs) rated between 25 L/s and 200 L/s (about 53 to 424 CFM) to be installed following the residential-style rules in Subsection 9.32.3.",
+    "details": "Even in buildings governed by Part 6 of the Ontario Building Code, smaller heat recovery ventilators (HRVs) with rated capacities from 25 L/s (about 53 CFM) up to 200 L/s (about 424 CFM) must be installed according to Subsection 9.32.3, which covers residential-style ducting, airflow balancing, and controls. Larger commercial HRVs rated above 200 L/s (about 424 CFM) fall under the broader commercial HVAC rules in Part 6 instead. For example, an Ontario builder installing a 75 L/s (about 159 CFM) HRV in a small live-work unit or low-rise suite follows Subsection 9.32.3 rather than having to design a full commercial ventilation system.",
+    "commonScenarios": [
+      "Installing a 70 L/s (about 148 CFM) HRV in an individual condo or apartment suite.",
+      "Adding a 150 L/s (about 318 CFM) HRV to a small office or custom building under Part 6."
+    ],
+    "tips": [
+      "Check the HRV nameplate capacity in L/s or CFM before starting duct layout.",
+      "Follow Subsection 9.32.3 balancing, damper, and intake separation rules for 25–200 L/s (53–424 CFM) units."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.1.5": {
+    "summary": "Requires HVAC systems to capture indoor air contaminants at the source, keep levels within safe engineering limits, prevent spread to other spaces, and minimize mould or bio-contaminant growth.",
+    "details": "Any space producing dust, fumes, odours, or chemical vapours must have contaminants removed as close to their point of origin as possible so concentrations do not exceed limits in the standards listed in Sentence 6.2.1.1.(1). Ventilation systems serving contaminated rooms—or passing through those rooms to serve other occupied areas—must be designed and sealed to stop pollutants from migrating into clean spaces. HVAC equipment must also be designed to minimize the growth and spread of bio-contaminants such as mould and bacteria. For example, in an Ontario mixed-use building with a basement workshop below apartments, local exhaust must capture shop fumes at the source and any supply ducts passing through the workshop must be tightly sealed.",
+    "commonScenarios": [
+      "Routing ductwork from upstairs offices through an attached workshop, salon, or chemical storage room.",
+      "Designing local exhaust for a woodworking studio, print shop, or commercial cleaning room."
+    ],
+    "tips": [
+      "Capture fumes, dust, and vapours right at the equipment rather than relying on general dilution.",
+      "Seal ducts crossing contaminated spaces and keep coils and drain pans dry to prevent mould."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.1.6": {
+    "summary": "Requires all commercial cooking equipment to have ventilation and fire-protection exhaust systems designed and installed to NFPA 96, except as provided in Article 3.6.3.5.",
+    "details": "Except where Article 3.6.3.5 applies, every piece of commercial cooking equipment—such as restaurant ranges, deep fryers, griddles, and charbroilers—must be served by a ventilation system designed, built, and installed to NFPA 96, \"Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations.\" Standard residential range hoods and light-gauge galvanized ducts are prohibited because grease buildup creates severe fire risks. For an Ontario café or restaurant fit-out in a strip plaza, the owner and mechanical engineer must specify an NFPA 96-compliant hood, welded grease ductwork, clearance to combustibles, fire suppression, and rooftop exhaust fan to pass permit review.",
+    "commonScenarios": [
+      "Fitting out a new restaurant, bakery, or take-out kitchen in an Ontario commercial plaza.",
+      "Adding a commercial fryer or range to a church hall or community centre kitchen."
+    ],
+    "tips": [
+      "Confirm early with an HVAC engineer whether your appliances trigger NFPA 96 Type I hood rules.",
+      "Coordinate Article 3.6.3.5 grease-duct enclosure and clearance requirements with your architect before framing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.1.1A": {
+    "summary": "Required building ventilation must generally be mechanical, with natural ventilation allowed only for low-density non-residential spaces, open-process industrial buildings, seasonal buildings, or engineered non-residential designs.",
+    "details": "In Ontario's cold winter climate, relying only on operable windows usually fails to deliver reliable fresh air, so mechanical ventilation is the default rule. Under Article 6.3.1.1A, natural ventilation (or a combination of natural and mechanical ventilation) is permitted only in specific situations: non-residential buildings with an occupant load of no more than 1 person per 40 m² (about 431 sq ft) during normal use; industrial buildings whose process permits or requires large exterior openings even during winter; or seasonal buildings not intended to be occupied during winter. Additionally, non-residential buildings may use natural ventilation if climatic conditions permit and engineering data demonstrates it will provide the required ventilation. For example, a summer-only Muskoka marina pavilion or a large, sparsely staffed Ontario warehouse with at least 40 m² (about 431 sq ft) per worker may use natural ventilation, whereas a year-round apartment or busy office cannot.",
+    "commonScenarios": [
+      "Ventilating a low-occupancy non-residential storage warehouse or distribution building.",
+      "Designing a summer-only seasonal camp hall, cottage, or park pavilion not used in winter.",
+      "Proposing an engineered natural-ventilation atrium or passive-cooling system for a non-residential building."
+    ],
+    "tips": [
+      "Residential buildings used year-round cannot rely on natural ventilation alone to satisfy Article 6.3.1.1.",
+      "Document normal occupant load (at least 40 m² or about 431 sq ft per person) on permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.1": {
+    "summary": "Establishes that Subsection 6.3.2 governs the design, construction, and installation of HVAC air duct systems for all buildings except dwelling units covered by Part 9.",
+    "details": "Subsection 6.3.2 applies to supply, return, outdoor intake, and exhaust air duct distribution systems across Ontario buildings that fall outside Part 9 dwelling unit rules—such as commercial spaces, offices, retail stores, warehouses, and Part 3 multi-unit residential buildings or common areas. Detached houses, semis, and townhouses covered by Part 9 follow Part 9 ventilation and heating rules (Sections 9.32 and 9.33) inside each dwelling unit instead. For example, a contractor installing ductwork for a three-storey Ontario medical clinic or the shared corridor ventilation in a mid-rise condominium must meet every requirement in Subsection 6.3.2.",
+    "commonScenarios": [
+      "Designing HVAC ductwork for a retail store, office tenant fit-up, restaurant, or warehouse.",
+      "Installing common-area corridor ventilation or garage ductwork in a multi-unit residential building."
+    ],
+    "tips": [
+      "Confirm whether your building falls under Part 9 or Part 3/Part 6 before selecting duct rules.",
+      "Remember that shared building systems in multi-unit buildings follow Subsection 6.3.2."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.2": {
+    "summary": "Requires HVAC equipment that generates condensate or introduces liquid water into ducts to have non-stagnating ANSI/ASHRAE 62.1 drain pans piped indirectly to a safe drain.",
+    "details": "Any air handler, cooling coil, humidifier, or heat recovery unit that produces condensation or introduces liquid water into the airstream must include a drain pan designed to Section 5.10 of ANSI/ASHRAE 62.1. The pan must be sloped and installed so water drains completely without stagnating, and its outlet must pipe condensate outside the airstream to a safe disposal location using an indirect drainage connection complying with Article 7.4.2.1 (such as a trapped pipe discharging with an air gap over a floor drain). In an Ontario commercial rooftop unit or indoor fan-coil installation, proper sloping, P-trap depth, and indirect drainage prevent mould growth and stop sewer gases from entering the supply air.",
+    "commonScenarios": [
+      "Installing an air-conditioning cooling coil or duct humidifier in an office air handler.",
+      "Connecting condensate lines from a commercial rooftop unit or heat-recovery unit to a floor drain."
+    ],
+    "tips": [
+      "Size the condensate P-trap for the fan's static pressure so water drains instead of pooling.",
+      "Always use an indirect drain connection with an air gap per Article 7.4.2.1."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.3": {
+    "summary": "Requires air ducts, connectors, fittings, and plenums to use materials meeting Article 3.6.5.1, follow SMACNA and ASHRAE standards, and resist moisture, temperature, and corrosion.",
+    "details": "All ducts, connectors, fittings, and plenums in Part 6 HVAC systems must use materials complying with Article 3.6.5.1 and be built and installed according to SMACNA Manuals and ASHRAE Standards. Ducts exposed to excessive moisture must not lose appreciable strength when wet and must resist moisture-induced corrosion, and every duct material must tolerate the temperature, humidity, and airborne contaminants it carries. For example, an Ontario builder venting an indoor pool enclosure or commercial dishwashing area cannot use standard light-gauge galvanized steel that will rust rapidly; corrosion-resistant aluminum or stainless steel rated for humid, chemical-laden air is required instead.",
+    "commonScenarios": [
+      "Selecting ductwork for a damp crawl space, indoor swimming pool, or car wash bay.",
+      "Specifying sheet-metal gauges and construction standards for a commercial office HVAC retrofit."
+    ],
+    "tips": [
+      "Match duct metal gauge, seam locks, and hanger spacing to SMACNA static-pressure tables.",
+      "Upgrade to aluminum or stainless steel in wet, humid, or chemically corrosive airstreams."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.4": {
+    "summary": "Requires every joint and connection throughout an HVAC air duct distribution system to be tight-fitting.",
+    "details": "All seams, collars, elbows, branch take-offs, and equipment connections across supply, return, intake, and exhaust ductwork must fit tightly so air cannot leak in or out. Loose duct connections waste heating and cooling energy, starve distant rooms of airflow, draw dust or contaminants from ceiling voids into supply air, and allow moist exhaust air to condense inside building cavities. For example, during an Ontario commercial office renovation, installers should mechanically fasten every duct joint and seal seams and collars with listed duct mastic or foil tape rather than leaving unsealed slip joints above the drop ceiling.",
+    "commonScenarios": [
+      "Connecting sheet-metal branch take-offs, flexible connectors, and ceiling diffusers in an office.",
+      "Running bathroom or kitchen exhaust ductwork through an unheated attic or wall cavity."
+    ],
+    "tips": [
+      "Fasten joints mechanically first, then seal transverse seams and collars with rated mastic or foil tape.",
+      "Inspect all duct connections before drywall or drop-ceiling tiles cover the work."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.5": {
+    "summary": "Requires duct coverings, linings, adhesives, and insulation to comply with Article 3.6.5.4 and be installed without interfering with dampers or fire closures.",
+    "details": "Any insulation wrap, interior acoustic duct liner, covering, or adhesive used on ducts and plenums must meet the fire and smoke performance limits in Article 3.6.5.4. In addition, interior duct linings must be cut back and fastened securely so they cannot block or interfere with volume dampers, balancing dampers, fire dampers, fire stop flaps, or other closures. For example, if an Ontario contractor lines a supply trunk near a commercial rooftop unit to quiet fan noise, the liner must stop cleanly clear of balancing damper blades and any fire damper sleeves at fire-rated wall penetrations so closures snap shut reliably.",
+    "commonScenarios": [
+      "Adding interior acoustic liner to supply trunks near a noisy commercial air handler.",
+      "Wrapping unconditioned-space ductwork with exterior fibreglass insulation and vapour-barrier tape."
+    ],
+    "tips": [
+      "Verify flame-spread and smoke-developed ratings on liners, wraps, and adhesives against Article 3.6.5.4.",
+      "Keep duct liner well clear of fire dampers, fire stop flaps, and balancing damper blades."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.6": {
+    "summary": "Requires air ducts and plenums to maintain minimum clearances from wood and other combustible materials in accordance with Article 3.6.5.6.",
+    "details": "Warm-air supply ducts and plenums can overheat nearby wood framing, drywall paper, or combustible insulation over time if placed too close. Article 6.3.2.6 requires Part 6 ducts and plenums to meet the clearance rules in Article 3.6.5.6, which specify required distances from combustible materials based on the heating equipment type and proximity to the heat source. For example, an Ontario contractor framing a wood soffit around a forced-air furnace plenum in a small commercial unit must verify the exact Article 3.6.5.6 clearances before installing studs, plywood, or combustible insulation tight to the sheet metal.",
+    "commonScenarios": [
+      "Framing a wood bulkhead around a supply plenum and main trunk in a commercial unit.",
+      "Running heated supply ducts near floor joists or combustible insulation during a mixed-use retrofit."
+    ],
+    "tips": [
+      "Check Article 3.6.5.6 clearance requirements before framing soffits around supply plenums and trunks.",
+      "Maintain required air gaps and do not pack combustible insulation against hot plenums."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.7": {
+    "summary": "Prohibits circulating air between residential suites, separates storage garage ducts from other areas (with narrow exceptions), and restricts using public corridors as air pathways.",
+    "details": "In residential occupancies, air from one suite cannot circulate into any other suite or into a public corridor, though infiltration from corridor pressurization into suites is allowed. Storage garage ducts cannot directly interconnect with other building zones, except under Sentence 6.3.2.10.(6) or where sanitary exhaust ducts in Sentence 6.3.2.10.(10) route through an enclosed garage whose exhaust runs continuously, matches or exceeds the incoming exhaust volume, and includes a CAN/ULC-S112.1 leakage rate 1 smoke/fire damper near the outlet to stop garage air entering when the building fan shuts down. Public corridors cannot act as supply, return, or exhaust pathways for adjoining spaces except under Sentence 3.3.1.4.(4), as part of an engineered smoke control system, or as supply air for washrooms and similar auxiliary rooms opening directly to the corridor. For an Ontario building converted into apartments, each unit needs independent supply and return ducts.",
+    "commonScenarios": [
+      "Converting a commercial or large residential building into multi-unit apartments with separate HVAC zones.",
+      "Routing washroom exhaust ducts through an enclosed underground parking garage."
+    ],
+    "tips": [
+      "Keep supply and return ductwork completely separate for every residential suite.",
+      "Never use transfer grilles or undercut doors to return air through a public corridor."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.8": {
+    "summary": "Requires outdoor-exhausting ventilation systems to provide interlocked makeup air in sufficient quantity—and tempered in winter when serving occupied spaces—to avoid adverse pressure or combustion issues.",
+    "details": "Whenever mechanical fans exhaust air outdoors, enough makeup air must be supplied so that negative pressure does not impair the exhaust system, other exhaust equipment, or fuel-fired combustion appliances. Makeup-air units must be interlocked with the exhaust fans they serve so both operate together, and any makeup air delivered directly from outdoors to occupied spaces in winter must include heating/tempering means to maintain the indoor design temperature. For example, an Ontario restaurant installing a commercial kitchen exhaust hood or a laundromat with multiple commercial dryers must install a tempered makeup-air unit wired to start automatically whenever the exhaust fan runs, preventing furnace backdrafting and freezing drafts.",
+    "commonScenarios": [
+      "Installing a commercial kitchen exhaust hood, spray booth, or bank of commercial clothes dryers.",
+      "Preventing building depressurization from backdrafting a gas furnace or water heater."
+    ],
+    "tips": [
+      "Interlock makeup-air units electrically with exhaust fans so they always run simultaneously.",
+      "Include heating or tempering equipment on makeup-air units feeding occupied Ontario spaces in winter."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.9": {
+    "summary": "Requires guards on low indoor grilles, weather-shielded accessible exterior screens, intakes at least 0.3 m (about 1 ft) above surfaces, and Table 6.3.2.9 contaminant setbacks.",
+    "details": "Supply, return, and exhaust openings less than 2 m (about 6 ft 7 in) above the floor need grilles blocking a 15 mm (about 5/8 in) sphere, and combustible grilles must meet Article 3.6.5.7. Exterior intakes and exhausts must shield against rain and snow with accessible corrosion-resistant screens having openings at most 15 mm (about 5/8 in) unless icing requires larger openings. Intakes must be at least 0.3 m (about 1 ft) above roofs or grade considering snow accumulation, meet Sentences 6.2.1.2.(2)-(3), and maintain Table 6.3.2.9 setbacks from contaminants: 1.5 m (about 5 ft) from low-traffic driveways/parking; 3.0 m (about 10 ft) from kitchen exhausts or solid-fuel vents; 3.5 m (about 11.5 ft) from sanitary vents; 4.5 m (about 15 ft) from dumpsters/garbage areas or garage entries for 5+ vehicles, auto loading, or drive-in queues; and 7.6 m (about 25 ft) from truck docks, bus parking, high-traffic roads/highways, or evaporative cooling discharges. For an Ontario plaza renovation, verify intake locations against dumpsters, plumbing vents, and parking before cutting walls.",
+    "commonScenarios": [
+      "Locating rooftop or wall fresh-air intakes near parking spaces, dumpsters, or plumbing vents.",
+      "Installing floor-level or low-wall return grilles in a school, daycare, or office."
+    ],
+    "tips": [
+      "Verify all Table 6.3.2.9 distances—from 1.5 m (5 ft) to 7.6 m (25 ft)—before cutting intake openings.",
+      "Mount rooftop intakes well above expected Ontario snow drifts and keep exterior screens accessible for cleaning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.10": {
+    "summary": "Sets rules for independent laundry, washroom, and kitchen exhaust ducts, outdoor discharge, backdraft and condensation control, and minimum 24 L/s (about 51 CFM) fixture exhaust rates.",
+    "details": "Exhaust systems must discharge outdoors (except narrow storage-garage exceptions), prevent wind backdrafts, and manage condensation where conditioned exhaust meets unconditioned spaces; non-mechanical ducts serving separate rooms cannot combine except right below final outdoor delivery for similar occupancies. Laundry-drying exhaust ducts must run directly outdoors using smooth, corrosion-resistant, cleanable ductwork independent of other exhausts; collective dryer venting requires a common duct with one central fan interlocked to dryer operation plus makeup air. Outside self-contained dwelling units, washroom (water closets, urinals, basins, showers, slop sinks) and residential-cooking exhausts must stay independent unless joined at a fan inlet with back-pressure devices or discharged to a continuously exhausted shaft sized for combined capacity times diversity factor. Washrooms require at least 24 L/s (about 51 CFM) per toilet, urinal, shower, or slop sink (dwelling fixtures follow ANSI/ASHRAE 62.1 except per 6.3.1.1.(4)), and food-premises sanitary facilities (excluding wash basins) require mechanical exhaust of at least 24 L/s (about 51 CFM) per listed fixture. For example, an Ontario restaurant restroom with two toilets and one urinal needs at least 72 L/s (about 153 CFM) of mechanical exhaust.",
+    "commonScenarios": [
+      "Sizing exhaust fans for commercial or food-premises washrooms based on fixture counts.",
+      "Venting multiple dryers in a multi-unit laundry room or commercial laundromat."
+    ],
+    "tips": [
+      "Budget at least 24 L/s (about 51 CFM) of exhaust per toilet, urinal, shower, or slop sink in non-dwelling washrooms.",
+      "Keep dryer ducts smooth, cleanable, and separate from washroom or kitchen exhausts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.11": {
+    "summary": "Requires return-air systems to carry the full air supply, meet plenum fire rules, avoid public corridors or exits, and never pull combustion air or flue gases from fuel-fired appliances.",
+    "details": "Return-air systems must comply with Article 3.6.5.8, and any ceiling space used as a return-air plenum must meet Article 3.6.4.3. Public corridors and exits cannot be used as return-air plenums, and the return system must be sized to handle the entire supply airflow. To protect occupants from carbon monoxide and combustion spillage, fan negative pressure on the return side must never disturb a furnace's combustion air supply or draw flue gases out of furnace joints or flue pipes—and return-air inlets are strictly prohibited inside any enclosed room or crawl space that provides combustion air to a fuel-fired appliance. For example, in an Ontario commercial unit or multi-unit utility room containing a gas furnace or water heater, cutting a return grille into the enclosed mechanical room violates this rule and creates a serious carbon monoxide hazard.",
+    "commonScenarios": [
+      "Using a suspended T-bar ceiling void as a return-air plenum in an Ontario office fit-out.",
+      "Placing return-air grilles near an enclosed furnace or gas water-heater utility room."
+    ],
+    "tips": [
+      "Never install a return-air inlet inside an enclosed room or crawl space supplying combustion air.",
+      "Confirm all wiring and piping in a ceiling return plenum comply with Article 3.6.4.3."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.12": {
+    "summary": "Underground air ducts must be built from approved materials, allow interior drainage and clean-out access at every low point, and never connect directly to a sewer.",
+    "details": "In Ontario, any HVAC duct buried below grade—such as supply ducts embedded in a concrete slab-on-grade—must follow ASHRAE and SMACNA standards and HRAI manuals for installation and material selection. Because groundwater, condensation, or spills can collect inside buried ductwork, the system must be built and installed to provide interior drainage from and access to all low points, include a clean-out or pump-out connection at every low point, and never connect directly to a sewer so sewer gases cannot enter the building. For example, a custom home builder pouring a slab-on-grade in Ottawa with under-slab perimeter supply ducts must install accessible clean-out or pump-out ports at the lowest trunk line points rather than tying duct drainage directly into a sanitary drain.",
+    "commonScenarios": [
+      "Installing perimeter heating supply ducts beneath a slab-on-grade concrete floor in a custom home or addition.",
+      "Running underground transfer or air distribution ductwork between a detached mechanical space and a main building."
+    ],
+    "tips": [
+      "Mark every low-point clean-out or pump-out port on the floor plan so it stays accessible after slab finishing.",
+      "Never tie underground duct drainage directly into a sewer line; provide a dedicated clean-out or pump-out connection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.13": {
+    "summary": "Air duct system filters must meet Class 2 fire-test standards under CAN/ULC-S111, and electrostatic filters must automatically shut off power when opened or when a home furnace fan stops.",
+    "details": "All air filters installed in HVAC air duct systems must conform to the requirements for Class 2 air filter units under CAN/ULC-S111, 'Standard Method of Fire Tests for Air Filter Units,' which limits flame spread and smoke generation if fire reaches the filter media. Additionally, when electrostatic-type filters are used, they must be wired so the electrical circuit is automatically de-energized whenever filter access doors are opened to protect anyone servicing the unit; in dwelling units, power must also shut off automatically whenever the furnace circulation fan is not operating. For example, an Ontario homeowner upgrading a gas furnace in Mississauga with an electrostatic air cleaner must ensure the HVAC contractor wires the unit through a door interlock switch and the furnace blower control.",
+    "commonScenarios": [
+      "Replacing or upgrading a residential furnace filter rack with an electrostatic air cleaner.",
+      "Specifying air filter units for a commercial or multi-unit residential air-handling system."
+    ],
+    "tips": [
+      "Check filter packaging or manufacturer specifications for a CAN/ULC-S111 Class 2 rating before installation.",
+      "Test electrostatic filter interlocks by opening the access door and stopping the furnace fan to confirm power cuts off."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.14": {
+    "summary": "When outdoor air around a building site contains contaminants of concern, the mechanical ventilation system must include air-cleaning devices to reduce contaminant levels to ACGIH limits before indoor delivery.",
+    "details": "While Sentence (1) of this article is reserved, Sentence (2) applies whenever contaminants of concern are present in the outdoor air near a building site and ventilation is required under Sentence 6.3.1.1.(1). In those situations, the ventilation system must be designed with air-cleaning devices that reduce contaminant concentrations to the levels permitted in the ACGIH's 'Industrial Ventilation: A Manual of Recommended Practice for Design' before outdoor air is introduced into occupied indoor spaces. For example, a developer building a mixed-use commercial and residential building next to a heavy industrial facility or busy highway corridor in Hamilton must incorporate specialized filtration or gas-phase air-cleaning stages in the makeup air unit if local ambient air contains contaminants above ACGIH limits.",
+    "commonScenarios": [
+      "Designing an outdoor air intake for a building located near an industrial plant, autobody shop, or busy highway.",
+      "Adding specialized air-cleaning equipment to an outdoor makeup air unit on a site with local air-quality contaminants."
+    ],
+    "tips": [
+      "Assess nearby land uses and local air quality early in design to identify any contaminants of concern.",
+      "Have a mechanical engineer verify air-cleaning equipment performance against ACGIH Industrial Ventilation Manual limits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.15": {
+    "summary": "Cooling towers and other evaporative heat rejection systems must prevent water-droplet drift, use corrosion-resistant materials, control Legionella bacteria, include backflow protection, and discharge exhaust safely away from openings.",
+    "details": "Evaporative heat rejection systems—such as cooling towers—must incorporate a drift eliminator with no air bypass, operate at or below the manufacturer's maximum discharge velocity, circulate water continuously through wetted parts during operation, and use non-porous, corrosion-resistant materials compatible with biocides and cleaning agents. Water treatment must follow Section 7.6.2 of ASHRAE Guideline 12 to control Legionella, with drainage, dilution, chemical dosing, Article 7.6.2.1 backflow prevention, Clause 7.4.2.1.(1)(d) drain/blow-down connections, intake screening against vegetation, and access openings, service platforms, fixed ladders, and fall-restraint connections. Except in health care facilities (which follow CAN/CSA-Z317.2), exhaust air must discharge away from the building at least 2.15 m (about 7 ft 1 in) above sidewalks and driveways, 7.6 m (about 25 ft) from outdoor air intakes, and 3 m (about 9 ft 10 in) horizontally or vertically from exterior doors, operable windows, and occupiable outdoor spaces (excluding maintenance spaces). For example, a builder installing a rooftop cooling tower on a Toronto office building must keep its exhaust at least 7.6 m (about 25 ft) from fresh-air intakes and provide a service platform and fall-restraint anchor.",
+    "commonScenarios": [
+      "Installing a rooftop cooling tower or evaporative condenser on a commercial building, condominium, or institutional facility.",
+      "Upgrading water treatment, drift eliminators, and backflow preventers on an existing building's evaporative cooling equipment."
+    ],
+    "tips": [
+      "Verify clearances of 7.6 m (about 25 ft) from air intakes and 3 m (about 9 ft 10 in) from operable windows on roof plans.",
+      "Include ASHRAE Guideline 12 water treatment, Article 7.6.2.1 backflow prevention, and fall-restraint anchors in initial specs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.16": {
+    "summary": "Evaporative coolers, misters, air washers, and humidifiers must follow ASHRAE Guideline 12, prevent stagnant water, use non-porous corrosion-resistant materials, drain properly, and include backflow prevention.",
+    "details": "To prevent disease-causing micro-organisms such as Legionella from multiplying, evaporative air coolers, misters, atomizers, air washers, and humidifiers must be designed per Sections 8 and 9 of ASHRAE Guideline 12. Water must circulate continuously through all normally wetted parts during operation, and both the system and its internal plumbing must prevent water stagnation when shut off. All components—including filters, evaporation media, and sumps—must use corrosion-resistant, non-porous materials; sumps must have auxiliary drains to prevent water overflowing into ductwork and be installed for easy flushing, draining, cleaning, and disinfecting. Where misters, atomizers, or air washers sit inside ductwork, that duct section must also drain unevaporated water and use corrosion-resistant, non-porous materials, while make-up water lines require Article 7.6.2.1 backflow prevention. For example, a commercial contractor installing an in-duct atomizer humidifier in an Ottawa office must build that duct section from non-porous corrosion-resistant metal with proper drainage and a backflow preventer.",
+    "commonScenarios": [
+      "Installing a central in-duct evaporative humidifier, air washer, or misting system in a commercial or institutional HVAC unit.",
+      "Adding an evaporative air cooler or atomizer humidifier to a custom home or multi-unit residential air handler."
+    ],
+    "tips": [
+      "Choose non-porous, corrosion-resistant materials for sumps and any duct section housing misters, atomizers, or air washers.",
+      "Install auxiliary sump drains and Article 7.6.2.1 backflow preventers, and design piping to drain without stagnation when idle."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.17": {
+    "summary": "HVAC fans must not disrupt the draft of fuel-fired appliances or draw gases from boiler or furnace rooms into ductwork, and outdoor units must be rated for outdoor use.",
+    "details": "Fans for heating, ventilating, and air-conditioning systems must be located and installed so their operation does not interfere with the draft needed for safe operation of fuel-fired appliances, and never allows air or gases from a boiler room or furnace room to contaminate air inside the duct system. In addition, any fans and associated air-handling equipment—such as air washers, filters, and heating or cooling units—mounted on a roof or anywhere outside the building must be specifically designed for outdoor use. For example, an Ontario contractor installing a high-capacity air handler near a mechanical room with an atmospherically vented gas boiler must seal return ductwork passing through the boiler room to prevent gas leakage and use a weatherproof outdoor-rated unit for any rooftop fan.",
+    "commonScenarios": [
+      "Installing a high-capacity HVAC fan or air handler near a mechanical room containing a fuel-fired boiler or furnace.",
+      "Mounting rooftop air-handling units, exhaust fans, or packaged heating and cooling units on a commercial building."
+    ],
+    "tips": [
+      "Seal return-air plenums and duct joints inside furnace or boiler rooms so combustion gases cannot enter the airstream.",
+      "Confirm outdoor-use equipment ratings on spec sheets before mounting any fan or air handler on a roof or exterior wall."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.18": {
+    "summary": "Flexible vibration isolation connectors used in air duct systems must comply with the fire and material requirements of Article 3.6.5.2.",
+    "details": "To keep fan and equipment vibration from travelling through rigid sheet-metal ductwork, builders install flexible vibration isolation connectors between air-handling units and ducts. Under Article 6.3.2.18, all vibration isolation connectors in Part 6 air duct systems must meet the specific material, length, and fire-safety requirements of Article 3.6.5.2. For example, an HVAC contractor connecting a commercial air handler or rooftop unit to sheet-metal plenums in an Ontario building cannot use an unrated fabric sleeve—the connector must be a compliant product meeting Article 3.6.5.2.",
+    "commonScenarios": [
+      "Connecting a furnace, air handler, or rooftop unit to sheet-metal supply and return plenums using flexible collars.",
+      "Replacing worn fabric vibration connectors during an HVAC retrofit in a commercial or multi-unit building."
+    ],
+    "tips": [
+      "Check Article 3.6.5.2 for exact material, flame-spread, and connector-length requirements before purchasing flexible duct collars.",
+      "Keep product cut sheets showing Article 3.6.5.2 compliance on site for the building inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.19": {
+    "summary": "Tape used to seal joints in air ducts, plenums, and other air duct system components must comply with Article 3.6.5.3.",
+    "details": "Standard cloth utility tape dries out, peels, and fails fire-safety tests, so it cannot be used on HVAC ductwork. Article 6.3.2.19 requires any tape used to seal joints in air ducts, plenums, or other parts of air duct systems to comply with Article 3.6.5.3, which sets fire-performance and listing requirements for duct sealing tapes. For example, a contractor sealing sheet-metal trunk joints and take-offs in an Ontario commercial fit-out must use listed duct tape meeting Article 3.6.5.3 rather than general-purpose hardware store cloth tape.",
+    "commonScenarios": [
+      "Sealing seams and take-off joints on sheet-metal supply and return ductwork and plenums.",
+      "Inspecting existing HVAC ductwork during a renovation where non-compliant cloth tape is failing."
+    ],
+    "tips": [
+      "Use only duct tape clearly labeled as meeting the standard referenced in Article 3.6.5.3.",
+      "Avoid cloth-backed utility tape on any heating or ventilation duct joint, as it will fail inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.2.6A": {
+    "summary": "Sets construction, stiffening, joint, hanger, fire-stopping, slab-duct, and condensation-insulation rules for air ducts and plenums.",
+    "details": "Rectangular duct and plenum panels wider than 300 mm (about 12 in) must be shaped for stiffness, rectangular connections must use S and drive cleats, and round duct joints must fit tightly with at least a 25 mm (about 1 in) lap. Ducts must hang on metal hangers, straps, lugs, or brackets—wooden brackets are permitted only where zero clearance is allowed—trunk supply ducts cannot be nailed directly to wood members, and branch ducts must be supported to prevent sagging. Gaps around heating supply ducts in walls or floors must be fire-stopped at each end with noncombustible material, ducts in or beneath concrete slabs-on-ground must be watertight and resistant to corrosion, decay, and mildew, and supply or return ducts exposed to unheated spaces or outside insulated exterior walls must be insulated against condensation. For example, an Ontario builder routing a return duct through an unheated garage must insulate it to stop moisture from condensing.",
+    "commonScenarios": [
+      "Fabricating and hanging rectangular trunk ducts and round branches in a commercial ceiling.",
+      "Installing ductwork under a concrete slab-on-ground or through an unheated garage or attic."
+    ],
+    "tips": [
+      "Cross-break rectangular panels over 300 mm (about 12 in) wide and lap round joints at least 25 mm (about 1 in).",
+      "Never nail trunk ducts directly to joists, and pack noncombustible fire-stopping at wall and floor penetrations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.3.1": {
+    "summary": "Combustion products from oil-, gas-, and solid-fuel appliances must follow Article 6.2.1.5 venting standards (or Articles 6.3.3.2–6.3.3.3), while other combustion vents must maintain strict clearances from openings and walkways.",
+    "details": "Except for masonry/concrete chimneys (Article 6.3.3.2) and metal smoke stacks (Article 6.3.3.3), combustion exhaust from oil-, gas-, and solid-fuel-burning appliances must be vented per the applicable appliance installation standards listed in Article 6.2.1.5. For any other vented products of combustion not covered by Article 6.2.1.5, exhaust must discharge away from the building so it cannot re-enter, terminating at least 2.15 m (about 7 ft 1 in) above sidewalks and driveways, 3 m (about 9 ft 10 in) from outdoor air intakes, and 3 m (about 9 ft 10 in) horizontally or vertically from doors, operable windows, and occupiable outdoor spaces (excluding maintenance spaces). For example, a builder installing specialized combustion equipment in London, Ontario not governed by Article 6.2.1.5 cannot terminate the exhaust vent less than 2.15 m (about 7 ft 1 in) above a driveway or within 3 m (about 9 ft 10 in) of an operable window.",
+    "commonScenarios": [
+      "Locating side-wall or roof exhaust terminations for fuel-burning equipment near windows, doors, or balconies.",
+      "Planning combustion vent clearances above a driveway, walkway, or fresh-air intake on a commercial build."
+    ],
+    "tips": [
+      "Check the applicable appliance standard in Article 6.2.1.5 first, as it governs standard oil, gas, and solid-fuel installations.",
+      "Keep other combustion vents 2.15 m (about 7 ft 1 in) above driveways and 3 m (about 9 ft 10 in) from air intakes and openings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.3.2": {
+    "summary": "Rectangular masonry or concrete chimneys up to 12 m (about 39 ft 4 in) tall serving fireplaces or appliances up to 120 kW (about 409,500 BTU/h) follow Part 9; larger ones must follow NFPA 211.",
+    "details": "Article 6.3.3.2 sets a threshold between residential-scale Part 9 chimney rules and commercial NFPA 211 engineering requirements. Rectangular masonry or concrete chimneys that are not more than 12 m (about 39 ft 4 in) in height must conform to Part 9 if they serve fireplaces or appliances with a combined total rated heat output of 120 kW (about 409,500 BTU/h) or less. Any other masonry or concrete chimney—such as a non-rectangular chimney, one taller than 12 m (about 39 ft 4 in), or one serving appliances exceeding 120 kW (about 409,500 BTU/h) combined output—must be designed and installed to NFPA 211, 'Standard for Chimneys, Fireplaces, Vents and Solid Fuel-Burning Appliances.' For example, a rectangular brick chimney under 12 m (about 39 ft 4 in) for an Ontario home fireplace follows Part 9, whereas a taller concrete chimney over 12 m (about 39 ft 4 in) serving a commercial boiler plant exceeding 120 kW (about 409,500 BTU/h) must meet NFPA 211.",
+    "commonScenarios": [
+      "Building a rectangular brick or concrete chimney for a residential fireplace or small heating appliance.",
+      "Designing a tall commercial masonry chimney for high-output boilers or multi-storey buildings."
+    ],
+    "tips": [
+      "Total the rated heat output of all connected appliances to check whether they exceed 120 kW (about 409,500 BTU/h).",
+      "Verify chimney height and shape early; anything over 12 m (about 39 ft 4 in) or non-rectangular triggers NFPA 211."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.3.3": {
+    "summary": "Single-wall metal smoke stacks must be designed and installed in conformance with NFPA 211.",
+    "details": "Because single-wall metal smoke stacks lack the built-in insulation and shielding of factory-built double-wall chimneys, their exterior surfaces run much hotter and require engineered clearances and structural support. Article 6.3.3.3 requires every single-wall metal smoke stack to be designed and installed in accordance with NFPA 211, 'Standard for Chimneys, Fireplaces, Vents and Solid Fuel-Burning Appliances.' For example, an industrial workshop or commercial boiler plant in Windsor installing an uninsulated steel flue stack through a roof or exterior wall cannot rely on residential venting rules and must follow NFPA 211 clearance, thimble, and bracing requirements.",
+    "commonScenarios": [
+      "Installing an uninsulated single-wall steel smoke stack for a commercial boiler, kiln, or industrial heater.",
+      "Replacing a corroded single-wall metal flue stack on an existing commercial or industrial building."
+    ],
+    "tips": [
+      "Review NFPA 211 clearance-to-combustibles and roof-penetration thimble rules before routing any single-wall metal stack.",
+      "Consider listed insulated chimneys where tight framing clearances make single-wall NFPA 211 stacks impractical."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.3.4": {
+    "summary": "When a chimney has an access ladder, the rungs must be steel or bronze built into the chimney wall, with external rungs starting at least 2.5 m (about 8 ft 2 in) above ground.",
+    "details": "When an access ladder is provided on a chimney for inspection or maintenance, Article 6.3.3.4 mandates durable, fire-safe construction and basic climbing security. The ladder must consist of steel or bronze rungs permanently built into the walls of the chimney rather than bolted on loosely or made of combustible materials, and any rungs on external ladders must begin at least 2.5 m (about 8 ft 2 in) above ground level to deter unauthorized climbing. For example, a mason building a commercial brick chimney with maintenance rungs in Kingston must embed steel or bronze rungs directly into the masonry courses and leave the bottom 2.5 m (about 8 ft 2 in) clear so technicians reach the first rung with a portable ladder.",
+    "commonScenarios": [
+      "Constructing a tall masonry or concrete chimney with built-in exterior maintenance rungs on a commercial facility.",
+      "Inspecting an existing commercial chimney ladder where rungs start too close to grade."
+    ],
+    "tips": [
+      "Embed steel or bronze rungs directly into the chimney wall structure during construction rather than retrofitting anchors later.",
+      "Keep the lowest external rung at least 2.5 m (about 8 ft 2 in) above finished ground level to prevent unauthorized access."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.4.1": {
+    "summary": "Subsection 6.3.4 applies to laboratories where dangerous goods—including flammable or combustible liquids—are used in quantities or ways that create a fire or explosion hazard.",
+    "details": "Article 6.3.4.1 defines the scope of the Building Code's special laboratory ventilation requirements. Subsection 6.3.4 applies whenever normal laboratory operations involve dangerous goods, including flammable liquids and combustible liquids, in quantities or in a manner (such as heating, spraying, or open handling) that creates a fire or explosion hazard. Labs that handle only non-hazardous materials or tiny quantities below hazard thresholds do not trigger these special rules, though normal ventilation requirements still apply. For example, a university chemistry lab or commercial testing facility in Waterloo working with volatile flammable solvents must follow Subsection 6.3.4 continuous exhaust, monitoring, and Fire Code maintenance rules.",
+    "commonScenarios": [
+      "Designing HVAC systems for a university chemistry lab, pharmaceutical R&D space, or industrial testing laboratory.",
+      "Converting a commercial tenant suite into a lab that uses flammable or combustible liquids."
+    ],
+    "tips": [
+      "Review chemical types, quantities, and procedures early with a fire-protection engineer to determine if Subsection 6.3.4 applies.",
+      "Budget early for dedicated exhaust, airflow alarms, and Ontario Fire Code compliance whenever flammable liquids are handled."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.4.2": {
+    "summary": "Hazardous laboratories require continuous mechanical ventilation that exhausts dangerous vapours and particles outdoors without recirculation, includes operation and malfunction alarms, and meets Ontario Fire Code maintenance rules.",
+    "details": "Any laboratory covered by Subsection 6.3.4 must have continuous mechanical ventilation designed so that dangerous goods vapours and particles do not accumulate in the lab, cannot migrate to other parts of the building, do not accumulate inside the ventilation system, are exhausted directly outdoors, and are never returned to the building. The system must also include monitoring devices that indicate when the system is operating and sound an alarm if it malfunctions, and must be maintained in conformance with Section 4.12 of the Ontario Fire Code (made under the Fire Protection and Prevention Act, 1997). For example, a Brampton industrial testing lab handling flammable solvents must install a 100% outdoor-exhaust ventilation system equipped with airflow sensors connected to an audible malfunction alarm.",
+    "commonScenarios": [
+      "Designing a 100% once-through exhaust and makeup air system for a chemical or solvent-testing laboratory.",
+      "Upgrading an existing laboratory's exhaust fan controls to add operation indicators and failure alarms."
+    ],
+    "tips": [
+      "Keep hazardous lab exhaust completely separate from general building HVAC and never recirculate lab air.",
+      "Install airflow or pressure sensors that trigger an audible alarm immediately if the exhaust fan malfunctions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.4.3": {
+    "summary": "Exhaust ventilation for a power-ventilated dangerous-goods enclosure must meet NFPA 91, run continuously outdoors without recirculating air, and have clearly labelled outside emergency shutoff switches.",
+    "details": "When a power-ventilated enclosure (covered under Article 6.3.4.2A) handles dangerous goods vapours or particles, its exhaust system must conform to NFPA 91 (Standard for Exhaust Systems for Air Conveying of Vapors, Gases, Mists, and Particulate Solids). It must run continuously at an air velocity high enough to stop combustible or reactive deposits from building up inside the enclosure or ducts, keep vapours and particles confined to the work zone, and discharge all exhaust outdoors without returning any air back into the building. For example, an Ontario woodworking or chemical-mixing shop installing a ventilated spray or mixing enclosure must wire clearly marked emergency control switches outside the enclosure where workers can reach them immediately.",
+    "commonScenarios": [
+      "Installing an enclosed solvent-mixing or chemical-dispensing booth in a commercial workshop.",
+      "Exhausting reactive process dust or fumes from a laboratory hood in an Ontario industrial facility.",
+      "Upgrading an existing ventilated hazardous-materials cabinet and its outdoor exhaust ductwork."
+    ],
+    "tips": [
+      "Mount well-labelled exhaust shutoff switches just outside the enclosure along a clear exit path.",
+      "Never tie dangerous-goods enclosure exhaust into general building return-air ductwork.",
+      "Follow NFPA 91 sizing and airflow design so residues cannot settle inside the ducts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.4.4": {
+    "summary": "Power-ventilated dangerous-goods enclosures and their ducts must be built of chemically compatible noncombustible materials with maintenance access doors, unless corrosive materials require rated combustibles or fire suppression.",
+    "details": "A power-ventilated enclosure (Article 6.3.4.2A) and its exhaust ducts must normally use noncombustible materials that resist chemical attack from the dangerous vapours or particles being exhausted, and include access doors so fans and ducts can be inspected and cleaned. Combustible materials are allowed only when the corrosive or reactive properties of the dangerous goods require them, provided those materials have a flame-spread rating of 25 or less. A flame-spread rating above 25 is permitted only if an automatic fire suppression system is installed inside both the enclosure and its exhaust duct system. For instance, an Ontario plating or lab facility exhausting corrosive acid fumes can use specialized plastic ductwork rated at 25 or less—or add internal duct sprinklers if the material exceeds 25.",
+    "commonScenarios": [
+      "Building an acid-fume exhaust hood and duct run where bare steel would rapidly corrode.",
+      "Using fire-retardant polymer ducts with a flame-spread rating of 25 or less for reactive vapours.",
+      "Adding internal fire suppression inside a specialized plastic fume hood and exhaust duct."
+    ],
+    "tips": [
+      "Verify chemical compatibility and obtain flame-spread test documentation before ordering non-metallic ducts.",
+      "Include gasketed inspection doors near fans, elbows, and low points for routine cleaning.",
+      "If using plastics rated over 25 flame spread, design automatic suppression inside both enclosure and ducts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.3.4.2A": {
+    "summary": "Any power-ventilated enclosure required by the Ontario Fire Code must be designed and built to conform to OBC Articles 6.3.4.3 and 6.2.4.4.",
+    "details": "When the Ontario Fire Code (made under the Fire Protection and Prevention Act, 1997) requires a power-ventilated enclosure—such as a specialized lab fume hood, ventilated chemical storage cabinet, or hazardous dispensing booth—its physical design and construction must meet Ontario Building Code standards. Specifically, Article 6.3.4.2A requires the enclosure to conform to both Article 6.3.4.3 (laboratory exhaust enclosure rules) and Article 6.2.4.4 (duct and exhaust system construction requirements). For example, a Mississauga biotech lab installing a Fire Code-mandated solvent dispensing enclosure must ensure the enclosure design and its dedicated exhaust ductwork satisfy Articles 6.3.4.3 and 6.2.4.4.",
+    "commonScenarios": [
+      "Installing a ventilated chemical storage cabinet or laboratory fume hood mandated by the Ontario Fire Code.",
+      "Adding a power-ventilated dispensing enclosure for flammable liquids inside a commercial testing lab."
+    ],
+    "tips": [
+      "Cross-check Ontario Fire Code enclosure requirements against OBC Articles 6.3.4.3 and 6.2.4.4 before purchasing equipment.",
+      "Verify that exhaust ductwork, construction materials, and termination details meet both referenced OBC articles."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "2.4.1.1": {
+    "summary": "Heating, ventilating, and air-conditioning (HVAC) systems in farm buildings must generally follow Part 6 of the Code, except for four specific Part 6 provisions.",
+    "details": "Article 2.4.1.1 connects farm building mechanical systems to the main HVAC rules in Part 6 of the Ontario Building Code. Unless another rule in Section 2.4 states otherwise, furnaces, ventilation fans, ductwork, and air-conditioning equipment in barns, greenhouses, and agricultural buildings must meet Part 6 requirements. However, Sentence (2) exempts farm buildings from four specific Part 6 provisions: Articles 6.3.1.3 and 6.4.1.1, and Sentences 6.3.2.8.(3) and 6.3.2.10.(13). For example, an Ontario contractor installing unit heaters and exhaust fans in a farm workshop or livestock barn must follow Part 6 installation and safety standards, while applying the listed exemptions and any specialized Section 2.4 farm ventilation rules.",
+    "commonScenarios": [
+      "Installing heaters, ductwork, and exhaust fans in a new livestock barn or farm machinery shop.",
+      "Determining which Part 6 mechanical code provisions apply to an agricultural processing building."
+    ],
+    "tips": [
+      "Review both Part 6 and Section 2.4 before selecting HVAC equipment for an agricultural permit application.",
+      "Note the four exempt Part 6 references so you do not over-specify unnecessary components on farm plans."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.4.2.1": {
+    "summary": "Farm building ventilation systems must supply outdoor air in accordance with good engineering practice (Article 6.2.1.1), unless the building is an exempt Group G, Division 4 occupancy.",
+    "details": "Article 2.4.2.1 establishes the baseline ventilation requirement for farm buildings: mechanical or natural ventilation systems must supply outdoor air at rates matching good engineering practice as described in Article 6.2.1.1. However, Sentence (2) waives this general rule for farm buildings containing a Group G, Division 4 major occupancy, unless a more specific rule elsewhere in Subsection 2.4.2 applies (such as rules for silos, grain bins, or below-floor liquid manure storage). In practice, an Ontario builder constructing an enclosed livestock barn must size outdoor air intake rates to recognized agricultural engineering standards, whereas a Group G, Division 4 farm building may not need those rates unless specific hazardous storage rules are triggered.",
+    "commonScenarios": [
+      "Sizing fresh-air intakes and exhaust fans for an enclosed dairy, swine, or poultry barn.",
+      "Confirming whether a Group G, Division 4 farm storage building needs engineered outdoor air supply."
+    ],
+    "tips": [
+      "Check your building's Group G division classification first—Division 4 has an exemption, though special storage rules still apply.",
+      "Document the engineering standard used (under Article 6.2.1.1) on permit drawings for ventilated livestock barns."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.4.2.2": {
+    "summary": "Fuel-fired appliances in Group G, Division 3 greenhouses need separate combustion air and flue systems, unless they are CSA B149.1-compliant CO₂ enrichment generators.",
+    "details": "Under Article 2.4.2.2, any fuel-fired heater, boiler, or appliance installed inside a Group G, Division 3 greenhouse must have dedicated, separate combustion air intake and exhaust flue systems so combustion gases do not mix with greenhouse air or starve the burner of oxygen. The only exception is a fuel-fired appliance specifically designed to generate carbon dioxide (CO₂) to enrich the greenhouse atmosphere, provided it conforms to CSA B149.1 (Natural gas and propane installation code). For example, an Ontario greenhouse operator installing a standard propane unit heater must run separate outdoor combustion air and flue venting, whereas a certified CSA B149.1 CO₂ generator can enrich the indoor growing space directly.",
+    "commonScenarios": [
+      "Installing natural gas or propane boilers and unit heaters in a commercial greenhouse.",
+      "Adding dedicated carbon dioxide generators inside a tomato or cucumber greenhouse to boost yields."
+    ],
+    "tips": [
+      "Never use unvented space heaters in a greenhouse unless they are purpose-built CO₂ generators certified to CSA B149.1.",
+      "Run separate outdoor combustion air ducts and flues for all standard greenhouse furnaces and boilers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.4.2.3": {
+    "summary": "Controlled-atmosphere storage rooms with oxygen below 19.5% or above 23% need warning signs and must be ventilated to 19.5%–23% oxygen before anyone enters.",
+    "details": "Article 2.4.2.3 governs controlled-atmosphere (CA) storage rooms—commonly used on Ontario fruit farms to keep apples or produce fresh—whenever the storage atmosphere has less than 19.5% or more than 23% oxygen by volume. While sealed during a storage period, the room is exempt from the outdoor air ventilation rates in Sentence 2.4.2.1.(1). However, before anyone enters after a storage period, and throughout any accessible period between batches, the ventilation system must supply outdoor air per Sentence 2.4.2.1.(1) and restore oxygen levels strictly between 19.5% and 23% by volume. Every entrance must also display a warning sign conforming to Sentence 2.14.2.1.(5) of Division B of the 2020 National Fire Code of Canada.",
+    "commonScenarios": [
+      "Building or retrofitting low-oxygen controlled-atmosphere cold storage rooms at an Ontario apple orchard.",
+      "Purging a sealed CA fruit storage room with fresh outdoor air before harvest unloading."
+    ],
+    "tips": [
+      "Post compliant National Fire Code warning signs on every door before commissioning a CA storage room.",
+      "Verify oxygen levels are between 19.5% and 23% before anyone enters after a sealed storage cycle."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.4.2.4": {
+    "summary": "Feed rooms attached to silos or grain bins require isolated floor-level exhaust at 3 air changes/hour; enclosed horizontal silos need 1% upper and 1% floor vent openings.",
+    "details": "Article 2.4.2.4 addresses dangerous gases that can settle from silos and grain bins. When an enclosed tower silo, horizontal silo, or grain storage bin connects to an adjacent feed room, a mechanical exhaust fan must draw air from the lowest floor level of that feed room directly outdoors at least 3 air changes per hour, and the building's ventilation system must prevent air from flowing from the feed room into any other part of the farm building. Separately, enclosed horizontal silos must have natural ventilation openings equal to at least 1% of the silo's floor area at floor level, plus another 1% at roof or eave level (via a continuous ridge opening, both gable ends, or both eaves). For example, a 200 m² (about 2,153 sq ft) enclosed horizontal silo needs at least 2 m² (about 21.5 sq ft) of vent openings at floor level and 2 m² (about 21.5 sq ft) at the roof or eaves.",
+    "commonScenarios": [
+      "Connecting a new tower silo or grain bin chute directly into a dairy barn feed room.",
+      "Constructing an enclosed roofed horizontal bunker silo requiring passive top and bottom ventilation."
+    ],
+    "tips": [
+      "Place the feed-room exhaust intake right near the floor, where heavier silo gases tend to collect.",
+      "Keep the feed room under negative pressure relative to adjacent barn areas so gases cannot migrate."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.4.2.5": {
+    "summary": "Livestock barns with below-floor liquid manure storage must supply outdoor air at least 2 air changes/hour while keeping flammable and toxic gases below safe limits.",
+    "details": "Article 2.4.2.5 protects livestock and farm workers from hazardous gases rising from below-floor liquid manure pits. Any livestock building with under-floor liquid manure storage must have a ventilation system supplying outdoor air at a rate of at least 2 air changes per hour. Furthermore, the airflow must be sufficient to keep flammable gases at or below 25% of their lower explosive limit (LEL) and keep toxic gases within the limits permitted in the ACGIH's 'Industrial Ventilation: A Manual of Recommended Practice for Design.' For example, an Ontario swine barn built over a slatted-floor concrete pit must maintain at least 2 air changes per hour of fresh outdoor air—and increase ventilation as needed during pit agitation—to stay safely below gas thresholds.",
+    "commonScenarios": [
+      "Designing a slatted-floor hog or dairy barn built directly over a concrete liquid manure pit.",
+      "Upgrading pit-fan ventilation in an existing livestock barn with under-floor manure storage."
+    ],
+    "tips": [
+      "Size minimum continuous ventilation for at least 2 air changes per hour, even in the coldest winter weather.",
+      "Check ACGIH toxic gas limits as well as the 25% LEL cap when designing pit-exhaust airflows."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.4.3.1": {
+    "summary": "Fuel-fired heating appliances in farm buildings must be positioned and separated from the rest of the building in accordance with Article 2.2.1.9.",
+    "details": "Article 2.4.3.1 directs builders and designers to Article 2.2.1.9 for all rules governing where fuel-fired heating appliances—such as furnaces, boilers, and unit heaters—may be placed inside a farm building and how they must be separated from the remainder of the building. Because barns and agricultural buildings often contain combustible dust, hay, bedding, or flammable gases, proper separation is critical for preventing fires. For example, an Ontario farmer installing a propane-fired boiler to heat a barn or milkhouse must check Article 2.2.1.9 during permit design to verify required separation and placement rules before mounting the unit.",
+    "commonScenarios": [
+      "Installing a wood, oil, propane, or natural gas furnace inside a livestock barn or hay shed.",
+      "Planning a dedicated mechanical or boiler room inside a multi-purpose farm building."
+    ],
+    "tips": [
+      "Always check Article 2.2.1.9 before locating a fuel-fired heater near dusty feed, bedding, or storage zones.",
+      "Show the exact heater location and required separation details on your building permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

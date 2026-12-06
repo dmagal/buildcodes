@@ -1,0 +1,886 @@
+{
+  "2.2.1.1": {
+    "summary": "Farm portions of a building follow Group G classifications, while any non-agricultural portions must be classified under Table 3.1.2.1 and meet Part 3 rules.",
+    "details": "This article addresses mixed-use farm buildings. Every farm building or section containing an agricultural occupancy is classified under Subsection 2.1.4 (Group G, Divisions 1 to 4). However, any portion of the building that does not house a Group G occupancy—such as a public farm store, commercial office, or residential suite—must be classified according to Table 3.1.2.1 and must comply with Part 3 of Division B instead of Part 2. For example, if an Ontario winery or farmstead includes a 150 m² (about 1,615 sq ft) public tasting room or retail shop attached to an agricultural storage barn, the retail shop is classified as Group E mercantile and built to Part 3 standards.",
+    "commonScenarios": [
+      "Attaching a public farm store or office space to an agricultural storage barn.",
+      "Including a commercial food-processing kitchen inside a farm building."
+    ],
+    "tips": [
+      "Clearly label Group G agricultural zones and Part 3 non-agricultural zones on your floor plans.",
+      "Review Part 3 exit, washroom, and accessibility requirements for any non-Group G portion of the building."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.2": {
+    "summary": "High-hazard or unmanned farm occupancies (Group G, Div 1 or 4) cannot share a building with Group A, B, or C occupancies, and Div 2 or 3 cannot share with Group A Div 1/3 or Group B.",
+    "details": "To protect occupants from agricultural fire and hazard risks, certain occupancy combinations are strictly prohibited in the same building. Buildings with a Group G, Division 1 (high-hazard) or Division 4 (unmanned) major occupancy are forbidden from containing any Group A (assembly), Group B (care/detention), or Group C (residential) occupancy. Buildings with a Group G, Division 2 (general agricultural) or Division 3 (greenhouse) major occupancy cannot contain a Group A, Division 1 or 3 assembly occupancy or any Group B occupancy. For example, an Ontario farm owner cannot build an apartment (Group C) inside a high-hazard Group G, Division 1 grain facility or an unmanned Division 4 silo building.",
+    "commonScenarios": [
+      "Planning an upstairs farmhand apartment (Group C) above a machinery barn or high-hazard agricultural building.",
+      "Wanting to host large public assembly events (Group A) inside an active greenhouse or barn."
+    ],
+    "tips": [
+      "Check occupancy compatibility before combining residential, assembly, or care spaces with any Group G building.",
+      "Consider constructing a separate detached building—or a code-compliant 4-hour firewall—where prohibited combinations are desired."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.3": {
+    "summary": "A minor occupancy making up 10% or less of a storey's floor area need not be treated as a major occupancy for Subsection 2.2.2, except Group F Div 1 or Group G Div 1.",
+    "details": "Small secondary uses on a farm storey do not automatically trigger major-occupancy construction rules under Subsection 2.2.2. If the combined floor area of all occupancies in a particular Group or Division is not more than 10% of the total floor area of the storey where they sit, they do not need to be treated as major occupancies for Subsection 2.2.2—provided they are not high-hazard industrial (Group F, Division 1) or high-hazard agricultural (Group G, Division 1) occupancies. For example, in a 1,000 m² (about 10,764 sq ft) single-storey Group G, Division 2 equipment barn in Ontario, an 80 m² (about 861 sq ft) farm office (8% of the storey) does not have to be treated as a separate major occupancy under Subsection 2.2.2.",
+    "commonScenarios": [
+      "Including a small farm office or break room within a large single-storey barn.",
+      "Determining whether a small high-hazard chemical storage area qualifies for the 10% exemption (it does not)."
+    ],
+    "tips": [
+      "Verify that the combined area of all spaces in the same occupancy Group/Division stays at or below 10% of that storey's floor area.",
+      "Never apply the 10% exception to Group F, Division 1 or Group G, Division 1 high-hazard occupancies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.4": {
+    "summary": "Adjoining major occupancies must be separated by fire separations rated per Table 2.2.1.4; stacked occupancies use the lower occupancy's rating, and non-major occupancies are capped at 1 hour.",
+    "details": "Where different occupancies meet inside a farm building, fire-rated walls or floors are required to slow fire spread. Major occupancies must be separated from adjoining major occupancies by fire separations meeting the fire-resistance ratings in Table 2.2.1.4 of the official Ontario Building Code. If one major occupancy sits directly above another, the floor assembly between them must meet the fire-resistance rating required for the lower major occupancy. For occupancies that are not major occupancies (such as small accessory rooms under the 10% rule), they still require separation from adjoining different Groups or Divisions per Table 2.2.1.4, except the required fire-resistance rating never needs to exceed 1 hour. For example, an Ontario builder placing a small farm office next to a Group G, Division 2 barn needs only up to a 1-hour fire separation if the office is not a major occupancy, and must consult official Table 2.2.1.4 for exact major-to-major ratings.",
+    "commonScenarios": [
+      "Separating a retail farm market from an adjoining agricultural storage area.",
+      "Determining the required floor fire-resistance rating when one occupancy is built over another."
+    ],
+    "tips": [
+      "Consult the complete official Table 2.2.1.4 in the OBC for the exact rating between your specific adjoining occupancy Groups.",
+      "Check the lower occupancy's requirements first when designing a fire-rated floor assembly between stacked occupancies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.5": {
+    "summary": "Required fire separations must be built as continuous walls, partitions, or floor assemblies with the specified rating, and any openings must have approved closures.",
+    "details": "A fire separation only works if fire and smoke cannot bypass it through gaps or unprotected doorways. Any wall, partition, or floor assembly required to act as a fire separation must be built as a continuous element with the required fire-resistance rating. Where doors, windows, hatches, or ducts pass through the separation, those openings must be protected with fire-rated closures, shafts, or other approved protection conforming to Part 3 Articles 3.1.8.3 to 3.1.8.19. For example, when an Ontario contractor builds a 1-hour fire-rated wall between a farm machinery repair room and a livestock barn, the drywall or masonry must run continuously up to the underside of the roof or floor deck, and the connecting pass-through door must be a listed fire-rated, self-closing door assembly.",
+    "commonScenarios": [
+      "Installing a doorway or service window through a required fire-rated barn partition.",
+      "Stopping a fire-rated wall at a suspended ceiling instead of continuing it to the roof deck."
+    ],
+    "tips": [
+      "Extend fire-rated walls all the way to the underside of the floor or roof assembly above to maintain continuity.",
+      "Order listed fire-rated doors, frames, and self-closing hardware specified under Articles 3.1.8.3 to 3.1.8.19 for every opening."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.6": {
+    "summary": "Pipes, cables, ducts, and other penetrations passing through a fire separation or fire-rated membrane must be firestopped in accordance with Part 3 Articles 3.1.9.1 to 3.1.9.4.",
+    "details": "Every hole cut through a fire-rated wall, floor, or ceiling membrane for electrical conduit, plumbing pipes, ventilation ducts, or wiring creates a path for fire spread unless properly sealed. Article 2.2.1.6 requires all penetrations of a fire separation or fire-rated assembly membrane to comply with the firestopping and penetration rules in Articles 3.1.9.1 to 3.1.9.4 of Division B. For example, if an electrician runs PVC conduit and water lines through a fire-rated wall separating a crop-drying room from an Ontario barn's main storage bay, each penetration must be sealed with a tested, ULC-listed firestop system rather than ordinary expanding foam.",
+    "commonScenarios": [
+      "Running electrical cables, water lines, or ventilation ducts through a fire-rated service room wall.",
+      "Recessing electrical boxes or light fixtures into a fire-rated ceiling membrane."
+    ],
+    "tips": [
+      "Use only ULC-listed firestop assemblies tested for your specific pipe, cable, and wall material—never standard polyurethane foam.",
+      "Keep firestop product datasheets on site for the municipal building inspector during rough-in inspections."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.7": {
+    "summary": "Firewalls separating Group G Div 1 buildings or prohibited occupancy combinations must be noncombustible with at least a 4-hour rating and meet Part 3 firewall rules.",
+    "details": "When a firewall is used to divide a farm structure into separate buildings under the Code, it must meet heavy-duty noncombustible standards. A firewall that separates a building or floor area containing a Group G, Division 1 (high-hazard) major occupancy, or that separates a Group G major occupancy from an occupancy prohibited by Article 2.2.1.2, must be constructed of noncombustible materials (such as concrete or masonry) with a fire-resistance rating of at least 4 hours. All firewalls must also meet the structural independence, parapet, and continuity rules in Articles 3.1.10.1, 3.1.10.3 to 3.1.10.7, and Sentence 3.1.10.2.(3). For example, an Ontario farmstead wanting a Group C residence attached to a Group G, Division 1 structure would need a 4-hour noncombustible firewall meeting Part 3 structural separation rules.",
+    "commonScenarios": [
+      "Subdividing a large high-hazard Group G, Division 1 facility to create separate Code buildings.",
+      "Using a firewall to legally separate a Group G occupancy from an otherwise prohibited Group A, B, or C occupancy."
+    ],
+    "tips": [
+      "Confirm structural stability and parapet requirements in Articles 3.1.10.1 to 3.1.10.7—a firewall must stand even if one side collapses.",
+      "Avoid combustible framing inside or penetrating through any required 4-hour noncombustible firewall."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.8": {
+    "summary": "Concealed spaces in walls, floors, and roofs must be compartmentalized with fire blocks—tested to 15 minutes or built from specified steel, drywall, wood panel, or lumber.",
+    "details": "Fire blocks stop flames from racing unseen inside stud bays, ceilings, and attics. Concealed spaces in interior walls, ceilings, and crawl spaces must be blocked off from concealed spaces in exterior walls and attic/roof spaces. Concealed wall and partition spaces must be divided into compartments no larger than 3 m (about 9 ft 10 in.) high by 20 m (about 65 ft 7 in.) long, while unsprinklered horizontal concealed floor or roof spaces of combustible construction must be divided into areas no larger than 900 m² (about 9,688 sq ft). Fire blocks must stay in place for at least 15 minutes under CAN/ULC-S101 fire testing, or be built without testing using at least: 0.38 mm (0.015 in.) sheet steel; 12.7 mm (1/2 in.) gypsum board; 12.5 mm (about 1/2 in.) plywood, OSB, or waferboard with backed joints; two staggered layers of 19 mm (3/4 in.) lumber; or solid 38 mm (1.5 in.) lumber. For example, in a 40 m (about 131 ft) long Ontario pole barn with framed interior partitions, builders must install 38 mm (1.5 in.) lumber blocking at least every 20 m (about 65 ft 7 in.) horizontally and every 3 m (about 9 ft 10 in.) vertically.",
+    "commonScenarios": [
+      "Framing long stud walls or furred-out spaces in a large barn exceeding 20 m (about 65 ft 7 in.) in length.",
+      "Dividing a large unsprinklered combustible attic or ceiling plenum exceeding 900 m² (about 9,688 sq ft)."
+    ],
+    "tips": [
+      "Use standard 38 mm (1.5 in.) framing lumber or 12.7 mm (1/2 in.) drywall strips so you do not need CAN/ULC-S101 fire testing.",
+      "Inspect all attic-to-wall intersections before insulation goes in to verify concealed paths are tightly fire-blocked."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.9": {
+    "summary": "Fuel-fired appliances, incinerators, crop-drying rooms, machinery repair bays, and dangerous goods storage require dedicated fire-rated separations based on hazard and sprinkler protection.",
+    "details": "High-heat and hazardous farm rooms must be isolated from the main barn or greenhouse. Fuel-fired appliances must sit in a service room with at least a 45-minute fire separation (or an unrated fire separation if the floor area is sprinklered throughout), unless the appliance serves only one room. Incinerators require their own dedicated service room (with no other fuel-fired appliances) separated by at least 2 hours next to unsprinklered Group G Div 1, 1 hour next to sprinklered Div 1 or unsprinklered Div 2/3, and 30 minutes next to sprinklered Div 2/3. Crop-drying rooms using open flames, heat, or sparks need a 45-minute rating (or unrated separation if sprinklered throughout). Farm machinery repair rooms need a 1-hour rating if unsprinklered, or 30 minutes if sprinklered throughout. Dangerous goods storage must follow Sentences 3.3.6.2.(1) and (2). For example, an Ontario grower adding a heated tractor-repair bay inside an unsprinklered implement barn must enclose that bay in a 1-hour fire separation.",
+    "commonScenarios": [
+      "Building an indoor tractor and farm-equipment repair bay inside a large unsprinklered barn.",
+      "Installing a central fuel-fired boiler or crop-drying heater serving multiple rooms."
+    ],
+    "tips": [
+      "If a fuel-fired unit heater only heats the single open barn room it hangs in, a separate fire-rated service room is not required.",
+      "Never place other fuel-fired appliances inside the same service room as an agricultural incinerator."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.10": {
+    "summary": "Requires any material, assembly, or structural member needing a fire-resistance rating in a farm building to be rated using CAN/ULC-S101 fire endurance tests or MMAH Supplementary Standard SB-2.",
+    "details": "When Part 2 requires a wall, floor, column, or structural assembly in a farm building to achieve a specific fire-resistance rating (such as a 45-minute rating), you cannot guess based on material thickness alone. You must either rely on tests conducted in conformance with CAN/ULC-S101 ('Standard Method of Fire Endurance Tests of Building Construction and Materials') or assign a listed rating using Ontario's MMAH Supplementary Standard SB-2 ('Fire Performance Ratings'). For example, an Ontario farmer building a multi-storey barn with rated floor separations can select a pre-rated wood-frame floor-ceiling assembly from SB-2 rather than commissioning custom laboratory fire testing.",
+    "commonScenarios": [
+      "Designing a 45-minute fire-rated floor assembly over a basement in a sprinklered Group G, Division 1 barn.",
+      "Selecting rated loadbearing walls, columns, or arches to support a fire-separated agricultural floor assembly."
+    ],
+    "tips": [
+      "Check MMAH Supplementary Standard SB-2 tables first for pre-approved wood, steel, and concrete fire-rated assemblies.",
+      "Keep CAN/ULC-S101 test listing sheets or SB-2 assembly references with your building permit drawings for inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.11": {
+    "summary": "Requires all flame-spread ratings for farm building materials and finishes to be determined in accordance with Article 3.1.12.1.",
+    "details": "Whenever Part 2 sets a maximum flame-spread rating—such as the 150 limit for interior wall and ceiling finishes or the 500 limit for foamed plastic insulation—that rating must be established in accordance with Article 3.1.12.1 of Part 3. Builders and farm owners cannot rely on informal burn tests or unverified supplier claims. For example, if an Ontario builder installs interior liner panels or skylights in a farm workshop or livestock barn, the product's published flame-spread rating must come from standardized testing recognized under Article 3.1.12.1.",
+    "commonScenarios": [
+      "Verifying that interior wall or ceiling liner panels in a dairy barn meet Part 2 flame-spread limits.",
+      "Checking product documentation for glazing, skylights, or foamed plastic insulation before installation in a farm building."
+    ],
+    "tips": [
+      "Request manufacturer technical data sheets showing flame-spread ratings determined per Article 3.1.12.1 before purchasing finishes.",
+      "Avoid unlabelled salvage panels or surplus materials that lack verifiable flame-spread test documentation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.12": {
+    "summary": "Caps the flame-spread rating of most interior wall and ceiling finishes (including glazing and skylights) at 150, exit finishes per Sentence 3.1.13.2.(1), and foamed plastics at 500.",
+    "details": "To limit rapid fire spread across interior surfaces in farm buildings, interior wall and ceiling finishes—including glazing and skylights—must generally have a flame-spread rating of not more than 150. Stricter limits under Sentence 3.1.13.2.(1) apply to interior wall and ceiling finishes inside exits. For foamed plastic insulation, any exposed surface and any surface that would be exposed by cutting through the insulation in any direction must have a flame-spread rating of not more than 500, and the foam remains subject to the protection rules in Article 2.2.1.13. For example, an Ontario farmer finishing a barn ceiling with plastic liner panels or installing skylights must verify a flame-spread rating of 150 or less.",
+    "commonScenarios": [
+      "Installing interior wall liner boards, ceiling panels, glazing, or skylights inside an agricultural storage or livestock building.",
+      "Selecting interior wall and ceiling finishes for an exit corridor or enclosed stairwell in a multi-storey farm building."
+    ],
+    "tips": [
+      "Confirm that skylights and interior glazing meet the 150 maximum flame-spread limit, not just wall panels.",
+      "Remember that meeting the 500 flame-spread limit for foamed plastic does not waive protection rules in Article 2.2.1.13."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.13": {
+    "summary": "Requires all foamed plastic insulation installed in farm buildings to be protected in conformance with Sentence 3.1.4.2.(1).",
+    "details": "Foamed plastic insulation can ignite quickly and spread fire rapidly when left exposed, so any foamed plastics installed in farm buildings must be protected in conformance with Sentence 3.1.4.2.(1) of Part 3. Even if the foam insulation meets the 500 maximum flame-spread rating under Article 2.2.1.12, it cannot be left uncovered where Sentence 3.1.4.2.(1) requires a protective covering or thermal barrier. For example, an Ontario grower insulating a produce storage shed with spray foam or rigid foam boards must install the protection required by Sentence 3.1.4.2.(1) rather than leaving the foam bare inside the building.",
+    "commonScenarios": [
+      "Spray-foaming the underside of a metal roof or interior stud walls in a farm machinery shop.",
+      "Insulating a cold-storage or produce barn with rigid foam plastic insulation boards."
+    ],
+    "tips": [
+      "Review Sentence 3.1.4.2.(1) before choosing foamed plastic insulation so you budget for the required protective covering.",
+      "Do not assume agricultural buildings are exempt from covering exposed foamed plastic insulation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.14": {
+    "summary": "Requires fabrics and films used for tents and air-supported farm structures to conform to the CAN/ULC-S109 flame-resistance test standard.",
+    "details": "Any fabric or film membrane used in connection with tents or air-supported structures on a farm must conform to CAN/ULC-S109, 'Standard Method for Flame Tests of Flame-Resistant Fabrics and Films.' This ensures that large tensioned fabric enclosures or inflatable agricultural structures resist rapid flame propagation if exposed to an ignition source. For example, an Ontario farm erecting a fabric-covered hoop barn or seasonal agricultural tent that qualifies as a tent or air-supported structure must provide manufacturer certification showing the fabric or film passes CAN/ULC-S109.",
+    "commonScenarios": [
+      "Erecting a tensioned fabric-covered hoop structure or tent for hay, equipment, or livestock shelter.",
+      "Installing an air-supported dome structure on an Ontario agricultural property."
+    ],
+    "tips": [
+      "Obtain a CAN/ULC-S109 compliance certificate or flame-resistance label from the fabric supplier before permit submission.",
+      "Verify that any replacement fabric panels or tarps also carry CAN/ULC-S109 certification."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.15": {
+    "summary": "Requires electrical wiring in concealed spaces of farm buildings to be enclosed in rigid conduit or otherwise protected against damage; Sentence (1) is reserved.",
+    "details": "While Sentence (1) is reserved in the 2024 Ontario Building Code, Sentence (2) sets a specific protection rule for farm buildings: any electrical wiring installed in a concealed space must be enclosed in rigid conduit or otherwise protected against damage. Agricultural buildings frequently face moisture, dust, vibration, and rodent activity inside closed wall cavities and ceiling voids, where unprotected wiring can be chewed or abraded and create a fire hazard. For example, an Ontario farmer running branch wiring inside an enclosed barn wall cavity or inaccessible ceiling space must enclose the wiring in rigid conduit or provide equivalent physical protection.",
+    "commonScenarios": [
+      "Running electrical circuits inside enclosed wall cavities, furred-out walls, or above finished ceilings in a barn.",
+      "Routing lighting or ventilation wiring through an inaccessible attic space in a livestock building."
+    ],
+    "tips": [
+      "Use rigid conduit in concealed farm wall and ceiling cavities to guard against rodents and physical damage.",
+      "Coordinate concealed wiring protection with Ontario Electrical Safety Code inspection requirements early in construction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.16": {
+    "summary": "Requires all wires and cables installed in farm buildings to conform to the requirements of Article 3.1.4.3.",
+    "details": "Wires and cables installed in farm buildings must conform to Article 3.1.4.3 of Part 3, which regulates the flame-spread and fire-performance rules for electrical wires and cables in buildings. This prevents electrical and communication cabling from acting as a pathway for fire to spread through building cavities or across compartments. For example, an Ontario builder or electrician installing power, lighting, or automated control cables in a new barn or agricultural processing building must select and install wires and cables that comply with Article 3.1.4.3.",
+    "commonScenarios": [
+      "Installing automated ventilation, feeding, or data control cables throughout a farm building.",
+      "Routing power and lighting cables inside a multi-storey or large agricultural facility."
+    ],
+    "tips": [
+      "Verify that chosen power, low-voltage, and control cables meet Article 3.1.4.3 before ordering bulk spools.",
+      "Keep cable specification sheets on site so building and electrical inspectors can confirm compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.1.17": {
+    "summary": "Requires a permanent, conspicuously posted occupant load sign whenever a farm building floor area is designed for an occupant load other than the Part 2 default.",
+    "details": "If a floor area or part of a floor area in a farm building has been designed for an occupant load different from the default prescribed in Sentence 2.1.2.2.(1) or elsewhere in Part 2, a permanent sign stating that designed occupant load must be posted in a conspicuous location. This ensures workers, managers, and inspectors can clearly see the maximum occupancy the floor's exits were designed to serve. For example, if an Ontario farm designs a produce packing room or seasonal grading floor for a specific worker count other than the Code default, a permanent occupant load sign must be mounted near the main entrance.",
+    "commonScenarios": [
+      "Designing an agricultural sorting, packing, or processing floor for a specific custom worker capacity.",
+      "Using a different occupant load than Sentence 2.1.2.2.(1) for a designated part of a farm building."
+    ],
+    "tips": [
+      "Mount a durable, permanent sign or plaque—never a temporary paper sheet—in a clearly visible location.",
+      "Confirm the posted occupant load matches the exact number used in your building permit exit calculations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.1": {
+    "summary": "Requires using the building height and building area of the entire farm building when it contains multiple agricultural major occupancies across different Divisions.",
+    "details": "When a single farm building contains more than one agricultural major occupancy classified in more than one Group G Division, you cannot evaluate each occupancy's size separately to qualify for smaller-building rules. Instead, the building height and building area of the entire farm building must be used to determine the construction and fire-safety requirements for each of the major occupancies inside. For example, if an Ontario farm combines a Group G, Division 1 area and a Group G, Division 2 area under one roof, every occupancy in the building must meet the construction requirements triggered by the full combined height and floor area.",
+    "commonScenarios": [
+      "Combining different Group G agricultural occupancies (such as Division 1 and Division 2 spaces) in one farm building.",
+      "Adding a new agricultural wing classified in a different Group G Division to an existing barn."
+    ],
+    "tips": [
+      "Calculate the total building height and total area across all divisions before selecting structural construction types.",
+      "Check whether separating different agricultural Divisions into separate buildings simplifies construction requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.2": {
+    "summary": "Allows spaces above mezzanines and qualifying platforms to be excluded when counting storeys for farm building height if they satisfy specific Sentence 3.2.1.1. conditions.",
+    "details": "Knowing how many storeys a farm building has is essential for determining allowable building area and construction type. Under this article, the space above a mezzanine need not be counted as a storey if the conditions of Sentence 3.2.1.1.(3), (4), (5), or (7) are met, and platforms conforming to Sentence 3.2.1.1.(6) also need not be counted as a storey. For example, an Ontario farmer adding a small open storage mezzanine or equipment catwalk inside a 1-storey machinery barn can keep the building classified as 1 storey—avoiding multi-storey fire-rating rules—provided every referenced Sentence 3.2.1.1. condition is satisfied.",
+    "commonScenarios": [
+      "Adding an elevated parts-storage mezzanine inside a 1-storey agricultural equipment shed.",
+      "Installing an elevated service platform or catwalk for grain-handling or ventilation equipment."
+    ],
+    "tips": [
+      "Verify the mezzanine or platform meets all Sentence 3.2.1.1. limits before assuming it does not count as a storey.",
+      "Exceeding Sentence 3.2.1.1. limits turns a mezzanine into an extra storey, triggering stricter height and area rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.3": {
+    "summary": "Permits sprinklered Group G, Division 1 farm buildings up to 3 storeys to use combustible or noncombustible construction within tiered area caps and with 45-minute fire separations.",
+    "details": "A Group G, Division 1 farm building may use combustible construction, noncombustible construction, or both in combination if it is sprinklered throughout, is not more than 3 storeys in building height, and stays within maximum building area limits: 4,800 m² (about 51,667 sq ft) if 1 storey, 2,400 m² (about 25,833 sq ft) if 2 storeys, or 1,600 m² (about 17,222 sq ft) if 3 storeys. All floor assemblies—including the floor immediately above a basement—must be fire separations with at least a 45-minute fire-resistance rating, and loadbearing walls, columns, and arches must have a fire-resistance rating at least equal to the supported assembly. For example, an Ontario builder erecting a sprinklered 2-storey Group G, Division 1 wood-frame barn up to 2,400 m² (about 25,833 sq ft) must build all floors and supporting structural members to at least a 45-minute rating.",
+    "commonScenarios": [
+      "Building a sprinklered 2-storey wood-frame Group G, Division 1 farm building up to 2,400 m² (about 25,833 sq ft).",
+      "Constructing a 1-storey sprinklered Group G, Division 1 farm building up to 4,800 m² (about 51,667 sq ft) with a basement."
+    ],
+    "tips": [
+      "Remember that even 1-storey buildings under this article require a 45-minute fire-rated floor over any basement.",
+      "Ensure loadbearing walls, columns, and arches match at least the 45-minute fire-resistance rating of the floor above."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.4": {
+    "summary": "Permits 1-storey Group G, Division 1 farm buildings up to 2,400 m² (about 25,833 sq ft) of any construction type, or any size for livestock barns with below-floor liquid manure storage.",
+    "details": "A Group G, Division 1 farm building may use combustible construction, noncombustible construction, or both in combination if it is not more than 1 storey in building height and, in most cases, has a building area of not more than 2,400 m² (about 25,833 sq ft). However, Sentence (2) grants an important agricultural exception: if the 1-storey building is a farm building housing livestock with a below-floor storage area for liquid manure, it is permitted to have a building area of any size. For example, an Ontario dairy or hog producer building a single-storey wood-frame livestock barn over an under-floor liquid manure pit can exceed 2,400 m² (about 25,833 sq ft) without sprinklers under this rule.",
+    "commonScenarios": [
+      "Building a 1-storey wood-frame Group G, Division 1 barn up to 2,400 m² (about 25,833 sq ft) without sprinklers.",
+      "Constructing a large 1-storey livestock barn over a below-floor liquid manure pit exceeding 2,400 m² (about 25,833 sq ft)."
+    ],
+    "tips": [
+      "Confirm the building strictly remains 1 storey—an unexempted mezzanine or second storey disqualifies this article.",
+      "Clearly document livestock occupancy and below-floor liquid manure storage on drawings to use the unlimited-area exception."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.5": {
+    "summary": "Permits Group G, Division 2 farm buildings of any height and any area to use combustible or noncombustible construction if fully sprinklered with 45-minute rated floor assemblies.",
+    "details": "A Group G, Division 2 farm building may be built to any building height and any building area using combustible construction, noncombustible construction, or both in combination, provided it is sprinklered throughout, all floor assemblies are fire separations with at least a 45-minute fire-resistance rating, and all loadbearing walls, columns, and arches have a fire-resistance rating not less than that required for the supported assembly. For example, an Ontario agricultural operation building a 4-storey or oversized Group G, Division 2 facility can use wood-frame or hybrid construction if it installs full sprinkler protection and 45-minute rated floors and supports.",
+    "commonScenarios": [
+      "Designing a Group G, Division 2 farm building taller than 3 storeys using combustible or hybrid construction.",
+      "Building a multi-storey sprinklered Group G, Division 2 agricultural facility of unrestricted floor area."
+    ],
+    "tips": [
+      "Use this article when exceeding the 3-storey limit of Article 2.2.2.6 for a Group G, Division 2 building.",
+      "Verify every loadbearing wall, column, and arch meets at least the 45-minute rating of the floor it supports."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.6": {
+    "summary": "Permits Group G, Division 2 farm buildings of any building area up to 3 storeys in height to be built of combustible or noncombustible construction.",
+    "details": "A Group G, Division 2 farm building may have any building area and use combustible construction, noncombustible construction, or both in combination, provided the building is not more than 3 storeys in building height. Unlike Article 2.2.2.5, this rule does not require full sprinklering or 45-minute rated floor separations simply because of the building's floor area or 1-to-3-storey height. For example, an Ontario farmer constructing a large 2- or 3-storey Group G, Division 2 barn or storage building can build with wood framing, steel framing, or a mix of both without any building-area cap.",
+    "commonScenarios": [
+      "Constructing a 1-, 2-, or 3-storey Group G, Division 2 farm building with a large footprint and no sprinklers.",
+      "Combining steel columns and roof framing with wood-framed walls in a 2-storey Group G, Division 2 building."
+    ],
+    "tips": [
+      "Check Article 2.2.2.2 if adding mezzanines or platforms so the building stays within the 3-storey height cap.",
+      "Review other Part 2 fire-separation and exiting rules separately—this article only covers construction type, height, and area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.7": {
+    "summary": "Permits 1-storey Group G, Division 3 farm buildings of any building area to use combustible construction, noncombustible construction, or both.",
+    "details": "A farm building classified as Group G, Division 3 may have any building area and be constructed of combustible construction, noncombustible construction, or both in combination, provided it is not more than 1 storey in building height. As long as the structure remains a single storey, this article places no upper cap on the building footprint and does not require sprinklers or fire-rated floor assemblies. For example, an Ontario grower building an expansive 1-storey Group G, Division 3 agricultural building can freely combine wood framing, metal framing, or other construction materials without triggering area-based height or fire-rating restrictions.",
+    "commonScenarios": [
+      "Building an expansive 1-storey Group G, Division 3 farm building using wood, steel, or mixed framing.",
+      "Expanding a single-storey Group G, Division 3 agricultural structure without triggering a building-area cap."
+    ],
+    "tips": [
+      "Confirm any interior platform or mezzanine complies with Article 2.2.2.2 so the building still counts as 1 storey.",
+      "Ensure every occupancy in the building is Group G, Division 3, or apply Article 2.2.2.1 for mixed divisions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.2.8": {
+    "summary": "Group G, Division 4 farm buildings (structures with no human occupants) can be built to any height and any floor area using combustible construction, noncombustible construction, or a mix of both.",
+    "details": "Under this rule, agricultural buildings classified as Group G, Division 4 face no building height or building area caps based on construction type. Builders can use wood framing (combustible), steel or concrete (noncombustible), or a hybrid of both in the same structure. For example, an Ontario farmer building a tall steel grain silo next to a timber-framed automated equipment shed with no human occupancy can combine materials freely without triggering height or area fire-compartment limits.",
+    "commonScenarios": [
+      "Constructing a large unoccupied grain bin or silo complex of any height using steel and concrete.",
+      "Building an unstaffed automated feed-storage structure combining timber trusses with concrete walls."
+    ],
+    "tips": [
+      "Confirm the structure truly qualifies as Group G, Division 4 with no human occupants before relying on this exemption.",
+      "If workers will regularly enter or occupy the building, reclassify it under Division 1, 2, or 3 instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.1": {
+    "summary": "Unsprinklered farm buildings need a fire alarm system if they house higher-risk Group G, Division 1 occupancies with over 25 people, or Division 2 or 3 occupancies over 150 people, over 1 storey, or with a non-service basement.",
+    "details": "If a farm building is not sprinklered throughout, a fire alarm system is triggered whenever a Group G, Division 1 occupancy has an occupant load of more than 25, or when a Group G, Division 2 or 3 occupancy has an occupant load over 150, exceeds 1 storey in building height, or includes a basement used for anything other than service equipment. Required systems must meet referenced Part 3 design, installation, and testing rules (Articles 3.2.4.2, 3.2.4.4, 3.2.4.5, 3.2.4.17, and Sentences 3.2.4.9.(1) and (4)). For example, a 2-storey unsprinklered Ontario dairy barn or a single-storey packing shed with a basement storage room requires a compliant fire alarm system.",
+    "commonScenarios": [
+      "Building a two-storey unsprinklered horse barn or machinery workshop classified as Group G, Division 2 or 3.",
+      "Adding a basement storage or processing room under an unsprinklered farm produce building."
+    ],
+    "tips": [
+      "Installing a complete automatic sprinkler system throughout the building eliminates this fire alarm trigger.",
+      "Keep basement areas strictly for mechanical or service equipment if you want to avoid triggering an alarm in a 1-storey Division 2 or 3 barn."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.2": {
+    "summary": "When a fire alarm system is required in a farm building, Group G, Division 1 occupancies must use a single-stage system, while Division 2 or 3 occupancies may use either a single-stage or two-stage system.",
+    "details": "Single-stage systems sound a general evacuation alarm immediately across the building, whereas two-stage systems first send an alert signal to staff before escalating to a general alarm. Because Group G, Division 1 farm occupancies carry higher fire hazards, Sentence 2.2.3.2.(1) mandates an immediate single-stage system there. For example, an Ontario builder equipping a high-hazard Group G, Division 1 feed mill or chemical storage barn must install a single-stage fire alarm, whereas a large Group G, Division 2 greenhouse or Division 3 equipment barn has the option of a single-stage or two-stage system.",
+    "commonScenarios": [
+      "Selecting a fire alarm panel for an unsprinklered Group G, Division 1 hazardous agricultural storage building.",
+      "Choosing between immediate evacuation or staged alerting in a large multi-storey Group G, Division 2 farm facility."
+    ],
+    "tips": [
+      "Verify the exact Group G division classification before purchasing a fire alarm control panel.",
+      "Choose a single-stage system when simplicity and immediate evacuation are priorities for small farm crews."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.3": {
+    "summary": "Required farm building fire alarm systems must include a manual pull station near every exit on each floor and automatic smoke-shutdown controls if an air-handling system serves more than one storey.",
+    "details": "To ensure occupants can trigger an alarm quickly and prevent smoke from spreading through ductwork, any farm building required to have a fire alarm system under Sentence 2.2.3.1.(1) must place a manual station on every floor area near every exit. In addition, if the building has an air-handling system serving more than 1 storey, a duct-type smoke detector must automatically stop smoke circulation when triggered. For example, a 2-storey Ontario farm workshop with a central forced-air furnace serving both levels needs a duct smoke detector tied to the alarm, plus pull stations by every exterior exit door.",
+    "commonScenarios": [
+      "Installing forced-air heating ductwork between the ground floor and loft of a two-storey farm workshop.",
+      "Laying out fire alarm manual pull stations along exit doors in a multi-door livestock or storage barn."
+    ],
+    "tips": [
+      "Locate manual pull stations visibly beside every exit door on each floor, not just the main entrance.",
+      "Coordinate HVAC and fire alarm contractors early so duct smoke detectors integrate cleanly with multi-storey air handlers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.4": {
+    "summary": "Farm building fire alarms need indoor audible signals, an exterior horn of at least 110 dBA, and visible strobes in noisy areas—except animal areas can omit horns if strobes cover the whole space.",
+    "details": "Required fire alarm systems must include indoor audible devices meeting Sentences 3.2.4.18.(1) to (4), (7), and (11), plus an exterior audible alarm rated at least 110 dBA so workers outside can hear it. Visible signal devices (strobes) are required wherever ambient noise exceeds 87 dBA, workers wear hearing protection, or occupants work inside sound-insulating enclosures, arranged so at least one strobe is visible across the entire space. Because loud horns can panic livestock, Sentence (3) lets builders omit audible devices in areas where animals are present as long as visible strobes are installed throughout. For example, an Ontario dairy barn with noisy milking equipment can use strobes in the milking parlour and cow stalls while keeping the 110 dBA horn outside.",
+    "commonScenarios": [
+      "Installing strobes without loud bells inside a livestock barn to avoid startling cattle or horses.",
+      "Adding visible alarm strobes inside a loud grain-drying room where operators wear ear protection."
+    ],
+    "tips": [
+      "Check equipment noise levels—anything over 87 dBA or requiring ear protection triggers strobe requirements.",
+      "Mount strobes with unobstructed sightlines so at least one flashing signal is visible from every spot in the floor area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.5": {
+    "summary": "Once triggered, a required farm building fire alarm cannot auto-silence for at least 20 minutes, and any manual silencing switch must be locked inside the fire alarm control unit.",
+    "details": "To prevent premature silencing before everyone has evacuated or responders arrive, Sentence 2.2.3.5.(1) prohibits automatic signal cutoffs sooner than 20 minutes after activation. It also bans external or remote manual silencing switches—only switches housed inside the fire alarm control unit itself are permitted. For example, a farmer building an unsprinklered 2-storey processing barn in Ontario cannot install a convenient wall silence button by the office door; silencing must happen inside the locked fire alarm panel.",
+    "commonScenarios": [
+      "Programming a fire alarm control panel's automatic signal-silence timer during commissioning.",
+      "Designing the alarm panel location so unauthorized people cannot silence an active farm alarm."
+    ],
+    "tips": [
+      "Confirm during final inspection that any panel auto-silence timer is set to 20 minutes or longer, or disabled.",
+      "Do not add exterior or hallway key-switches for silencing; keep all silence controls inside the main control unit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.6": {
+    "summary": "If a farm building has an automatic sprinkler system, it must be electrically supervised to report trouble or supervisory conditions to a fire alarm or sprinkler annunciator.",
+    "details": "Whenever an automatic sprinkler system is installed in a farm building—whether required or voluntary—it must have electrical supervision wired to a fire alarm system annunciator or a dedicated sprinkler system annunciator. The monitoring must signal each condition listed in Sentence 3.2.4.9.(3), such as a closed control valve or low water pressure/temperature, so a disabled sprinkler system never goes unnoticed. For example, an Ontario grower installing sprinklers in a large cold-storage warehouse must wire tamper switches on main shutoff valves back to an annunciator panel.",
+    "commonScenarios": [
+      "Installing tamper switches on sprinkler shutoff valves in a farm cold-storage or packing building.",
+      "Adding a standalone sprinkler annunciator in a building that does not have a full fire alarm system."
+    ],
+    "tips": [
+      "Ensure all sprinkler control valves, pressure switches, and heated-valve enclosures are electrically supervised.",
+      "Mount the annunciator where farm staff check daily so supervisory trouble signals are noticed immediately."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.3.7": {
+    "summary": "When a farm building needs a fire alarm system, fire detectors must be installed throughout the building and tied into the alarm, except inside floor areas that are sprinklered.",
+    "details": "In any farm building where Sentence 2.2.3.1.(1) requires a fire alarm system, automatic fire detectors (such as heat or smoke detectors) must cover the entire building and connect directly to the fire alarm panel. However, Sentence (2) exempts any floor area that is protected by sprinklers, since the sprinkler system provides automatic detection and suppression there. For example, if an unsprinklered Ontario two-storey barn has sprinklers added only on the ground floor, the second-floor hayloft and un-sprinklered rooms still require fire detectors connected to the alarm system.",
+    "commonScenarios": [
+      "Equipping an unsprinklered two-storey farm building with heat detectors wired to the fire alarm panel.",
+      "Omitting fire detectors in a partially sprinklered ground-floor workshop while keeping them in the unsprinklered upper floor."
+    ],
+    "tips": [
+      "Use heat detectors rather than smoke detectors in dusty barns or feed rooms where false alarms are likely.",
+      "Verify every unsprinklered room, loft, and service space has detector coverage wired to the alarm panel."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.4.1": {
+    "summary": "Every farm building must have fire department vehicle access via a street, private roadway, or yard designed to handle fire trucks, turning radii, overhead clearances, and hydrants.",
+    "details": "Article 2.2.4.1 requires a usable route for firefighting apparatus to reach each farm building by street, private lane, or yard. When access relies on a private roadway or yard, its layout and construction must account for public road connections, fire truck weight, road width, curve radii, overhead clearance (such as power lines or archways), fire hydrant and fire department connection locations, and vehicle parking. For example, an Ontario farmer placing a new equipment barn 100 m (about 328 ft) off a concession road must ensure the gravel laneway is wide, sturdy, and clear of low overhead wires so municipal pumper trucks can safely drive in and turn.",
+    "commonScenarios": [
+      "Extending a farm lane from a rural concession road to a new livestock or equipment barn.",
+      "Routing overhead hydro lines and positioning farm machinery parking so fire trucks are never blocked."
+    ],
+    "tips": [
+      "Contact your local Ontario municipal fire department early to confirm their pumper truck weight, width, and turning needs.",
+      "Keep farm lanes clear of parked trailers, snowbanks, and low overhead utility wires year-round."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.4.2": {
+    "summary": "Any automatic sprinkler system in a farm building must meet Part 3 sprinkler and fire-pump standards and include waterflow-detecting devices connected to a fire alarm or audible bell.",
+    "details": "Where an automatic sprinkler system is provided in a farm building, it must conform to Article 3.2.5.12, and any associated fire pump must comply with Article 3.2.5.18. The system must also include waterflow-detecting devices installed per Sentence 3.2.4.15.(1) so flowing sprinkler water triggers either an alert or alarm signal on the building's fire alarm system, or sounds a dedicated audible signal device if there is no fire alarm system. For example, an Ontario greenhouse owner adding sprinklers to a boiler and packing building without a full fire alarm must still wire a flow switch to an exterior or interior alarm bell.",
+    "commonScenarios": [
+      "Installing an NFPA-compliant sprinkler system and booster fire pump in a large farm storage warehouse.",
+      "Connecting a sprinkler waterflow switch to a local alarm bell in a single-storey building with no fire alarm panel."
+    ],
+    "tips": [
+      "Have a qualified sprinkler designer verify compliance with Articles 3.2.5.12 and 3.2.5.18 before ordering pumps or piping.",
+      "Test waterflow switches so water discharge reliably triggers the fire alarm or local audible horn."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.4.3": {
+    "summary": "Portable fire extinguishers must be supplied and mounted in farm buildings according to Part 6 of Division B of the Ontario Fire Code.",
+    "details": "Rather than listing separate extinguisher sizing and spacing rules inside Part 2 of the Building Code, Article 2.2.4.3 directs builders and owners to Part 6 of Division B of the Ontario Fire Code (enacted under the Fire Protection and Prevention Act, 1997). That standard sets the required extinguisher ratings, travel distances, mounting heights, and inspection tags based on the hazards present. For example, an Ontario farm workshop with welding gear, fuel storage, and electrical panels must be outfitted with properly rated ABC or BC portable extinguishers placed at code-compliant intervals and heights.",
+    "commonScenarios": [
+      "Selecting and mounting portable fire extinguishers in a new farm machinery repair shop.",
+      "Outfitting a poultry or dairy barn utility room to pass final municipal building and fire inspections."
+    ],
+    "tips": [
+      "Consult Part 6 of the Ontario Fire Code or your local fire prevention officer to match extinguisher types to farm hazards.",
+      "Keep extinguishers mounted along exit paths and inspected annually with current tags."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.5.1": {
+    "summary": "If a farm building has electric lighting, it needs emergency lighting averaging at least 10 lx (1 lx minimum) along exits and exit routes, backed by batteries or generators for 30 minutes.",
+    "details": "Any farm building equipped with lighting must include emergency lighting in exits and along principal exit-access routes in open floor areas and service rooms. At floor or stair-tread level, illumination must average at least 10 lx (about 0.93 foot-candles) with no point dropping below 1 lx (about 0.09 foot-candles). An emergency power supply—such as batteries or an automatic generator—must automatically take over the load upon regular power failure and keep the emergency lights running for at least 30 minutes. For example, a lit Ontario milking barn or farm repair shop needs battery-backed emergency light packs above doors and along main aisles.",
+    "commonScenarios": [
+      "Installing wall-mounted battery emergency light units along the main aisle and exit doors of a lit livestock barn.",
+      "Designing emergency generator backup for exit corridors and mechanical rooms in a large agricultural processing facility."
+    ],
+    "tips": [
+      "Totally unlit storage sheds without electrical lighting are exempt, but any lit farm building needs emergency lighting.",
+      "Test battery packs after installation to confirm at least 30 minutes of runtime and 1 lx minimum floor coverage."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.1": {
+    "summary": "Every floor area in a Group G, Division 1, 2, or 3 farm building—as well as platforms, contained open spaces, roofs, and rooftop enclosures—must have compliant means of egress.",
+    "details": "Article 2.2.6.1 requires safe exit paths (means of egress) meeting Subsection 2.2.6 from every floor area housing Group G, Division 1, 2, or 3 farm occupancies. Any platform or contained open space must follow the room egress doorway rules in Article 2.2.6.2, while roofs and rooftop enclosures must provide egress conforming to Sentences 3.3.1.3.(3), (5), and (6). For example, an elevated feed-mixing mezzanine platform inside an Ontario dairy barn or an accessible mechanical roof platform on a greenhouse must include compliant egress doorways or exit paths.",
+    "commonScenarios": [
+      "Building an elevated storage mezzanine or feed platform inside a farm barn.",
+      "Providing safe egress from a rooftop mechanical enclosure on an agricultural packing house."
+    ],
+    "tips": [
+      "Treat elevated platforms and fenced or walled open spaces inside barns like rooms when counting required egress doorways.",
+      "Check Sentences 3.3.1.3.(3), (5), and (6) if workers access roofs or rooftop equipment enclosures."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.2": {
+    "summary": "Every room needs at least one egress doorway, and larger or higher-hazard rooms require two widely spaced doorways separated by at least one-third of the room's maximum diagonal.",
+    "details": "By default, each room needs at least 1 egress doorway, but Sentence (2) mandates at least 2 doorways—placed so fire cannot block both—when rooms exceed specific thresholds. For Group G, Division 1 rooms without below-floor liquid manure storage, 2 doorways are required over 15 m² (about 161 sq ft) unsprinklered or 30 m² (about 323 sq ft) sprinklered. For Group G, Division 1 livestock barns with below-floor liquid manure storage and all Group G, Division 2 or 3 rooms, 2 doorways are required when unsprinklered rooms exceed 200 m² (about 2,153 sq ft) or 15 m (about 49 ft) travel distance, or when sprinklered rooms exceed 300 m² (about 3,229 sq ft) or 25 m (about 82 ft) travel distance. Required pairs of doorways must be separated by at least one-third of the area's maximum diagonal, measured along the shortest smoke path. For example, a 250 m² (about 2,691 sq ft) unsprinklered Ontario equipment shop needs two exits spaced at least one-third of its diagonal apart.",
+    "commonScenarios": [
+      "Determining whether a 180 m² (about 1,938 sq ft) unsprinklered farm workshop needs one or two egress doors based on travel distance.",
+      "Positioning two exit doors at opposite ends of a 350 m² (about 3,767 sq ft) sprinklered livestock barn."
+    ],
+    "tips": [
+      "Check both floor area and maximum travel distance to the door—exceeding either limit triggers a second doorway.",
+      "Measure doorway spacing along the shortest path smoke would travel, not through solid fire walls, to meet the one-third diagonal rule."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.3": {
+    "summary": "When a farm building room requires more than one egress doorway, the travel distance from anywhere inside the room to the nearest doorway cannot exceed Article 2.2.7.5's exit travel limits.",
+    "details": "Where Sentence 2.2.6.2.(2) requires a room to have at least two egress doorways due to its size, hazard classification, or layout, Sentence 2.2.6.3.(1) caps the maximum walking distance from any point inside that room to the nearest egress doorway. Specifically, that interior travel distance must not exceed the maximum exit travel distance permitted for the building's occupancy and sprinkler status under Article 2.2.7.5. For example, when laying out partitions, stalls, or equipment aisles inside a large Ontario poultry barn or produce packing room that requires two doorways, the designer must verify that the path around obstacles to the closest door stays within Article 2.2.7.5 limits.",
+    "commonScenarios": [
+      "Laying out livestock stalls or storage racking inside a large barn room that requires two egress doors.",
+      "Checking interior walking paths around large machinery in a multi-door agricultural processing room."
+    ],
+    "tips": [
+      "Measure travel distance along the actual walking path around pens, racking, and machinery—not straight through obstacles.",
+      "Always cross-check Article 2.2.7.5 for the exact maximum exit travel distance allowed for your occupancy and sprinkler setup."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.4": {
+    "summary": "Paths leading to exits in farm buildings must meet the standard exit headroom clearance rules in Article 3.4.3.4, except inside service spaces.",
+    "details": "In a farm building, every access to exit—such as aisles, hallways, and doorways leading toward an exterior exit—must maintain the minimum overhead clearance required for exits under Article 3.4.3.4 so workers can evacuate without ducking or hitting overhead obstructions. The only exception is inside a service space, such as a mechanical or utility crawlspace not intended for regular occupancy. For example, an Ontario dairy farmer routing ventilation ducts or water lines across a main barn aisle leading to an exit door must keep those utilities above the required Article 3.4.3.4 headroom height.",
+    "commonScenarios": [
+      "Installing overhead ventilation ducts or lighting fixtures above a main barn aisle that leads to an exit.",
+      "Framing a low-clearance doorway or beam along a corridor connecting a farm workshop to an exterior door."
+    ],
+    "tips": [
+      "Check Article 3.4.3.4 before hanging heaters, ducts, or pipes over any path used to reach an exit.",
+      "Route low-hanging mechanical lines through dedicated service spaces rather than over primary farm walkways."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.5": {
+    "summary": "Every access to exit in a farm building must have a clear width of at least 750 mm (about 29.5 in), measured with obstructions included.",
+    "details": "Any aisle, corridor, or passageway that leads people from a work area to an exit must remain at least 750 mm (about 29.5 in) wide even after accounting for walls, posts, piping, equipment, or stored items. Unlike general unobstructed floor measurements, this rule explicitly includes obstructions, meaning projections like electrical panels or stall hardware cannot pinch the path narrower than 750 mm (about 29.5 in). For example, if an Ontario greenhouse builder places benches and heating pipes along a walkway to an exit door, the tightest pinch point along that path must still measure at least 750 mm (about 29.5 in) wide.",
+    "commonScenarios": [
+      "Laying out rows of greenhouse benches or livestock pens that lead toward an exterior exit door.",
+      "Mounting electrical panels, water manifolds, or feed carts along a barn hallway."
+    ],
+    "tips": [
+      "Measure the narrowest point along the exit path, including protruding hardware, pipes, or structural columns.",
+      "Keep at least 750 mm (about 29.5 in) clear at all times—avoid parking carts or stacking feed bags in exit aisles."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.6": {
+    "summary": "Doors providing access to exit from a room must either slide or swing on a vertical axis, with outward swing required for most Group G, Division 1 rooms.",
+    "details": "In most farm buildings, an interior door leading toward an exit can be either a sliding door or a standard hinged door that swings on its vertical axis. However, stricter rules apply to Group G, Division 1 major occupancies (high-hazard farm buildings): doors opening into an access-to-exit facility from these rooms must swing on a vertical axis in the direction of exit travel, preventing workers from getting trapped behind an inward-swinging or sliding door. The code exempts Group G, Division 1 rooms that house livestock with a below-floor liquid manure storage area, which may still use sliding or non-outward-swinging doors. For example, an Ontario farm chemical or flammable-fuel storage room (Group G, Division 1) opening onto a corridor must use a side-hinged door swinging outward toward the exit.",
+    "commonScenarios": [
+      "Choosing between a sliding barn door and a hinged man-door for an interior room leading to an exit.",
+      "Installing an exit-access door for a high-hazard farm storage room versus a livestock barn with under-floor manure storage."
+    ],
+    "tips": [
+      "Confirm whether your farm room is classified as Group G, Division 1 before specifying sliding interior doors.",
+      "Install outward-swinging vertical-axis doors for high-hazard rooms unless the livestock liquid-manure exception applies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.7": {
+    "summary": "Exit-access doors must provide at least 750 mm (about 29.5 in) clear opening, avoid steps, limit thresholds to 13 mm (about 0.5 in) or 100 mm (about 4 in) for containment, and use compliant hardware.",
+    "details": "A door giving access to exit from a room must provide at least 750 mm (about 29.5 in) of clear width when open—or, on double doors, on the active leaf alone—and must not open directly onto a step. Standard door thresholds cannot sit more than 13 mm (about 0.5 in) above the surrounding finished floor, though the code allows thresholds up to 100 mm (about 4 in) high when needed to contain liquid dangerous goods spills or keep animal litter inside an animal containment area. All door release hardware must also meet Article 2.2.7.8. For example, an Ontario poultry barn builder can install a 100 mm (about 4 in) raised sill at a pen doorway to hold bedding in place, provided the door opens at least 750 mm (about 29.5 in) wide and does not drop onto a step.",
+    "commonScenarios": [
+      "Installing a raised sill at a doorway into an animal pen to retain straw or wood-shaving litter.",
+      "Adding a chemical containment curb at the doorway of a farm pesticide or fuel storage room."
+    ],
+    "tips": [
+      "Verify the clear opening width with the door open to 90 degrees, not just the nominal door slab size.",
+      "Use the 100 mm (about 4 in) threshold allowance only for dangerous liquid containment or animal litter, and pair doors with Article 2.2.7.8 hardware."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.8": {
+    "summary": "Non-exit ramps and stairways must be at least 750 mm (about 29.5 in) wide with a maximum 1 in 6 ramp slope, except for animal-handling or occasional equipment-servicing access.",
+    "details": "Ramps and stairways inside farm buildings that are not part of an exit must still be at least 750 mm (about 29.5 in) wide and comply with the referenced Part 3 stair, ramp, handrail, and headroom provisions (Articles 3.3.1.16, 3.4.3.4, 3.4.6.1 to 3.4.6.3, 3.4.6.8, and 3.4.6.9). Non-exit ramps are capped at a maximum slope of 1 in 6 (about 16.7%, or 2 in of rise per 12 in of run). However, these width, slope, and Part 3 requirements do not apply to non-exit ramps and stairs used solely for animal handling or occasional servicing of equipment and machinery. For example, an Ontario farm shop mezzanine used daily for parts storage needs a compliant 750 mm (about 29.5 in) stair, whereas an occasional-use catwalk stair to service a grain leg does not.",
+    "commonScenarios": [
+      "Building a ramp or staircase up to a raised storage platform or office inside an equipment barn.",
+      "Constructing a sloped chute exclusively for moving cattle onto a livestock trailer."
+    ],
+    "tips": [
+      "Keep general-use farm ramps at 1 in 6 slope or flatter and at least 750 mm (about 29.5 in) wide.",
+      "Document clearly on permit drawings if a stair or ramp is strictly for animal handling or occasional machinery servicing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.9": {
+    "summary": "Floor openings must have a flush cover engineered for adjacent floor loads under Section 2.3, with no gaps larger than a 100 mm (about 4 in) sphere, unless guarded under Article 2.2.6.10.",
+    "details": "Any opening in a farm building floor—such as a hay chute, trench drain, or access hatch—must be fitted with a floor-level cover strong enough to carry the structural floor loads specified in Section 2.3 for the surrounding floor area, unless a guard is installed under Article 2.2.6.10 because a cover is impractical. If the cover is grated or perforated, its openings must be small enough to block a sphere larger than 100 mm (about 4 in) in diameter so feet, tools, or hooves cannot fall through. For example, an Ontario dairy barn builder covering a gutter or floor pit in an equipment aisle must use grates rated for the adjacent axle or floor load with slot openings under 100 mm (about 4 in).",
+    "commonScenarios": [
+      "Installing floor grates over manure channels, trench drains, or ventilation plenums in a barn floor.",
+      "Fitting a flush hatch cover over a hayloft drop opening or below-floor pump access pit."
+    ],
+    "tips": [
+      "Check Section 2.3 structural loads so floor hatch and grate covers match the equipment driving over them.",
+      "Ensure any grate slots or holes cannot pass a 100 mm (about 4 in) diameter sphere."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.10": {
+    "summary": "Guards at least 1,070 mm (about 42 in) high with a mid-rail—and a 125 mm (about 5 in) toe board where objects could fall—are required at drops over 600 mm (about 24 in) and uncovered floor openings.",
+    "details": "Where a floor opening cannot practically be covered under Sentence 2.2.6.9.(1), or where adjacent surfaces differ in height by more than 600 mm (about 24 in / 2 ft), you must install a guard at least 1,070 mm (about 42 in) high. The guard requires a top rail, an intermediate rail at mid-height, and a toe board extending at least 125 mm (about 5 in) above the upper floor whenever tools or objects could fall onto someone below. Guards are not required at vehicle repair pits, loading docks, or areas accessed solely for maintenance. For example, an Ontario farmer storing bagged seed on an open loft 2.4 m (about 8 ft) above a work area needs a 1,070 mm (about 42 in) guard with a mid-rail and a 125 mm (about 5 in) toe board.",
+    "commonScenarios": [
+      "Protecting the open edge of an elevated barn loft or feed-mixing mezzanine more than 600 mm (about 24 in) above the main floor.",
+      "Leaving a loading dock edge or farm-machinery service pit unguarded during daily operations."
+    ],
+    "tips": [
+      "Include a 125 mm (about 5 in) toe board whenever workers walk or work below an elevated platform.",
+      "Confirm whether a raised area qualifies for the maintenance-only, loading dock, or repair pit exception before omitting guards."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.11": {
+    "summary": "Warning signs in farm buildings must be installed in accordance with Subsection 2.14.2 of Division B of the 2020 National Fire Code of Canada.",
+    "details": "Where warning signage is required in a farm building, it must follow Subsection 2.14.2 of Division B of NRCC-CONST-56437E (2020 National Fire Code of Canada). This links Building Code farm-building safety directly to the Fire Code's rules for warning signage—such as hazard, restricted-access, or fire-safety notices applicable to agricultural facilities. For example, an Ontario builder completing a new livestock barn or farm storage building should verify what warning signs Subsection 2.14.2 requires for the building's specific hazards and install them permanently at the required locations before occupancy.",
+    "commonScenarios": [
+      "Completing final safety signage inside a new livestock barn or farm chemical storage facility before municipal inspection.",
+      "Upgrading warning notices in an existing agricultural building to align with current code requirements."
+    ],
+    "tips": [
+      "Review Subsection 2.14.2 of Division B of the 2020 National Fire Code of Canada early in the design.",
+      "Install durable, legible warning signs rated for dusty, humid, or washdown farm environments."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.6.12": {
+    "summary": "Glass or transparent doors must be made visibly obvious with contrasting hardware or permanent fixtures, meet safety glazing rules, and have deceptive transparent panels blocked by barriers.",
+    "details": "Any glass or transparent door in a farm building must have visually contrasting hardware, push bars, or other permanent fixtures so workers can clearly see that a closed door is there. Transparent doors and panels must also conform to Sentences 3.3.1.20.(2), (3), and (6) for safety glazing and protection against accidental impact. In addition, if a transparent panel in an exit-access door could be mistaken for a walkable opening because of its layout or design, you must install barriers or railings to prevent people from walking into it. For example, a full-glass door and sidelight panel at an Ontario greenhouse retail entrance or farm office must use contrasting hardware, compliant safety glass, and a barrier if the sidelight looks like an open doorway.",
+    "commonScenarios": [
+      "Installing full-glass entry doors and sidelights at a farm market, greenhouse entrance, or agricultural office.",
+      "Replacing damaged glazing in an interior transparent door along an exit-access corridor."
+    ],
+    "tips": [
+      "Choose high-contrast door handles, kickplates, or mid-height bars rather than bare frameless glass.",
+      "Place planters, railings, or barriers in front of full-height glass sidelights that resemble doorways."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.1": {
+    "summary": "Every floor area containing a Group G (Division 1, 2, or 3) farm building occupancy must have exit facilities complying with Subsection 2.2.7.",
+    "details": "Subsection 2.2.7 applies across all agricultural building classifications—Group G, Division 1 (high-hazard farm buildings), Division 2 (general farm buildings), and Division 3 (greenhouses)—requiring every floor area to be served by compliant exit facilities. Rather than leaving farm buildings without formal egress, this baseline rule activates the rest of Subsection 2.2.7 regarding exit types, minimum exit counts, spacing, travel distance, dimensions, and hardware. For example, whether an Ontario farmer is building a 150 m² (about 1,615 sq ft) equipment shed (Division 2) or a multi-bay commercial greenhouse (Division 3), every floor level—including mezzanines or basements—must have Subsection 2.2.7 exits.",
+    "commonScenarios": [
+      "Designing a new Group G, Division 2 machinery shed or livestock barn with both ground-floor and loft areas.",
+      "Converting or expanding an Ontario greenhouse (Group G, Division 3) and planning egress paths."
+    ],
+    "tips": [
+      "Identify your building's Group G division first, as exit counts and travel distances depend on Division 1, 2, or 3.",
+      "Remember that every floor area—not just the ground floor—requires compliant exit facilities."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.2": {
+    "summary": "An exit from a farm building floor area must be a compliant exterior doorway, a qualifying openable window or panel, or a referenced Part 3 exit facility.",
+    "details": "The code limits exits from a farm building floor area to three specific options. First, an exterior doorway meeting Sentences 2.2.7.6.(1) and (2), Articles 2.2.7.7 and 2.2.7.8, and Article 3.4.6.11. Second, an openable window or panel meeting Sentence 2.2.7.6.(3), which sets minimum opening dimensions and fire-escape/stair rules. Third, a Part 3 exit facility listed in Article 3.4.1.4 that meets Articles 3.4.1.5, 3.4.1.6, 3.4.6.10, Sentence 3.4.2.2.(1), and Subsection 3.4.4. For example, an Ontario barn loft might rely on a compliant exterior doorway with stairs or a qualifying openable exit window/panel rather than a standard non-egress window.",
+    "commonScenarios": [
+      "Deciding whether an overhead garage door, a hinged man-door, or an escape window qualifies as an official exit.",
+      "Designing egress from an upper farm loft using either an enclosed Part 3 exit stair or an openable exit panel."
+    ],
+    "tips": [
+      "Verify that any exterior door counted as an exit satisfies all referenced width, swing, and hardware articles.",
+      "Do not count standard fixed windows or uncompliant overhead doors as exits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.3": {
+    "summary": "Every farm building floor area requires at least 2 exits, except small Group G spaces within specific unsprinklered or sprinklered area limits.",
+    "details": "As a default, every farm building floor area must have at least two exits so occupants have an alternate escape route if fire blocks one exit. A single exit is permitted only within strict floor-area caps: for Group G, Division 1 (high-hazard), up to 10 m² (about 108 sq ft) if unsprinklered or 20 m² (about 215 sq ft) if sprinklered throughout; for Group G, Division 2 or 3, up to 200 m² (about 2,153 sq ft) if unsprinklered or 300 m² (about 3,229 sq ft) if sprinklered throughout. For example, a 180 m² (about 1,938 sq ft) unsprinklered Ontario implement shed (Division 2) may use one exit, whereas a 250 m² (about 2,691 sq ft) unsprinklered barn requires at least two.",
+    "commonScenarios": [
+      "Planning a small unsprinklered farm workshop or drive shed under 200 m² (about 2,153 sq ft) with a single man-door.",
+      "Sizing exits for a high-hazard Group G, Division 1 storage room larger than 10 m² (about 108 sq ft)."
+    ],
+    "tips": [
+      "Calculate the exact floor area before assuming one exit is allowed, especially in Division 1 high-hazard spaces.",
+      "Adding sprinklers increases the single-exit limit to 20 m² (about 215 sq ft) in Division 1 and 300 m² (about 3,229 sq ft) in Divisions 2 and 3."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.4": {
+    "summary": "When a farm building floor area has 2 exits, they must be separated by at least half of the floor area's maximum diagonal dimension.",
+    "details": "Having two exits does not improve safety if both doors sit side-by-side where one fire could block them both. Therefore, the minimum distance between two exits from a floor area must be at least one-half (50%) of that floor area's maximum diagonal dimension. For example, on a rectangular Ontario barn measuring 24 m by 32 m (about 79 ft by 105 ft), the maximum diagonal is 40 m (about 131 ft), so the two exits must be placed at least 20 m (about 65.6 ft) apart. Placing both exit doors at the same end wall would fail this separation rule even in a smaller barn.",
+    "commonScenarios": [
+      "Positioning two exterior man-doors on a rectangular livestock barn, equipment shed, or greenhouse.",
+      "Checking whether existing doors on opposite corners or along the same side wall meet minimum separation."
+    ],
+    "tips": [
+      "Measure the longest straight-line diagonal across your floor plan and divide by two to find the minimum exit spacing.",
+      "Locate exits toward opposite ends or corners of the building rather than clustering them near one entry."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.5": {
+    "summary": "Maximum travel distance to an exit is 30 m (about 98 ft) to 90 m (about 295 ft) depending on occupancy and sprinklers, with an alternative 60 m (about 197 ft) perimeter spacing option for greenhouses.",
+    "details": "Travel distance to at least one exit is capped at 30 m (about 98 ft) for Group G, Division 1 (except 60 m / about 197 ft if housing livestock over below-floor liquid manure storage), 60 m (about 197 ft) for unsprinklered Group G, Division 2 or 3, and 90 m (about 295 ft) for sprinklered Division 2 or 3. Alternatively, a Group G, Division 3 (greenhouse) floor area may skip these travel limits if exits are spaced at most 60 m (about 197 ft) apart around the perimeter and each main aisle is at least 750 mm (about 29.5 in) wide and leads directly to exits in two opposite directions. Exits must also comply with Sentence 3.4.2.5.(3). For example, an unsprinklered Ontario greenhouse can place exits every 60 m (about 197 ft) along its outer walls when straight 750 mm (about 29.5 in) aisles connect opposite exits.",
+    "commonScenarios": [
+      "Measuring walking distance around livestock pens or equipment bays to the nearest exit door.",
+      "Designing a large commercial greenhouse using perimeter exit spacing and straight through-aisles."
+    ],
+    "tips": [
+      "Measure travel distance along the actual walking path around walls, pens, and benches—not as a straight line through obstacles.",
+      "For Division 3 greenhouses, keep main aisles at least 750 mm (about 29.5 in) wide and open in both directions to perimeter exits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.6": {
+    "summary": "Exit doorways must have at least 750 mm (about 29.5 in) clear width and meet Article 3.4.3.4 headroom, while openable exit windows or panels must be at least 900 mm by 550 mm (about 35.4 in by 21.7 in).",
+    "details": "An exterior doorway serving as an exit must provide a minimum clear width of 750 mm (about 29.5 in), and every exit—except qualifying openable windows or panels—must maintain the minimum headroom clearance required by Article 3.4.3.4. Where an openable window or panel is used as an exit under Sentence 2.2.7.2.(1), it must have a clear opening of at least 900 mm by 550 mm (about 35.4 in by 21.7 in) and be paired with a fire escape or stair whenever required by Article 2.2.7.9. For example, an Ontario farm loft using an escape panel in the gable wall must frame an opening measuring at least 900 mm by 550 mm (about 35.4 in by 21.7 in) and check Article 2.2.7.9 for exterior stair or fire-escape requirements.",
+    "commonScenarios": [
+      "Ordering exterior man-doors for a new barn and confirming the clear open width meets 750 mm (about 29.5 in).",
+      "Sizing an emergency escape window or hinged panel in an upper barn loft or farm storage room."
+    ],
+    "tips": [
+      "Check the actual clear opening width between the door stop and open door leaf, not just the rough frame width.",
+      "For escape windows or panels, confirm both dimensions meet 900 mm by 550 mm (about 35.4 in by 21.7 in) and check Article 2.2.7.9."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.7": {
+    "summary": "Exit doors in farm buildings must be hinged to swing on a vertical axis and open outward in the direction of exit travel, except for exit doors serving animal housing.",
+    "details": "Under Sentence (1), any required exit door must rotate on side hinges (its vertical axis) and swing outward toward the exterior rather than inward or sliding horizontally. However, Sentence (2) creates an important practical exemption: exit doors serving a Group G, Division 2 major occupancy that houses animals do not have to swing in the direction of exit travel, though they must still swing on a vertical axis. For example, an Ontario dairy farmer building a new barn can hang livestock-area exit doors to swing inward or outward as needed around pens and snowdrifts, while a separate farm office or staff breakroom exit door must still swing outward.",
+    "commonScenarios": [
+      "Installing an inward-swinging man door in a cattle or swine barn to avoid snow buildup outside.",
+      "Replacing a sliding barn door on a farm workshop or storage building that serves as a required exit.",
+      "Designing exit doors for a vegetable packing shed where no livestock are housed."
+    ],
+    "tips": [
+      "Do not rely on horizontal sliding or overhead roll-up doors as required exits because exits must swing on a vertical axis.",
+      "Only apply the inward-swing exemption to Group G, Division 2 spaces actually housing animals."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.8": {
+    "summary": "Exit door hardware in farm buildings must open with one hand in a single motion from inside—without keys or special knowledge—and sit no higher than 1,200 mm (about 47 in) above the floor.",
+    "details": "Every required exit door must be equipped with release hardware operable with one hand in at most one releasing action from the inside, with no keys, tools, or specialized knowledge required to unlatch it. The hardware must also be mounted at or below 1,200 mm (about 47.2 in, or just under 4 ft) above the finished floor. For instance, an Ontario grower outfitting a greenhouse packing barn should install standard lever handles or panic bars around 1,000 mm (about 39 in) off the concrete slab rather than high-mounted slide bolts, deadbolts needing a thumb-turn plus latch, or keyed locks on the interior side.",
+    "commonScenarios": [
+      "Choosing latches for an exit door on a heated farm machinery shop or processing room.",
+      "Retrofitting an older barn exit door that currently has both a knob latch and a separate deadbolt or padlock.",
+      "Mounting exit hardware in a barn with a sloped or stepped concrete apron at the threshold."
+    ],
+    "tips": [
+      "Use single-action lever handles or push bars mounted under 1,200 mm (47 in) from the finished floor.",
+      "Remove interior key cylinders, slide bolts, and secondary latches on required exit doors so one motion opens the door."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.9": {
+    "summary": "Farm building exits elevated above ground require compliant exit stairs (at least 900 mm / 35.4 in wide) or fire escapes when thresholds exceed 300 mm (12 in) or exit windows exceed 2,500 mm (8 ft 2 in).",
+    "details": "Whenever an exterior exit doorway sits more than 300 mm (about 12 in / 1 ft) above the adjacent ground, you must build an exit stair or fire escape. If an openable window or panel serves as an exit and its bottom sill is more than 2,500 mm (about 8 ft 2 in) above ground, a stair or fire escape is also required. Exit stairs must be at least 900 mm (about 35.4 in / 3 ft) wide and meet Part 3 stair rules (Clause 3.4.6.1.(1)(a) and Articles 3.4.6.3. to 3.4.6.6. and 3.4.6.8.), while fire escapes must meet Articles 3.4.7.2. and 3.4.7.4. to 3.4.7.7. For example, a raised hayloft or mezzanine exit door 1.2 m (about 4 ft) above grade on an Ontario horse barn needs a 900 mm (35.4 in) wide exterior stair with proper guards and handrails.",
+    "commonScenarios": [
+      "Building an exterior door off a raised farm loading platform or bank-barn level more than 300 mm (12 in) above grade.",
+      "Using an upper-floor openable window or wall panel over 2,500 mm (8 ft 2 in) high as a secondary exit.",
+      "Sizing exterior wooden or steel exit stairs on a two-storey agricultural storage building."
+    ],
+    "tips": [
+      "Keep exterior exit doorways within 300 mm (12 in) of finished grade where practical to avoid needing exit stairs.",
+      "Verify stair width is at least 900 mm (35.4 in) clear and check Part 3 tread, riser, and handrail rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.7.10": {
+    "summary": "Farm buildings must meet the exit sign requirements in Subsection 3.4.5. of the Ontario Building Code.",
+    "details": "Rather than writing separate signage rules for agriculture, Article 2.2.7.10. directly applies Subsection 3.4.5. exit sign standards to farm buildings. In practice, wherever an exit sign is triggered under Subsection 3.4.5. based on building size, layout, or occupancy, it must follow those standard rules for visibility, graphics (such as the green running-man pictogram), illumination, and emergency lighting backup. For example, an Ontario farm building with multiple exits, corridors, or public/worker areas where Subsection 3.4.5. requires illuminated exit signs must install compliant signage over exit doors and along exit routes, not just painted wooden placards.",
+    "commonScenarios": [
+      "Outfitting a large multi-room dairy complex or greenhouse headhouse with corridors leading to exterior exits.",
+      "Adding illuminated exit signage during a tenant or processing-room fit-up inside an existing barn.",
+      "Confirming whether a single-room equipment shed requires exit signs under Subsection 3.4.5."
+    ],
+    "tips": [
+      "Check Subsection 3.4.5. early in electrical layout so power and backup circuits reach every required exit sign.",
+      "Confirm with your municipal building official which farm work areas trigger illuminated running-man exit signs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.1": {
+    "summary": "Hazardous substances, dangerous goods, biogas, ammonium nitrate, and grease-vapour cooking exhaust in farm buildings must follow the Ontario Fire Code, National Fire Code, CSA biogas code, and Part 3/Part 6 OBC rules.",
+    "details": "Generally, storing, handling, or using hazardous substances in a farm building must comply with the Ontario Fire Code (or the 2020 National Fire Code of Canada if provincial regulations do not cover it). Specific farm operations trigger extra standards: dangerous goods processing and storage must meet OBC Articles 3.3.6.1. to 3.3.6.7.; biogas production and use must follow ANSI/CSA-B149.6; large ammonium nitrate storages covered by National Fire Code Article 3.2.9.1. must be classified as Group G, Division 2 and meet Sentence 3.3.6.6.(1); and commercial cooking equipment producing grease-laden vapours requires exhaust systems under Articles 3.6.3.5., 6.3.1.6., and 6.9.1.3. For example, an Ontario farm installing an anaerobic digester for biogas must engineer piping and gas handling to ANSI/CSA-B149.6, while an on-farm commercial kitchen frying produce needs a full commercial grease hood.",
+    "commonScenarios": [
+      "Installing an on-farm anaerobic biogas digester and generator system on a dairy or hog operation.",
+      "Building a bulk fertilizer warehouse that stores regulated quantities of ammonium nitrate.",
+      "Adding grease-producing cooking equipment inside an on-farm market bakery or processing facility."
+    ],
+    "tips": [
+      "Identify any regulated dangerous goods, biogas, or ammonium nitrate quantities before applying for a building permit.",
+      "Engage a qualified mechanical engineer early for ANSI/CSA-B149.6 biogas systems or grease-laden kitchen exhaust hoods."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.2": {
+    "summary": "Farm buildings where dust, fumes, gases, or vapours pose a fire or explosion risk need Section 2.4. exhaust ventilation and Sentence 3.3.1.21.(3) explosion venting, unless exempted under liquid manure rules.",
+    "details": "If a farm building or room generates combustible dust, fumes, gases, or vapours that could cause a fire or explosion, you must install an exhaust ventilation system conforming to Section 2.4. and provide explosion venting or relief conforming to Sentence 3.3.1.21.(3). Sentence (3) provides one targeted exception: livestock buildings with below-floor liquid manure storage do not have to follow these two rules as long as they comply with the dedicated manure-pit ventilation and backup power rules in Article 2.2.8.3. For example, an Ontario grain-drying or feed-milling room with heavy grain dust needs dust-control exhaust ventilation and explosion venting, whereas a slatted-floor hog barn follows Article 2.2.8.3. instead.",
+    "commonScenarios": [
+      "Designing a dusty grain-cleaning, seed-treating, or feed-grinding room inside an agricultural barn.",
+      "Ventilating a farm chemical mixing or solvent-use area with flammable vapours.",
+      "Building a dairy or swine barn over a below-floor liquid manure pit under the Article 2.2.8.3. exemption."
+    ],
+    "tips": [
+      "Separate high-dust grain handling or vapour-producing tasks into dedicated rooms sized for Section 2.4. exhaust.",
+      "For livestock barns with under-floor manure pits, follow Article 2.2.8.3. directly rather than general explosion-venting rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.3": {
+    "summary": "Livestock barns with below-floor liquid manure storage need Subsection 2.4.2. ventilation, automatic emergency power for at least 2 hours full load (24 hours for trouble alarms), and fire-rated exhaust shafts.",
+    "details": "To prevent deadly manure gases like hydrogen sulfide and methane from building up, livestock buildings over below-floor liquid manure storage must have ventilation meeting Subsection 2.4.2. If that ventilation uses electricity, it requires an emergency power supply (generator, batteries, or both) with immediate automatic transfer on power loss, audible and visible trouble indicators powered for at least 24 hours, and enough capacity to run the ventilation system at full load for at least 2 hours. Fuel-fired backup engines with outdoor fuel tanks need an Article 3.2.7.7. shut-off valve, and any generator exhaust pipe passing through a required fire separation must sit inside a service space with at least a 45-minute fire-resistance rating (or the penetrated separation's rating, whichever is greater). For example, an Ontario hog farmer building a slatted-floor finisher barn needs an auto-start backup generator sized for at least 2 hours of full pit-fan load plus 24-hour alarm monitoring.",
+    "commonScenarios": [
+      "Sizing a standby diesel generator and transfer switch for a new slatted-floor swine or veal barn.",
+      "Routing backup generator exhaust piping through a fire-rated wall between a utility room and barn.",
+      "Installing an exterior shut-off valve on an outdoor propane or diesel tank feeding an emergency barn generator."
+    ],
+    "tips": [
+      "Verify your generator or battery bank covers 2 hours of full ventilation load plus 24 hours of trouble indicators.",
+      "Enclose generator exhaust pipes penetrating fire separations in at least a 45-minute fire-rated service shaft."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.4": {
+    "summary": "Welding and cutting in farm buildings must take place in a room meeting Sentence 3.3.1.26.(1), unless in an agricultural occupancy where it creates no fire or explosion hazard to adjacent areas.",
+    "details": "Normally, Sentence (1) requires welding and cutting operations to be isolated in a compliant room meeting Sentence 3.3.1.26.(1) (typically fire-separated and protected against sparks). However, Sentence (2) waives that requirement in agricultural occupancies as long as the welding and cutting do not create a fire or explosion hazard for nearby spaces. For example, an Ontario farmer welding machinery brackets in a standalone metal-clad repair bay well clear of hay, straw, fuel cans, and grain dust does not need a special fire-separated welding room—whereas welding next to a hay mow or flammable liquid storage would require separation or relocation.",
+    "commonScenarios": [
+      "Setting up a repair welding bench inside a farm equipment maintenance shed.",
+      "Performing welding repairs inside a mixed-use barn that also stores dry hay or combustible bedding.",
+      "Planning a dedicated farm machine shop attached to a livestock or grain storage building."
+    ],
+    "tips": [
+      "Keep welding bays isolated from hay, straw, grain dust, and fuel storage so adjacent areas face no hazard.",
+      "If flammable materials sit nearby, enclose the welding area to meet Sentence 3.3.1.26.(1) or relocate the work."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.5": {
+    "summary": "Outdoor and closed liquid manure tanks (excluding under-floor pits) require engineered covers with locks under 20 kg (44 lb), no ladders on closed tanks, 1.5 m (4 ft 11 in) fences on open tanks, and 450 mm (17.7 in) vehicle curbs.",
+    "details": "Applying to liquid manure tanks other than below-floor barn pits, this article sets strict drowning and collapse safeguards. Tank access covers must be structurally designed under Section 2.3. for imposed loads, and any cover weighing under 20 kg (about 44 lb) must have a locking device so children cannot lift it. Closed tanks cannot have ladders installed on them. Outdoor open-top tanks must be surrounded by a permanent safety fence or wall at least 1.5 m (about 4 ft 11 in) tall above adjacent ground, firmly anchored at grade, with latched gates. Where an access point is provided for filling, agitating, or pumping out an open tank, a curb or barrier at least 450 mm (about 17.7 in) high—or tall enough to stop unintended vehicle entry—must sit between the access point and the tank. For example, an Ontario beef farmer building an open circular concrete manure lagoon needs a 1.5 m (4 ft 11 in) perimeter fence with latched gates plus a 450 mm (17.7 in) wheel-stop curb at the tanker pump-out pad.",
+    "commonScenarios": [
+      "Constructing an open outdoor concrete or earthen-berm liquid manure storage tank with a tanker loading pad.",
+      "Replacing lightweight plastic or aluminum hatch lids on an underground manure reception pit.",
+      "Designing a closed concrete manure tank where maintenance crews want exterior or interior wall ladders."
+    ],
+    "tips": [
+      "Add padlocks or latching hardware to any manure tank cover weighing less than 20 kg (44 lb).",
+      "Install at least a 450 mm (17.7 in) curb at agitation/pumping stations to stop tractors from rolling into open tanks."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.6": {
+    "summary": "Pipes connecting a farm building to tanks storing liquids that release hazardous gases or vapours need a gas trap or valve, though liquid manure piping may use a pull plug.",
+    "details": "Whenever a piping system links a farm building to a storage tank holding liquids that can give off toxic or explosive gases or vapours, Sentence (1) requires a gas trap or shut-off valve in the line to block gases from travelling back into the building. For liquid manure storage tanks specifically, Sentence (2) permits installing a pull plug in the piping system to serve that gas-blocking role. For instance, on an Ontario dairy barn connected by gravity pipe to an outdoor manure reception pit or lagoon, keeping a sealed pull plug or inline gas trap in the transfer pipe stops deadly hydrogen sulfide and methane from migrating up the pipe into the barn.",
+    "commonScenarios": [
+      "Connecting barn gutter or flush-alley drains by underground pipe to an outdoor liquid manure tank.",
+      "Piping liquid agricultural wastes, silage leachate, or process fluids from a building to a holding tank.",
+      "Inspecting existing barn-to-lagoon transfer lines during a barn renovation or manure-system upgrade."
+    ],
+    "tips": [
+      "Include a pull plug, trap, or inline valve on every transfer pipe connecting a barn to a manure tank.",
+      "Confirm non-manure hazardous liquid lines use a proper gas trap or valve since pull plugs apply only to manure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.7": {
+    "summary": "Packaged or containerized dangerous goods stored in farm buildings must comply with Parts 3 and 4 of Division B of the 2020 National Fire Code of Canada.",
+    "details": "If a farm building or room stores dangerous goods in packages, drums, totes, or other containers—such as bulk fertilizers, fuels, solvents, compressed gases, or agricultural chemicals—the storage must meet Parts 3 and 4 of Division B of NRCC-CONST-56437E (the 2020 National Fire Code of Canada). Those sections cover container types, maximum allowable quantities, spill containment, incompatible-chemical segregation, ventilation, and fire-department access. For example, an Ontario cash-crop farm storing totes of flammable agricultural solvents or packaged oxidizers inside a farm chemical shed must follow the National Fire Code limits on container storage and separation rather than treating it like ordinary tool storage.",
+    "commonScenarios": [
+      "Storing drums of fuels, solvents, or lubricants inside a farm workshop or machinery storage building.",
+      "Setting up an indoor chemical storage room for packaged herbicides, fungicides, and liquid fertilizers.",
+      "Checking quantity thresholds and container rules before adding packaged dangerous goods to a farm warehouse."
+    ],
+    "tips": [
+      "Inventory chemical classes and container sizes early to verify National Fire Code Parts 3 and 4 thresholds.",
+      "Keep incompatible materials (such as oxidizers and flammable liquids) separated per Fire Code rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.8": {
+    "summary": "Farm pesticide storage areas need outdoor-only locked access, dedicated outdoor ventilation, drainless impervious floors with a 50 mm (2 in) spill curb, 1-hour fire separation, and 6 m (19 ft 8 in) separation from other buildings.",
+    "details": "On top of meeting Article 2.2.8.7., dedicated pesticide storage areas in farm buildings must follow strict containment and separation rules. They must be ventilated directly to outdoors under Subsection 2.4.2. (natural or mechanical) enough to prevent toxic or flammable gas buildup, accessed only from outside, and locked against unauthorized entry. Floors must be concrete or another impervious material with no floor drain, edged by a perimeter curb at least 50 mm (about 2 in) high and sized to hold a full spill of the largest container inside. Finally, the storage must be separated from food, feed, and water supplies, separated from other occupancies by at least a 1-hour fire separation, and located at least 6 m (about 19 ft 8 in / 20 ft) from other buildings. For example, an Ontario orchardist building a chemical room in an implement shed needs an exterior-only locked door, a poured 50 mm (2 in) concrete spill curb without a drain, a 1-hour fire wall against the shop, and 6 m (19 ft 8 in) clearance to neighbouring buildings.",
+    "commonScenarios": [
+      "Building a dedicated pesticide mixing and storage room attached to a farm machinery shed.",
+      "Converting part of an existing barn into a locked agrochemical storage bay.",
+      "Siting a standalone pesticide storage shed near a well, feed bin, or neighbouring farm building."
+    ],
+    "tips": [
+      "Never put a floor drain in a pesticide storage room and verify the 50 mm (2 in) curb holds the largest container.",
+      "Site standalone pesticide sheds at least 6 m (19 ft 8 in) from other buildings and well away from feed or water."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.2.8.9": {
+    "summary": "Farm building floor areas used for hazardous cannabis extraction must meet Ontario Fire Code door-fastening rules and specific Fire Code ventilation rules for flammable liquids or gases.",
+    "details": "When any floor area or room inside a farm building is designed for hazardous cannabis extraction operations (such as hydrocarbon or ethanol extraction), it must comply with three targeted provisions of Division B of the Ontario Fire Code (made under the Fire Protection and Prevention Act, 1997): Article 2.7.2.2. governing door locking, latching, and fastening devices; Articles 4.1.7.2. to 4.1.7.6. for mechanical ventilation if flammable or combustible liquids are used; and Clauses 5.1.4.2.(1)(a) to (d) and (g) for ventilation if flammable gases are used. For example, an Ontario licensed cannabis producer installing a closed-loop butane or ethanol extraction room inside an agricultural greenhouse headhouse must engineer explosion-safe ventilation and compliant panic/exit door hardware to satisfy those exact Ontario Fire Code articles.",
+    "commonScenarios": [
+      "Designing a solvent-based ethanol or hydrocarbon cannabis extraction lab inside a farm greenhouse complex.",
+      "Upgrading door hardware and exhaust systems in an existing agricultural processing room for cannabis extraction.",
+      "Coordinating building permit drawings between Ontario Building Code Part 2 and Ontario Fire Code reviewers."
+    ],
+    "tips": [
+      "Confirm whether your extraction process uses flammable liquids or flammable gases so the right Fire Code ventilation rules apply.",
+      "Use door latching hardware meeting Ontario Fire Code Article 2.7.2.2. for rapid emergency egress."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

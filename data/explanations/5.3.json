@@ -1,0 +1,46 @@
+{
+  "5.3.1.1": {
+    "summary": "Requires building components and assemblies exposed to an intended temperature difference to include insulation or heat-dissipation measures, unless uncontrolled heat transfer is proven not to harm occupant health or safety, building use, or building services.",
+    "details": "Whenever a wall, floor, or roof separates spaces kept at different temperatures—such as heated rooms next to Ontario winter air or an unheated garage—it must include materials that resist heat flow (thermal insulation) or a way to dissipate transferred heat. An exception applies only when it can be shown that letting heat pass freely will not compromise user health or safety (for instance, through cold interior surfaces causing condensation and mould), interfere with how the building is used, or harm building services like freezing water pipes. Note that separate energy-efficiency requirements elsewhere in the Code still set minimum R-values. For example, a detached unheated garden shed needs no insulation, whereas a heated garage or living room wall does.",
+    "commonScenarios": [
+      "Insulating exterior walls, roofs, and floors separating heated living spaces from outdoors or unheated garages.",
+      "Determining whether an unheated seasonal storage room or detached accessory structure can omit thermal insulation.",
+      "Protecting domestic water pipes or sprinkler lines located near exterior walls from freezing."
+    ],
+    "tips": [
+      "Always verify whether plumbing, sprinklers, or mechanical equipment in a space could freeze before claiming the Sentence (2) exemption.",
+      "Remember that even if Part 5 allows an exception for thermal comfort, energy-efficiency rules in the Code may still require insulation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.3.1.2": {
+    "summary": "Requires insulation or heat-dissipation measures to be designed for conditions on both sides of the assembly so they minimize interior surface condensation, hidden condensation inside the assembly, and sloped-roof ice damming while supporting indoor comfort.",
+    "details": "Insulation is not just for saving energy—under Part 5 it must protect the building and occupants based on the temperature and humidity on both sides of the wall or roof. Thermal resistance must be sufficient to: keep warm-side interior surfaces warm enough to minimize condensation and mould; work with the air and vapour barriers to minimize condensation hidden inside wall or roof cavities; work with heating and cooling equipment to maintain comfortable interior design temperatures; and minimize ice damming on sloped roofs. For example, an Ontario home with a cathedral ceiling must have enough insulation that indoor heat does not warm the roof sheathing above 0 °C (32 °F) in winter, melting snow that refreezes into ice dams at the eaves.",
+    "commonScenarios": [
+      "Preventing frost and black mould on cold interior drywall corners or behind closets along exterior walls in winter.",
+      "Designing a sloped cathedral ceiling or vented attic so winter heat loss does not melt roof snow and form eave ice dams.",
+      "Evaluating whether an assembly with high indoor humidity (like a pool room) needs extra exterior insulation to avoid hidden condensation."
+    ],
+    "tips": [
+      "Coordinate insulation levels with your HVAC designer so wall surface temperatures stay safely above the indoor dew point.",
+      "On sloped roofs, pair adequate attic or roof insulation with continuous air sealing to stop warm air from causing ice dams.",
+      "Add continuous exterior insulation where framing alone leaves cold spots that could sweat during Ontario cold snaps."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.3.1.3": {
+    "summary": "Requires extra thermal protection where insulation is interrupted by conductive penetrations, intersecting assemblies, or movement joints if condensation could occur, and requires insulation to stop convective air movement through and around itself.",
+    "details": "Even thick insulation fails if thermal bridges or moving air bypass it. Sentence (1) requires adequate thermal resistance wherever insulation is cut by intersecting walls or floors, pierced by conductive elements like steel beams, concrete slab edges, or metal pipes, or interrupted at expansion, control, or construction joints—whenever condensation is likely there. Sentence (2) requires insulation to either resist airflow on its own or be installed tightly inside the assembly so air cannot loop through or around it (convective airflow or wind washing). For example, in an Ontario building, an exposed concrete balcony slab edge or steel lintel should be thermally broken or wrapped to avoid indoor sweating, and fibreglass or mineral wool batts must sit snug against the air barrier with no gaps.",
+    "commonScenarios": [
+      "Insulating around concrete floor slab edges, steel shelf angles, or structural beams that pass through an insulated exterior wall.",
+      "Fitting mineral wool or fibreglass batts into wall cavities or roof rafters without leaving air gaps behind the insulation.",
+      "Sealing and insulating expansion or control joints in concrete, masonry, or panelized exterior walls."
+    ],
+    "tips": [
+      "Install fibrous batt insulation in full, snug contact with the sheathing and interior finish on all sides to stop convective air loops.",
+      "Use thermal breaks or continuous exterior rigid insulation over conductive concrete slabs, steel columns, and masonry ties.",
+      "Pay extra attention to rim joists, attic hatches, and soffit eaves where wind washing can strip heat out of air-permeable insulation."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

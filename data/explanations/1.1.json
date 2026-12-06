@@ -1,0 +1,41 @@
+{
+  "1.1.1.1": {
+    "summary": "Part 1 of Division B applies universally to every building regulated by the Ontario Building Code, setting foundational rules for design data, terminology, and referenced standards.",
+    "details": "Whether you are building a detached garage, renovating a single-family home, or designing a large commercial complex in Ontario, the general provisions in Part 1 apply. It establishes a single province-wide baseline for finding local climate values, determining frost-protection depth, interpreting defined versus everyday terms, and identifying which editions of outside technical standards are legally enforceable. For example, a homeowner building a new house in Ottawa under Part 9 and an engineer designing an office tower in Toronto under Part 3 both rely on Part 1 rules before applying their specific building provisions.",
+    "commonScenarios": [
+      "Designing a new custom home, secondary suite, or addition under Part 9 in any Ontario municipality.",
+      "Preparing permit drawings for a commercial tenant fit-up or multi-unit residential building under Part 3."
+    ],
+    "tips": [
+      "Check Part 1 early to confirm which climate data and standard editions apply to your project.",
+      "Remember that Part 1 general rules govern both small residential builds and larger engineered structures."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "1.1.3.1": {
+    "summary": "Designers and builders must obtain climatic and seismic values from MMAH Supplementary Standard SB-1, and must use its January 2.5% values for outside winter design temperatures.",
+    "details": "Ontario spans diverse climate and earthquake zones, so snow, wind, rain, temperature, and seismic loads cannot be estimated by guesswork. Article 1.1.3.1 requires all climatic and seismic design values to come from MMAH Supplementary Standard SB-1, \"Climatic and Seismic Data.\" For heating and building-envelope calculations, Sentence (2) specifically requires using the January 2.5% outside winter design temperature listed in SB-1 rather than other percentile values. For example, an HVAC contractor sizing a furnace or heat pump for a new bungalow in Sudbury must use Sudbury's January 2.5% winter temperature from SB-1 so the system handles typical local winter lows.",
+    "commonScenarios": [
+      "Looking up local snow, wind, and earthquake values in SB-1 for roof truss or foundation engineering.",
+      "Selecting the January 2.5% winter design temperature in SB-1 to calculate residential heat-loss loads."
+    ],
+    "tips": [
+      "Always use the January 2.5% column in SB-1 for outside winter design temperatures.",
+      "Keep MMAH Supplementary Standard SB-1 on hand to verify your municipality's exact design values."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "1.1.3.2": {
+    "summary": "The depth of frost penetration used for design must be established based on local experience in the area where the building is located.",
+    "details": "Because winter temperatures, snow cover, and soil conditions vary widely across Ontario, the Ontario Building Code does not impose a single province-wide frost depth in this article. Instead, builders and designers must establish frost-penetration depth using proven local experience—typically confirmed with the municipal building department or local geotechnical engineers—so footings stay below freezing soils and resist frost heave. For example, a homeowner planning a backyard deck or home addition in Kingston should confirm the municipality's accepted frost-penetration depth before excavating for concrete piers or strip footings.",
+    "commonScenarios": [
+      "Determining how deep to place perimeter strip footings for a new home, garage, or addition.",
+      "Confirming local frost-depth practice before pouring concrete pier footings for a deck or porch."
+    ],
+    "tips": [
+      "Contact your local municipal building department early to confirm the accepted frost depth in your area.",
+      "Consider a geotechnical review if your lot has unusual soils, poor drainage, or high groundwater."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

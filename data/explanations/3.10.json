@@ -1,0 +1,238 @@
+{
+  "3.10.1.1": {
+    "summary": "General Division B building code requirements apply to self-service storage buildings unless Section 3.10 provides a specific exception or alternative rule.",
+    "details": "Self-service storage buildings must comply with all applicable requirements of Division B by default, except where Section 3.10 sets out specific exemptions or alternative provisions. This scoping article establishes the baseline rule without prescribing numerical dimensions or fire ratings.",
+    "commonScenarios": [
+      "Designing a new drive-up self-storage facility or multi-storey climate-controlled storage building.",
+      "Determining which general Part 3 rules still apply alongside Section 3.10 relaxations."
+    ],
+    "tips": [
+      "Apply all general Division B provisions first, then apply the specific modifications permitted in Section 3.10.",
+      "Confirm the building will operate strictly as a self-service storage facility before using Section 3.10 exemptions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.1": {
+    "summary": "Self-service storage buildings must meet Group F, Division 2 (medium-hazard industrial) rules and cannot contain any Group F, Division 1 occupancy.",
+    "details": "Every self-service storage building must comply with the Code requirements for a Group F, Division 2 (medium-hazard industrial) major occupancy and is strictly prohibited from containing any Group F, Division 1 (high-hazard industrial) occupancy. No specific dimensions or ratings are contained in this classification article.",
+    "commonScenarios": [
+      "Classifying a new self-storage facility to establish structural fire protection, fire alarm, and exit requirements.",
+      "Drafting tenant lease restrictions to prevent storage of explosive or high-hazard materials classified under Group F, Division 1."
+    ],
+    "tips": [
+      "Base all occupancy-driven Part 3 fire protection and egress calculations on Group F, Division 2 criteria.",
+      "Prohibit Group F, Division 1 high-hazard uses or materials in both the building design and tenant agreements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.2": {
+    "summary": "Code requirements that depend on occupant load do not apply to self-service storage buildings.",
+    "details": "Code requirements that are based on occupant load do not apply to self-service storage buildings, reflecting their low and intermittent occupancy. While no dimensions or ratings appear in this article, it relieves designers from calculating occupant-load-dependent parameters such as exit capacities or fixture counts derived from occupant load.",
+    "commonScenarios": [
+      "Sizing exit doors and corridors in a self-storage warehouse without using standard industrial occupant load density factors.",
+      "Determining whether occupant-load-driven plumbing fixture counts or exit width calculations apply to a storage facility."
+    ],
+    "tips": [
+      "Cite Article 3.10.2.2. in permit code summaries to explain why occupant-load calculations are omitted.",
+      "Remember that non-occupant-load requirements, such as travel distances and minimum exit counts, still apply unless exempted elsewhere."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.3": {
+    "summary": "Self-service storage buildings must follow Subsections 3.2.1. and 3.2.2. (except Sentence 3.10.4.2.(1)), and the first storey must be sprinklered or divided into 500 m² compartments with 1-hour masonry or concrete walls.",
+    "details": "Self-service storage buildings must meet the structural fire protection requirements of Subsections 3.2.1. and 3.2.2., except as modified by Sentence 3.10.4.2.(1). In addition, the first storey must either be protected by an automatic sprinkler system or be subdivided into fire compartments not larger than 500 m² (5,382 sq ft) using masonry or reinforced concrete fire separations with a minimum 1-hour fire-resistance rating.",
+    "commonScenarios": [
+      "Designing an unsprinklered first storey exceeding 500 m² (5,382 sq ft) by dividing it with 1-hour masonry firewalls.",
+      "Installing automatic sprinklers on the first storey to keep wide, open storage corridors without masonry fire walls."
+    ],
+    "tips": [
+      "Decide early between full first-storey sprinklers or 1-hour masonry or reinforced concrete separations capping zones at 500 m² (5,382 sq ft).",
+      "Do not substitute gypsum-board assemblies for the 1-hour separation when unsprinklered; masonry or reinforced concrete is explicitly required."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.4": {
+    "summary": "Sets tailored floor-area safety rules for rental-space buildings, modifying standard Section 3.3 requirements for corridors, egress doors, lighting, and residential unit fire separations.",
+    "details": "Unless modified by Sentences (2) to (12), standard Section 3.3 floor-area safety rules apply. A corridor does not need public-corridor construction if travel distance from inside a rental space to the nearest exit is 15 m (about 49 ft) or less and its walls are noncombustible, continuous from floor to the underside of the floor, ceiling, or roof above, with only solid-construction doors. In a fully sprinklered building, public-corridor doors can omit self-closers and latches if travel distance is measured from inside the rental space. Rental-space egress doors need not swing outward or on a vertical axis when the space is 50 m² (about 538 sq ft) or less with internal travel up to 10 m (about 33 ft). Where rental-space doors swing into a corridor, the corridor must be at least 1 500 mm (about 59 in.) wide and doors at most 914 mm (36 in.) wide; otherwise, corridors must be at least 1 100 mm (about 43 in.) wide, and dead-end corridors are prohibited. Corridors need uniformly distributed natural light of at least 4% of corridor area or emergency lighting averaging at least 10 lx (about 1 foot-candle) at floor level per Sentences 3.2.7.4.(1) and (2). Up to two dwelling units may be included in one building on the property, separated from the rest by a 2-hour fire separation (no separation is needed between a dwelling unit and an office up to 50 m² or about 538 sq ft), and Sentence 3.3.1.1.(1) fire separations are not required between individual rental spaces. For example, an Ontario storage-facility owner adding a caretaker suite next to a 40 m² (about 431 sq ft) rental office needs a 2-hour fire separation around the suite and office together, while leaving individual storage units unseparated.",
+    "commonScenarios": [
+      "Designing a 1 100 mm (about 43 in.) wide corridor serving small rental units with roll-up or inward-swinging doors.",
+      "Building an on-site caretaker apartment adjacent to a small rental office inside a storage building.",
+      "Laying out sprinklered storage corridors without self-closing latches on unit doors while avoiding dead ends."
+    ],
+    "tips": [
+      "Keep rental units at or below 50 m² (about 538 sq ft) and 10 m (about 33 ft) travel distance to use non-hinged roll-up doors.",
+      "Eliminate every dead-end corridor in your floor plan, as none are permitted under this article.",
+      "Provide a 2-hour fire separation around dwelling units and confirm emergency lighting meets 10 lx (about 1 foot-candle)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.5": {
+    "summary": "Applies standard Section 3.4 exit rules to rental-space buildings while setting a minimum exit stair width and allowing non-hinged exit doors for small rental spaces.",
+    "details": "General Section 3.4 exit requirements apply unless modified by Sentences (2) and (3). Every exit stair must provide a clear width of at least 1 100 mm (about 43 in.). In addition, exit doors serving individual rental spaces do not have to swing on a vertical axis—meaning overhead roll-up or sliding doors are permitted—provided two conditions are both met: the rental space has an area of not more than 50 m² (about 538 sq ft), and the travel distance within the rental space is not more than 10 m (about 33 ft). For example, an Ontario builder constructing a two-storey rental-storage facility must ensure exit stairs maintain at least 1 100 mm (about 43 in.) clear width between handrails or wall finishes, while small ground-floor bays under 50 m² (about 538 sq ft) with shallow depth can exit directly through roll-up doors.",
+    "commonScenarios": [
+      "Sizing exit stairwells in a new multi-storey rental-storage building in Ontario.",
+      "Using exterior roll-up doors as the exit door for small ground-level drive-up rental units."
+    ],
+    "tips": [
+      "Verify the 1 100 mm (about 43 in.) stair width as finished clear width after handrails and wallboard are installed.",
+      "Confirm both the 50 m² (about 538 sq ft) area cap and 10 m (about 33 ft) travel limit before omitting side-hinged exit doors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.6": {
+    "summary": "Applies standard Section 3.6 service facility rules to rental-space buildings and requires a 1-hour fire-separated service room for fuel-fired appliances outside dwelling units.",
+    "details": "Service facilities must comply with Section 3.6 except as modified by Sentence (2). Any fuel-fired appliance—such as a natural gas furnace, boiler, or gas water heater—must be installed inside a service room separated from the rest of the building by a fire separation having at least a 1-hour fire-resistance rating. The sole exception applies to a fuel-fired appliance that is located inside a dwelling unit and serves only the dwelling units on the property. For example, an Ontario builder installing a central gas-fired boiler or rooftop-makeup-air heater inside a rental-storage building to heat corridors and offices must enclose it in a 1-hour fire-rated mechanical room, whereas a gas furnace located inside an on-site manager's apartment solely for the dwelling units is exempt from this separate service-room rule.",
+    "commonScenarios": [
+      "Installing a central gas furnace or boiler to heat rental-storage corridors and an administrative office.",
+      "Placing a dedicated gas furnace or water heater inside an on-site caretaker's dwelling unit."
+    ],
+    "tips": [
+      "Enclose building-wide fuel-fired equipment in a 1-hour fire-rated service room with appropriately rated fire doors and dampers.",
+      "Keep dwelling-unit-only fuel-fired appliances physically within the dwelling unit to qualify for the Sentence (2) exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.2.7": {
+    "summary": "Applies Subsection 3.7.4 plumbing fixture rules to rental-space properties and requires at least two washrooms in one building on the site unless exempted.",
+    "details": "Sanitary facilities must meet Subsection 3.7.4 unless modified by Sentence (2). Except where Sentences 3.7.4.1.(2) and (3) permit otherwise, at least two washrooms—each containing one water closet (toilet) and one lavatory (sink)—must be provided within one of the buildings on the property. This allows a multi-building rental complex to consolidate required washrooms in a single central building rather than plumbing every detached building on site. For example, an Ontario developer building a four-building single-storey drive-up storage complex can satisfy this baseline requirement by constructing two compliant washrooms (each with a toilet and sink) inside the main rental office building, provided occupant loads under Subsection 3.7.4 do not require additional fixtures.",
+    "commonScenarios": [
+      "Consolidating customer and staff washrooms in the main office building of a multi-building storage facility.",
+      "Confirming minimum toilet and sink counts during building permit review for a rental-space complex."
+    ],
+    "tips": [
+      "Review Sentences 3.7.4.1.(2) and (3) early to verify whether building size or occupancy modifies the two-washroom requirement.",
+      "Locate the two required washrooms in the main staffed building so tenants and visitors have convenient single-building access."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.3.1": {
+    "summary": "Defines the scope of Subsection 3.10.3: it applies to all rental-space buildings except 1-storey buildings that contain neither a basement nor a mezzanine.",
+    "details": "Subsection 3.10.3 applies to every building governed by Section 3.10 except a 1-storey building without a basement or a mezzanine. In practice, any building with two or more storeys above grade—or any 1-storey building that includes either a basement below grade or an interior mezzanine—must follow the stricter Subsection 3.10.3 rules for spatial separation, fire alarms, firefighting access, and standpipes rather than the single-storey rules in Subsection 3.10.4. For example, an Ontario builder adding a storage mezzanine above an office inside an otherwise 1-storey rental building moves that building out of Subsection 3.10.4 and into Subsection 3.10.3, triggering mandatory fire alarm and multi-storey spatial separation requirements.",
+    "commonScenarios": [
+      "Determining whether a 2-storey indoor rental building falls under Subsection 3.10.3 or Subsection 3.10.4.",
+      "Adding a partial basement or interior mezzanine above a reception area in a 1-storey storage building."
+    ],
+    "tips": [
+      "Confirm early in design whether any basement or mezzanine is planned, since even a small mezzanine triggers Subsection 3.10.3.",
+      "Apply Subsection 3.10.4 only to true 1-storey buildings completely free of basements and mezzanines."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.3.2": {
+    "summary": "Applies Subsection 3.2.3 spatial separation rules to Subsection 3.10.3 buildings and requires at least 9 m (about 29.5 ft) clear distance between buildings.",
+    "details": "For buildings under Subsection 3.10.3 (multi-storey buildings, or 1-storey buildings with a basement or mezzanine), general Subsection 3.2.3 spatial separation and exposure protection rules apply, except as modified by Sentence (2). Sentence (2) mandates that the clear distance between buildings on the property must be at least 9 m (about 29.5 ft). Unlike single-storey buildings under Subsection 3.10.4, buildings under Subsection 3.10.3 cannot be grouped together at a 6 m (about 20 ft) spacing. For example, an Ontario builder siting two 2-storey rental-storage buildings on the same lot must keep their exterior walls at least 9 m (about 29.5 ft) apart while also checking Subsection 3.2.3 wall fire-resistance ratings and unprotected opening limits relative to property lines and neighbouring buildings.",
+    "commonScenarios": [
+      "Setting site spacing between two 2-storey rental-storage buildings on the same property.",
+      "Siting a 1-storey building that contains a mezzanine adjacent to another building on the lot."
+    ],
+    "tips": [
+      "Maintain at least 9 m (about 29.5 ft) between buildings on site whenever Subsection 3.10.3 applies.",
+      "Check Subsection 3.2.3 limiting-distance tables for exterior wall fire ratings and allowed window or door openings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.3.3": {
+    "summary": "Requires a fire alarm system under Subsection 3.2.4 in all Subsection 3.10.3 buildings, with first-storey manual pull stations required only in corridors.",
+    "details": "Every building subject to Subsection 3.10.3 (multi-storey buildings, or 1-storey buildings with a basement or mezzanine) must have a fire alarm system installed in accordance with Subsection 3.2.4, except as modified by Sentence (3). Under Sentence (3), manual fire alarm stations (pull stations) on the first storey are only required inside corridors rather than throughout individual rental bays or other spaces. Upper storeys, basements, and mezzanines still follow the standard Subsection 3.2.4 manual station and detection rules. For example, an Ontario builder erecting a 2-storey climate-controlled storage facility must install a complete Subsection 3.2.4 fire alarm system, placing first-floor manual pull stations along the corridors while complying fully on the second floor.",
+    "commonScenarios": [
+      "Designing the fire alarm system for a new 2-storey indoor rental-storage building.",
+      "Locating manual pull stations along first-storey corridors without placing them inside individual ground-floor rental units."
+    ],
+    "tips": [
+      "Include a full Subsection 3.2.4 fire alarm system in your budget whenever a building exceeds 1 storey or has a basement or mezzanine.",
+      "Remember that the pull-station relaxation in Sentence (3) applies solely to the first storey, not upper floors or basements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.3.4": {
+    "summary": "Requires 9 m (about 29.5 ft) wide fire access routes and limits firefighter travel distances from hydrants and pumper trucks to 45 m (about 148 ft).",
+    "details": "Subject to Sentences (2) and (3), general Subsection 3.2.5 firefighting rules apply to Subsection 3.10.3 buildings. Fire department vehicle access routes must be at least 9 m (about 29.5 ft) wide. Hydrants must be positioned along these routes to satisfy two reach scenarios: if the building has a fire department connection (FDC) for a standpipe or sprinkler system, a fire department pumper truck must be able to park adjacent to a hydrant with an unobstructed firefighter path of at most 45 m (about 148 ft) from the truck to the FDC; if the building is not sprinklered throughout, a pumper truck on the access route must be within 45 m (about 148 ft) unobstructed firefighter travel of a hydrant and within 45 m (about 148 ft) unobstructed travel of every building opening. For example, an Ontario builder designing an unsprinklered 2-storey storage facility must keep paved drive aisles at least 9 m (about 29.5 ft) wide and place hydrants so firefighters walk no more than 45 m (about 148 ft) from hydrant to pumper or pumper to any exterior door or window.",
+    "commonScenarios": [
+      "Sizing drive aisles around multi-storey storage buildings to double as fire department access routes.",
+      "Locating private site hydrants relative to a sprinkler FDC or exterior openings on an unsprinklered building."
+    ],
+    "tips": [
+      "Design fire access routes at least 9 m (about 29.5 ft) wide rather than relying on standard 6 m (about 20 ft) widths.",
+      "Measure all 45 m (about 148 ft) travel paths along actual walkable routes around fences and corners, not straight-line distances."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.3.5": {
+    "summary": "Applies Articles 3.2.5.8 to 3.2.5.11 standpipe system rules to Subsection 3.10.3 buildings while exempting the first storey from needing hose stations.",
+    "details": "Except as provided in Sentence (2), the standpipe system requirements of Articles 3.2.5.8 through 3.2.5.11 apply to Subsection 3.10.3 buildings (multi-storey buildings, or 1-storey buildings with a basement or mezzanine). Under Sentence (2), hose stations are not required on the first storey, allowing firefighters to rely on exterior pumper trucks and ground-level access for first-floor fires while maintaining standpipe hose connections on upper levels or basements where triggered by Articles 3.2.5.8 to 3.2.5.11. For example, an Ontario builder constructing a multi-storey rental-storage building tall enough to require a standpipe under Article 3.2.5.8 must install standpipe risers and hose stations on upper storeys, but can omit hose cabinets on the ground floor.",
+    "commonScenarios": [
+      "Designing standpipe risers for a tall multi-storey rental-storage building subject to Article 3.2.5.8.",
+      "Omitting hose cabinets from ground-floor corridors while providing standpipe connections on upper storeys."
+    ],
+    "tips": [
+      "Check Articles 3.2.5.8 to 3.2.5.11 first to see whether building height or floor area triggers a standpipe system.",
+      "Confirm fire department connection (FDC) and upper-floor hose cabinet locations with the local Ontario fire prevention office."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.4.1": {
+    "summary": "Limits Subsection 3.10.4 strictly to 1-storey rental-space buildings that do not contain a basement or a mezzanine.",
+    "details": "Subsection 3.10.4 applies exclusively to 1-storey buildings that have neither a basement nor a mezzanine. Because single-storey slab-on-grade structures present lower evacuation and firefighting hazards than multi-level buildings, Subsection 3.10.4 provides key relaxations for building-area grouping, spatial separations, fire alarms, and certain firefighting provisions. However, adding even a small basement storage room or an interior mezzanine above an office removes the building from Subsection 3.10.4 and subjects it to Subsection 3.10.3. For example, an Ontario builder constructing rows of 1-storey drive-up rental units on concrete slabs with no mezzanines or basements can apply Subsection 3.10.4 across those buildings.",
+    "commonScenarios": [
+      "Confirming code eligibility for rows of single-storey slab-on-grade drive-up storage buildings.",
+      "Checking whether an elevated storage loft over a site office triggers Subsection 3.10.3 instead of 3.10.4."
+    ],
+    "tips": [
+      "Keep buildings strictly 1 storey with no basements or mezzanines to retain Subsection 3.10.4 exemptions.",
+      "Apply Subsection 3.10.3 individually to any building on the same property that includes a second storey, basement, or mezzanine."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.4.2": {
+    "summary": "Allows builders to define 'building area' under Subsection 3.2.2 as each single-storey building individually, all buildings combined, or selected groups of buildings.",
+    "details": "When applying Subsection 3.2.2 (construction types, fire-resistance ratings, and sprinkler triggers) to 1-storey buildings without basements or mezzanines, Sentence (1) lets designers define 'building area' in any of three ways: (a) each individual building separately, (b) the sum of the building areas of all buildings treated together as one group, or (c) the combined building area of any chosen number or group of buildings. This choice directly affects spatial separation requirements in Article 3.10.4.3, letting builders trade off tighter spacing inside a group against larger combined area totals under Subsection 3.2.2. For example, an Ontario developer building six 300 m² (about 3,229 sq ft) single-storey storage buildings could group them into two clusters of 900 m² (about 9,688 sq ft) each so buildings inside each cluster can sit closer together without triggering larger-building sprinkler thresholds.",
+    "commonScenarios": [
+      "Grouping small single-storey storage buildings together to simplify interior site spacing while staying under Subsection 3.2.2 area caps.",
+      "Treating each large single-storey building as its own building area to avoid exceeding combustible construction area limits."
+    ],
+    "tips": [
+      "Coordinate your Article 3.10.4.2 grouping choice with Article 3.10.4.3 spacing minimums before finalizing the site plan.",
+      "Check Subsection 3.2.2 area thresholds for your chosen construction type and sprinkler status against each grouped total."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.4.3": {
+    "summary": "Waives limiting-distance rules between grouped single-storey buildings under Article 3.10.4.2, requiring at least 6 m (about 20 ft) within a group and 9 m (about 29.5 ft) between groups.",
+    "details": "General Subsection 3.2.3 spatial separation rules apply to single-storey rental buildings unless modified by Sentences (2) to (4). If all buildings are treated as one combined building area under Clause 3.10.4.2.(1)(b), limiting-distance rules do not apply between individual buildings on the site. If buildings are organized into multiple groups under Clause 3.10.4.2.(1)(c), limiting-distance rules apply between different groups—and the distance between groups must be at least 9 m (about 29.5 ft)—but not between individual buildings inside a group. Whenever buildings are grouped, individual buildings within a group must still be separated by at least 6 m (about 20 ft). For example, an Ontario builder arranging six single-storey drive-up storage rows into two groups of three can space buildings within each group 6 m (about 20 ft) apart with unprotected doors facing each other, provided the two groups are separated by at least 9 m (about 29.5 ft) and exterior walls facing property lines satisfy Subsection 3.2.3.",
+    "commonScenarios": [
+      "Spacing single-storey drive-up storage buildings 6 m (about 20 ft) apart within one building group without fire-rated opposing walls.",
+      "Separating two clusters of single-storey storage buildings by 9 m (about 29.5 ft) to keep each group within Subsection 3.2.2 area limits."
+    ],
+    "tips": [
+      "Maintain at least 6 m (about 20 ft) between individual buildings within any group, even where limiting-distance rules are waived.",
+      "Keep separate building groups at least 9 m (about 29.5 ft) apart and verify Subsection 3.2.3 setbacks to all property lines."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.4.4": {
+    "summary": "Exempts 1-storey rental buildings without basements or mezzanines from Subsection 3.2.4 fire alarm systems, except smoke alarms are still required in dwelling units.",
+    "details": "Under Sentence (1), the fire alarm system requirements of Subsection 3.2.4 do not apply to 1-storey rental-space buildings that have no basement and no mezzanine. However, Sentence (2) preserves residential life-safety protection: if a dwelling unit (such as a caretaker or manager suite) is included in the building, smoke alarms complying with Article 3.2.4.20 must be installed inside that dwelling unit. For example, an Ontario owner building a single-storey drive-up storage complex with an attached 1-storey manager's residence does not need to install a commercial fire alarm panel or pull stations in the storage bays, but must install compliant interconnected smoke alarms throughout the residence.",
+    "commonScenarios": [
+      "Constructing a 1-storey slab-on-grade drive-up storage facility without a commercial fire alarm panel.",
+      "Installing Article 3.2.4.20 smoke alarms inside a ground-floor caretaker suite attached to a single-storey office."
+    ],
+    "tips": [
+      "Verify the building has no basement or mezzanine before omitting a Subsection 3.2.4 fire alarm system.",
+      "Always include hardwired/interconnected smoke alarms meeting Article 3.2.4.20 inside any on-site dwelling unit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.10.4.5": {
+    "summary": "Replaces most Subsection 3.2.5 firefighting rules for 1-storey buildings with specific requirements for 9 m (about 29.5 ft) access routes, hydrants, water supply, and sprinklers if installed.",
+    "details": "Most of Subsection 3.2.5 does not apply to 1-storey buildings without basements or mezzanines; instead, Sentences (2) to (7) govern firefighting provisions. Fire department vehicle access routes must be at least 9 m (about 29.5 ft) wide and conform to Sentence 3.2.5.6.(1) design criteria (such as load-bearing capacity and turning radii), with hydrants located along those routes to meet the 45 m (about 148 ft) reach limits of Sentence 3.10.3.4.(3). In addition, every building must have an adequate water supply for firefighting. Where a sprinkler system is installed, it must comply with Articles 3.2.5.12, 3.2.5.15, and 3.2.5.17, and any combustible sprinkler piping must conform to Article 3.2.5.13. For example, an Ontario builder paving drive aisles between single-storey storage rows must make fire lanes at least 9 m (about 29.5 ft) wide, support fire-truck weights, and provide hydrants and water supply within 45 m (about 148 ft) travel of openings (if unsprinklered) or the FDC (if sprinklered).",
+    "commonScenarios": [
+      "Designing 9 m (about 29.5 ft) wide paved drive aisles between 1-storey storage rows to serve as fire access routes.",
+      "Establishing an adequate on-site firefighting water supply and hydrant layout for a single-storey storage park."
+    ],
+    "tips": [
+      "Build 9 m (about 29.5 ft) access lanes to meet Sentence 3.2.5.6.(1) fire-truck weight, width, and turning-radius requirements.",
+      "Confirm municipal or private firefighting water supply adequacy early, as it is mandatory for every single-storey building."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

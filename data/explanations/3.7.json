@@ -1,0 +1,481 @@
+{
+  "3.7.1.1": {
+    "summary": "Every room and space must have enough ceiling height to avoid obstructing movement or activities, while dwelling units and Group C sleeping rooms must follow Subsection 9.5.3.",
+    "details": "Article 3.7.1.1 establishes a general performance rule for Part 3 buildings: ceilings, beams, light fixtures, and hanging equipment cannot hang so low that they interfere with normal movement or activities underneath. For residential dwelling units and sleeping rooms in Group C (residential) occupancies—such as apartment buildings, condos, or hotels designed under Part 3—the OBC directs builders to the specific minimum unobstructed ceiling heights in Subsection 9.5.3. For example, an Ontario developer building a mid-rise apartment with a dropped bulkhead for HVAC ducts over a living room or bedroom must verify the clear height beneath that bulkhead still satisfies Subsection 9.5.3, while mechanical rooms and lobbies must keep fixtures high enough for safe use.",
+    "commonScenarios": [
+      "Adding dropped drywall bulkheads for HVAC ductwork or sprinklers in an apartment suite.",
+      "Hanging pendant lighting or ceiling fans in a commercial lobby or residential corridor.",
+      "Designing sleeping rooms in a Part 3 Group C dormitory or multi-unit building."
+    ],
+    "tips": [
+      "Check Subsection 9.5.3 before dropping ceilings or bulkheads in any Group C dwelling unit.",
+      "Coordinate plumbing, sprinkler, and duct runs early so ceiling fixtures do not obstruct doorways.",
+      "Verify clear headroom beneath exit signs, heaters, and suspended lights during rough-in."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.1.2": {
+    "summary": "Room floor areas in dwelling units, dormitories, boarding houses, and rooming houses must meet the minimum room-dimension rules in Part 9.",
+    "details": "Even when a residential building is large enough to fall under Part 3 of the Ontario Building Code, Article 3.7.1.2 requires the floor areas of rooms in dwelling units, dormitories, boarding houses, and rooming houses to comply with Part 9 room-dimension standards. This ensures bedrooms, living rooms, kitchens, and dining spaces in larger multi-unit or institutional residential buildings are not made smaller than standard housing minimums. For example, an Ontario builder designing a six-storey apartment building or a university dormitory cannot shrink micro-suite bedrooms below Part 9 minimums and must cross-check Part 9 room-area tables during floor-plan layout.",
+    "commonScenarios": [
+      "Laying out micro-condo or studio apartment suites in a Part 3 high-rise building.",
+      "Designing shared sleeping rooms and living areas in a student dormitory or rooming house.",
+      "Converting an upper floor of a commercial building into boarding-house suites."
+    ],
+    "tips": [
+      "Cross-reference Part 9 Subsection 9.5.4 through 9.5.10 for exact minimum room areas.",
+      "Account for finished drywall and closet partitions so net room areas remain compliant.",
+      "Include Part 9 room-area calculations directly on your Part 3 permit floor plans."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.1.3": {
+    "summary": "Group B sleeping areas, long-term care resident rooms, and child care sleeping spaces must meet strict minimum floor-area, width, and ceiling-height requirements.",
+    "details": "Article 3.7.1.3 sets dedicated space minimums for care, treatment, and child care facilities. General Group B sleeping rooms require at least 4.7 m² (about 50.6 sq ft) per person in a room at least 7 m² (about 75.3 sq ft), at least 2,000 mm (about 6 ft 7 in) wide horizontally, and at least 2,300 mm (about 7 ft 6.5 in) high. Long-term care home resident bedrooms—excluding washrooms and built-in or portable clothes closets—require at least 10.22 m² (about 110 sq ft) for a single-bed unit, 16.72 m² (about 180 sq ft) for two beds, 25.08 m² (about 270 sq ft) for three beds, and 29.73 m² (about 320 sq ft) for four beds. Child care sleeping rooms need at least 0.93 m² (about 10 sq ft) per child with a 2,300 mm (about 7 ft 6.5 in) ceiling height across the entire room. For example, an Ontario daycare renovating a nap room for 15 toddlers needs at least 13.95 m² (about 150 sq ft) of clear floor area and full 2,300 mm (7 ft 6.5 in) ceiling height.",
+    "commonScenarios": [
+      "Designing resident bedrooms for a new Ontario long-term care home renovation or build.",
+      "Converting a commercial retail space into a licensed child care facility with nap rooms.",
+      "Sizing multi-patient or resident sleeping rooms in a Group B care occupancy."
+    ],
+    "tips": [
+      "Exclude washrooms and built-in or portable closets when measuring long-term care bedroom areas.",
+      "Maintain at least 2,300 mm (7 ft 6.5 in) ceiling height across the entire child care nap room.",
+      "Check both per-person area and the 2,000 mm (6 ft 7 in) minimum room width for Group B rooms."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.1.4": {
+    "summary": "Recreational camps and worker housing camps must provide minimum sleeping floor areas per occupant, with a reduced allowance when multi-tier bunk beds are used in recreational camps.",
+    "details": "Article 3.7.1.4 regulates sleeping-quarter density in seasonal and remote camps. In recreational camps, sleeping quarters must provide at least 3.72 m² (about 40 sq ft) of floor area per camper, though this may be reduced to 2.79 m² (about 30 sq ft) per camper if double-tier or triple-tier bunk units are installed. In camps built to house workers, every room used for sleeping must provide at least 3.72 m² (about 40 sq ft) per employee, with no bunk-bed reduction permitted. For example, an Ontario summer camp building a cabin for 12 campers using double-tier bunks needs at least 33.48 m² (about 360 sq ft) of sleeping area, whereas a forestry worker bunkhouse for 12 employees requires at least 44.64 m² (about 480 sq ft).",
+    "commonScenarios": [
+      "Building new sleeping cabins with bunk beds at an Ontario youth summer camp.",
+      "Setting up modular sleeping quarters for seasonal agricultural or mining workers.",
+      "Determining maximum legal bed capacity in an existing camp bunkhouse."
+    ],
+    "tips": [
+      "Remember that the 2.79 m² (30 sq ft) bunk allowance applies only to recreational camps, not worker camps.",
+      "Calculate worker sleeping capacity using 3.72 m² (40 sq ft) per employee regardless of bunk tiers.",
+      "Post maximum occupant loads in each cabin or bunkroom to prevent overcrowding."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.2.1": {
+    "summary": "Sleeping and principal rooms must follow Part 9 window-area rules, while long-term care homes, child care play rooms, and live/work areas must meet 10% unobstructed glass minimums.",
+    "details": "Under Article 3.7.2.1, every sleeping room in any building and every principal room (living room, dining room, or combined space) in a dwelling unit must have windows meeting Part 9 area rules, though Article 9.9.10.1. (bedroom egress windows) does not apply here. In long-term care homes, activity rooms, sitting rooms, and lounges need windows (excluding skylights) with unobstructed glass area of at least 10% of the room area. Residents' sleeping rooms in long-term care homes also need at least 10% unobstructed glass area (excluding skylights), at least 5% openable to the outdoors, and window glass bottom edges no higher than 660 mm (about 26 in) above the floor. Child care play activity rooms and live/work unit work areas also need at least 10% unobstructed glass area. For example, a 40 m² (about 431 sq ft) Ontario daycare playroom needs at least 4 m² (about 43 sq ft) of unobstructed vertical window glass.",
+    "commonScenarios": [
+      "Designing storefront windows for a child care playroom or a live/work studio.",
+      "Selecting low-sill operable windows for long-term care resident bedrooms.",
+      "Sizing living room and bedroom windows in a Part 3 apartment building."
+    ],
+    "tips": [
+      "Do not count skylights toward the 10% glass area or 5% operable-area requirements.",
+      "Set window sills in long-term care bedrooms so glass starts at or below 660 mm (26 in) off the floor.",
+      "Measure unobstructed glass area rather than rough window frame openings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.1": {
+    "summary": "Buildings on properties fronting a municipal water main must have a full plumbing system, while off-grid or unoccupied buildings have specific waste-disposal and nearby-fixture allowances.",
+    "details": "Article 3.7.4.1 requires any building on a lot abutting a street with a public or municipal water main to provide occupants with a complete plumbing system—including potable water, a sanitary drainage system, and plumbing fixtures. Where installing sanitary drainage is impossible because no water supply is available, sanitary privies, chemical closets, or other approved human-waste disposal systems must be provided instead. However, plumbing fixtures are not required inside a building that is not normally occupied by people if installing them is impractical and other fixtures are available in nearby buildings whenever the building is in use. For example, an Ontario park storage shed or seasonal kiosk beside a staffed visitor centre with washrooms may omit interior plumbing, whereas a commercial shop on a municipal water street must connect.",
+    "commonScenarios": [
+      "Constructing a detached utility or seasonal pavilion near an existing building with washrooms.",
+      "Building a remote trailhead shelter or camp building with no water service.",
+      "Developing a commercial building on a lot facing a municipal water main."
+    ],
+    "tips": [
+      "Confirm whether a municipal water main runs along your street frontage before applying for permits.",
+      "Document nearby accessible washroom availability and operating hours if omitting fixtures in an unoccupied building.",
+      "For waterless sites, ensure privies or chemical closets meet Ontario health and sewage rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.2": {
+    "summary": "This article sets general rules for calculating plumbing fixture counts, including occupant loads, 50/50 gender splits, urinal substitutions, sink ratios, universal washrooms, and accessible faucets.",
+    "details": "Article 3.7.4.2 establishes the baseline rules for Subsection 3.7.4. Occupant load follows Subsection 3.1.17., except Group D (business/personal services) uses 14 m² (about 151 sq ft) per person, and intermittently occupied Group F industrial spaces may use designed staff counts. Water closets assume a 50/50 male-female split unless actual proportions are known. Urinals can replace up to two-thirds of required male water closets (or one-fifth in hospitals and long-term care homes; or 1 of 2 when only 2 are required). At least one lavatory is required per 1 or 2 water closets/urinals, plus one per additional 2 fixtures (or 500 mm—about 19.7 in—per user on a wash fountain). A universal washroom (Sentence 3.8.3.12.(1)) counts toward required fixtures if more than one water closet is needed per sex, or may pair with one lockable unisex washroom when exactly 1 male and 1 female water closet are required. Small assembly spaces (10 or fewer people, excluding schools, daycares, places of worship, and undertaking premises) need only one unisex water closet. Non-dwelling lavatory faucets must be automatic or operable with a closed fist without continuous force, providing at least 10 seconds of flow if metered, and overhead shelves must not pose a hazard.",
+    "commonScenarios": [
+      "Replacing a portion of men's toilets with urinals in a commercial office washroom.",
+      "Using one universal washroom and one lockable single-user washroom in a small retail unit.",
+      "Selecting automatic or lever-handle metered faucets for a commercial washroom renovation."
+    ],
+    "tips": [
+      "Use 14 m² (151 sq ft) per person—not the fire-exiting occupant load—for Group D washroom counts.",
+      "Specify hands-free or closed-fist lever faucets, and set metered valves to run at least 10 seconds.",
+      "Count a universal washroom toward both male and female totals when multiple toilets per sex are required."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.3": {
+    "summary": "Assembly occupancies such as theatres, arenas, restaurants, and bars must provide minimum water closets and employee washrooms based on six specialized occupancy tables.",
+    "details": "Article 3.7.4.3 assigns water closet counts across assembly venues using Tables 3.7.4.3.-A through F. General assembly spaces follow Table A (starting at 1 male / 2 female for 1–25 people of each sex, up to 12M / 13F for 351–400, plus 1 per 200M and 1 per 100F over 400). Group A Division 1 occupancies (except movie theatres) follow Table B (1M / 2F for 1–50 per sex, scaling to 11M / 12F at 351–400). Movie theatres, Group A Divisions 3 and 4, and outdoor pools follow Table C (2 per sex for 1–50, up to 6 for 376–500, plus 1 per 150 over 500). Restaurants and cafeterias follow Table D (1 per sex for 1–20, up to 11 for 376–425, plus 1 per 50 over 425), while bars with limited/no food follow Table E (2 per sex for 1–50, up to 9 for 221–260, plus 1 per 40 over 260). Venues with over 40 seats need separate staff washrooms per Table F (1 each per sex for 1–9 employees); venues with 40 or fewer seats may share patron washrooms by adding staff to 50% of seats per sex under Table D, or use one lockable unisex staff washroom for up to 5 employees (counting max simultaneous staff working over 25% of the day). For example, an Ontario bistro with 36 seats and 4 simultaneous staff can share patron washrooms under Table D using 20 people per sex (18 half-seats + 2 staff each), requiring 1 male and 1 female water closet.",
+    "commonScenarios": [
+      "Calculating patron and staff washroom counts for a new Ontario restaurant or cafe.",
+      "Determining whether a 35-seat patio bar needs separate employee sanitary facilities.",
+      "Sizing washrooms for a community hall, church, theatre, or outdoor swimming pool."
+    ],
+    "tips": [
+      "Check seat count carefully: crossing 40 seats triggers mandatory separate employee washrooms under Table F.",
+      "Count only employees present simultaneously for more than 25% of the working day.",
+      "Verify which specific Table (A through E) matches your assembly subtype before roughing in plumbing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.4": {
+    "summary": "Group B care, treatment, and detention occupancies require special-needs washrooms for detention, resident washrooms serving at most four people, and staff washrooms per Table 3.7.4.4.",
+    "details": "Article 3.7.4.4 splits Group B plumbing rules between detention facilities and care or treatment buildings. In Group B, Division 1 (detention) occupancies, water closets and lavatories are determined based on the facility's special security and operational needs. In Group B, Division 2 or 3 (care and treatment) occupancies—such as hospitals, nursing homes, and long-term care facilities—resident or patient washrooms must be directly accessible from their sleeping rooms, serve no more than four patients or residents each, and contain at least one water closet and one lavatory. Separate employee water closets in Group B, Division 2 or 3 buildings must follow Table 3.7.4.4: 1 per sex for up to 9 employees of each sex, 2 for 10–24, 3 for 25–49, 4 for 50–74, 5 for 75–100, and 6 plus 1 for each additional 30 employees of each sex over 100. For example, an Ontario clinic or long-term care wing with 16 female and 12 male staff on shift requires 2 female and 2 male employee water closets in addition to the shared resident washrooms.",
+    "commonScenarios": [
+      "Designing semi-private en-suite washrooms shared between two hospital or long-term care rooms.",
+      "Calculating staff locker-room and break-area toilet counts for a nursing home.",
+      "Planning plumbing layouts for a Group B, Division 1 detention or holding facility."
+    ],
+    "tips": [
+      "Never assign more than four patients or residents to a single Group B, Division 2 or 3 washroom.",
+      "Ensure resident washrooms are accessible from sleeping rooms without entering public corridors.",
+      "Calculate staff washrooms separately from patient washrooms using Table 3.7.4.4."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.5": {
+    "summary": "Every dwelling unit with a piped water supply must contain at least a kitchen sink, lavatory, water closet (or drainless composting toilet), and bathtub or shower.",
+    "details": "Article 3.7.4.5 lists the four mandatory plumbing fixtures for any dwelling unit served by a piped water supply in a Part 3 building: a kitchen sink, a bathroom lavatory (handwashing sink), a water closet or drainless composting water closet, and either a bathtub or a shower stall. Even in compact studio apartments or supportive-housing suites, none of these four core fixtures may be omitted or shared outside the unit when piped water is provided. For example, an Ontario builder constructing micro-condo units in a Part 3 mid-rise building cannot design a suite without a dedicated kitchen sink or rely on hallway shared showers.",
+    "commonScenarios": [
+      "Designing compact bachelor or studio dwelling units in a Part 3 apartment building.",
+      "Installing a drainless composting water closet in an eco-focused residential suite.",
+      "Inspecting final plumbing fixtures in a new condominium unit before occupancy."
+    ],
+    "tips": [
+      "Include all four required fixtures—kitchen sink, lavatory, toilet, and tub or shower—inside every dwelling unit.",
+      "Do not substitute a bathroom sink for the required kitchen sink.",
+      "Verify local municipal approval before installing drainless composting toilets in urban buildings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.6": {
+    "summary": "Non-dwelling residential occupancies such as hotels and dormitories must follow Table 3.7.4.6, while recreational and worker camps have per-10-person toilet, sink, shower, and laundry rules.",
+    "details": "Article 3.7.4.6 covers residential occupancies other than self-contained dwelling units (such as dormitories, boarding houses, or shared-washroom residences) and camps. General residential occupancies follow Table 3.7.4.6: 1 water closet per sex for up to 9 people of each sex, 2 for 10–24, 3 for 25–49, 4 for 50–74, 5 for 75–100, and 6 plus 1 per 30 over 100. In recreational camps and worker housing camps, at least 1 water closet or privy is required for every 10 campers or employees of each sex, paired with at least 2 lavatories (or sturdy pails/portable containers) per required water closet or privy. Additionally, worker housing camps must provide at least 1 shower or bathing area and at least 1 washing machine or laundry tub for every 15 beds. For example, an Ontario farm bunkhouse housing 30 male workers needs 3 water closets or privies, 6 lavatories (or approved containers), at least 1 shower, and 2 washing machines or laundry tubs.",
+    "commonScenarios": [
+      "Sizing shared floor washrooms for a college dormitory or rooming house.",
+      "Building bathhouse and privy facilities for an Ontario recreational camp.",
+      "Equipping seasonal agricultural or construction worker housing with showers and laundry."
+    ],
+    "tips": [
+      "Provide two lavatories (or approved portable containers) for every toilet or privy in camp settings.",
+      "Count beds—not just toilets—to ensure 1 washing machine or laundry tub per 15 beds in worker camps.",
+      "Include at least one dedicated shower or bathing area in every worker housing camp."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.7": {
+    "summary": "Group D business and personal services buildings must follow Table 3.7.4.7 for water closet counts, though spaces with 10 or fewer occupants need only one unisex toilet.",
+    "details": "Under Article 3.7.4.7, Group D occupancies—such as offices, banks, medical clinics, hair salons, and dry cleaners—must provide water closets according to Table 3.7.4.7: 1 per sex for up to 9 people of each sex, 2 for 10–24, 3 for 25–49, 4 for 50–74, 5 for 75–100, and 6 plus 1 for each additional 30 people of each sex over 100. Remember from Article 3.7.4.2 that Group D calculates occupant load at 14 m² (about 151 sq ft) per person, split equally by sex. However, Sentence 3.7.4.7.(2) grants a practical small-business exemption: if the total Group D occupant load is 10 persons or fewer (roughly up to 140 m², or about 1,507 sq ft, at 14 m² per person), a single water closet serving both sexes satisfies the rule. For example, a 120 m² (about 1,292 sq ft) Ontario dental clinic or accounting office has an occupant load of 9 persons (120 / 14 = 8.6) and needs only one unisex washroom.",
+    "commonScenarios": [
+      "Fitting out a small Ontario office, dental clinic, or salon under 140 m² (1,507 sq ft).",
+      "Calculating male and female washroom fixtures for a multi-tenant office floor.",
+      "Converting a small retail unit into a personal services studio."
+    ],
+    "tips": [
+      "Divide Group D floor area by 14 m² (151 sq ft) per person to test the 10-person unisex exemption.",
+      "Check accessibility rules in Section 3.8, as the single washroom often must be barrier-free or universal.",
+      "Pair Table 3.7.4.7 toilet counts with Article 3.7.4.2 sink ratios and urinal substitution limits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.8": {
+    "summary": "Mercantile stores follow Table 3.7.4.8 for staff and 1-per-300-male / 1-per-150-female ratios for shoppers, with single-washroom and two-washroom caps for smaller stores.",
+    "details": "Article 3.7.4.8 sets separate employee and public washroom standards for Group E mercantile (retail) occupancies, while sending mercantile restaurants to Article 3.7.4.3. Employee water closets follow Table 3.7.4.8 (1 per sex up to 9 staff, 2 for 10–24, 3 for 25–49, 4 for 50–74, 5 for 75–100, and 6 plus 1 per 30 over 100). Public washrooms require at least 1 water closet per 300 males and 1 per 150 females, though employee toilets count toward public requirements if made accessible to shoppers. Two small-store reliefs apply based on total floor area excluding basements: if total area is 600 m² (about 6,458 sq ft) or less, at most 1 water closet per sex is required; and if total area is 300 m² (about 3,229 sq ft) or less—or occupant load is 9 or fewer—only 1 unisex water closet is required. For example, a 250 m² (about 2,691 sq ft) Ontario boutique needs just one washroom for both staff and customers, while a 500 m² (about 5,382 sq ft) grocery store needs at most one male and one female washroom.",
+    "commonScenarios": [
+      "Designing a small neighbourhood retail shop under 300 m² (3,229 sq ft) with one washroom.",
+      "Allowing shoppers to use employee washrooms in a mid-sized 500 m² (5,382 sq ft) store.",
+      "Calculating customer washrooms for a large big-box store or shopping centre anchor."
+    ],
+    "tips": [
+      "Exclude basement areas when checking the 300 m² (3,229 sq ft) and 600 m² (6,458 sq ft) thresholds.",
+      "Make staff washrooms publicly accessible in mid-sized stores so you do not have to build duplicate sets.",
+      "Remember that coffee shops or restaurants inside retail spaces must follow Article 3.7.4.3 instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.9": {
+    "summary": "Group F industrial buildings must provide both water closets and lavatories per Table 3.7.4.9, unless the occupant load is 10 or fewer or the non-basement area is 300 m² or less.",
+    "details": "Article 3.7.4.9 requires Group F industrial occupancies—such as warehouses, workshops, and factories—to provide both water closets and lavatories according to Table 3.7.4.9: 1 of each per sex for up to 9 people of each sex, 2 for 10–24, 3 for 25–49, 4 for 50–74, 5 for 75–100, and 6 plus 1 for each additional 30 people of each sex over 100. Remember that Sentence 3.7.4.2.(2) lets intermittently occupied industrial spaces base occupant load on designed staff numbers. Sentence 3.7.4.9.(2) adds a small-facility exemption: only 1 water closet serving both sexes is required if the occupant load is 10 persons or fewer, OR if the total industrial area excluding basements is 300 m² (about 3,229 sq ft) or less. For example, a 280 m² (about 3,014 sq ft) Ontario machine shop or a 1,000 m² (about 10,764 sq ft) automated warehouse staffed by 8 workers needs only one unisex washroom.",
+    "commonScenarios": [
+      "Planning washrooms for a small 250 m² (2,691 sq ft) industrial unit or contractor shop.",
+      "Sizing locker-room toilets and sinks for a manufacturing plant with 60 workers per shift.",
+      "Using designed staff count rather than floor area in a large, sparsely staffed warehouse."
+    ],
+    "tips": [
+      "Note that Table 3.7.4.9 requires matching counts of both water closets and lavatories for each sex.",
+      "Exclude basements when checking whether a small industrial unit qualifies under 300 m² (3,229 sq ft).",
+      "Document designed maximum staff headcount for large warehouses with intermittent occupancy."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.10": {
+    "summary": "All glass or glazing used in a shower or bathtub enclosure must meet Class A safety glazing standards under CAN/CGSB 12.1.",
+    "details": "Article 3.7.4.10 requires any glazing installed as part of a shower stall or bathtub enclosure in a Part 3 building to conform to Class A of CAN/CGSB 12.1, \"Safety Glazing.\" Class A safety glazing—typically tempered or laminated safety glass—is engineered to withstand higher impact without breaking into dangerous jagged shards, protecting occupants who slip or fall on wet surfaces. Standard annealed plate glass is strictly prohibited in tub and shower doors, side panels, or glazed enclosure walls. For example, an Ontario hotel or apartment contractor installing frameless glass shower doors must ensure every glass panel bears a permanent Class A CAN/CGSB 12.1 safety-glazing bug or certification mark for inspection.",
+    "commonScenarios": [
+      "Installing frameless glass shower doors and fixed side panels in hotel or condo bathrooms.",
+      "Replacing a cracked glass bathtub enclosure panel during a multi-unit renovation.",
+      "Specifying glazed shower partitions in a gym, pool, or institutional locker room."
+    ],
+    "tips": [
+      "Confirm every shower or tub glass panel carries an etched Class A CAN/CGSB 12.1 certification mark.",
+      "Order tempered or laminated safety glass to exact measurements, as tempered glass cannot be cut on site.",
+      "Never reuse or install ordinary annealed glass near bathtubs or shower stalls."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.11": {
+    "summary": "Floors around toilets and both walls and floors around urinals must be finished with impervious, durable materials extending at least 900 mm from the fixture outline.",
+    "details": "Article 3.7.4.11 requires moisture-resistant, cleanable finishes around plumbing fixtures in Part 3 washrooms to prevent structural rot, odours, and sanitation damage. Around water closets, floor surfaces must be protected by an impervious and durable material—such as ceramic tile, sealed sheet vinyl, or epoxy flooring—for at least 900 mm (about 35.4 in or 3 ft) outward from the toilet's projected outline on the floor. Around urinals, both wall surfaces below the top of the urinal and floor surfaces must be similarly protected for at least 900 mm (about 35.4 in or 3 ft) from the urinal's projected outline onto the wall or floor. For example, an Ontario commercial tenant installing bare painted drywall and laminate flooring in a washroom will fail inspection unless ceramic tile, FRP panels, or another impervious finish extends at least 900 mm (3 ft) around toilets and urinals.",
+    "commonScenarios": [
+      "Finishing walls and floors in a restaurant, office, or retail washroom.",
+      "Installing wall-hung urinals in a commercial men's room with drywall partitions.",
+      "Checking whether existing wood or carpet flooring must be replaced during a washroom retrofit."
+    ],
+    "tips": [
+      "Extend ceramic tile, sealed vinyl, or epoxy at least 900 mm (3 ft) in every direction from toilet outlines.",
+      "Apply tile, stainless steel, or FRP panels on urinal walls below the fixture top and 900 mm (3 ft) out.",
+      "Seal grout lines and floor-to-wall joints so moisture cannot penetrate behind the durable finish."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.12": {
+    "summary": "Public washrooms equipped with a urinal or an automatic-flushing toilet must have a floor drain.",
+    "details": "Any washroom open for public use that contains either a urinal or a water closet (toilet) fitted with an automatic flushing device must include an installed floor drain. This requirement helps manage water overflow, splashing, and routine washdown cleaning in higher-traffic public restrooms where sensor-activated or automatic fixtures are present.",
+    "commonScenarios": [
+      "Installing sensor-operated flush valves on toilets in a shopping mall public restroom.",
+      "Designing a men's public washroom in an office building that includes wall-hung urinals.",
+      "Upgrading existing public restaurant washrooms from manual handles to automatic-flushing toilets."
+    ],
+    "tips": [
+      "Include a floor drain in your plumbing layout whenever specifying urinals or sensor-activated toilets in public washrooms.",
+      "Slope the finished washroom floor toward the drain during construction to prevent standing water."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.13": {
+    "summary": "Installed grab bars must be strong enough to withstand at least 1.3 kN (292 lbf) of vertical or horizontal force.",
+    "details": "Whenever grab bars are installed, their mounting and structural backing must resist a minimum applied load of 1.3 kN (about 292 lbf) in either a vertical or horizontal direction. Ensuring secure anchorage into solid framing or suitable backing keeps the bar from pulling loose under sudden user weight.",
+    "commonScenarios": [
+      "Anchoring stainless steel grab bars inside an accessible washroom stall at a community centre.",
+      "Adding solid wood blocking or steel backing plates behind drywall before mounting shower grab bars."
+    ],
+    "tips": [
+      "Install solid structural backing inside wall framing during rough-in rather than relying on hollow-wall anchors.",
+      "Verify fasteners and wall substrate together meet the 1.3 kN (292 lbf) vertical and horizontal load requirement."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.14": {
+    "summary": "Outside dwelling units and Section 3.8 accessibility rules, every toilet needs at least 380 mm (15 in.) of clear space in front.",
+    "details": "Except inside a dwelling unit or where stricter barrier-free requirements under Section 3.8 apply, a minimum clear space of 380 mm (15 in.) must be maintained directly in front of every water closet (toilet). This baseline clearance ensures users have enough room to approach, stand, and close stall doors comfortably without obstruction from walls, partitions, or adjacent fixtures.",
+    "commonScenarios": [
+      "Laying out standard non-accessible toilet stalls in a commercial office washroom.",
+      "Positioning a vanity or partition wall opposite a toilet in a small staff washroom."
+    ],
+    "tips": [
+      "Check whether Section 3.8 barrier-free clearances apply first, as accessible stalls require larger turning and transfer spaces.",
+      "Measure the 380 mm (15 in.) clearance from the front edge of the bowl to any door swing or wall."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.15": {
+    "summary": "Single-toilet rooms need a full-height lockable door, and multi-fixture or bathing rooms must shield fixtures from the entrance unless for private use.",
+    "details": "When a washroom contains no more than one water closet, its doorway must have a full-height door that can be locked from inside. For rooms not intended for private use, water closets, urinals, showers, and bathtubs must not be visible from the entrance whenever the room includes at least two water closets, one water closet and one urinal, one shower stall, or one bathtub.",
+    "commonScenarios": [
+      "Designing an entrance vestibule or privacy screen for a multi-stall public washroom in a theatre.",
+      "Specifying a full-height interior-locking door for an individual single-user washroom in a clinic.",
+      "Arranging sightlines at a gym locker room entrance so showers and urinals stay out of view."
+    ],
+    "tips": [
+      "Check entrance sightlines on floor plans with doors fully open so fixtures cannot be seen from outside.",
+      "Use a full-height door with an interior lock rather than a partial stall door for any single-toilet washroom."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.16": {
+    "summary": "Hot water distribution systems serving plumbing fixtures must follow the temperature control rules in Subsection 7.2.10.",
+    "details": "Any water distribution system that delivers hot water to plumbing fixtures must comply with the requirements set out in Subsection 7.2.10. Coordinating fixture piping and temperature-limiting devices with Part 7 plumbing provisions helps prevent scalding while maintaining safe hot water delivery across the building.",
+    "commonScenarios": [
+      "Specifying thermostatic mixing valves for public lavatory sinks and showers in a school.",
+      "Designing the domestic hot water distribution loop for a multi-unit residential or commercial building."
+    ],
+    "tips": [
+      "Cross-reference Subsection 7.2.10 early in plumbing design to identify where temperature-limiting valves are required.",
+      "Coordinate fixture schedules and mechanical drawings so hot water temperature limits match Part 7 plumbing rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.17": {
+    "summary": "Safe drinking water must be provided on every work floor within 100 m (328.1 ft) of any work area via a fountain or tap.",
+    "details": "Potable drinking water must be available on every floor where work takes place and within 100 m (about 328.1 ft) of any work area. The water must be supplied through an upward-jet drinking fountain, a tap connected to a piped water supply, or a tap attached to a covered vessel.",
+    "commonScenarios": [
+      "Locating bottle-filling stations or drinking fountains across each floor of a large warehouse.",
+      "Providing a piped tap or covered water dispenser inside a multi-storey office or workshop."
+    ],
+    "tips": [
+      "Measure walking paths on each floor plan to confirm no workstation is over 100 m (328.1 ft) from potable water.",
+      "Ensure every active work level has its own drinking water source rather than directing staff to another floor."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.18": {
+    "summary": "Every pharmacy must include a sink supplied with both hot and cold potable water for washing drug-handling utensils.",
+    "details": "Every pharmacy is required to have a sink equipped with both hot and cold potable water dedicated to washing utensils used in preparing, serving, or storing drugs. Providing reliable hot and cold drinking-quality water directly supports sanitary compounding and clean medication handling practices.",
+    "commonScenarios": [
+      "Fitting out a new retail pharmacy dispensary counter with a dedicated utensil-washing sink.",
+      "Renovating a hospital outpatient pharmacy space that handles medication compounding and storage."
+    ],
+    "tips": [
+      "Include a dedicated sink with both hot and cold potable water lines in every pharmacy dispensary layout.",
+      "Confirm the sink connects to an approved potable water supply rather than a non-potable service line."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.4.19": {
+    "summary": "Mobile home sites without individual central plumbing need a public service building with toilets, lavatories, laundry, and bathing fixtures.",
+    "details": "Where mobile homes lack individual plumbing connected to a central water supply and drainage system, a public service building must be provided. It must contain at least one water closet for each sex for up to 10 mobile homes, plus one additional water closet for each sex for every additional 10 mobile homes, along with lavatories per Sentence 3.7.4.2.(5), at least one laundry tray or similar facility, and at least one bathtub or shower for each sex.",
+    "commonScenarios": [
+      "Designing a central comfort station for a seasonal mobile home park with unserviced lots.",
+      "Expanding a mobile home park from 10 to 20 unserviced pads and adding extra toilets."
+    ],
+    "tips": [
+      "Calculate toilet counts by rounding up in blocks of 10 mobile homes for each sex.",
+      "Cross-check Sentence 3.7.4.2.(5) to confirm the required number of lavatories for the service building."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.5.1": {
+    "summary": "Electrical systems in anaesthetizing locations must meet CSA Z32 safety and essential electrical system standards for health care facilities.",
+    "details": "Within anaesthetizing locations, all electrical systems must be designed, constructed, installed, and tested in compliance with CSA Z32, \"Electrical Safety and Essential Electrical Systems in Health Care Facilities.\" Following this standard helps protect patients and staff from electrical shock and power-loss hazards during procedures involving anaesthetics.",
+    "commonScenarios": [
+      "Wiring operating rooms, surgical suites, or dental sedation rooms where anaesthetics are administered.",
+      "Upgrading emergency backup power and isolated power panels in a hospital operating suite."
+    ],
+    "tips": [
+      "Engage electrical engineers familiar with CSA Z32 early when designing any space where anaesthesia will be used.",
+      "Budget time for formal CSA Z32 installation testing and commissioning before occupancy inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.5.2": {
+    "summary": "Medical gas piping systems must comply with CSA Z7396.1 and applicable Ontario or National Fire Code requirements.",
+    "details": "All medical gas piping systems must be designed, constructed, installed, and tested to meet CSA Z7396.1 (\"Medical gas piping systems - Part 1: Pipelines for medical gases, medical vacuum, medical support gases, and anaesthetic gas scavenging systems\"). They must also comply with the Ontario Fire Code under the Fire Protection and Prevention Act, 1997, or Part 3 of Division B of the National Fire Code of Canada where provincial provisions are absent.",
+    "commonScenarios": [
+      "Installing oxygen, medical vacuum, and nitrous oxide pipelines in a hospital or surgical clinic.",
+      "Adding anaesthetic gas scavenging lines and zone valve boxes during a dental clinic build-out."
+    ],
+    "tips": [
+      "Coordinate medical gas layouts with both CSA Z7396.1 installers and Ontario Fire Code storage rules.",
+      "Ensure certified third-party testing and verification of all medical gas lines are completed before commissioning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.5.3": {
+    "summary": "Every building installation of an x-ray machine or equipment must be shielded to protect people inside and outside from radiation.",
+    "details": "Whenever an x-ray machine or x-ray equipment is installed in a building, appropriate radiation shielding must be provided to protect anyone who could be exposed either inside or outside the building. Shielding design typically involves lead-lined walls, doors, observation windows, floors, or ceilings tailored to adjacent occupancies and equipment output.",
+    "commonScenarios": [
+      "Building a dental x-ray room or veterinary imaging suite inside a multi-tenant plaza.",
+      "Installing diagnostic radiography or CT rooms adjacent to waiting areas and exterior walkways."
+    ],
+    "tips": [
+      "Assess occupancies above, below, and beside the x-ray room, including exterior areas, when specifying shielding.",
+      "Have a qualified radiation protection specialist specify wall, door, and glazing shielding details before construction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.1": {
+    "summary": "All rules in Subsection 3.7.6 apply to every food premises regulated under Part 3.",
+    "details": "Subsection 3.7.6 establishes building and sanitation requirements that apply universally to all food premises. Whether a facility prepares, processes, stores, serves, or sells food or drink for human consumption, designers and owners must review Articles 3.7.6.2 through 3.7.6.6 alongside any specific exemptions noted within those articles.",
+    "commonScenarios": [
+      "Planning a new restaurant, cafe, bakery, or commercial catering kitchen.",
+      "Converting an existing retail unit into a grocery store or food processing facility."
+    ],
+    "tips": [
+      "Review all of Subsection 3.7.6 at schematic design for any project handling food or beverages.",
+      "Check individual articles in Subsection 3.7.6 for small-scale retail exemptions before finalizing plumbing layouts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.2": {
+    "summary": "Food handling, dishwashing, and washroom areas need tight, smooth, non-absorbent floors and easy-to-clean walls and ceilings, though dining areas may use carpet.",
+    "details": "Floors and floor coverings must be tight, smooth, and non-absorbent in any room where food, drink, or their ingredients are manufactured, processed, prepared, stored, displayed, handled, served, distributed, sold, or offered for sale, as well as where utensils are washed or washing and toilet fixtures are located. As an exception, carpeting is permitted in areas where food is served, and wall and ceiling finishes across rooms and passageways must be easy to clean.",
+    "commonScenarios": [
+      "Choosing sealed tile or seamless epoxy flooring for a commercial kitchen and dishwashing room.",
+      "Installing low-pile carpeting in a sit-down restaurant dining room while tiling the kitchen.",
+      "Selecting washable wall panels and smooth ceiling tiles in food prep corridors."
+    ],
+    "tips": [
+      "Restrict carpeting strictly to food service areas and keep kitchens, prep rooms, and washrooms non-absorbent.",
+      "Avoid rough, porous, or textured wall and ceiling finishes that trap grease or hinder cleaning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.3": {
+    "summary": "Washrooms cannot open directly into food areas or force public access through prep zones, and public restaurant washrooms must be within 45 m (147.6 ft).",
+    "details": "A room with a water closet must not open directly into any room or area where food, drink, or ingredients are stored, prepared, processed, distributed, served, sold, or offered for sale, nor require the public to walk through food preparation areas to reach fixtures. In restaurants, public and employee plumbing fixture rooms must be inside the restaurant, except public washrooms may be elsewhere in the same building if the travel distance from the restaurant does not exceed 45 m (147.6 ft).",
+    "commonScenarios": [
+      "Adding a corridor or vestibule between a restaurant dining room and its washrooms.",
+      "Using shared mall washrooms for a food-court restaurant located within 45 m (147.6 ft)."
+    ],
+    "tips": [
+      "Provide an enclosed vestibule or hallway so washroom doors never open directly into dining or prep areas.",
+      "Measure the actual walking path from the restaurant to shared building washrooms to stay within 45 m (147.6 ft)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.4": {
+    "summary": "Food prep areas need separate employee handwashing sinks and proper utensil-washing equipment, unless exempt under the 56 m² (602.8 sq ft) limited-menu rules.",
+    "details": "Every food manufacturing, processing, and preparation area must have a separate, conveniently located employee handwashing lavatory. Utensil cleaning and sanitizing facilities must use mechanical equipment or corrosion-resistant drainage racks with either a three-compartment sink (or three sinks) or a two-compartment sink (or two sinks) where the first washes and rinses and the second sanitizes; retail food premises with an eating and drinking area of 56 m² (602.8 sq ft) or less are exempt if limited to specific low-risk items such as original-container cold drinks, pre-packaged frozen confections, hot beverages, popped corn, roasted nuts, french fries, or approved off-site pre-packaged non-hazardous foods.",
+    "commonScenarios": [
+      "Installing a dedicated handwashing basin inside a bakery prep room separate from dish sinks.",
+      "Fitting a three-compartment stainless sink with drainboards in a restaurant scullery.",
+      "Operating a small coffee shop under 56 m² (602.8 sq ft) serving only hot beverages and pre-packaged snacks."
+    ],
+    "tips": [
+      "Never substitute a dishwashing compartment for the dedicated employee handwashing sink required in each prep area.",
+      "Verify both the 56 m² (602.8 sq ft) seating limit and exact menu items before claiming the retail exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.5": {
+    "summary": "Food premises must supply hot and cold water to required sinks, appliances, food prep areas, and utensil-washing areas unless exempt under 3.7.6.4.(3).",
+    "details": "A hot and cold water supply must serve every plumbing appliance and fixture required under Article 3.7.6.4, every area where food, drink, or ingredients are manufactured, processed, or prepared, and every area where utensils are washed. Retail food premises that qualify for the limited-menu, small-area exemption described in Sentence 3.7.6.4.(3) are exempt from this requirement.",
+    "commonScenarios": [
+      "Piping hot and cold water lines to handwashing sinks, dishwashers, and prep sinks in a commercial kitchen.",
+      "Exempting a tiny kiosk selling only sealed cold drinks and pre-packaged snacks under Sentence 3.7.6.4.(3)."
+    ],
+    "tips": [
+      "Confirm hot and cold water lines reach every prep zone, utensil-washing station, and required fixture on plumbing plans.",
+      "Check if the food operation qualifies under Sentence 3.7.6.4.(3) before omitting hot water supply to a small retail stall."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.6": {
+    "summary": "Where employee dressing rooms are provided in food premises, separate locker-equipped male and female spaces are required, and employee sanitary rooms must be at least 2.3 m² (24.8 sq ft).",
+    "details": "If dressing rooms are provided for employees in a food premises, separate dressing rooms must be supplied for males and females, each sized adequately for changing and storing clothes and equipped with lockers or suitable clothing storage. Additionally, every room containing sanitary units for employees must have a floor area of at least 2.3 m² (24.8 sq ft).",
+    "commonScenarios": [
+      "Designing separate male and female staff locker rooms for a food processing plant.",
+      "Sizing an employee washroom in a restaurant to meet the 2.3 m² (24.8 sq ft) minimum area."
+    ],
+    "tips": [
+      "Ensure every employee sanitary room measures at least 2.3 m² (24.8 sq ft) in net floor area.",
+      "Include separate male and female rooms with lockers whenever employee dressing spaces are part of the design."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.7.6.7": {
+    "summary": "Rooms used as sleeping quarters cannot open directly into any space where food, drinks, or their ingredients are prepared, stored, handled, served, or sold.",
+    "details": "A room or space intended for sleeping quarters must not open directly into any room where food or drink for human consumption—or any ingredient of food or drink—is manufactured, processed, prepared, stored, displayed, handled, served, distributed, sold, or offered for sale. Although this article sets no specific dimensions or fire ratings, it requires an intervening space such as a corridor or vestibule between sleeping areas and food-handling rooms.",
+    "commonScenarios": [
+      "Designing live-in caretaker sleeping quarters next to a commercial kitchen or food storage room.",
+      "Planning a mixed-use building with a bedroom suite on the same floor as a bakery or cafe prep area.",
+      "Locating a staff sleeping room behind a retail grocery display or food distribution space."
+    ],
+    "tips": [
+      "Route sleeping room doors into a neutral hallway or vestibule rather than directly into kitchens, pantries, or food retail spaces.",
+      "Check mixed-use and caretaker suite floor plans early to ensure physical separation from all food and ingredient areas."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

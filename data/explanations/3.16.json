@@ -1,0 +1,152 @@
+{
+  "3.16.1.1": {
+    "summary": "Section 3.16 governs shelf and rack storage systems, exempting compliant systems from Subsection 3.2.8 mezzanine rules and routing them to Subsections 3.16.2 or 3.16.3 by stored commodity type.",
+    "details": "Article 3.16.1.1 defines the scope of Ontario's shelf and rack storage system rules. A storage system that meets Section 3.16 does not have to comply with the general floor-opening and mezzanine rules in Subsection 3.2.8. Instead, systems storing NFPA 13 Class I, II, III, or IV commodities (such as noncombustible, wood, paper, or standard packaged goods) follow Subsection 3.16.2, while systems storing NFPA 13 Group A, B, or C plastics and rubber tires follow the stricter requirements in Subsection 3.16.3. For example, an Ontario warehouse builder installing multi-tier pick modules for boxed hardware (Class III) follows 3.16.2, whereas storing palletized automotive tires triggers 3.16.3.",
+    "commonScenarios": [
+      "Installing a multi-level rack-supported pick module inside an Ontario distribution warehouse.",
+      "Classifying stored inventory under NFPA 13 before designing warehouse racking sprinklers.",
+      "Expanding an existing warehouse with high-density shelving rather than building a Subsection 3.2.8 mezzanine."
+    ],
+    "tips": [
+      "Identify the exact NFPA 13 commodity class of all stored goods before starting rack and sprinkler design.",
+      "Keep a clear inventory boundary if storing plastics or tires, as they trigger stricter Subsection 3.16.3 rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.1.2": {
+    "summary": "Shelf and rack storage systems may only be used for storage, picking, packing, and distribution—not manufacturing or offices—cannot be in high-hazard occupancies, and are generally capped at 24 m high.",
+    "details": "Article 3.16.1.2 restricts how and where shelf and rack storage systems may be built. They are permitted solely for storing, accessing, retrieving, packing, and distributing goods—never for production, manufacturing, assembly, disassembly, or administrative office work—and are completely prohibited inside Group F, Division 1 high-hazard industrial occupancies. Unless further limited by Sentence 3.16.3.2.(3) for plastics or tires, total system height cannot exceed 24 m (about 78.7 ft). For instance, a small Ontario e-commerce fulfillment builder may put packing stations on a rack platform, but cannot place a supervisory office or light assembly bench on it.",
+    "commonScenarios": [
+      "Adding order-picking and packing platforms inside a medium-hazard warehouse.",
+      "Checking whether light product assembly or shipping offices can sit on a rack-supported deck.",
+      "Designing a high-bay automated storage rack approaching 24 m (78.7 ft) in height."
+    ],
+    "tips": [
+      "Locate all administrative desks, break rooms, and assembly lines off the rack system or build a separate code-compliant mezzanine.",
+      "Confirm the building's occupancy classification is not high-hazard industrial before proposing any rack storage system."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.1.3": {
+    "summary": "All rack structural elements and slabs must follow Part 4, platforms must use approved steel decking or grating, and every level needs compliant guards, toe-boards, and fire extinguishers.",
+    "details": "Article 3.16.1.3 sets construction and life-safety standards for shelf and rack storage structures. Posts, beams, decks, walkways, connections, and supporting concrete slabs or foundations must be engineered under Part 4. Except where Sentence 3.16.3.2.(2) requires otherwise, walkways and platforms must be built of either solid steel plate or steel roof decking with a serviceable top substrate, or open steel grating or open steel floor planking. Guards and toe-boards must comply with Articles 3.3.1.18 and 3.3.5.11, and every level must have fire extinguishers meeting the Ontario Fire Code. For example, an Ontario warehouse contractor installing a two-tier steel pick module needs a P.Eng. slab and rack design, steel grating decks with kickplates, and extinguishers mounted on each tier.",
+    "commonScenarios": [
+      "Engineering concrete slab thickness and anchor bolts for heavy-duty pallet racking.",
+      "Selecting steel grating versus solid steel deck panels for an elevated picking walkway.",
+      "Outfitting multi-tier storage walkways with guardrails, toe-boards, and portable fire extinguishers."
+    ],
+    "tips": [
+      "Avoid combustible wood decking on rack walkways; use approved steel plate, steel deck with substrate, or steel grating.",
+      "Verify slab bearing capacity under Part 4 before bolting tall rack uprights to an existing warehouse floor."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.1.4": {
+    "summary": "Every shelf and rack storage system must conspicuously post permanent maximum design-load signs along with compliant NO SMOKING signs or symbols.",
+    "details": "Article 3.16.1.4 mandates permanent operational safety signage throughout shelf and rack storage areas. A permanent sign showing the maximum permissible design loads must be mounted in a conspicuous spot for each storage system so forklift operators do not overload beams. In addition, permanent no-smoking signage must be posted in conspicuous locations using either the words 'NO SMOKING' in black letters at least 50 mm (about 2 in) tall with a minimum 12 mm (about 1/2 in) stroke on a yellow background, or a standard no-smoking symbol at least 150 mm by 150 mm (about 6 in by 6 in). For example, an Ontario warehouse operator installing used pallet racking must have an engineer verify load limits and affix permanent capacity plaques and no-smoking signs before occupancy.",
+    "commonScenarios": [
+      "Posting bay-by-bay beam capacity plaques on newly installed warehouse pallet racks.",
+      "Installing compliant no-smoking signs at rack aisle entrances and elevated pick platforms.",
+      "Updating load signage after reconfiguring shelf beam elevations."
+    ],
+    "tips": [
+      "Use riveted metal or durable rigid plastic plaques for load ratings so warehouse traffic does not peel them off.",
+      "Double-check that 'NO SMOKING' text meets both the 50 mm (2 in) height and 12 mm (1/2 in) stroke minimums."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.1.5": {
+    "summary": "Rack walkways and platforms must provide at least 50 lx average normal lighting, plus emergency lighting along walkways, platforms, stairs, and exits meeting Sentences 3.2.7.3.(2)-(3) and 3.2.7.4.(1).",
+    "details": "Article 3.16.1.5 ensures workers inside multi-level rack systems can see clearly during normal operations and power failures. Walkways and platforms must be lit to an average of at least 50 lx (about 4.6 foot-candles) at floor or stair-tread level, including at angles, stair landings, and ramp intersections. Emergency lighting covering walkways, platforms, unenclosed egress stairs, and exits must meet the illumination levels in Sentences 3.2.7.3.(2) and (3) and the backup duration in Sentence 3.2.7.4.(1). For instance, an Ontario electrical contractor wiring narrow rack aisles cannot rely solely on high-bay warehouse ceiling fixtures if tall pallets cast dark shadows below the 50 lx (4.6 foot-candle) requirement.",
+    "commonScenarios": [
+      "Laying out aisle-mounted LED strips under elevated rack walkways to eliminate shadows.",
+      "Adding battery-backed emergency egress heads at stair landings inside a three-tier pick module.",
+      "Testing light levels at stair treads and walkway turns prior to final municipal inspection."
+    ],
+    "tips": [
+      "Run photometric lighting checks assuming racks are fully stocked so stored boxes do not block light.",
+      "Mount emergency battery packs at stair intersections and level changes to maintain required illumination."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.1.6": {
+    "summary": "Any floor area with a shelf and rack storage system requires a supervised NFPA 13 sprinkler system with under-platform heads, draft stops at solid-deck stair openings, fire-department notification, and a valve notice sign.",
+    "details": "Article 3.16.1.6 makes full automatic sprinkler protection mandatory whenever a floor area contains a shelf and rack storage system. The system must follow NFPA 13 (or the applicable NFPA standard for the worst hazard present), include sprinklers underneath all platforms and walkways, and provide noncombustible draft stops extending at least 450 mm (about 18 in) below upper floors around egress stair openings unless the decks are open grating. It must also be electrically supervised for trouble signals per Sentence 3.2.4.9.(3), notify the fire department on waterflow activation per Sentence 3.2.4.7.(4), and display a permanent 'NOTICE' sign at the control valve listing the NFPA 13 commodity class and sprinkler design criteria. For example, an Ontario warehouse owner upgrading to solid steel pick-module decks must add in-rack/under-deck sprinkler heads and 450 mm (18 in) metal draft curtains around stairwells.",
+    "commonScenarios": [
+      "Retrofitting sprinklers beneath newly installed solid-deck rack walkways.",
+      "Installing 450 mm (18 in) noncombustible draft stops around open stair cutouts in solid steel platforms.",
+      "Posting the required NFPA 13 commodity and design-criteria notice plate at the sprinkler riser."
+    ],
+    "tips": [
+      "Choose open steel grating for platforms where feasible to avoid needing 450 mm (18 in) stair draft stops.",
+      "Ensure the sprinkler control valve notice clearly states both the stored NFPA 13 commodity class and design density."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.1.7": {
+    "summary": "Rack platforms generally need two Section 3.4 exits and 45 m max travel distances, though limited open stairs, single-stair small decks, or 4-minute time-based egress designs with 760 mm min aisles are permitted.",
+    "details": "Article 3.16.1.7 governs egress from shelf and rack storage systems. Walkways and platforms normally need at least two Section 3.4 exits and a maximum travel distance of 45 m (about 147.6 ft) to an exit or ground floor, with dead-end aisles capped at 9 m (about 29.5 ft), aisles at least 760 mm (about 30 in) clear of conveyors or carts, and 2.4 m (about 7 ft 10.5 in) clear main ground-floor aisles where Sentence 3.4.2.5.(2) applies. Open unenclosed stairs may serve up to 4 levels (top deck max 12 m [about 39.4 ft] high) for Class I–IV goods, or up to 2 levels for plastics/tires; a single unenclosed stair is allowed for a deck up to 200 m² (about 2,153 sq ft) within 25 m (about 82 ft) total travel to a two-exit lower level. Where ground-floor travel from a stair exceeds 45 m (147.6 ft), a time-based egress calculation using 1 m/s (3.28 ft/s) rack travel, 0.6 m/s (1.97 ft/s) stair speed, 1.3 m/s (4.27 ft/s) main-aisle speed, 10 s per lift-gate (max two per route, locked open, auto-stopping conveyors), 5 s per conveyor cross-over, and a 1.5 safety factor must keep total egress within 4 minutes—plus fire alarm, under-deck smoke detectors, pull stations, and max 10 persons per stair per level.",
+    "commonScenarios": [
+      "Laying out two open exit stairs for a three-level Class III commodity pick module under 12 m (39.4 ft) high.",
+      "Adding a small 150 m² (1,615 sq ft) upper catwalk served by one open stair within 25 m (82 ft) travel.",
+      "Running a 4-minute time-based egress calculation for a large distribution centre with conveyor lift-gates."
+    ],
+    "tips": [
+      "Keep conveyors, tote tracks, and carts completely outside the 760 mm (30 in) minimum clear aisle width.",
+      "Wire every egress lift-gate to lock securely open and automatically shut down its conveyor belt when lifted."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.2.1": {
+    "summary": "This article sets the scope for Subsection 3.16.2, applying its construction and fire-safety rules to shelf and rack storage systems built to store Class I, II, III, or IV commodities as defined by NFPA 13.",
+    "details": "Before designing tall warehouse racking in Ontario, builders and owners must first classify the stored goods using NFPA 13, \"Standard for the Installation of Sprinkler Systems.\" Class I through IV commodities range from noncombustible products on wood pallets (Class I) to goods containing limited amounts of plastics or combustible packaging (Class IV). If a warehouse or commercial building owner installs a rack system for these commodity classes, Subsection 3.16.2 governs when enhanced fire alarm and detection features are triggered. For example, an Ontario distributor setting up pallet racking for boxed dry goods or household appliances must confirm the NFPA 13 commodity class early in the permit process so the building designer knows whether these rules apply.",
+    "commonScenarios": [
+      "A small commercial builder installs multi-tier pallet racking in a suburban Ontario warehouse for packaged retail goods.",
+      "A warehouse tenant reconfigures existing shelving to store boxed paper products classified as Class III commodities under NFPA 13."
+    ],
+    "tips": [
+      "Confirm the exact NFPA 13 commodity classification of stored goods before submitting rack permit drawings.",
+      "Document product packaging and pallet materials, since cardboard cartons and plastic wrap can raise the commodity class."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.2.2": {
+    "summary": "Shelf and rack storage systems taller than 18 m (about 59 ft) require a full fire alarm and smoke detection system that notifies the fire department, and may only store Class I, II, or III commodities.",
+    "details": "When rack height—measured from the supporting floor to the topmost portion of the shelf—exceeds 18 m (about 59 ft), the Code prohibits storing higher-hazard Class IV commodities and restricts the system strictly to NFPA 13 Class I, II, and III goods. In addition, a Subsection 3.2.4 fire alarm and detection system must be installed and arranged to automatically notify the fire department upon activation. Manual pull stations are required at every exit door, including exits serving elevated decks and walkways, while smoke detectors must be placed at the ceiling of all rooms containing the racks, at the top of exit stair enclosures, and at every third level of any elevated deck or walkway. For instance, an Ontario logistics builder erecting 20 m (about 65 ft 7 in) high-bay racking with catwalks must integrate third-level smoke detectors and monitored fire alarm tie-ins.",
+    "commonScenarios": [
+      "A high-bay distribution centre in Mississauga installs automated pallet racking reaching 19.5 m (about 64 ft) above the concrete slab.",
+      "An industrial builder adds multi-level picking walkways inside a tall warehouse storage rack exceeding 18 m (about 59 ft) in height."
+    ],
+    "tips": [
+      "Measure rack height from the supporting floor to the very top of the highest shelf, not just the top beam.",
+      "Keep Class IV commodities out of any rack system exceeding 18 m (about 59 ft) and coordinate fire department monitoring early."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.3.1": {
+    "summary": "This article establishes that Subsection 3.16.3 governs shelf and rack storage systems intended for Group A, B, and C plastics and rubber tires, as those materials are defined in NFPA 13.",
+    "details": "Plastics and rubber tires burn faster and hotter than ordinary wood or paper goods, so the Code places shelf and rack storage systems holding them under stricter rules in Subsection 3.16.3. Designers must classify the materials according to NFPA 13, \"Standard for the Installation of Sprinkler Systems,\" which separates plastics into Group A (highest hazard, such as polypropylene or polystyrene), Group B, and Group C, alongside rubber tires. For example, an Ontario auto-parts supplier or plastics molder building steel racking for bulk tire inventory or plastic containers falls under this Subsection rather than Subsection 3.16.2, triggering lower height caps and closed-deck platform requirements.",
+    "commonScenarios": [
+      "An Ontario tire wholesaler constructs steel rack storage for passenger and commercial rubber tires in an industrial bay.",
+      "A manufacturing facility builds multi-level shelving to store bulk Group A plastic components or molded containers."
+    ],
+    "tips": [
+      "Verify whether stored items qualify as Group A, B, or C plastics under NFPA 13 before selecting a rack height.",
+      "Do not apply the 18 m (about 59 ft) general commodity rules when plastics or rubber tires are stored."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.16.3.2": {
+    "summary": "Rack systems storing Group A, B, or C plastics or rubber tires cannot exceed 7 m (about 23 ft) in height, must have solid (non-open) platforms and walkways, and tire racks must also meet Article 3.3.6.5 and the Fire Code.",
+    "details": "Because plastics and rubber tires create intense fire growth, Subsection 3.16.3 caps any covered shelf and rack storage system at a maximum height of 7 m (about 23 ft). Any platform or walkway levels within the system are prohibited from using open construction—such as open metal grating—so heat and flames cannot surge freely through decking levels. Where rubber tires are stored, the system must additionally satisfy OBC Article 3.3.6.5 and the Ontario Fire Code under the Fire Protection and Prevention Act, 1997. For example, a small Ontario fleet garage installing a two-tier tire rack with a mezzanine walkway must keep the overall rack height at or below 7 m (about 23 ft) and build solid walkway decking.",
+    "commonScenarios": [
+      "An automotive service shop in Ottawa builds a multi-tier tire storage rack with a raised picking walkway.",
+      "A plastics distributor installs pallet racking and elevated platforms to store Group A plastic stock."
+    ],
+    "tips": [
+      "Keep the entire plastic or tire rack system at or below 7 m (about 23 ft) high and use solid walkway decking.",
+      "Cross-check both OBC Article 3.3.6.5 and Ontario Fire Code tire storage rules before finalizing tire rack layouts."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

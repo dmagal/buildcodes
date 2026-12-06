@@ -1,0 +1,484 @@
+{
+  "3.13.1.1": {
+    "summary": "Rapid transit stations must comply with all standard Division B Ontario Building Code rules unless Section 3.13 provides a specific exception or alternative requirement.",
+    "details": "Section 3.13 establishes specialized building code provisions tailored to rapid transit stations, while keeping the rest of Division B in force wherever Section 3.13 is silent. In practice, designers apply general Part 3 life-safety, structural, and building service rules by default and substitute Section 3.13 rules for station-specific construction, egress, occupant load, and fire protection requirements, with no numeric dimensions or ratings listed in this scope article.",
+    "commonScenarios": [
+      "Scoping code compliance for a new underground subway or light-rail transit station.",
+      "Determining when general Part 3 rules apply versus specialized transit rules during station renovations."
+    ],
+    "tips": [
+      "Use Section 3.13 as an overlay on Division B rather than a standalone building code.",
+      "Document every Section 3.13 exception used in your building code matrix for municipal plan review."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.1.2": {
+    "summary": "This article defines the specialized transit, passenger-load, and life-safety terms used throughout Section 3.13 for designing and evaluating rapid transit stations.",
+    "details": "Key defined terms govern station zoning and evacuation modeling, separating transit-only ancillary spaces (excluding transit booths, kiosks, and service rooms) from public areas and fare-paid areas bounded by fare-paid area control lines, as well as the central supervising station and protected route leading safely to the exterior or an adjacent building exit. Passenger capacity calculations rely on crush load, combining car seating capacity with standing capacity calculated at 0.2 m² (2.15 sq ft) per person measured 300 mm (11.8 in.) in front of seats, along with entraining load, link load, peak direction, maximum calculated train load, and egress capacity; a rapid transit station excludes open-air street-level shelters, and a rapid transit system uses electrified guidance with positive mechanical contact on a fixed right-of-way.",
+    "commonScenarios": [
+      "Calculating peak train crush load and platform entraining demand for a new subway station.",
+      "Distinguishing transit-agency ancillary rooms from service rooms and public circulation zones on floor plans.",
+      "Determining whether a covered streetcar or LRT street-level stop qualifies as a rapid transit station."
+    ],
+    "tips": [
+      "Verify whether street-level stops are open-air shelters before applying full Section 3.13 station requirements.",
+      "Use the exact 0.2 m² (2.15 sq ft) standing area and 300 mm (11.8 in.) seat clearance when computing car crush loads."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.2.1": {
+    "summary": "Rapid transit stations follow dedicated construction and fire-resistance rules instead of Subsections 3.2.1 and 3.2.2, based on whether the station is underground, split-level, or stand-alone above grade.",
+    "details": "Stations are generally noncombustible, with underground stations or underground portions requiring 2 h fire-rated floor separations and 2 h below-ground roofs (exempt where steel tunnel liners remain in direct soil contact), while an interior stair reaching street level may have a combustible roof. Above-ground portions of mixed above/below-grade stations require 2 h floors and 1 h mezzanines and roofs; stand-alone above-grade stations require 1 h floors, mezzanines, and roofs, unless classified as a 1-storey Group A, Division 2 building up to 3 200 m² (34,445 sq ft) unsprinklered or 6 400 m² (68,889 sq ft) sprinklered, which may use heavy timber roofs and columns. Loadbearing walls, columns, and arches must match the rating of the supported assembly, public areas may form an interconnected floor space containing stairs, escalators, and elevators without hoistway enclosures if the elevator machine room has a 1.5 h separation below grade or 45 min above grade, and other elevator shafts penetrating required separations need a 1 h fire separation or MMAH SB-2 wired glass assembly.",
+    "commonScenarios": [
+      "Designing a cut-and-cover underground subway station using permanent steel tunnel liners under soil.",
+      "Evaluating heavy timber roof framing for a single-storey stand-alone above-grade transit station.",
+      "Designing open public concourses with unenclosed glass passenger elevators connecting platform and mezzanine levels."
+    ],
+    "tips": [
+      "Keep elevator machine rooms separated by 1.5 h below grade or 45 min above grade to omit hoistway enclosures in public concourses.",
+      "Confirm Group A, Division 2 area limits of 3 200 m² (34,445 sq ft) or 6 400 m² (68,889 sq ft) before specifying heavy timber roofs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.1": {
+    "summary": "Rapid transit stations follow Subsections 3.3.1 and 3.6.2 with transit-specific adjustments for exit enclosures, pivot hinges, and emergency exit door hardware and signage.",
+    "details": "While general floor-area and service-space rules in Subsections 3.3.1 and 3.6.2 apply unless modified by Subsections 3.13.3 and 3.13.4, stations are exempt from Subsection 3.4.4 fire separation of exits, and doors in fire separations may use pivot hinges conforming to NFPA 80. Required exit doors must be readily openable from the inside under Sentence 3.4.6.16.(1), except that where two or more doors form a single exit facility, only one door in the group must meet that requirement, and every door required to be readily opened must display a sign reading \"EMERGENCY EXIT\" with lettering at least 25 mm (1 in.) high visible from the exit approach.",
+    "commonScenarios": [
+      "Specifying NFPA 80 pivot hinges on heavy-duty station fire doors in high-traffic corridors.",
+      "Configuring a bank of fare-line or street-level exit doors where one leaf provides emergency release hardware.",
+      "Designing exit signage above or on secured transit exit doors leading to street level."
+    ],
+    "tips": [
+      "Label every readily openable exit door with at least 25 mm (1 in.) high \"EMERGENCY EXIT\" lettering visible along the approach.",
+      "Where multiple doors share one exit opening, confirm at least one leaf meets Sentence 3.4.6.16.(1) hardware rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.2": {
+    "summary": "Transit-agency booths and kiosks for fare collection or passenger information have reduced fire separation rules depending on whether their floor area exceeds 20 m².",
+    "details": "Non-mercantile booths and kiosks operated solely by the transit agency for fare collection or information that are 20 m² (215 sq ft) or smaller must be of noncombustible construction and require no fire separation from the surrounding floor area. If the booth or kiosk exceeds 20 m² (215 sq ft), it must be sprinklered and enclosed by a noncombustible fire separation with no required fire-resistance rating, and doors serving as closures in that separation do not need self-closing devices.",
+    "commonScenarios": [
+      "Installing a compact 12 m² noncombustible customer information booth on a station concourse.",
+      "Building a larger 30 m² staffed transit ticket and supervisor kiosk with sprinklers and glazed noncombustible partitions."
+    ],
+    "tips": [
+      "Keep transit-agency kiosks at or below 20 m² (215 sq ft) when sprinklers or noncombustible enclosures are impractical.",
+      "Confirm booths contain no retail or mercantile sales, or they will be regulated under leased-area rules instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.3": {
+    "summary": "Transit ancillary spaces require a 1-hour fire separation, and service room doors opening onto egress paths need setbacks, sprinklers, or vestibules to protect evacuating passengers.",
+    "details": "Every ancillary space in a rapid transit station must be separated from the rest of the floor area by a fire separation with at least a 1 h fire-resistance rating. A door from a service room opening onto a means of egress must be located at least 5 m (16.4 ft) away from any escalator balustrade and from the top or bottom riser of any egress stair flight unless the service room is sprinklered or separated by a vestibule, and if a service room door opens onto a means of egress narrower than 5 m (16.4 ft), either the service room must be sprinklered or a vestibule must be provided between the room and the egress route.",
+    "commonScenarios": [
+      "Laying out electrical, mechanical, and communications rooms on a concourse near passenger stairs and escalators.",
+      "Fitting a janitor or mechanical service room door off a 3.5 m wide exit corridor using sprinklers or a vestibule."
+    ],
+    "tips": [
+      "Maintain a 5 m (16.4 ft) clearance from stairs and escalators for unsprinklered service room doors without vestibules.",
+      "Add sprinklers or an intermediate vestibule whenever a service room opens onto a corridor under 5 m (16.4 ft) wide."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.4": {
+    "summary": "Retail and other leased spaces inside rapid transit stations must be sprinklered, enclosed with noncombustible construction, and positioned to preserve wide, unobstructed egress routes and platform safety.",
+    "details": "Every leased area must be sprinklered and separated from the floor area by a noncombustible fire separation with no required fire-resistance rating or self-closing door devices, while leased areas facing each other across a means of egress must leave at least 5 m (16.4 ft) of clear egress width. The public area on any floor must also be sprinklered if total leased areas exceed 15% of the public area on that level—or 20% in a stand-alone, entirely above-grade station—unless those leased spaces are excluded by having a 2 h separation (for mercantile or medium-hazard industrial occupancies) or a 1 h separation (for other occupancies); on a platform level, leased spaces must sit at least 5 m (16.4 ft) from the platform edge and 5 m (16.4 ft) from any egress facility, and never inside a dead-end portion of the platform.",
+    "commonScenarios": [
+      "Adding coffee shops or convenience stores along both sides of a station concourse walkway.",
+      "Checking whether retail kiosks on a mezzanine trigger full sprinklering of the adjacent public area.",
+      "Locating a small vendor space on a wide island platform away from stairs and platform edges."
+    ],
+    "tips": [
+      "Use a 2 h fire separation for retail spaces if you need to exclude them from the 15% or 20% public-area sprinkler threshold.",
+      "Verify 5 m (16.4 ft) clearances from platform edges, stairs, escalators, and opposing storefronts on architectural plans."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.5": {
+    "summary": "Enclosed bus or vehicle terminals serving fuel-powered vehicles that connect directly to a rapid transit station must be sprinklered and fire-separated from the station.",
+    "details": "When an enclosed terminal for vehicles powered by combustible fuels connects directly to a rapid transit station, the vehicle terminal must be sprinklered and separated from the station either by a fire separation rated at not less than 1 h or by wired glass assemblies meeting MMAH Supplementary Standard SB-2 with self-closing wired glass doors. Doors in that separation or wired glass assembly do not require latches provided close-spaced sprinkler protection is installed on the station side of the opening.",
+    "commonScenarios": [
+      "Connecting an enclosed diesel or compressed-natural-gas bus terminal directly to a subway concourse.",
+      "Designing glazed passenger transfer doors between a transit station and an enclosed bus bay using SB-2 wired glass."
+    ],
+    "tips": [
+      "Provide close-spaced sprinklers on the station side if you want to omit latches on high-volume terminal transfer doors.",
+      "Confirm whether buses or shuttles using an enclosed bay run on combustible fuels, triggering full terminal sprinklering."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.6": {
+    "summary": "Direct pedestrian connections between a rapid transit station and an adjacent building require a 2-hour separation and a sprinklered, smoke-protected vestibule, with modified rules for high buildings and interconnected floor spaces.",
+    "details": "Connections between a station and an adjacent building require a minimum 2 h fire separation and access through a dedicated vestibule separated from both buildings by either a 1 h fire separation or MMAH SB-2 wired glass assemblies with self-closing wired glass doors. Vestibule doors require no latches, must swing in the direction of travel from the station, and must have close-spaced sprinkler protection on both sides, while the vestibule itself cannot contain any occupancy and must have smoke protection per Measure N of MMAH SB-4; where the adjacent building is governed by Subsection 3.2.6 or 3.2.8, the rest of this article does not apply to the station, except that access must still pass through a separated, unoccupied vestibule meeting SB-4 Measure N smoke protection.",
+    "commonScenarios": [
+      "Linking an underground subway mezzanine directly to an adjacent office tower's lower retail concourse.",
+      "Designing a pedestrian tunnel connection between a transit station and a high-rise building regulated under Subsection 3.2.6."
+    ],
+    "tips": [
+      "Keep the connecting vestibule completely free of retail kiosks, displays, or seating, and verify SB-4 Measure N smoke control.",
+      "Check early whether the adjacent building falls under Subsection 3.2.6 or 3.2.8, as that alters the vestibule separation details."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.7": {
+    "summary": "Public areas in rapid transit stations must maintain an average emergency lighting level of at least 10 lux for 30 minutes following a power failure.",
+    "details": "Public circulation areas within a rapid transit station require emergency lighting providing an average illuminance of not less than 10 lx (0.93 fc) measured at floor or stair-tread level. This illumination must be backed by an emergency power supply conforming to Subsection 3.2.7 that is capable of sustaining the required lighting for at least 30 min after a normal power failure.",
+    "commonScenarios": [
+      "Laying out emergency lighting fixtures across underground platforms, stairs, and fare concourses.",
+      "Sizing battery banks or standby generators under Subsection 3.2.7 for a station's emergency illumination circuits."
+    ],
+    "tips": [
+      "Model illuminance at both concourse floor level and stair treads to verify the 10 lx (0.93 fc) average requirement.",
+      "Confirm Subsection 3.2.7 emergency power wiring and 30-minute runtime compliance for all public-area circuits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.3.8": {
+    "summary": "Guardrails are not required along the track or guideway edge of a rapid transit station platform.",
+    "details": "Article 3.13.3.8 exempts the guideway side of rapid transit station platforms from standard Building Code guard requirements so trains can load and unload unobstructed along the platform edge. No minimum guard height, platform-edge setback, or barrier dimensions are specified in this article, though other platform width and unobstructed clearance provisions apply elsewhere in Section 3.13.",
+    "commonScenarios": [
+      "Reviewing platform-edge fall protection requirements during subway or light-rail station design.",
+      "Distinguishing open train-boarding edges from mezzanine overlooks or stairwells that still require guards."
+    ],
+    "tips": [
+      "Apply this exemption strictly to the active guideway boarding edge; keep standard guards at stair openings and mezzanine edges.",
+      "Coordinate open platform edges with unobstructed platform width rules in Article 3.13.4.5."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.4.1": {
+    "summary": "Station platform occupant loads are calculated from projected a.m. and p.m. peak transit patronage, combining boarding passengers and onboard train passengers with surge and missed-headway factors.",
+    "details": "Public-area occupant loads use projected peak-hour transit patronage, and each platform's occupant load equals the greater of the a.m. or p.m. peak period loads assuming simultaneous evacuation of both the entraining load and link load. For each track serving the platform, the entraining load per train headway and the link load per train headway are each multiplied by 1.3 for passenger surges and by an additional factor of 2 in the peak direction for a missed headway, with each track's link load capped at the maximum calculated train load (cars per train times car crush load) and no floor-area-per-person density factor applied.",
+    "commonScenarios": [
+      "Sizing egress for a busy interchange platform serving peak morning and evening commuter directions separately.",
+      "Determining how a missed train headway doubles peak-direction passenger accumulation on a subway platform."
+    ],
+    "tips": [
+      "Run both a.m. and p.m. peak direction scenarios and design egress for whichever period produces the higher platform occupant load.",
+      "Cap each track's factored link load at the maximum calculated train load so peak-direction assumptions remain realistic."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.4.2": {
+    "summary": "Rapid transit egress design allows limited reliance on escalators and horizontal exits while requiring smoke-protected, ventilated routes away from potential train fires.",
+    "details": "Escalators meeting Sentences 3.13.4.5.(3) and 3.13.4.6.(1) may count toward required egress but cannot supply more than 50% (one-half) of the egress capacity from any level; horizontal exits may provide up to 100% of a station's egress capacity, provided no single adjacent building receives more than 50% (one-half) of the egress capacity from any station area. Protected routes require emergency ventilation under Subsection 3.13.7 and may start right at the platform exit in an aboveground unenclosed station, whereas in enclosed or underground stations they must be shielded by at least a 1 h fire separation, 1 h fire-rated construction, or wired glass assemblies conforming to MMAH Supplementary Standard SB-2.",
+    "commonScenarios": [
+      "Balancing stairs and escalators so escalators supply no more than half of a platform's egress capacity.",
+      "Connecting a subway station to two separate adjacent buildings using horizontal exits.",
+      "Defining where the fire-rated, ventilated protected route starts at an enclosed versus open-air station."
+    ],
+    "tips": [
+      "Always pair escalators with sufficient fixed stairs so stairs alone cover at least half the required level egress capacity.",
+      "Split horizontal exits across multiple independent destinations if relying on them for more than 50% of station egress."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.4.3": {
+    "summary": "Every station platform needs at least two separated egress routes positioned so passengers can reach a protected route within 4 minutes.",
+    "details": "Each platform must have at least two independent, remote means of egress to the exterior, spaced apart at platform level by at least 25 m (82 ft) or one train car length, whichever is greater, while adjacent platforms joined by a continuous level walking surface may be treated as a single platform. Except for maintaining the required independent platform exits, egress routes may converge if platform clearance times are met under Sentence 3.13.4.4.(6), and egress locations must keep travel time from the farthest point on any platform to a protected route at or below 4 min using travel speeds of 38 m/min (125 ft/min) horizontally and 21 m/min (69 ft/min) for vertical rise.",
+    "commonScenarios": [
+      "Positioning stair and escalator banks along a 140 m subway platform to meet the 25 m or car-length separation rule.",
+      "Checking remote-end platform travel times on a deep underground station before passengers enter a protected concourse."
+    ],
+    "tips": [
+      "Measure travel time from the absolute farthest corner of the platform at 38 m/min (125 ft/min) horizontal and 21 m/min (69 ft/min) vertical rise.",
+      "Keep primary platform exits separated by at least one full train car length whenever cars exceed 25 m (82 ft)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.4.4": {
+    "summary": "Required platform egress capacity equals the platform occupant load divided by the available clearance time, which is 4 minutes minus the travel time to a protected route.",
+    "details": "To find a platform's required aggregate egress capacity, divide its occupant load (from Sentences 3.13.4.1.(2)–(6)) by the platform clearance time, calculated separately for each platform even where two adjacent platforms share a level walking surface. The clearance time equals 4 min minus the travel time from the platform to the protected route entry using speeds of 38 m/min (125 ft/min) horizontally and 21 m/min (69 ft/min) vertically; each egress route must preserve its required capacity along its entire path, and when multiple routes merge, capacities must be added cumulatively downstream unless modeling demonstrates the required platform clearance time is still met.",
+    "commonScenarios": [
+      "Computing required stair and gate flow capacity after subtracting a 1.5-minute walk to a protected mezzanine.",
+      "Combining passenger flows from two platforms into one shared upper concourse and fare line."
+    ],
+    "tips": [
+      "Shortening the distance from the platform to the protected route increases available clearance time and reduces required stair widths.",
+      "Perform separate capacity calculations for each trackside platform even when they are connected by a level walkway."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.4.5": {
+    "summary": "Egress widths in stations are sized from required capacity and Table 3.13.4.5 flow rates, subject to strict minimum dimensions for platforms, stairs, corridors, doors, and fare gates.",
+    "details": "Required egress widths combine Article 3.13.4.4 capacity with Table 3.13.4.5 flow rates—which lists 55 pedestrians/min/m (16.8 pedestrians/min/ft) for stairs and ramps steeper than 4%, while other facility rows in the provided table are blank or marked n/a—and assume one escalator per level is out of service, plus 300 mm (11.8 in.) added at each sidewall for corridors and ramps under 4% grade. Minimum platform-serving widths are 1 750 mm (68.9 in.) for corridors, ramps, and stairs (or 1 100 mm / 43.3 in. for a second required egress), 600 mm (23.6 in.) nominal for escalators, and 900 mm (35.4 in.) for door leaves; side platforms must be at least 3.2 m (10.5 ft) wide and island platforms at least 6.4 m (21.0 ft) wide with at least 2.5 m (8.2 ft) unobstructed from the platform edge, while fare equipment clear widths must be at least 420 mm (16.5 in.) for turnstiles, 455 mm (17.9 in.) for gates up to 1 000 mm (39.4 in.) high, and 530 mm (20.9 in.) for gates taller than 1 000 mm (39.4 in.).",
+    "commonScenarios": [
+      "Sizing subway stairs using 55 pedestrians/min/m while discounting one out-of-service escalator per level.",
+      "Checking column, kiosk, and stair placement on an island platform against the 6.4 m total and 2.5 m edge clearances.",
+      "Specifying accessible and standard fare-gate clear widths along a concourse barrier line."
+    ],
+    "tips": [
+      "Always subtract one escalator per level as out of service before checking peak platform egress capacity.",
+      "Remember to add 300 mm (11.8 in.) for each sidewall on corridors and gentle ramps under 4% grade."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.4.6": {
+    "summary": "Regulates escalators, fare gates, turnstiles, and locked fare-paid doors used for emergency egress in rapid transit stations, requiring fail-safe fire alarm release and maximum escalator vertical rise limits.",
+    "details": "If escalators form part of a rapid transit station's required egress, any unit able to run against egress travel must have both local and remote stop controls, and its vertical rise between floors or landings cannot exceed 12 m (about 39 ft 4 in). Electrically operated fare gates, turnstiles, and locked doors blocking entry to a fare-paid area that serve as exits must tie into the fire alarm system as ancillary devices so they release immediately to swing or open freely upon fire alarm activation, power failure, ground fault, or manual switch actuation at a station collector's booth/kiosk or the central supervising station. Once released, they may only be reactivated manually via that authorized switch. For example, a designer building an underground LRT station in Ottawa must limit single escalator runs to 12 m (39 ft 4 in) and wire all fare gates to unlock automatically during a power outage or fire alarm.",
+    "commonScenarios": [
+      "Installing automated fare gates across a main concourse that doubles as an emergency exit path.",
+      "Designing deep subway escalators connecting concourse and platform levels as part of required egress.",
+      "Securing staff or fare-paid boundary doors with electric locks along an emergency exit route."
+    ],
+    "tips": [
+      "Test fare-gate release under simulated ground faults, power loss, and manual booth switch activation.",
+      "Ensure released gates cannot auto-reset without authorized manual reactivation at the booth or control centre."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.1": {
+    "summary": "Requires every rapid transit station to have a fire alarm system meeting general Part 3 fire alarm rules in Subsection 3.2.4, unless modified by specific station exceptions.",
+    "details": "In Ontario, rapid transit stations follow the baseline fire alarm design, installation, and testing rules in Subsection 3.2.4, subject to the specialized exemptions and additions in Subsection 3.13.5. Because transit stations have unique passenger flow, open platforms, and continuous staff monitoring, the Code uses Subsection 3.2.4 as the foundation—covering wiring, power supervision, and component listing—while adapting features like pull stations, horns, and central station monitoring in subsequent articles. For instance, a builder fitting out a new GO Transit or TTC station concourse must engage a fire protection engineer to design a Subsection 3.2.4 system tailored with Subsection 3.13.5 transit modifications.",
+    "commonScenarios": [
+      "Designing the base fire alarm infrastructure for a newly constructed underground subway or LRT station.",
+      "Upgrading an existing transit station's fire alarm control panel during a major concourse renovation."
+    ],
+    "tips": [
+      "Review Subsection 3.13.5 exceptions early so you don't install unnecessary pull stations or standard bells.",
+      "Coordinate fire alarm design with the transit agency's central supervising station requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.2": {
+    "summary": "Exempts rapid transit stations from the standard requirements to install manual pull stations and audible fire alarm signal appliances.",
+    "details": "Unlike typical commercial buildings, rapid transit stations do not need manual fire alarm pull stations or standard audible bells and horns. Removing public pull stations helps prevent malicious false alarms that would disrupt regional transit service and trigger unnecessary platform evacuations, while omitting standard audible appliances avoids overwhelming passengers or interfering with emergency voice announcements over the required public address system. For example, when an electrical contractor builds a new transit station in Toronto or Mississauga, the Code permits omitting wall-mounted pull stations along platforms and corridors as long as the rest of the Subsection 3.13.5 detection and communication systems are provided.",
+    "commonScenarios": [
+      "Designing passenger platforms and concourses without public manual fire alarm pull stations.",
+      "Replacing standard fire alarm horns with an intelligible emergency public address system in a transit station."
+    ],
+    "tips": [
+      "Confirm local fire department expectations during permit review even though pull stations and bells are exempted.",
+      "Verify that emergency reporting devices and PA speakers are installed to replace those omitted functions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.3": {
+    "summary": "Requires automatic fire detectors in every service room, ancillary space, leased space, booth, and kiosk in a rapid transit station unless the space is sprinklered.",
+    "details": "Back-of-house rooms and enclosed retail or operational areas in rapid transit stations pose higher fire risks than open concrete platforms. Under this rule, every service room, ancillary space, leased tenant area, fare booth, and kiosk must contain fire detectors connected to the station fire alarm system, unless that specific area is protected by an automatic sprinkler system. For example, a small builder or tenant fitting out a coffee kiosk inside an Ontario subway concourse must install smoke or heat detectors tied into the station fire alarm panel if the kiosk ceiling does not have sprinkler coverage.",
+    "commonScenarios": [
+      "Fitting out an unsprinklered retail coffee kiosk or newsstand inside a subway station concourse.",
+      "Building an electrical room, janitor closet, or fare collector's booth without automatic sprinklers."
+    ],
+    "tips": [
+      "Check existing sprinkler drawings before tenant build-outs to see if fire detectors are required.",
+      "Confirm detector type and wiring compatibility with the station's main fire alarm control unit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.4": {
+    "summary": "Requires every rapid transit station to be monitored by a central supervising station complying with CAN/ULC-S561.",
+    "details": "Each rapid transit station must be continuously supervised by a central supervising station that meets CAN/ULC-S561, the national standard for fire signal receiving centres and systems. This ensures that any fire alarm, detector activation, or supervisory signal from an individual station is immediately received by trained transit control personnel who can coordinate emergency response, manage train movements, and broadcast instructions. For instance, a municipal transit authority expanding an LRT line in Ontario must integrate every new station's fire alarm panel into its CAN/ULC-S561 compliant transit control centre rather than relying solely on a standard third-party commercial monitoring company if the agency operates its own central supervising station.",
+    "commonScenarios": [
+      "Connecting a newly built suburban rapid transit station to a transit agency's central control centre.",
+      "Auditing an existing station's fire signal transmission setup for CAN/ULC-S561 compliance."
+    ],
+    "tips": [
+      "Verify CAN/ULC-S561 certification of the receiving centre before scheduling final occupancy inspections.",
+      "Test signal transmission paths between the station panel and central supervising station during commissioning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.5": {
+    "summary": "Requires fire alarm annunciators to be installed both at a firefighter-accessible entry point and inside or within view of a designated collector's booth.",
+    "details": "To give both responding firefighters and station staff immediate situational awareness during an emergency, a rapid transit station must have fire alarm annunciation in two places: one location readily accessible to firefighters entering the building, and another either inside or within clear viewing distance of a designated fare collector's booth. Having an annunciator visible to station staff lets them quickly identify the alarm zone and relay accurate details to passengers and central control. For example, a station contractor in Ontario would mount the primary firefighter annunciator near the main street-level fire access entrance and install a remote annunciator inside the main concourse collector's kiosk.",
+    "commonScenarios": [
+      "Locating the main fire alarm annunciator at a street-level station entrance designated for fire department response.",
+      "Placing a secondary annunciator inside or directly facing a station's fare collector booth."
+    ],
+    "tips": [
+      "Consult local fire services early to confirm which street entrance is their designated response point.",
+      "Ensure glazing or mounting angles allow the collector to read the annunciator clearly without leaving the booth."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.6": {
+    "summary": "Specifies what signals must display on the station annunciator, requires simultaneous central monitoring, and mandates warning signs where station exits pass through adjoining buildings.",
+    "details": "All activated fire alarms, fire detectors, sprinkler valve switches, and water flow indicators in a rapid transit station must register on the station annunciator and be monitored simultaneously at the central supervising station. Additionally, if a station exit route passes through an adjoining building—such as an underground concourse linked to a downtown office tower—any alarm originating in that adjoining building within 2 storeys above the station connection must show on the station annunciator and trigger a flashing warning sign stating the route must not be used as a station exit. Those warning signs must be placed both at the connecting doors and at the last decision point in the exit path where passengers can still turn toward at least one alternative exit.",
+    "commonScenarios": [
+      "Connecting a downtown subway concourse directly to the basement retail level of an office building.",
+      "Interconnecting sprinkler water flow and tamper switches from a station to the central supervising centre."
+    ],
+    "tips": [
+      "Map all alarm zones in connected commercial buildings within 2 storeys above the tunnel or concourse link.",
+      "Place flashing 'Do Not Exit' signs before corridor splits so passengers aren't led into a dead-end fire zone."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.7": {
+    "summary": "Requires the rapid transit station's fire alarm system to be backed up by an emergency power supply conforming to Article 3.2.7.8.",
+    "details": "Because a power outage during a fire or transit disruption cannot be allowed to disable life-safety monitoring, the station's fire alarm system must have an emergency power supply that meets Article 3.2.7.8. This ensures the fire alarm panel, fire detectors, annunciators, and ancillary release devices (such as fare-gate releases) continue operating seamlessly on emergency batteries or generator backup when normal utility power fails. For example, an electrical engineer designing a new Ontario LRT station must size backup batteries or emergency generator feeds per Article 3.2.7.8 to sustain full supervisory and alarm loads for the Code-required duration.",
+    "commonScenarios": [
+      "Sizing fire alarm backup batteries and emergency generator circuits for a new rapid transit station.",
+      "Adding new fire alarm devices to an existing concourse and verifying emergency power capacity."
+    ],
+    "tips": [
+      "Include ancillary load draw—like electric fare-gate release relays—when calculating Article 3.2.7.8 battery capacity.",
+      "Verify automatic transfer switch timing and battery charger supervision during commissioning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.8": {
+    "summary": "Requires a public address system operable locally and remotely throughout public areas, plus two-way telephones at the collector's booth and each end of every platform.",
+    "details": "Since rapid transit stations lack conventional fire alarm bells, clear voice communication is essential. Every station must have a public address (PA) system with loudspeakers positioned so announcements are intelligible across all public areas, operable both locally at the station and remotely from the central supervising station. In addition, a dedicated two-way telephone communication system connected directly to the central supervising station must be installed at the collector's booth and at both ends of every passenger platform. For instance, a builder constructing a split-platform station in Ontario must wire emergency two-way phones at all four platform ends and verify speaker clarity over train and ventilation noise.",
+    "commonScenarios": [
+      "Installing and acoustic-testing public address loudspeakers over noisy underground transit platforms.",
+      "Wiring dedicated emergency two-way telephones at each platform end and the fare collector booth."
+    ],
+    "tips": [
+      "Test PA speech intelligibility with HVAC and emergency ventilation fans running to prevent drowned-out messages.",
+      "Ensure platform-end phones connect straight to the central supervising station without requiring coin or card payment."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.9": {
+    "summary": "Requires clearly signed emergency reporting devices throughout public areas and platforms so no point is more than 90 m (about 295 ft) away.",
+    "details": "Passengers need a reliable way to report fires or medical emergencies anywhere in a rapid transit station. Emergency reporting devices—which may be public telephones with free emergency calling—must be distributed on platforms and throughout public concourses so the travel distance from any public spot to a device is at most 90 m (about 295 ft). Each device must also have clear signage indicating its location. For example, on a 150 m (about 492 ft) long subway platform in Ontario, placing a single phone at one end would violate the 90 m (295 ft) travel limit, so designers must install multiple signed emergency call points along the platform and concourse.",
+    "commonScenarios": [
+      "Laying out emergency call boxes or free-911 public telephones along long transit platforms and pedestrian tunnels.",
+      "Designing high-visibility wayfinding signs for passenger emergency reporting stations."
+    ],
+    "tips": [
+      "Measure actual walking paths around escalators, columns, and turnstiles—not straight-line radii—when checking the 90 m (295 ft) limit.",
+      "Mount emergency phone signs high enough to remain visible above peak-hour passenger crowds."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.10": {
+    "summary": "Requires rapid transit station sprinkler systems to comply with Articles 3.2.5.12 to 3.2.5.15 and have clear signage identifying station fire department connections.",
+    "details": "Where sprinklers are installed in a rapid transit station, they must conform to the standard Ontario Building Code sprinkler rules in Articles 3.2.5.12 through 3.2.5.15 (covering NFPA standards, supervision, and installation). In addition, any exterior fire department connection (FDC) serving the station's sprinkler system must carry clear identification showing it belongs to the rapid transit station system. This prevents firefighters from mistakenly pumping water into an adjacent commercial building's FDC when multiple buildings share a plaza or underground link. For example, a developer building a condo tower atop a Toronto subway entrance must label the station's sidewalk Siamese connection separately from the tower's FDC.",
+    "commonScenarios": [
+      "Installing street-level fire department connections for a transit station embedded beneath a commercial plaza.",
+      "Designing NFPA 13 sprinkler coverage for station retail kiosks, back-of-house rooms, and concourses."
+    ],
+    "tips": [
+      "Use durable, weatherproof engraved signage on every FDC clearly naming the rapid transit station.",
+      "Coordinate FDC locations with both municipal fire prevention officers and transit safety staff."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.5.11": {
+    "summary": "Sets specialized standpipe and hose requirements for rapid transit stations, including 100 mm (about 4 in) cross-connected supply piping, dual hose connections, and tunnel hose stations.",
+    "details": "Rapid transit stations require a standpipe and hose system meeting Articles 3.2.5.8 to 3.2.5.11, with strict transit-specific upgrades. Supply piping must be at least 100 mm (about 4 in) in diameter, and multiple risers must be joined by at least a 100 mm (about 4 in) cross-connection pipe so any identified station fire department connection feeds all risers. Every hose station must include both a 38 mm (1-1/2 in) and a 65 mm (2-1/2 in) connection. Hose stations must be placed so extended hoses reach within 3 m (about 9 ft 10 in) of every part of the station, plus additional hose stations must sit in each tunnel no more than 20 m (about 65 ft 7 in) from the end of the platform.",
+    "commonScenarios": [
+      "Designing standpipe risers and tunnel-mouth hose cabinets for an underground subway or LRT station.",
+      "Upgrading multi-entrance station standpipes where firefighters may connect at different street exits."
+    ],
+    "tips": [
+      "Verify hose coverage paths around fare gates, stairs, and columns to guarantee the 3 m (9 ft 10 in) nozzle reach.",
+      "Place tunnel hose stations strictly within 20 m (65 ft 7 in) of platform ends and protect piping from freezing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.6.1": {
+    "summary": "Applies general Part 3 plumbing and washroom fixture requirements in Subsection 3.7.4 to rapid transit stations, except where modified by Subsection 3.13.6.",
+    "details": "Rapid transit stations must generally follow the sanitary facility rules in Subsection 3.7.4—covering fixture standards, washroom layout, privacy, and plumbing design—unless overridden by the specific rapid transit rules in Subsection 3.13.6. Because standard occupant-load washroom counts in Subsection 3.7.4 would be impractical for transient subway platforms, Article 3.13.6.2 adjusts who needs washrooms and how many fixtures are required, while Subsection 3.7.4 still governs the technical details of any washrooms provided. For instance, a builder constructing staff or public washrooms in a new Ontario LRT terminal must follow Subsection 3.7.4 standards for stalls, grab-bar backing, and plumbing rough-ins.",
+    "commonScenarios": [
+      "Designing plumbing layouts and fixture clearances for staff or public washrooms in a transit station.",
+      "Determining which general Part 3 sanitary rules remain mandatory alongside transit-specific fixture counts."
+    ],
+    "tips": [
+      "Use Article 3.13.6.2 for required washroom counts, then apply Subsection 3.7.4 for fixture and layout details.",
+      "Don't forget Section 3.8 barrier-free washroom requirements where washrooms are provided."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.6.2": {
+    "summary": "Sets washroom requirements for rapid transit stations based on staffing and whether the station is at the end of a line.",
+    "details": "Washroom requirements in rapid transit stations depend on staffing levels and line location. Generally, each station needs separate washrooms for each sex for employees, with at least 1 water closet and 1 lavatory each. However, if a station has 5 or fewer employees, a single washroom with 1 water closet and 1 lavatory may serve both sexes if the door locks from the inside; if a station is completely unstaffed during operating hours, no washroom is required at all. For stations located at the end of a transit line (terminals), public washrooms for each sex are mandatory, each containing at least 3 water closets and 2 lavatories. For example, an unstaffed surface LRT stop in Kitchener-Waterloo needs no washroom, whereas a staffed terminal station at the end of the line needs full multi-stall public washrooms.",
+    "commonScenarios": [
+      "Planning an unstaffed surface rapid transit stop without washroom plumbing.",
+      "Designing a small staffed intermediate station with one shared lockable staff washroom for up to five employees.",
+      "Building a terminus transit station with separate multi-stall public washrooms for each sex."
+    ],
+    "tips": [
+      "Confirm staffing plans with the transit operator before finalizing plumbing rough-ins to avoid costly retrofits.",
+      "At terminal stations, ensure at least 3 water closets and 2 lavatories per sex are provided for the public."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.7.1": {
+    "summary": "Requires every rapid transit station to be equipped with an emergency ventilation system conforming to NFPA 130.",
+    "details": "In an underground or enclosed transit fire, smoke control is critical for safe passenger evacuation and firefighter access. This article mandates that every rapid transit station include an emergency ventilation system designed and installed in accordance with NFPA 130, the \"Standard for Fixed Guideway Transit and Passenger Rail Systems.\" NFPA 130 governs fan capacities, high-temperature equipment ratings, airflow velocities in tunnels and platforms, and emergency power and control integration. For example, mechanical engineers designing a new underground subway station in Toronto must model smoke movement and size reversible tunnel ventilation fans to satisfy NFPA 130 tenability criteria during a train fire scenario.",
+    "commonScenarios": [
+      "Engineering tunnel exhaust and platform smoke-control fan plants for a new underground subway station.",
+      "Integrating emergency ventilation fan controls into a station's fire alarm and central supervising system."
+    ],
+    "tips": [
+      "Engage transit fire-life-safety specialists early to perform NFPA 130 smoke-modeling simulations.",
+      "Verify that emergency ventilation fans, dampers, and cabling meet NFPA 130 elevated-temperature ratings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.8.1": {
+    "summary": "Applies Section 3.8 barrier-free rules to rapid transit stations, while requiring at least one barrier-free entrance with an accessible path to the fare-paid area and each platform.",
+    "details": "Rapid transit stations must comply with Ontario's general barrier-free design requirements in Section 3.8, with a practical adjustment for multi-entrance transit facilities. Rather than making every single street entrance accessible, a station is permitted to have just one barrier-free entrance conforming to Article 3.8.1.2, provided there is a continuous barrier-free path of travel from that entrance into the fare-paid area and onward to every passenger platform. In practice, this means ramps, elevators, accessible fare gates, and tactile platform edge indicators must connect street level to trains without barriers. For example, an older Toronto subway station adding accessibility upgrades can construct one new elevator entrance on the main street corner that connects cleanly to the concourse and both directional platforms.",
+    "commonScenarios": [
+      "Retrofitting an existing multi-entrance subway station with one primary accessible street-to-platform elevator route.",
+      "Designing accessible fare gates and paths of travel connecting a street entrance to multiple transit platforms."
+    ],
+    "tips": [
+      "Include at least one wide accessible fare gate along the barrier-free path into the fare-paid zone.",
+      "Check both provincial AODA transit accessibility standards and OBC Section 3.8 when detailing ramps and elevators."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.8.2": {
+    "summary": "Exempts rapid transit station elevators used for barrier-free floor protection under Article 3.3.1.7 from Clause 3.3.1.7.(1)(a) when the elevator system meets Article 3.13.8.3.",
+    "details": "Under general Part 3 fire-safety rules (Article 3.3.1.7), buildings using elevators as part of an accessible fire-escape strategy normally must meet Clause 3.3.1.7.(1)(a), which sets specific protections for floor areas served by barrier-free paths of travel. For rapid transit stations, this article waives Clause 3.3.1.7.(1)(a) whenever the station's elevator system complies instead with the dedicated transit elevator safety rules in Article 3.13.8.3. This recognizes that transit stations use specialized smoke control, shaft protection, and operational procedures rather than typical office-building refuge areas. For example, an architect designing an underground station in Ottawa can rely on Article 3.13.8.3 elevator safeguards instead of configuring standard Clause 3.3.1.7.(1)(a) fire-protected floor zones.",
+    "commonScenarios": [
+      "Using station passenger elevators as part of a barrier-free egress strategy in a deep underground transit station.",
+      "Coordinating fire-rated elevator lobbies and shaft pressurization under Article 3.13.8.3 instead of Clause 3.3.1.7.(1)(a)."
+    ],
+    "tips": [
+      "Review Article 3.13.8.3 in full before claiming this exemption in your Code compliance matrix.",
+      "Clearly document the Article 3.13.8.2 exemption on building permit drawings for municipal plans examiners."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.8.3": {
+    "summary": "Rapid transit station elevators must connect every platform to a barrier-free entrance, limiting transfers to at most one elevator change per travel segment.",
+    "details": "Under Article 3.13.8.3, barrier-free elevators required by Article 3.13.8.2 must transport passengers from each transit platform to a barrier-free station entrance complying with Article 3.8.1.2. Where a single elevator shaft cannot directly connect the platform to street level—such as in deep underground or multi-level Ontario transit stations—passengers may transfer elevators, but no more than one elevator change is permitted between a platform and the fare-paid area control, and no more than one change between the fare-paid area control and the barrier-free entrance. Station designers and builders must therefore plan concourse and fare-line layouts so riders using wheelchairs or mobility devices never face two transfers in either zone.",
+    "commonScenarios": [
+      "Designing a deep subway station where passengers take one elevator from platform to concourse and a second from fare-paid control to street.",
+      "Renovating an existing transit station to add accessible platform-to-entrance elevator connections across split concourse levels.",
+      "Laying out fare-gate zones at a multi-level station to keep elevator transfers within the one-change limit."
+    ],
+    "tips": [
+      "Map the accessible path from every platform to the Article 3.8.1.2 entrance before finalizing concourse levels.",
+      "Verify that neither the platform-to-fare-line leg nor the fare-line-to-entrance leg requires more than one elevator transfer.",
+      "Coordinate fare-gate placement with elevator landings so passengers do not backtrack to transfer."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.8.4": {
+    "summary": "All elevators in rapid transit stations must include manual emergency recall operation, shaft-side recall key switches, in-car emergency switches, and accessible emergency keys.",
+    "details": "Article 3.13.8.4 mandates dedicated emergency controls for every elevator in a rapid transit station. Each elevator must have manual emergency recall operation activated by key-operated switches mounted outside each elevator shaft at the level of the fare-paid area control. Inside every elevator car, an in-car emergency service switch is also required so firefighters or transit staff can take manual control. To ensure fast access during an emergency in an Ontario station, keys operating both the shaft recall switches and the in-car switches must be stored at two required locations: the station annunciator required by Clause 3.13.5.5.(1)(a) and the collector's booth designated under Clause 3.13.5.5.(1)(b).",
+    "commonScenarios": [
+      "Installing elevator recall key switches outside hoistway doors on the fare-paid concourse level of a transit station.",
+      "Specifying in-car firefighter service switches and matching keyways across all passenger elevators in a new station.",
+      "Setting up locked emergency key boxes at both the station annunciator panel and the collector's booth."
+    ],
+    "tips": [
+      "Place external recall key switches specifically at the fare-paid area control level, not just the street lobby.",
+      "Confirm identical key sets are stocked at both the Clause 3.13.5.5.(1)(a) annunciator and Clause 3.13.5.5.(1)(b) collector's booth.",
+      "Coordinate elevator contractor specifications with station life-safety systems early in design."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.13.8.5": {
+    "summary": "Rapid transit station washrooms must have a barrier-free path of travel and follow specific accessibility design rules based on fixture count and type.",
+    "details": "Article 3.13.8.5 connects rapid transit station washroom requirements under Article 3.13.6.2 to Part 3 barrier-free washroom standards. First, every required station washroom must be served by a continuous barrier-free path of travel. Second, the required design standard depends on how many water closets are provided: single-toilet washrooms required under Sentence 3.13.6.2.(1) (containing only one water closet and one lavatory) and washrooms required under Sentence 3.13.6.2.(2) must comply with Article 3.8.3.12. Multi-stall washrooms required under Sentence 3.13.6.2.(1) (more than one water closet) and washrooms required under Sentence 3.13.6.2.(4) must instead comply with Articles 3.8.3.8. to 3.8.3.11.",
+    "commonScenarios": [
+      "Designing a single-user staff or public washroom with one toilet and one sink at a rapid transit station.",
+      "Laying out multi-stall public washrooms in a transit station concourse under Articles 3.8.3.8. to 3.8.3.11.",
+      "Checking corridor slopes, doors, and clearances along the accessible route leading to station washrooms."
+    ],
+    "tips": [
+      "Match each washroom required by Article 3.13.6.2 to either Article 3.8.3.12 or Articles 3.8.3.8. to 3.8.3.11.",
+      "Verify the barrier-free path of travel extends uninterrupted from concourse circulation right to each washroom door.",
+      "Avoid mixing single-user and multi-stall design rules when submitting station permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

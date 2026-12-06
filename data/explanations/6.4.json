@@ -1,0 +1,62 @@
+{
+  "6.4.1.1": {
+    "summary": "Fuel-fired heating appliances outside of dwelling units must be located, enclosed, or fire-separated from the rest of the building in accordance with Section 3.6.",
+    "details": "This rule requires fuel-fired heating equipment in buildings other than dwelling units to follow the service-room location, enclosure, and fire-separation requirements of OBC Section 3.6. Because dwelling units are explicitly exempted from this article, a homeowner replacing a gas furnace in an Ontario single-family house or inside an individual apartment unit does not have to build a Section 3.6 commercial boiler room. By contrast, a small Ontario commercial plaza, office building, or multi-unit residential building placing a shared boiler or furnace in a common mechanical room must enclose and separate that appliance under Section 3.6.",
+    "commonScenarios": [
+      "Installing a shared gas boiler in the common mechanical room of an Ontario apartment building.",
+      "Adding a fuel-fired furnace inside a small retail unit or commercial warehouse.",
+      "Replacing a basement gas furnace inside a single-family Ontario home (exempt as a dwelling unit)."
+    ],
+    "tips": [
+      "Confirm whether the space is an individual dwelling unit or a common/commercial area before designing.",
+      "Check Section 3.6 early for fire-resistance ratings and door closures required around non-dwelling appliances.",
+      "Do not assume a residential-style open furnace room is allowed in a commercial or common area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.4.1.2": {
+    "summary": "Outdoor fuel-fired appliances must be rated for outdoor use, placed at least 1,200 mm (about 47.2 in) from property lines, and separated from nearby building openings.",
+    "details": "Fuel-fired appliances installed outside a building must be specifically designed and built for outdoor use and set at least 1,200 mm (about 47.2 in or 3 ft 11 in) horizontally from any property line. They must also be at least 3 m (about 9 ft 10 in) away from an adjacent wall of the same building if that wall has any openings within 3 storeys above and 5 m (about 16 ft 5 in) horizontally from the appliance—unless those openings are protected by a closure assembly with a 45-minute fire-protection rating (Article 3.1.8.4) or conforming wired glass (Article 3.1.8.14). For example, an Ontario commercial building owner setting an outdoor gas-fired makeup air unit along a narrow side yard must keep it 1,200 mm (about 4 ft) off the lot line and 3 m (about 10 ft) from operable windows below the third-storey threshold, or protect the windows.",
+    "commonScenarios": [
+      "Siting an outdoor gas-fired rooftop or grade-level HVAC unit near a commercial lot line.",
+      "Placing an exterior fuel-fired heater beside a building wall that has operable windows above.",
+      "Installing an outdoor packaged furnace unit near a glazed stairwell or corridor window."
+    ],
+    "tips": [
+      "Measure 1,200 mm (about 47.2 in) horizontally from the outer edge of the appliance to the lot line.",
+      "Check 3 storeys up and 5 m (about 16 ft 5 in) sideways for unprotected wall openings.",
+      "Relocate the unit beyond 3 m (about 9 ft 10 in) rather than retrofitting 45-minute rated closures."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.4.2.1": {
+    "summary": "Steam and hot-water unit heaters must maintain the minimum clearances from adjacent combustible materials required by Table 6.7.1.2.",
+    "details": "Every unit heater powered by steam or hot water must be installed with enough space between the heater and nearby wood framing, drywall backing, or other combustible materials to satisfy Table 6.7.1.2. Under the parsed Table 6.7.1.2, systems operating up to 95 °C (203 °F) require no clearance, whereas higher-temperature ranges—above 95 °C to 120 °C (203 °F to 248 °F) and above 120 °C (248 °F)—have blank clearance cells in the parsed source table and must be verified directly in the official published OBC Table 6.7.1.2. In practice, an Ontario builder hanging a hot-water hydronic unit heater in a wood-framed garage running at 82 °C (180 °F) meets the up-to-95 °C (203 °F) no-clearance threshold, while still respecting manufacturer service clearances.",
+    "commonScenarios": [
+      "Hanging a hydronic hot-water unit heater in an Ontario wood-framed garage or workshop.",
+      "Mounting a steam unit heater near timber roof trusses in a warehouse or barn.",
+      "Replacing an older ceiling-hung unit heater near combustible storage shelving."
+    ],
+    "tips": [
+      "Verify the maximum design steam or water supply temperature before setting mounting brackets.",
+      "Consult the official OBC Table 6.7.1.2 if your system operates above 95 °C (203 °F).",
+      "Always follow manufacturer clearance instructions when they are stricter than the Code minimum."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.4.3.1": {
+    "summary": "Steam or hot-water radiators and convectors in recesses or on combustible or mass-timber walls need noncombustible backing and must meet Table 6.7.1.2 clearances.",
+    "details": "Any steam or hot-water radiator or convector installed inside a wall recess or concealed space, or mounted directly onto a wall of combustible construction or encapsulated mass timber construction, must have a noncombustible lining or backing behind it. In addition, the installation must meet the clearances in Table 6.7.1.2, where water or steam up to 95 °C (203 °F) requires no clearance, while clearances for systems above 95 °C to 120 °C (203 °F to 248 °F) and above 120 °C (248 °F) are not populated in the parsed source table and must be checked in the official OBC Table 6.7.1.2. For example, an Ontario homeowner tucking a hydronic convector into a recessed wood-framed bay window alcove must line the recess with noncombustible material such as sheet metal or cement board.",
+    "commonScenarios": [
+      "Recessing a hot-water convector into a wood-framed wall cavity or under a window seat.",
+      "Mounting hydronic baseboard radiators on drywall over wood studs in an Ontario home.",
+      "Attaching steam radiators onto an exposed or encapsulated mass-timber wall."
+    ],
+    "tips": [
+      "Install sheet metal, cement board, or another noncombustible backing behind recessed radiators.",
+      "Check system operating temperature against the official OBC Table 6.7.1.2 when above 95 °C (203 °F).",
+      "Remember that encapsulated mass timber walls still require noncombustible backing under this rule."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

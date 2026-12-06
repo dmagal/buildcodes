@@ -1,0 +1,41 @@
+{
+  "3.18.1.1": {
+    "summary": "Section 3.18 applies when construction in an existing building creates specific major occupancy or use changes—such as splitting a residential suite, converting a farm building, or creating a retirement home—or extends a combustible building past four storeys.",
+    "details": "Renovations and additions in existing Ontario buildings trigger Section 3.18 (in addition to other Division B rules) under two main paths. First, Clause (1)(a) captures seven specific changes of use: a major occupancy change marked \"Y\" in Division C Table 1.3.1.4; splitting one Group C residential suite into multiple Group C suites; converting a Group A Div 2 or Div 4 suite into a gaming premises; changing a farm building to a major occupancy; changing to a post-disaster building or retirement home; or changing use when the prior occupancy cannot be determined. Second, Clause (1)(b) applies when extending an existing combustible building upward so it exceeds four storeys in building height. For example, an Ontario homeowner or small builder converting a single-family house (Group C) into a duplex triggers Section 3.18.",
+    "commonScenarios": [
+      "An Ontario homeowner converts a single Group C house suite into two or more self-contained residential suites.",
+      "A developer converts an existing barn or farm building into a commercial venue or adds a fifth storey onto a wood-frame building."
+    ],
+    "tips": [
+      "Check Division C Table 1.3.1.4 before renovating an existing building to see if your proposed use triggers a change of use.",
+      "Remember that adding a second residential suite in a single Group C suite counts as a deemed change in major occupancy."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.18.2.1": {
+    "summary": "For most changes of use listed in Article 3.18.1.1, additional construction is required so the building or affected part meets high-building, health, pool, and spa rules for the new occupancy.",
+    "details": "When proposed work triggers a change of use under Subclauses 3.18.1.1.(1)(a)(i) to (iv) or (vi)—covering Table 1.3.1.4 \"Y\" occupancy changes, splitting Group C suites, creating gaming premises, converting farm buildings, or creating retirement homes—the affected building or part cannot simply stay as-is. Additional construction must bring it into compliance with Subsection 3.2.6 (additional requirements for high buildings), Section 3.7 (health requirements such as washrooms), Section 3.11 (public pools), and Section 3.12 (public spas) as those rules apply to the new major occupancy. Existing construction and occupancy are classified using Sentence 11.2.1.1.(1). For example, turning an old Ontario retail space into a restaurant or retirement residence requires upgrading washrooms and health facilities to Section 3.7 standards.",
+    "commonScenarios": [
+      "A small builder converts a commercial retail unit into an assembly restaurant, requiring upgraded washroom fixtures under Section 3.7.",
+      "A property owner converts an existing building into a retirement home and must meet Subsection 3.2.6 or Section 3.7 rules."
+    ],
+    "tips": [
+      "Classify the existing building's construction and occupancy under Sentence 11.2.1.1.(1) before scoping upgrades.",
+      "Budget for washroom, ventilation, and health upgrades under Section 3.7 whenever changing a building's major occupancy."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.18.2.2": {
+    "summary": "Construction in an existing building under Section 3.18 must not reduce the building's performance level, and any reduction identified under Part 11 rules requires compensating construction.",
+    "details": "Under this article, an existing building's overall safety and performance level after renovation or change of use must remain at least as high as before work began. Whether proposed construction lowers performance level is evaluated using Part 11 Articles 11.4.2.1, 11.4.2.3, 11.4.2.5, and 11.4.2.6 (which check structural, fire-protection, and egress impacts). If the proposed change reduces performance level, compensating construction—such as adding sprinklers, fire separations, or upgraded exits—must be provided in accordance with Articles 11.4.3.1, 11.4.3.2, 11.4.3.4, 11.4.3.6, and 11.4.3.7, subject to Section 11.5 where applicable. For instance, an Ontario contractor converting a two-storey office into residential apartments must verify under Part 11 whether fire separations or alarm upgrades are needed to compensate.",
+    "commonScenarios": [
+      "A builder converts a low-hazard commercial building into multi-unit residential apartments, increasing occupant sleeping risk.",
+      "A renovation alters floor layouts or exits in an older Ontario building, triggering a Part 11 performance-level review."
+    ],
+    "tips": [
+      "Complete a Part 11 performance-level evaluation early so compensating upgrades like sprinklers or fire separations are budgeted.",
+      "Check Section 11.5 alternative compliance options if full compliance with Sentences 11.4.3.4.(1), (3), or (4) is impractical."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

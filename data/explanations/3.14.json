@@ -1,0 +1,254 @@
+{
+  "3.14.1.1": {
+    "summary": "Tents are exempt from all other Division B requirements of the Ontario Building Code except the specific rules in Subsection 3.14.1.",
+    "details": "Article 3.14.1.1 establishes that tents are regulated by their own standalone set of rules in Subsection 3.14.1 rather than the general building construction, fire-resistance, and occupancy provisions of Division B. In practice, an Ontario homeowner, event organizer, or small builder erecting a tent does not have to meet standard building structural, fire-separation, or HVAC rules across Division B unless Subsection 3.14.1 explicitly points to another section (such as Sections 3.3 and 3.4 for exits or Subsection 4.1.5 for bleacher loads). However, every applicable requirement inside Subsection 3.14.1 still applies unless specifically exempted by Article 3.14.1.2.",
+    "commonScenarios": [
+      "Installing a seasonal event tent on a commercial patio without full Division B structural fireproofing.",
+      "Setting up a temporary community festival marquee and checking which Building Code rules apply.",
+      "Evaluating whether standard Part 3 occupancy fire separations apply to a standalone wedding tent."
+    ],
+    "tips": [
+      "Start with Subsection 3.14.1 for tents instead of general Part 3 building rules, then follow cross-referenced articles.",
+      "Confirm with your local Ontario municipality whether a building permit is needed for your tent size.",
+      "Remember that exemption from Division B does not exempt a tent from Subsection 3.14.1 safety rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.2": {
+    "summary": "Subsection 3.14.1 applies to all tents, except smaller open-sided tents without bleachers are exempt from egress, bleacher, and sanitary facility rules.",
+    "details": "Under Article 3.14.1.2, every tent must comply with Subsection 3.14.1 unless it qualifies for the narrow exemption in Sentence (2). Articles 3.14.1.3 (Means of Egress), 3.14.1.7 (Bleachers), and 3.14.1.8 (Sanitary Facilities) do not apply only when a tent meets all four criteria: it does not exceed 225 m² (about 2,422 sq ft) in ground area, closely spaced tents less than 3 m (about 9 ft 10 in) apart do not exceed 225 m² (about 2,422 sq ft) in combined ground area, it contains no bleachers, and it has no enclosing sidewalls. For example, an open-sided 150 m² (about 1,615 sq ft) canopy for an Ontario backyard party is exempt from exit and washroom counts, yet still requires flame-resistant fabric and clearances.",
+    "commonScenarios": [
+      "Erecting an open-sided 100 m² (about 1,076 sq ft) backyard canopy with no bleachers for a family gathering.",
+      "Grouping two 120 m² (about 1,292 sq ft) tents only 1.5 m (about 4 ft 11 in) apart, exceeding 225 m² (about 2,422 sq ft) combined.",
+      "Adding zippered sidewalls to a 180 m² (about 1,938 sq ft) event tent, triggering full egress and washroom rules."
+    ],
+    "tips": [
+      "Add together ground areas of tents spaced less than 3 m (about 9 ft 10 in) apart before claiming exemption.",
+      "Leave sidewalls off if relying on the Sentence (2) exemption for tents up to 225 m² (about 2,422 sq ft).",
+      "Still comply with clearances, flame resistance, firefighting access, and electrical safety even when Sentence (2) applies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.3": {
+    "summary": "Regulated tents must meet Part 3 exit and floor-area egress rules, with at least 3 m (about 9 ft 10 in) between stake lines when used for egress.",
+    "details": "Article 3.14.1.3 requires non-exempt tents to satisfy the general means of egress rules in Sections 3.3 and 3.4, covering exit counts, travel distances, and width. One relaxation applies under Sentence (2): tents do not have to follow Article 3.4.6.12 (door hardware and swing rules) unless swing-type doors are installed—so roll-up or tie-back tent flaps avoid door-hardware rules, whereas framed swing doors must comply. Under Sentence (3), if the outdoor space between adjacent tents or between a tent and a property line serves as an exit route, the clear width between stake lines must match the required egress width and never be less than 3 m (about 9 ft 10 in). For example, stakes and guy ropes cannot pinch an exit corridor between festival tents below 3 m (about 9 ft 10 in).",
+    "commonScenarios": [
+      "Installing framed swing exit doors on a large 400 m² (about 4,306 sq ft) enclosed event tent.",
+      "Routing tent egress paths between two adjacent vendor tents staked along a narrow event lot.",
+      "Calculating exit widths and travel distances for a banquet tent exceeding 225 m² (about 2,422 sq ft)."
+    ],
+    "tips": [
+      "Measure the 3 m (about 9 ft 10 in) minimum egress path between stake lines and guy ropes, not just tent walls.",
+      "If using framed swing doors in a tent, ensure they meet Article 3.4.6.12 exit door requirements.",
+      "Avoid placing tent stakes, weights, or fencing inside any designated exit path."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.4": {
+    "summary": "Tents generally must stay at least 3 m (about 9 ft 10 in) from property lines, buildings, and other tents, plus follow overhead powerline clearances.",
+    "details": "Article 3.14.1.4 sets minimum spacing around tents to reduce fire spread and ensure safe access. Every tent must be at least 3 m (about 9 ft 10 in) from the property line and, generally, at least 3 m (about 9 ft 10 in) from other tents or structures on the same lot. An enclosed or covered walkway connecting a building and a public tent is allowed only if the tent stays at least 3 m (about 9 ft 10 in) from the building and the walkway meets Article 3.2.3.19. Closer spacing between tents is permitted when tents are unoccupied by the public or located on fairgrounds or open spaces without creating a public hazard. Any tent near overhead electrical conductors must comply with Article 3.1.20.1. For example, an Ontario restaurant adding a patio tent must hold the 3 m (about 9 ft 10 in) setback from lot lines and adjacent buildings.",
+    "commonScenarios": [
+      "Setting up a commercial patio tent 3 m (about 9 ft 10 in) away from the main restaurant wall with an Article 3.2.3.19 walkway.",
+      "Arranging storage tents not open to the public closer than 3 m (about 9 ft 10 in) on a contractor yard.",
+      "Positioning festival booths close together on municipal fairgrounds where no public hazard is created."
+    ],
+    "tips": [
+      "Maintain a full 3 m (about 9 ft 10 in) setback from all property lines—no general exemption waives lot-line clearance.",
+      "Check overhead utility lines early and verify clearances under Article 3.1.20.1 before staking any tent.",
+      "If connecting a tent to a building via a walkway, design the walkway strictly to Article 3.2.3.19."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.5": {
+    "summary": "The ground inside a tent and within 3 m (about 9 ft 10 in) around its exterior must be cleared of flammable material and fire-carrying vegetation.",
+    "details": "Under Article 3.14.1.5, the entire ground footprint enclosed by a tent plus a perimeter strip at least 3 m (about 9 ft 10 in) wide outside the tent must be cleared of all flammable or combustible materials and any vegetation capable of carrying fire. This prevents dry grass, brush, leaves, wood shavings, or stored cardboard from igniting and rapidly spreading flames to tent fabric. On an Ontario rural property or park site, for instance, a builder or event host setting up a tent in a meadow must mow dry tall grass, rake dead brush, and remove stacked firewood or fuel containers within 3 m (about 9 ft 10 in) of the tent perimeter.",
+    "commonScenarios": [
+      "Clearing dry tall grass, dead leaves, and brush before pitching a tent in a rural Ontario field.",
+      "Removing stacked lumber, mulch piles, or propane storage within 3 m (about 9 ft 10 in) of a wedding tent.",
+      "Preparing a gravel or mown-lawn buffer around a seasonal retail garden-centre tent."
+    ],
+    "tips": [
+      "Walk a full 3 m (about 9 ft 10 in) perimeter around the tent footprint and remove dry vegetation and combustibles.",
+      "Do not store cardboard boxes, hay bales, or fuel cans against exterior tent walls.",
+      "Keep grass cut short and watered or clear down to non-combustible ground during dry summer weather."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.6": {
+    "summary": "All tents and any tarpaulins, decorative materials, fabrics, and films used with them must be certified flame-resistant to CAN/ULC-S109 or NFPA 701.",
+    "details": "Article 3.14.1.6 requires every tent—along with every tarpaulin, decorative drape, banner, fabric liner, and plastic film used in connection with it—to carry certification to either CAN/ULC-S109 (Standard Method for Flame Tests of Flame-Resistant Fabrics and Films) or NFPA 701 (Standard Methods of Fire Tests for Flame Propagation of Textiles and Films). This applies to all tents regardless of size, including small backyard event canopies under 225 m² (about 2,422 sq ft). An Ontario homeowner or event planner buying or renting a tent, ceiling draping, or side tarps should obtain manufacturer flame-resistance certificates or sewn-in labels referencing CAN/ULC-S109 or NFPA 701 for municipal inspection.",
+    "commonScenarios": [
+      "Providing CAN/ULC-S109 or NFPA 701 fabric certificates to an Ontario building inspector for a rented marquee.",
+      "Hanging decorative fabric ceiling liners, backdrops, or plastic film curtains inside an event tent.",
+      "Using hardware-store poly tarps as makeshift tent sidewalls without flame-resistance certification."
+    ],
+    "tips": [
+      "Keep manufacturer flame-resistance certificates or sewn-in CAN/ULC-S109 / NFPA 701 labels on site for inspectors.",
+      "Verify that added decorations, banners, and side tarps are certified—not just the main tent roof.",
+      "Avoid untreated fabrics or uncertified plastic sheeting anywhere inside or attached to a tent."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.7": {
+    "summary": "Bleachers installed inside a tent must comply with Ontario Building Code rules for bleacher seating, aisles, guards, and structural live loads.",
+    "details": "Article 3.14.1.7 states that whenever bleachers are provided inside a tent, they must be designed to meet Articles 3.3.2.9 and 3.3.2.12 as well as Subsection 4.1.5. Together, those provisions govern safe bleacher geometry, aisle widths, handrails, guards, and structural load capacity for assembly seating. Note also that under Article 3.14.1.2, placing any bleachers inside a tent disqualifies the tent from the small-tent exemption, regardless of floor area. For example, if an Ontario fair or community sports club installs portable spectator bleachers inside a 150 m² (about 1,615 sq ft) tent, engineered bleacher compliance plus tent egress and sanitary rules all apply.",
+    "commonScenarios": [
+      "Setting up portable spectator bleachers inside a circus, rodeo, or agricultural fair tent.",
+      "Installing tiered seating inside a small community tent, which also triggers egress and washroom rules.",
+      "Reviewing structural drawings for tented grandstands under Subsection 4.1.5."
+    ],
+    "tips": [
+      "Obtain engineer-stamped shop drawings confirming bleachers meet Articles 3.3.2.9, 3.3.2.12, and Subsection 4.1.5.",
+      "Remember that adding bleachers removes the Article 3.14.1.2.(2) exemption even for tents under 225 m² (about 2,422 sq ft).",
+      "Inspect bleacher guardrails, footboards, and aisle steps before opening the tent to spectators."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.8": {
+    "summary": "Non-exempt tents must provide the minimum water closets required by Table 3.7.4.3.-E, though sanitary privies or chemical toilets are permitted instead.",
+    "details": "Under Article 3.14.1.8, tents that are not exempt under Sentence 3.14.1.2.(2) must provide at least the number of water closets listed in Table 3.7.4.3.-E based on occupant load, and those facilities must follow Article 3.7.4.16. However, Sentence (3) gives event operators and builders practical flexibility: instead of plumbed toilet fixtures, sanitary privies, chemical closets (portable toilets), or other approved waste-disposal systems may be provided. For example, an Ontario outdoor wedding or festival using an enclosed 300 m² (about 3,229 sq ft) tent can satisfy this article by supplying the required count of serviced portable chemical toilets rather than installing permanent plumbing.",
+    "commonScenarios": [
+      "Calculating how many portable chemical toilets to rent for an enclosed 350 m² (about 3,767 sq ft) wedding tent.",
+      "Providing sanitary privies at a remote Ontario park tent event where municipal water and sewer are unavailable.",
+      "Using nearby permanent building washrooms or temporary toilet trailers to satisfy Table 3.7.4.3.-E counts."
+    ],
+    "tips": [
+      "Calculate your tent occupant load first so you match Table 3.7.4.3.-E fixture counts accurately.",
+      "Confirm with your local municipality if portable chemical closets require specific placement or servicing intervals.",
+      "Remember Article 3.7.4.16 requirements also apply to the sanitary facilities provided."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.9": {
+    "summary": "Every tent must have adequate access provided for firefighting operations.",
+    "details": "Article 3.14.1.9 requires that access for firefighting be provided to all tents. Unlike Articles 3.14.1.3, 3.14.1.7, and 3.14.1.8, this requirement applies to every tent regardless of size or sidewalls—it is never waived by Article 3.14.1.2.(2). In practice, an Ontario property owner, builder, or event organizer must ensure fire trucks and firefighters can reach the tent without being blocked by locked gates, dense crowds, parked vehicles, steep embankments, or closely packed booths. Checking clear driveway lanes and hydrant proximity with the local fire department helps ensure rapid emergency response.",
+    "commonScenarios": [
+      "Maintaining an unobstructed fire lane to a large tent erected behind a commercial banquet hall.",
+      "Planning emergency vehicle routes through a multi-tent outdoor market or street festival.",
+      "Ensuring backyard or farm-event tents are not blocked from road access by fences or parked cars."
+    ],
+    "tips": [
+      "Keep access routes to every tent clear of parked vehicles, temporary fencing, and storage trailers.",
+      "Verify with your local Ontario fire department whether fire-route widths or turning clearances apply to your site.",
+      "Post no-parking signs along designated emergency access lanes during events."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.1.10": {
+    "summary": "Tent electrical equipment, fuses, and switches must be kept inaccessible to the public, and ground cables in public areas must be trenched or covered.",
+    "details": "Article 3.14.1.10 establishes two straightforward electrical safety requirements that apply to all tents. First, Sentence (1) requires the entire electrical system and equipment—specifically including fuses and switches—to be inaccessible to the public, meaning breaker panels, disconnect switches, and distribution boxes must be locked, fenced off, or located in staff-only areas. Second, Sentence (2) requires any electrical cables running across the ground in areas used by the public to be buried in trenches or protected by cable covers so foot traffic, carts, or vehicles cannot damage insulation or create shock and tripping hazards.",
+    "commonScenarios": [
+      "Running temporary generator power cords across a pedestrian entrance inside an Ontario festival tent.",
+      "Mounting a temporary electrical distribution panel and fuse box in a staff-only service bay behind a tent.",
+      "Protecting lighting and sound cables crossing public walkways with heavy-duty bevelled cable ramps."
+    ],
+    "tips": [
+      "Place breaker panels, fuses, and light switches inside locked enclosures or staff-only areas away from guests.",
+      "Install heavy-duty rated cable covers or trench all ground cables wherever the public walks.",
+      "Ensure electrical work also satisfies Ontario Electrical Safety Code (ESA) inspection rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.1": {
+    "summary": "All Division B requirements of the Ontario Building Code apply to air-supported structures unless modified or exempted by Subsection 3.14.2.",
+    "details": "Article 3.14.2.1 sets the opposite baseline from tents: whereas tents are largely exempt from Division B except for Subsection 3.14.1, air-supported structures (such as inflatable sports domes or seasonal warehouse bubbles) must comply with all applicable Division B requirements unless Subsection 3.14.2 provides a specific exception. An Ontario builder or facility owner planning an air-supported dome must therefore address general Part 3 egress, fire alarms, barrier-free accessibility, plumbing, and structural inflation/anchorage rules in addition to the targeted relaxations and restrictions in Articles 3.14.2.2 to 3.14.2.4.",
+    "commonScenarios": [
+      "Installing an inflatable seasonal soccer or tennis dome over existing outdoor courts in Ontario.",
+      "Designing a pressurized air-supported warehouse enclosure for commercial storage.",
+      "Reviewing whether Part 3 accessibility, exits, and fire-alarm rules apply to an air-supported structure."
+    ],
+    "tips": [
+      "Treat an air-supported structure as a full Division B building unless Subsection 3.14.2 grants a specific exemption.",
+      "Budget for building permits, engineered anchorage, and mechanical inflation backup systems early.",
+      "Check both Subsection 3.14.2 and general Part 3 rules for exits, alarms, and accessibility."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.2": {
+    "summary": "Air-supported structures cannot house Group B, C, F-1 occupancies or classrooms, are generally limited to one major occupancy, and must meet interior construction rules.",
+    "details": "Article 3.14.2.2 restricts how air-supported structures may be used and built. Sentence (1) prohibits using them for Group B (care/detention), Group C (residential), Group F, Division 1 (high-hazard industrial) major occupancies, or classrooms. Sentence (2) limits each air-supported structure to a single major occupancy unless no fire separation is required between the occupancies. Under Sentence (3), the membrane structure itself is exempt from the building construction and fire-resistance rules in Articles 3.2.2.20 to 3.2.2.93—except for maximum building size limits. While Sentence (4) allows interior walls, mezzanines, or similar construction inside the dome, Sentence (5) requires any interior construction to fully comply with Articles 3.2.2.20 to 3.2.2.93.",
+    "commonScenarios": [
+      "Building an air-supported indoor turf dome with an interior mezzanine and locker-room structure.",
+      "Evaluating whether a school can use an air-supported dome as temporary classrooms (prohibited by Sentence 1).",
+      "Checking maximum allowable building size under Subsection 3.2.2 for a Group A-2 or F-2 air-supported dome."
+    ],
+    "tips": [
+      "Confirm your intended use is not Group B, Group C, Group F-1, or classrooms before purchasing a dome.",
+      "Verify maximum building area limits in Articles 3.2.2.20 to 3.2.2.93 even though construction type is exempt.",
+      "Design any interior washrooms, offices, or mezzanines to full Articles 3.2.2.20 to 3.2.2.93 standards."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.3": {
+    "summary": "Air-supported structures must maintain 3 m (about 9 ft 10 in) spatial separation from lot lines and structures unless specific attachment or unoccupied exceptions apply.",
+    "details": "Article 3.14.2.3 requires air-supported structures to stay at least 3 m (about 9 ft 10 in) from property lines and other structures on the same property, and to meet Article 3.1.20.1 near overhead electrical conductors. Non-public-occupied domes may sit closer than 3 m (about 9 ft 10 in) to each other or same-lot structures if no hazard is created. Attachment to another building is permitted under two paths: generally, the attached building must comply with Division B based on the combined area of both structures, be fully sprinklered, and have at least a 1-hour fire separation from the dome; alternatively, if the attached building is 200 m² (about 2,153 sq ft) or less and meets Code for its own area, it only needs either sprinklers or a 1-hour fire separation.",
+    "commonScenarios": [
+      "Attaching a 150 m² (about 1,615 sq ft) clubhouse lobby to a seasonal tennis dome using a 1-hour fire separation.",
+      "Connecting an air-supported sports dome to a large 600 m² (about 6,458 sq ft) sprinklered recreation centre.",
+      "Siting an inflatable dome at least 3 m (about 9 ft 10 in) back from a lot line and clear of powerlines."
+    ],
+    "tips": [
+      "Hold a 3 m (about 9 ft 10 in) setback from property lines—exemptions only cover same-lot structures or attachments.",
+      "If attaching a small building up to 200 m² (about 2,153 sq ft), provide either sprinklers or a 1-hour fire separation.",
+      "For attached buildings over 200 m² (about 2,153 sq ft), budget for both full sprinklers and a 1-hour fire separation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.4": {
+    "summary": "The ground inside an air-supported structure and within 3 m (about 9 ft 10 in) outside must be kept clear of flammable materials and fire-carrying vegetation.",
+    "details": "Article 3.14.2.4 mirrors the ground-clearance fire safety rule for tents: the entire ground surface enclosed by an air-supported structure, plus a continuous perimeter zone extending at least 3 m (about 9 ft 10 in) outside the structure, must be kept free of all flammable or combustible materials and any vegetation that can carry fire. In practice, an Ontario sports facility or industrial operator inflating a dome must ensure dry brush, tall weeds, dead leaves, stored wood pallets, and fuel drums are never kept inside the 3 m (about 9 ft 10 in) exterior buffer or on unpaved interior ground.",
+    "commonScenarios": [
+      "Clearing tall dry grass and brush within 3 m (about 9 ft 10 in) of a seasonal sports dome perimeter.",
+      "Removing stored wooden pallets and packaging materials stacked against the outside wall of an air-supported warehouse.",
+      "Maintaining a gravel or paved non-combustible perimeter strip around a municipal tennis dome."
+    ],
+    "tips": [
+      "Keep a clean 3 m (about 9 ft 10 in) vegetation-free and storage-free buffer around the entire dome perimeter.",
+      "Prohibit outdoor storage of pallets, cardboard, or combustibles next to the inflatable membrane.",
+      "Inspect the 3 m (about 9 ft 10 in) zone seasonally before inflation and throughout dry summer months."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.5": {
+    "summary": "Air-supported structures must be built from flame-resistant fabrics or films meeting CAN/ULC-S109 or NFPA 701, and those fabrics are exempt from standard interior finish flame-spread rules.",
+    "details": "Under Ontario Building Code Article 3.14.2.5, the membrane or fabric envelope of an air-supported structure must pass either CAN/ULC-S109 or NFPA 701 flame-resistance tests rather than the interior finish flame-spread ratings in Subsection 3.1.13. In practice, a builder or municipality erecting a seasonal sports dome or temporary warehouse tent in Ontario must submit manufacturer test certificates showing the vinyl or coated fabric passes one of these two standards before permit approval.",
+    "commonScenarios": [
+      "Installing an inflatable seasonal soccer dome at an Ontario community centre.",
+      "Setting up a temporary air-supported storage tent for commercial equipment.",
+      "Replacing a torn membrane panel on an existing permitted sports bubble."
+    ],
+    "tips": [
+      "Request CAN/ULC-S109 or NFPA 701 test certificates from the dome supplier before submitting your building permit.",
+      "Keep fabric certification documents on site for the municipal building inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.6": {
+    "summary": "Assembly air-supported structures holding more than 200 people need backup inflation power that automatically keeps a blower running for at least 4 hours.",
+    "details": "Because an air-supported structure relies on continuous air pressure to stay upright, Article 3.14.2.6 requires reliable backup power whenever an assembly occupancy has an occupant load exceeding 200 persons. The facility must include either an automatic emergency engine-generator set capable of powering one blower continuously for 4 hours, or a supplementary blower driven by an automatic internal combustion engine. For example, an Ontario indoor tennis club hosting tournaments for 250 spectators in a dome must install an auto-start generator or engine-driven backup blower so a power outage will not collapse the roof.",
+    "commonScenarios": [
+      "Building an air-supported dome for school assemblies or sports tournaments seating 300 spectators.",
+      "Converting a small private sports bubble into a public event venue for over 200 guests.",
+      "Designing emergency power systems for a municipal winter recreation dome."
+    ],
+    "tips": [
+      "Confirm your calculated occupant load early; crossing 200 people triggers the 4-hour automatic backup requirement.",
+      "Ensure the transfer switch or secondary engine starts automatically without manual intervention during a blackout."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.14.2.7": {
+    "summary": "Electrical panels, fuses, and switches in an air-supported structure must be kept out of public reach, and floor cables in public areas must be protected.",
+    "details": "Article 3.14.2.7 protects occupants inside pressurized membrane buildings from electrical hazards and tripping or cable damage. All electrical equipment, including fuses and disconnect switches, must be locked or enclosed so the public cannot access them, and any ground-level cables crossing public walkways must run in recessed trenches or under protective cable covers. For instance, an Ontario builder wiring floodlights inside a public exhibition dome must place breaker panels in a locked mechanical enclosure and route floor cords through heavy-duty traffic ramps.",
+    "commonScenarios": [
+      "Routing temporary power cables across the floor of an inflatable trade-show pavilion.",
+      "Mounting lighting panels and blower disconnects inside a community sports dome.",
+      "Installing portable scoreboards or sound equipment along a public walkway inside a dome."
+    ],
+    "tips": [
+      "Locate all breaker panels, fuses, and switches inside locked cabinets or staff-only mechanical rooms.",
+      "Use rated cable protector ramps or floor trenches wherever cords cross pedestrian paths."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

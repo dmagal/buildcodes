@@ -1,0 +1,132 @@
+{
+  "4.3.1.1": {
+    "summary": "Buildings and structural members made of wood under Part 4 must conform to CSA O86, \"Engineering design in wood.\"",
+    "details": "While small houses often rely on prescriptive Part 9 framing tables, larger or engineered buildings under Part 4 must have their wood framing, beams, columns, trusses, and shearwalls engineered to CSA O86. This standard sets limit states design rules, material resistance values, and fastener requirements for lumber, engineered wood products, and heavy timber. For example, an Ontario builder erecting a multi-storey wood-frame apartment building or a long-span timber community hall must have a professional engineer design all structural wood members and connections strictly to CSA O86.",
+    "commonScenarios": [
+      "Designing a multi-storey wood-frame residential building or commercial structure under Part 4.",
+      "Engineering long-span heavy timber roof trusses or custom wood-frame additions outside Part 9 limits."
+    ],
+    "tips": [
+      "Confirm that structural drawings specify wood species, grades, and connector schedules matching CSA O86 design assumptions.",
+      "Keep sealed shop drawings for prefabricated wood trusses and engineered joists on site for municipal inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.1.2": {
+    "summary": "Structural glued-laminated timber (glulam) members must be fabricated in plants conforming to CSA O177.",
+    "details": "Glued-laminated timber members carry major structural loads, so their adhesive bonds, finger joints, and lamination quality cannot be left to uncertified workshops. Sentence 4.3.1.2.(1) requires all glulam members to be manufactured in plants conforming to CSA O177, \"Qualification Code for Manufacturers of Structural Glued-Laminated Timber.\" For example, an Ontario contractor ordering long-span glulam roof beams for a civic arena or exposed glulam columns for an office atrium must source them from a CSA O177-qualified plant rather than an uncertified custom millwork shop.",
+    "commonScenarios": [
+      "Sourcing long-span glulam ridge beams or columns for a commercial building or custom Part 4 structure.",
+      "Installing exposed structural glulam timber arches or trusses in an institutional or recreational facility."
+    ],
+    "tips": [
+      "Request proof of the fabricator's CSA O177 qualification before placing an order for glulam members.",
+      "Verify that delivered glulam beams carry plant identification marks matching the structural engineer's grade specifications."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.1.3": {
+    "summary": "In Ontario areas known to be infested by termites, Part 4 wood structures must follow the termite-protection requirements in Articles 9.3.2.9., 9.12.1.1., and 9.15.5.1.",
+    "details": "Termite activity can silently weaken structural wood framing, so Part 4 cross-references specific Part 9 protection measures whenever a project sits in a known termite area. Under Sentence 4.3.1.3.(1), builders must follow the preservative wood treatment requirements in Article 9.3.2.9., excavation and wood-debris removal rules in Article 9.12.1.1., and foundation barrier or flashing details in Article 9.15.5.1. For example, an engineer designing a Part 4 wood-frame building in an Ontario municipality with known termite zones must include those exact Part 9 material, site-clearing, and foundation-protection details in the permit documents.",
+    "commonScenarios": [
+      "Designing a Part 4 wood-frame apartment or commercial building in an Ontario municipality with documented termite activity.",
+      "Building a structural wood addition onto an institutional building in an urban area known for termites."
+    ],
+    "tips": [
+      "Confirm with the local municipal building department early whether your property lies within a known termite area.",
+      "Include all three referenced Part 9 articles—covering wood treatment, site cleanup, and foundation barriers—in project specifications."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.2.1": {
+    "summary": "Buildings and structural members made of plain or reinforced masonry must conform to CSA S304, \"Design of masonry structures.\"",
+    "details": "Whether a wall is unreinforced brick or heavily reinforced concrete block, any structural masonry designed under Part 4 must comply with CSA S304. This standard establishes rules for masonry compressive and shear strength, mortar and grout mixes, steel reinforcement detailing, and lateral bracing. For example, an Ontario builder constructing concrete block elevator shafts, stairwell cores, or load-bearing masonry walls for a commercial plaza must have the block strength, rebar spacing, and grouting engineered and inspected in accordance with CSA S304.",
+    "commonScenarios": [
+      "Constructing load-bearing concrete block walls for a warehouse, school, or retail plaza.",
+      "Building reinforced masonry elevator shafts or fire-rated stairwell cores in a multi-storey building."
+    ],
+    "tips": [
+      "Coordinate mortar type, grout strength, and rebar lap splices directly with the CSA S304 notes on structural drawings.",
+      "Schedule engineer field reviews before grouting reinforced masonry cells so bar placement can be verified."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.3.1": {
+    "summary": "Buildings and structural members made of plain, reinforced, or pre-stressed concrete must conform to CSA A23.3, \"Design of concrete structures.\"",
+    "details": "Cast-in-place and precast concrete elements under Part 4—including footings, foundation walls, slabs, columns, and pre-stressed or post-tensioned beams—must be engineered to CSA A23.3. This standard governs concrete compressive strength, reinforcing bar cover, crack control, shear reinforcement, and pre-stressing procedures to ensure structural safety and durability. For example, an Ontario developer building a multi-storey concrete condominium or an industrial facility with precast hollow-core floor slabs must have every concrete element designed and detailed to CSA A23.3.",
+    "commonScenarios": [
+      "Designing reinforced concrete foundations, transfer slabs, and columns for a mid-rise or high-rise building.",
+      "Specifying precast or pre-stressed concrete beams and hollow-core slabs for a commercial building."
+    ],
+    "tips": [
+      "Verify concrete mix strength, exposure class, and minimum rebar cover required under CSA A23.3 before pouring.",
+      "Arrange third-party concrete cylinder testing and reinforcing steel inspections prior to every structural pour."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.4.1": {
+    "summary": "Buildings and structural members made of structural steel must conform to CSA S16, \"Design of steel structures.\"",
+    "details": "Hot-rolled structural steel framing—such as wide-flange beams, hollow structural section (HSS) columns, steel trusses, and braced frames—must be engineered to CSA S16 under Part 4. The standard sets limit states design rules for member capacity, buckling resistance, bolted and welded connections, and lateral stability under wind, snow, and seismic loads. For example, an Ontario builder putting up a steel-frame retail plaza or installing a long-span steel transfer beam during a major commercial renovation must have all member sizes, connection plates, bolts, and welds designed to CSA S16.",
+    "commonScenarios": [
+      "Constructing a structural steel frame for an office building, industrial plant, or retail plaza.",
+      "Installing engineered wide-flange steel beams and columns for open spans in a Part 4 commercial renovation."
+    ],
+    "tips": [
+      "Have steel fabricator shop drawings reviewed against the CSA S16 structural design before fabrication starts.",
+      "Confirm that structural steel grades, high-strength bolts, and weld procedures match the engineer's CSA S16 specifications."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.4.2": {
+    "summary": "Buildings and structural members made of cold-formed steel must conform to CSA S136, applying the Canadian provisions in Appendix B.",
+    "details": "Unlike hot-rolled structural beams, cold-formed (light-gauge) steel studs, joists, and decking are formed from thin sheet steel and require specialized local-buckling analysis. Sentence 4.3.4.2.(1) mandates design conformance with CSA S136, \"North American Specification for the Design of Cold-Formed Steel Structural Members,\" specifically using Appendix B provisions applicable to Canada. For example, an Ontario builder constructing load-bearing light-gauge steel walls in a mid-rise apartment or structural steel-stud exterior curtain walls must ensure stud gauges, tracks, and bracing are engineered under CSA S136 with Canadian Appendix B.",
+    "commonScenarios": [
+      "Building load-bearing cold-formed steel stud walls and floor joists in a mid-rise residential or commercial project.",
+      "Engineering exterior steel-stud backup framing to resist Ontario wind loads on a multi-storey facade."
+    ],
+    "tips": [
+      "Verify that delegated engineering submittals explicitly apply CSA S136 Canadian Appendix B rather than U.S.-only provisions.",
+      "Install the exact steel stud thickness, yield strength, and screw fastening patterns specified on sealed shop drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.4.3": {
+    "summary": "Pre-engineered steel building systems must be manufactured by companies certified under CSA A660.",
+    "details": "Steel building systems—widely used for warehouses, agricultural barns, arenas, and industrial shops—are engineered and fabricated as integrated metal building packages. To guarantee consistent engineering and plant quality control, Sentence 4.3.4.3.(1) requires the manufacturer to be certified in accordance with CSA A660, \"Certification of manufacturers of steel building systems.\" For example, an Ontario business owner buying a pre-engineered metal warehouse package must purchase from a CSA A660-certified manufacturer so the municipal building department can approve the permit and structural package.",
+    "commonScenarios": [
+      "Purchasing a pre-engineered metal building package for a commercial warehouse, workshop, or indoor sports facility.",
+      "Adding a pre-engineered steel bay onto an existing industrial or agricultural facility."
+    ],
+    "tips": [
+      "Obtain a current CSA A660 certification certificate from the manufacturer before signing a supply contract.",
+      "Confirm the certified package includes sealed drawings tailored to your Ontario site's snow and wind loads."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.5.1": {
+    "summary": "Structural aluminum buildings and members must conform to CSA S157/S157.1 using Part 4 Section 4.1 loads and Subsection 4.1.3 limit states design.",
+    "details": "Aluminum differs from steel in stiffness, strength, and heat-affected weld zones, so structural aluminum members must be engineered under CSA S157/S157.1, \"Strength design in aluminum/Commentary on CSA S157-17, Strength design in aluminum.\" Sentence 4.3.5.1.(1) further requires engineers to apply the Ontario snow, wind, live, dead, and seismic loads in Section 4.1 using the limit states design framework in Subsection 4.1.3. For example, an Ontario builder installing an architectural aluminum skylight frame, structural canopy, or pedestrian walkway truss must have it engineered to CSA S157/S157.1 under local Section 4.1 loads.",
+    "commonScenarios": [
+      "Designing a structural aluminum entrance canopy, skylight frame, or atrium roof on a commercial building.",
+      "Engineering aluminum trusses or custom architectural framing exposed to Ontario snow and wind loads."
+    ],
+    "tips": [
+      "Verify that aluminum alloy grades and welded zones are evaluated under CSA S157/S157.1 using Section 4.1 load combinations.",
+      "Keep sealed engineering calculations on file for custom aluminum canopies and structural glazing supports."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.3.6.1": {
+    "summary": "Structural glass must be designed to CAN/CGSB-12.20-M with a wind load factor of at least 0.75, or ASTM E1300 with a wind load factor of at least 1.0.",
+    "details": "Glass panes in windows, curtain walls, skylights, and glass guards must resist wind, snow, and structural loads without premature failure. Sentence 4.3.6.1.(1) allows two design standards: Clause (a) permits CAN/CGSB-12.20-M, \"Structural Design of Glass for Buildings,\" using a wind load (W) adjustment factor of not less than 0.75, while Clause (b) permits ASTM E1300, \"Standard Practice for Determining Load Resistance of Glass in Buildings,\" using a wind load (W) adjustment factor of not less than 1.0. For example, an Ontario facade engineer specifying large curtain-wall glazing or sloped glass skylights on an office building must verify glass thickness and heat treatment under one of those two standards.",
+    "commonScenarios": [
+      "Designing curtain-wall glazing, oversized storefront windows, or sloped glass skylights on a commercial building.",
+      "Specifying structural glass panels for an entrance canopy or exterior glass guardrail system."
+    ],
+    "tips": [
+      "Confirm glazing engineering submittals state whether CAN/CGSB-12.20-M (0.75 minimum factor) or ASTM E1300 (1.0 minimum factor) was applied.",
+      "Never downgrade glass thickness, tempering, or lamination specified in the approved structural glass calculations."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "6.6.1.1": {
+    "summary": "When a cooling unit shares ductwork with a fuel-fired furnace, it must be installed in parallel, upstream if the furnace allows it, or downstream if overheat-protected.",
+    "details": "Combining a central air-conditioning cooling coil with a fuel-fired furnace in the same duct system is allowed only in three configurations: in parallel with the furnace, upstream of the furnace (only if the furnace is specifically designed for cold air entering its heat exchanger), or downstream of the furnace (provided the cooling unit is designed to prevent excessive temperature or pressure in the refrigeration system). For example, an Ontario homeowner adding central air conditioning to a gas furnace normally has the A-coil mounted downstream in the supply plenum above the furnace heat exchanger, using a coil rated for furnace heating airflow temperatures.",
+    "commonScenarios": [
+      "Adding a central air-conditioning evaporator coil to an existing Ontario gas furnace.",
+      "Installing a heat-pump indoor coil in the same plenum as a propane or oil furnace.",
+      "Designing a commercial split-system duct layout pairing cooling coils with a fuel-fired duct furnace."
+    ],
+    "tips": [
+      "Verify both the furnace and cooling-coil manuals approve their relative upstream or downstream order.",
+      "Do not place an evaporator coil upstream of a standard furnace unless the furnace listing permits it.",
+      "Ensure downstream coils can safely withstand peak furnace supply temperatures without over-pressurizing refrigerant."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

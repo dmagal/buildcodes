@@ -1,0 +1,83 @@
+{
+  "5.1.1.1": {
+    "summary": "Part 5 governs the control of condensation in and on building assemblies and the transfer of heat, air, moisture, and sound through assemblies and their joints.",
+    "details": "Part 5 (Environmental Separation) focuses on how the building envelope keeps indoor and outdoor conditions separate. Article 5.1.1.1 defines two primary objectives for Part 5: preventing damaging condensation both inside building components and on their surfaces, and controlling the movement of heat, air, moisture, and sound not only through walls, roofs, floors, and windows themselves, but also at the interfaces where different materials meet. For example, when detailing where a window wall meets a concrete slab edge or roof parapet on a mid-rise building in Ontario, the designer must prevent air leakage, thermal bridging, water entry, and sound flanking right at that joint.",
+    "commonScenarios": [
+      "Designing exterior walls, roofs, and fenestration assemblies to prevent concealed mold and condensation.",
+      "Detailing transitions between windows, cladding, and foundation walls to control air, moisture, heat, and sound."
+    ],
+    "tips": [
+      "Give just as much design attention to joints and interfaces as to the main wall or roof assembly.",
+      "Coordinate air, vapour, thermal, and acoustic layers together so fixing one problem does not cause condensation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.1.2.1": {
+    "summary": "Part 5 applies to assemblies exposed to the outdoors or ground, partitions separating dissimilar indoor environments, and site elements or grading that affect environmental loads.",
+    "details": "Environmental separation reaches beyond above-grade exterior walls and roofs. Under Article 5.1.2.1, Part 5 governs three categories: building materials and assemblies exposed to exterior space or the ground (including basement walls and slabs separating interior rooms from soil), interior assemblies separating spaces with very different climates or sound levels (such as a humid indoor pool or unheated garage next to conditioned offices), and site materials, assemblies, and grading that influence environmental loads on exterior or below-grade assemblies. For example, poor lot grading that channels rainwater toward a foundation wall falls under Part 5 because it increases moisture loads on the building.",
+    "commonScenarios": [
+      "Designing exterior walls, roofs, and below-grade foundation walls exposed to Ontario weather or soil.",
+      "Separating an unheated parking garage or indoor pool room from conditioned interior living or office spaces.",
+      "Planning site grading and surface drainage around foundations to prevent water buildup against walls."
+    ],
+    "tips": [
+      "Apply Part 5 rules to interior partitions between heated, unheated, or high-humidity zones, not just exterior walls.",
+      "Coordinate site grading early so landscaping directs rainwater and snowmelt away from the foundation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.1.3.1": {
+    "summary": "Words printed in italics within Part 5 are formally defined in Article 1.4.1.2 of Division A.",
+    "details": "Just as in the rest of the Ontario Building Code, italics in Part 5 signal terms with exact, legally binding definitions rather than informal industry meanings. Article 5.1.3.1 directs designers, contractors, and building officials to Article 1.4.1.2 of Division A whenever an italicized term appears in Part 5—for example, terms like \"air barrier system\" or \"vapour barrier.\" On an Ontario project in Hamilton, a designer reviewing product substitutions for an envelope membrane must verify that the proposed material actually satisfies the Code's formal definition in Division A, not merely a manufacturer's marketing description.",
+    "commonScenarios": [
+      "Interpreting Part 5 rules that use italicized terms such as \"air barrier system\" or \"soil.\"",
+      "Reviewing contractor material substitutions against the Code's formal building-envelope definitions."
+    ],
+    "tips": [
+      "Look up every italicized term in Part 5 inside Division A Article 1.4.1.2 before finalizing specs.",
+      "Do not assume trade slang or product labels match the Code's legal definition."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.1.4.1": {
+    "summary": "Envelope assemblies and connections must be designed and built to resist expected environmental and structural loads, accommodate movement and tolerances, and satisfy every function they perform.",
+    "details": "Assemblies separating dissimilar environments or exposed to the exterior must withstand real physical forces as well as weather. Article 5.1.4.1 requires them to resist expected environmental loads (designed per Subsection 5.2.1) and structural loads (designed per Subsection 5.2.2)—specifically Part 4 structural loads, air pressure loads on air barrier systems, wind uplift on roofing, and hydrostatic pressure on below-grade moisture protection; other items may rely on Subsection 5.2.2 design or several years of proven past performance for common assemblies. Multi-purpose layers must meet every function, transfer loads safely to the structure without damaging deflection, and accommodate expected structural movement and construction tolerances. For example, masonry shelf angles and ties on an Ontario mid-rise must allow slab deflection without crushing brick or tearing the air barrier.",
+    "commonScenarios": [
+      "Designing commercial roofing systems and fasteners to resist wind uplift and air-pressure loads.",
+      "Detailing air barriers and cladding attachments to accommodate structural deflection and construction tolerances.",
+      "Specifying foundation waterproofing able to resist hydrostatic groundwater pressure in wet Ontario soils."
+    ],
+    "tips": [
+      "Verify that dual-role components, like sheathing acting as air-barrier backing, meet both structural and envelope rules.",
+      "Include movement and deflection joints at floor lines so structural movement never ruptures membranes or cladding."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.1.4.2": {
+    "summary": "Envelope and exterior materials must be compatible with adjacent materials and resist expected deterioration, following good durability practice such as CSA S478 after owner consultation on service life.",
+    "details": "Premature leaks and failures often occur when incompatible products touch or degrade under Ontario's freeze-thaw cycles and installation weather. Article 5.1.4.2 requires materials in exterior or environmental-separation assemblies to be compatible with adjoining materials and resistant to expected deterioration given their function, exposure, and installation climate—unless incompatibility or deterioration will not harm user health or safety, intended building use, or building services. Design and construction must follow good practice such as CSA S478, \"Durability in buildings,\" though its Table 1 and Table 2 minimum design service life requirements are not mandatory, and the designer must consult the owner on expected service life. For example, an Ontario builder must isolate bare aluminum flashing from wet mortar or copper and review roof and cladding lifespans with the owner.",
+    "commonScenarios": [
+      "Preventing galvanic corrosion where dissimilar metal flashings, fasteners, or treated wood touch.",
+      "Confirming that sealants, membranes, and coatings can cure and survive winter installation conditions.",
+      "Consulting with the building owner on expected maintenance and replacement lifespans for envelope components."
+    ],
+    "tips": [
+      "Check chemical and galvanic compatibility between flashings, adhesives, sealants, and treated lumber before installation.",
+      "Document owner consultations on design service life early, using CSA S478 as a practical durability guide."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.1.5.1": {
+    "summary": "Structural and fire safety requirements located in other Parts of the Ontario Building Code continue to apply alongside Part 5 environmental separation rules.",
+    "details": "Satisfying Part 5 rules for heat, air, moisture, and sound control does not exempt an assembly from structural or fire-safety provisions elsewhere in the Code. Article 5.1.5.1 confirms that all applicable structural requirements (such as Part 4) and fire-safety requirements (such as Part 3 fire-resistance ratings, flame-spread limits, and noncombustible construction rules) remain fully enforceable. For example, if a designer adds exterior rigid foam insulation to an Ontario commercial building to curb thermal bridging and condensation under Part 5, the assembly must still comply with Part 3 rules governing combustible materials in noncombustible buildings and fire-stop protection.",
+    "commonScenarios": [
+      "Adding continuous exterior foam insulation to a noncombustible Part 3 building wall assembly.",
+      "Modifying a fire-rated party wall with acoustic membranes or insulation to improve sound control."
+    ],
+    "tips": [
+      "Always cross-check Part 5 insulation and membrane changes against Part 3 fire-rating and flame-spread rules.",
+      "Coordinate building-envelope details with the structural and fire-protection engineers before permit submission."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

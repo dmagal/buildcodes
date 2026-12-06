@@ -1,0 +1,94 @@
+{
+  "3.12.1.1": {
+    "summary": "Section 3.12 governs both factory-built and site-built public spas, and triggers current anti-entrapment fitting standards whenever covers, piping, slopes, or volumes are repaired or altered.",
+    "details": "Whether an Ontario facility installs a prefabricated acrylic hot tub or builds a custom tiled concrete spa, all Section 3.12 public spa rules apply equally. If material alterations affect the bottom slope, water volume, or water circulation capacity, every adversely affected portion must be brought up to current Division B standards. Furthermore, repairing or altering any water or air fitting in the spa shell triggers current anti-entrapment cover, fastener, dual-outlet, and velocity requirements (and bans submerged vacuum fittings), while replacing just a cover or grille triggers current cover opening, velocity, and tool-fastening rules. For example, an Ontario hotel replacing cracked suction grates on an existing hot tub cannot install generic snap-in covers; replacements must use corrosion-resistant tool-held fasteners and meet current velocity or ASME A112.19.8 anti-entrapment criteria.",
+    "commonScenarios": [
+      "Installing a factory-built commercial hot tub in an Ontario condo amenity space or fitness club.",
+      "Replacing broken main drain grates or upgrading circulation pumps on an existing hotel spa."
+    ],
+    "tips": [
+      "Treat suction grate replacements as regulated repairs requiring compliant anti-entrapment hardware.",
+      "Verify factory-built commercial spas ship with dual manifolded suction outlets before delivery."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.12.2.1": {
+    "summary": "Public spas are limited to 1,200 mm (47.2 in) depth, 600 mm (23.6 in) seat depths, 8% floor slopes, sloped non-slip decks, contrasting step edges with handrails, and nearby washrooms.",
+    "details": "A public spa cannot exceed 1,200 mm (47.2 in) in water depth, 600 mm (23.6 in) of water over any seat or bench, or an 8% floor slope. Its hard-surfaced deck needs at least 1.8 m (5.9 ft) clear at the main entry and 900 mm (35.4 in) around other sides—except small spas under 6 m² (64.6 sq ft) with no interior span over 2.5 m (8.2 ft), where up to 25% of the perimeter may narrow to 300 mm (11.8 in) or less—sloped away at 2% to 4% outdoors or 1% to 4% indoors (impervious) to waste drains. Entry steps require a handrail, non-slip surface, and contrasting edge band; any gap between submerged ladder treads and the spa wall must stay between 75 mm and 150 mm (3 in and 5.9 in), and dressing rooms, toilets, and showers must be conveniently available on site. An Ontario condo builder tucking a 2.4 m by 2.4 m (7.9 ft by 7.9 ft) hot tub into a corner can use that 25% tight-perimeter allowance.",
+    "commonScenarios": [
+      "Laying out deck clearances around a commercial hot tub next to an Ontario hotel indoor pool.",
+      "Detail-designing contrasting step nosings and handrails for a concrete public spa."
+    ],
+    "tips": [
+      "Check both area (under 6 m² / 64.6 sq ft) and span (2.5 m / 8.2 ft max) before placing a spa against a wall.",
+      "Slope indoor spa decks 1% to 4% away from the rim so splash water reaches waste drains cleanly."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.12.3.1": {
+    "summary": "Up to 50% of a public spa's perimeter deck may be replaced by wheelchair-accessible entry ramps conforming to public pool ramp construction rules.",
+    "details": "To let wheelchair users enter a public spa either seated in a wheelchair or out of it, designers may replace up to 50% of the spa's total perimeter with one or more compliant entry ramps. Any spa ramp built under this allowance must comply with Article 3.11.5.1—including at least a 1,100 mm (43.3 in) width, dual handrails 865 mm to 965 mm (34.1 in to 38 in) high, wheelchair edge curbs, a 1,500 mm (59.1 in) bottom landing, and maximum 1-in-12 dry or 1-in-9 submerged slopes—together with the applicable provisions referenced from Article 3.11.5.2. For example, an Ontario physiotherapy clinic installing a large warm-water therapy spa can dedicate one full side to a gently sloped submerged ramp rather than encircling all four walls with standard deck space.",
+    "commonScenarios": [
+      "Building a wheelchair-accessible warm-water therapy spa in an Ontario rehabilitation clinic.",
+      "Designing a ramped public spa for a municipal recreation centre preferring ramps over lifts."
+    ],
+    "tips": [
+      "Measure the spa perimeter carefully so ramp entries never replace more than 50% of the rim.",
+      "Allow enough floor footprint early for the 1,100 mm (43.3 in) width and 1,500 mm (59.1 in) bottom landing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.12.3.2": {
+    "summary": "Where multiple public spas share an accessible suite, at least one must provide barrier-free access via a ramp, pool lift, or transfer wall with grab bars and clear deck space.",
+    "details": "When more than one public spa is installed within a suite on an accessible storey, at least one must offer barrier-free water entry and exit using a ramp (Article 3.12.3.1), a pool lift (Article 3.11.3.3), or a compliant transfer wall. A transfer wall must rise 405 mm to 485 mm (15.9 in to 19.1 in) above the deck and measure 300 mm to 400 mm (11.8 in to 15.7 in) deep, with rounded slip-resistant surfaces and at least one slip-resistant grab bar mounted 100 mm to 150 mm (3.9 in to 5.9 in) above the wall, running its full depth with at least 610 mm (24 in) clearance on both sides. Alongside the wall, an unobstructed 900 mm by 2,200 mm (35.4 in by 86.6 in) deck space sloped under 2% must sit adjacent to the accessible path and centred on the grab bar (or between bars). An Ontario Nordic spa or hotel fitness club building twin plunge tubs can meet this with a 450 mm (17.7 in) high tiled transfer wall.",
+    "commonScenarios": [
+      "Adding a tiled transfer wall and grab bar to a raised concrete spa in an Ontario hotel or Nordic spa suite.",
+      "Choosing between a transfer wall and a pool lift when installing multiple plunge spas in one room."
+    ],
+    "tips": [
+      "Keep deck drainage slope below 2% at the 900 mm by 2,200 mm (35.4 in by 86.6 in) lateral transfer pad.",
+      "Check the 610 mm (24 in) side clearance on both sides of a single grab bar before forming concrete."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.12.4.1": {
+    "summary": "Public spa circulation systems must turn over water every 15 to 30 minutes, disinfect continuously, prevent entrapment with dual drains and vacuum relief, and cap water temperature at 40°C (104°F).",
+    "details": "Spa circulation systems must filter and disinfect the full volume within 15 minutes for spas up to 4 m³ (1,057 US gal), 20 minutes above 4 m³ to 6 m³ (1,057 to 1,585 US gal), and 30 minutes above 6 m³ (1,585 US gal), using surface cartridge filters <=0.27 L/s/m² (about 0.40 US gpm/sq ft) and continuous chlorine or bromine feeders. Anti-entrapment rules mandate vacuum relief, tool-removed covers, dual manifolded drains >=900 mm (35.4 in) apart (or on two planes within 75 mm / 3 in of floor, or factory multi-port manifolds), ASME A112.19.8 grates or <=7 mm (0.28 in) openings at <=0.45 m/s (1.48 ft/s), and pipe velocities <=1.8 m/s (5.9 ft/s) in suction/copper piping and <=3.0 m/s (9.8 ft/s) in plastic pressure lines. Spas also need two-speed filter/heater sizing for max output, an external hydro-jet timer requiring users to exit to reset, an independent 40°C (104°F) heater high-limit cut-off, and full/partial drain capability. An Ontario condo plumber cannot mount the jet timer within reach of bathers inside the tub.",
+    "commonScenarios": [
+      "Piping dual manifolded drains, vacuum relief, and chemical dosing for a custom concrete spa in Ontario.",
+      "Reviewing factory-built commercial whirlpool specs for OBC turnover and 40°C (104°F) high-limit compliance."
+    ],
+    "tips": [
+      "Mount the hydro-massage jet timer outside the tub perimeter so bathers must exit to reset it.",
+      "Verify suction pipe velocity stays at or below 1.8 m/s (5.9 ft/s) with all pumps running together."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.12.5.1": {
+    "summary": "Public spas require compliant normal and emergency lighting, a direct emergency telephone within 30 m (98.4 ft), and a visible pump emergency stop button within 15 m (49.2 ft) linked to co-located pools.",
+    "details": "Public spas must satisfy the same normal lighting and 10 lx (about 0.93 fc) automatic emergency lighting requirements as public pools (Subsection 3.11.10), plus provide a direct-connected emergency telephone within 30 m (98.4 ft) of the spa. All pumps serving the spa must shut off via a clearly labelled emergency stop button located within sight of spa users and within 15 m (49.2 ft) of the water, wired completely separately from the regular jet timer. Pressing the button must activate an audible and visual signal under the standard OBC warning sign (25 mm / 1 in high letters with a 5 mm / 3/16 in stroke); where a public spa and public pool share the same room or space, pressing either emergency stop must deactivate all pumps for both the spa and pool. For example, an Ontario hotel placing a whirlpool beside an indoor pool must interlock both pump panels to each E-stop button.",
+    "commonScenarios": [
+      "Wiring an indoor hotel pool and adjacent hot tub so both E-stop buttons shut off all pumps together.",
+      "Locating a visible pump E-stop and direct emergency phone for an outdoor resort spa."
+    ],
+    "tips": [
+      "Interlock spa and pool pump contactors whenever both share the same enclosed room or space.",
+      "Keep the E-stop button clearly separate from the jet timer and within sight of seated bathers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.12.6.1": {
+    "summary": "Public spa service rooms and chemical or equipment storage areas must follow the same Ontario Building Code requirements as public pool service and storage rooms under Article 3.11.11.1.",
+    "details": "All service rooms and storage facilities serving public spas are required to comply with Article 3.11.11.1 rather than having separate spa-specific room provisions. This cross-reference ensures that mechanical equipment rooms, chemical storage spaces, ventilation, drainage, and fire separation or access requirements match the established public pool standards, with no separate dimensions or fire-resistance ratings specified directly in Article 3.12.6.1.",
+    "commonScenarios": [
+      "Designing a hotel or fitness club spa mechanical room housing heaters, pumps, and filtration equipment.",
+      "Planning a dedicated chemical storage room for chlorine or bromine supplies next to a public whirlpool.",
+      "Renovating an existing commercial spa deck and upgrading adjacent equipment storage spaces."
+    ],
+    "tips": [
+      "Always consult Article 3.11.11.1 directly for exact ventilation, drainage, and separation rules for spa service rooms.",
+      "Coordinate mechanical and chemical storage layouts early so spa rooms meet public pool facility standards."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "6.9.1.1": {
+    "summary": "Heating, ventilating, and air-conditioning systems must meet the fire safety rules in Subsection 3.6.5., covering duct materials, flame-spread ratings, equipment placement, and dampers.",
+    "details": "Article 6.9.1.1 links Part 6 HVAC installations directly to Subsection 3.6.5. for fire safety compliance. Those rules govern whether combustible materials are allowed in duct systems, the required flame-spread and smoke-developed ratings for duct and pipe materials or coverings, equipment clearances relative to property lines, and where fire dampers or fire stop flaps are mandatory. For instance, an Ontario contractor fitting out a small commercial unit cannot wrap ductwork in unrated foam or omit fire dampers where ducts cross fire separations—all assemblies must satisfy Subsection 3.6.5.",
+    "commonScenarios": [
+      "Selecting duct insulation and flexible connectors for a commercial tenant fit-out.",
+      "Installing exterior or rooftop HVAC equipment near a building's property line."
+    ],
+    "tips": [
+      "Check product data sheets for ULC-listed flame-spread and smoke-developed ratings before ordering duct wrap.",
+      "Coordinate HVAC drawings early with architectural fire separation plans to catch damper locations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.1.2": {
+    "summary": "HVAC systems serving spaces with hazardous gases, dusts, or liquids must follow the Ontario Fire Code or recognized standards, and flammable-liquid pipe trenches must prevent vapour buildup.",
+    "details": "Except where Subsection 6.3.4. applies, systems serving spaces with hazardous gases, dusts, or liquids must be designed and installed under Ontario's Fire Code (made under the Fire Protection and Prevention Act, 1997), or—where the Fire Code has no specific rule—good engineering practice such as NFPA standards and the National Fire Code of Canada. In addition, if indoor piping for Class I flammable liquids runs inside a trench, that trench must either have positive mechanical ventilation outdoors or be designed to prevent flammable vapours from accumulating. For example, an Ontario auto shop or spray facility routing Class I solvent lines in a floor trench must mechanically ventilate the trench outside.",
+    "commonScenarios": [
+      "Designing exhaust ventilation for a woodworking shop, spray booth, or chemical storage room.",
+      "Running indoor Class I flammable liquid supply piping inside a concrete floor trench."
+    ],
+    "tips": [
+      "Engage a qualified mechanical engineer to verify NFPA and Ontario Fire Code rules for hazardous spaces.",
+      "Avoid open, unventilated floor trenches wherever Class I flammable liquid piping is routed indoors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.1.3": {
+    "summary": "Fire protection systems for commercial cooking equipment using vegetable oil or animal fat must conform to ANSI/CAN/UL/ULC 300 or ULC/ORD-C1254.6.",
+    "details": "Commercial cooking equipment covered by Sentence 6.3.1.6.(1) that cooks with vegetable oils or animal fats requires fire suppression systems tested to modern wet-chemical standards: either ANSI/CAN/UL/ULC 300 or ULC/ORD-C1254.6. High-efficiency fryers and cooking oils burn hotter and reignite more easily than older fuels, making legacy dry-chemical systems inadequate. In practice, an Ontario restaurant owner installing a new commercial deep fryer or charbroiler under an exhaust hood must ensure the hood suppression system is listed to UL 300 or ULC/ORD-C1254.6 for the exact appliance layout.",
+    "commonScenarios": [
+      "Installing a new commercial fryer, griddle, or range under a restaurant exhaust hood.",
+      "Upgrading an existing Ontario restaurant kitchen with modern high-efficiency cooking equipment."
+    ],
+    "tips": [
+      "Have a licensed fire suppression technician verify UL 300 nozzle coverage whenever appliances move.",
+      "Keep current ANSI/CAN/UL/ULC 300 or ULC/ORD-C1254.6 compliance records ready for inspections."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.2.1": {
+    "summary": "Fire dampers installed in air duct systems must conform to the requirements of Article 3.1.8.10.",
+    "details": "Whenever a fire damper is required in a Part 6 HVAC system, its listing, fire-protection rating, mounting sleeve, and installation details must satisfy Article 3.1.8.10. Fire dampers automatically close when heat activates their thermal release, stopping flames from travelling through ductwork across a fire-rated wall or floor assembly. For example, an Ontario contractor running supply or return ducts through a fire-rated corridor wall in a small apartment building must use ULC-listed fire dampers installed in proper steel sleeves as Article 3.1.8.10. specifies.",
+    "commonScenarios": [
+      "Running HVAC supply or return ducts through a fire-rated corridor wall or floor assembly.",
+      "Replacing damaged fire dampers during a commercial building HVAC retrofit."
+    ],
+    "tips": [
+      "Always install a duct access door right next to every fire damper for inspection and maintenance.",
+      "Follow the damper manufacturer's exact sleeve gauge, clearance, and perimeter angle instructions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.2.2": {
+    "summary": "Air handling systems must incorporate duct smoke detectors wherever and however required by Article 3.2.4.12.",
+    "details": "Article 6.9.2.2 directs builders and mechanical designers to Article 3.2.4.12. to determine when an air handling system must include smoke detectors—typically to shut down supply or return fans and keep smoke from circulating throughout a building during a fire. In practice, an Ontario contractor installing a central air-handling unit or larger rooftop unit in a commercial or multi-unit residential building with a fire alarm system must coordinate with the fire alarm electrician to install listed duct smoke detectors as Article 3.2.4.12. requires.",
+    "commonScenarios": [
+      "Installing a central air-handling unit in a multi-storey office, school, or apartment building.",
+      "Integrating rooftop HVAC fan shutdown controls with a building's fire alarm panel."
+    ],
+    "tips": [
+      "Coordinate HVAC controls and fire alarm wiring early so fan shutdown relays are not missed.",
+      "Mount duct smoke detectors in straight duct runs per manufacturer airflow and distance rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.2.3": {
+    "summary": "Smoke-removal exhaust ducts in high buildings must comply with Article 3.2.6.6., and exhaust ducts serving multiple fire compartments in a vertical shaft must meet Article 3.6.3.4.",
+    "details": "This article sets two key cross-references for multi-storey and multi-compartment buildings. First, any exhaust duct system used for smoke removal in a high building must satisfy Article 3.2.6.6. Second, when exhaust duct systems from more than one fire compartment connect to a shared exhaust duct inside a vertical service space, the installation must meet Article 3.6.3.4. For example, an Ontario developer building a multi-storey apartment building with stacked bathroom or dryer exhausts in a single vertical shaft must detail those connections to prevent smoke and fire spread between floors under Article 3.6.3.4.",
+    "commonScenarios": [
+      "Connecting bathroom or dryer exhausts from multiple apartment floors into one vertical shaft duct.",
+      "Designing a dedicated smoke-removal exhaust system for a high-rise building."
+    ],
+    "tips": [
+      "Confirm whether individual floor exhaust connections require upward subducts or fire dampers per Article 3.6.3.4.",
+      "Clearly label smoke-control exhaust shafts and dampers on mechanical permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.2.4": {
+    "summary": "Ducts cannot penetrate exit fire separations unless they follow Article 3.4.4.4. and are either designed for Subsection 3.2.6. or serve only the exit from a dedicated rooftop make-up air unit.",
+    "details": "Exit stairwells and exit passageways must remain protected from fire and smoke, so general building ductwork cannot pass through exit fire separations. Where a duct does penetrate an exit fire separation, it must comply with Article 3.4.4.4. and is only permitted if it is designed for high-building fire safety under Subsection 3.2.6. or serves only the exit from a dedicated rooftop air make-up unit. For example, an Ontario contractor renovating a three-storey apartment building cannot route a suite's supply or exhaust duct through the enclosed exit stairwell.",
+    "commonScenarios": [
+      "Planning HVAC trunk routes near an enclosed exit stairwell in a multi-unit residential building.",
+      "Installing a dedicated rooftop make-up air unit to temper or pressurize an exit stairwell."
+    ],
+    "tips": [
+      "Keep all tenant and common-corridor ductwork completely outside exit stairwell enclosures.",
+      "Ensure any stairwell make-up air duct serves only the exit and meets Article 3.4.4.4."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.3.1": {
+    "summary": "Carbon monoxide alarm location rules in Article 6.9.3.2. apply to residential and care buildings with fuel-burning appliances, storage garages, or external forced-air heaters, while 6.9.3.3. and 6.9.3.4. apply to all buildings.",
+    "details": "This article sets the scope for Ontario's carbon monoxide (CO) alarm requirements. Article 6.9.3.2. applies to any building with a residential occupancy, a care occupancy with individual suites, or a care occupancy with sleeping rooms outside a suite if the building contains a fuel-burning appliance or a storage garage—or if a residential occupancy is heated by a forced-air fuel-burning appliance located outside the building. Meanwhile, Articles 6.9.3.3. (service rooms) and 6.9.3.4. (wiring, backup power, visual strobes, and standards) apply to every building. For example, an Ontario home with a gas furnace or attached garage, or an all-electric condo above an underground garage, is covered.",
+    "commonScenarios": [
+      "Building a single-family home, duplex, or secondary suite with a gas furnace or attached garage.",
+      "Constructing an all-electric apartment building situated above an underground parking garage."
+    ],
+    "tips": [
+      "Do not assume an all-electric residential suite is exempt if the building has a garage or boiler.",
+      "Check whether an external wood furnace or outdoor forced-air heater feeds ducts into a house."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.3.2": {
+    "summary": "CO alarms are required in residential and care suites exposed to fuel-burning appliances, flues, or storage garages, placed near bedrooms, on each storey, and in heated corridors at max 25 m (about 82 ft) spacing.",
+    "details": "A residential or care suite needs CO alarms if it contains a fuel-burning appliance or flue, receives heated air directly from a forced-air fuel-burning appliance, or shares a wall, floor, or ceiling with a storage garage or another space containing a fuel-burning appliance or flue. Multi-room suites require an alarm adjacent to each sleeping room and on every storey without a sleeping room; studio suites (combined living and sleeping area) require an alarm in that combined space. An additional alarm is required inside any bedroom that contains a fuel-burning appliance/flue or shares a wall, floor, or ceiling with a storage garage or an outside space containing a fuel-burning appliance/flue. Public corridors directly heated by a forced-air fuel-burning appliance need at least one alarm in each divided section and spacing of not more than 25 m (about 82 ft) in undivided corridors. For example, an Ontario two-storey home with an attached garage and a bedroom directly over the garage needs a CO alarm inside that bedroom, outside all bedrooms, and on the main and basement storeys.",
+    "commonScenarios": [
+      "Placing CO alarms in a two-storey Ontario home with a basement gas furnace and attached garage.",
+      "Adding a CO alarm inside a bedroom built directly above an attached garage or beside a boiler room."
+    ],
+    "tips": [
+      "Install an extra alarm inside any bedroom directly above a garage or sharing a wall with one.",
+      "Space CO alarms no more than 25 m (about 82 ft) apart in undivided public corridors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.3.3": {
+    "summary": "Every building must have a carbon monoxide alarm in any service room or non-suite area that contains a fuel-burning appliance for building services or laundry drying equipment.",
+    "details": "Outside of individual residential suites, Article 6.9.3.3. applies to all buildings and requires a carbon monoxide alarm inside any service room or other area that houses a fuel-burning appliance used for building services (such as a gas-fired boiler, furnace, or water heater) or fuel-burning laundry drying equipment. For example, an Ontario apartment building's basement boiler room, a commercial plaza's gas-heated mechanical room, or a shared common-area laundry room with gas clothes dryers must each have a compliant CO alarm installed right in that space.",
+    "commonScenarios": [
+      "Equipping a shared condo or apartment laundry room that uses commercial gas clothes dryers.",
+      "Installing a CO alarm inside a commercial building mechanical room with a gas boiler."
+    ],
+    "tips": [
+      "Include service rooms, boiler rooms, and shared gas laundry rooms when counting CO alarms.",
+      "Ensure service-room CO alarms meet the hardwiring and standards rules in Article 6.9.3.4."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.3.4": {
+    "summary": "Required CO alarms must be hardwired with battery backup (8-hour standby, 12-hour alarm), interconnected, audible in bedrooms, meet CAN/CSA-6.19 or UL 2034, include visual strobes where required, and mount near the ceiling.",
+    "details": "Except in buildings without electrical power (where battery-operated alarms without visual strobes are permitted), required CO alarms under Articles 6.9.3.2. and 6.9.3.3. must be permanently wired to an electrical circuit with no disconnect switch before the alarm, and have battery backup providing at least 8 hours of standby power followed by at least 12 hours of alarm signal. Within a residential suite—or within a public corridor—activating one CO alarm must activate all CO alarms in that suite or corridor, and bedroom-adjacent alarms must be audible inside bedrooms with doors closed. Devices must conform to CAN/CSA-6.19 or UL 2034 and be installed at the manufacturer's recommended height, or on or near the ceiling if none is stated. Sentence (3) also requires visual signalling components conforming to Section 18.5.3. of NFPA 72 (referencing Articles 6.9.4.2. and 6.9.4.3. in the printed Code text), with at least 175 cd (candela) intensity in sleeping rooms or combined living/sleeping areas; in dwelling units, the strobe need not be integrated (if interconnected), battery-backed, or flash-synchronized. For example, an Ontario home builder must hardwire interconnected CAN/CSA-6.19 CO alarms with 175 cd strobes in bedrooms on an unswitched circuit.",
+    "commonScenarios": [
+      "Wiring interconnected 120V CO alarms with battery backup on an unswitched circuit in a new home.",
+      "Installing battery-only CO alarms in an off-grid Ontario cottage without electrical power."
+    ],
+    "tips": [
+      "Never place a wall switch or disconnect between the electrical breaker and a hardwired CO alarm.",
+      "Verify visual strobes in bedrooms and studio suites provide a minimum of 175 cd (candela)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.4.1": {
+    "summary": "Every ash storage bin must be constructed of noncombustible material, and every opening must be fitted with a tight-fitting metal door and metal frame securely fastened to the bin.",
+    "details": "Hot embers scooped from wood stoves or fireplaces can remain active long enough to ignite nearby wood framing. To prevent fires, every ash storage bin must be built entirely of noncombustible materials (such as masonry, concrete, or heavy steel), and every access or cleanout opening must be protected by a tight-fitting metal door mounted in a metal frame securely fastened to the bin. For example, an Ontario homeowner building a masonry fireplace with an under-hearth ash dump into the basement must install a tight-fitting cast-iron or steel cleanout door and frame anchored securely into the masonry ash pit.",
+    "commonScenarios": [
+      "Building a basement masonry ash pit beneath a new wood-burning fireplace.",
+      "Replacing a warped or loose cleanout door on an existing brick chimney ash storage bin."
+    ],
+    "tips": [
+      "Check that the metal cleanout door latches tightly so air cannot fan hidden embers.",
+      "Keep combustible boxes, paper, and stored firewood well away from the ash bin door."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.9.4.2": {
+    "summary": "Fireplaces installed under Part 6 must conform to the fireplace construction and safety requirements of Section 9.22.",
+    "details": "Rather than repeating residential fireplace rules in Part 6, Article 6.9.4.2. requires all fireplaces to conform to Section 9.22. of the Ontario Building Code. Section 9.22. sets out detailed rules for footings, firebox wall thickness, noncombustible hearth extensions, chimney flues, clearances to combustible framing, and exterior combustion air. For example, an Ontario builder installing a masonry wood fireplace or factory-built unit in a commercial lodge, restaurant, or large Part 3/Part 6 building must meet the exact same Section 9.22. standards required in houses.",
+    "commonScenarios": [
+      "Building a masonry stone or brick fireplace in a commercial lodge or custom Ontario home.",
+      "Installing a factory-built wood-burning fireplace in a multi-unit lobby or reception area."
+    ],
+    "tips": [
+      "Verify Section 9.22. hearth extension sizes and framing clearances before starting rough carpentry.",
+      "Include combustion air ducting and flue details on permit drawings for Part 6 fireplaces."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

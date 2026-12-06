@@ -1,0 +1,74 @@
+{
+  "5.6.1.1": {
+    "summary": "Requires exterior building assemblies exposed to rain or snow to minimize water entry into the assembly and prevent any precipitation from reaching interior spaces, unless water entry is proven harmless.",
+    "details": "Every roof, exterior wall, deck, window, and skylight exposed to Ontario rain, freezing rain, and snow must satisfy two rules: first, minimize water entering the layers of the wall or roof assembly itself (to prevent rot, mould, and freeze-thaw spalling), and second, completely stop precipitation from penetrating into the indoor space. Under Sentence (2), weather protection is waived only where it can be shown that water entry will not harm occupant health or safety, the intended building use, or building services. For example, a custom home's walls and roof must keep blowing rain out of both the framing cavities and living rooms, while an open-sided picnic pavilion roof overhang or unenclosed parking deck may not need full interior weatherproofing where getting wet causes no damage.",
+    "commonScenarios": [
+      "Designing exterior cladding, roofing, and window assemblies for a house or small commercial building exposed to wind-driven rain.",
+      "Evaluating weather protection requirements for an open-air covered porch, carport, or unenclosed loading canopy.",
+      "Preventing wind-blown snow from entering soffit vents or roof ridges and melting onto attic insulation."
+    ],
+    "tips": [
+      "Design exterior walls with layered defence—cladding, air gap, weather-resistant barrier, and flashing—rather than relying on caulking alone.",
+      "Protect both the interior rooms and the hidden framing/insulation layers from wind-driven rain and melting snow."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.6.1.2": {
+    "summary": "Requires weather-protective materials to be installed so they shed or block rain and snow from entering or passing through assemblies, and requires vegetative roof membranes to pass ANSI/GRHC/SPRI VR-1 root and rhizome penetration testing.",
+    "details": "Good materials fail if installed upside down or poorly lapped. Sentence (1) requires protective materials—such as roofing shingles, waterproof membranes, weather-resistive barriers, and metal flashings—to be installed so they shed precipitation outward, minimize water getting behind them, and stop water from passing through the assembly. Sentence (2) adds a specific rule for vegetative (green) roofs: protective layers in a green roof system must resist plant root and rhizome penetration when tested to ANSI/GRHC/SPRI VR-1. For example, on an Ontario house, weather-resistant housewrap and window head flashings must overlap shingle-fashion from bottom to top so water drains outward, while a builder installing a flat green roof must specify a root barrier certified to ANSI/GRHC/SPRI VR-1 so plant roots cannot puncture the waterproofing membrane.",
+    "commonScenarios": [
+      "Lapping housewrap, peel-and-stick membranes, and metal drip flashings around windows, doors, and roof-to-wall intersections.",
+      "Installing an extensive or intensive vegetative (green) roof over a flat-roofed addition or commercial building.",
+      "Reviewing roof membrane product approvals to verify root-barrier compliance before placing soil and plantings."
+    ],
+    "tips": [
+      "Always lap weather-resistive barriers, membranes, and flashings shingle-fashion (upper layer over lower layer) so gravity sheds water outward.",
+      "For green roofs, obtain ANSI/GRHC/SPRI VR-1 test documentation for the waterproofing or dedicated root-barrier membrane before installation.",
+      "Inspect window sill pans and kick-out flashings before siding is installed—reversed laps are a leading cause of hidden leaks."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.6.2.1": {
+    "summary": "Requires exterior materials, joints, and junctions exposed to precipitation to either be sealed watertight or designed with drainage to direct water back outside, unless omitting both is proven harmless.",
+    "details": "Water most often enters buildings at joints—where cladding panels meet, where windows join walls, or where roofs meet parapets and chimneys. Sentence (1) gives designers two ways to handle these joints and junctions: either seal them completely so precipitation cannot enter (clause a), or provide a drainage path that channels any water entering behind the outer surface back outdoors (clause b). Omitting both sealing and drainage is permitted under Sentence (2) only when proven harmless to user health/safety, building use, and building services. For example, in Ontario, brick veneer and siding typically rely on a drained rainscreen cavity with through-wall flashing and bottom weep holes (clause b), while curtain wall gaskets and exterior expansion joint seals rely on watertight sealing (clause a).",
+    "commonScenarios": [
+      "Detailing brick veneer or exterior siding with a drained cavity, bottom flashing, and open weep holes to carry wind-driven rain back outside.",
+      "Specifying perimeter caulking, backer rod, and sloped sill pans around exterior windows, doors, and utility penetrations.",
+      "Addressing roof-to-wall junctions, deck ledger boards, and parapet cap flashings exposed to rain and melting snow."
+    ],
+    "tips": [
+      "Never rely solely on exterior caulking where a drained flashing system can be built—caulking ages and needs ongoing maintenance.",
+      "Keep weep holes, drainage mats, and bottom flashing exits clear of mortar droppings, debris, or paint so trapped water can escape.",
+      "Slope horizontal sills, deck ledgers, and parapet caps outward so water drains away from joints instead of pooling."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.6.2.2": {
+    "summary": "Buildings must be designed to prevent hazardous water, snow, or ice buildup, provide Section 7.4 roof or horizontal-surface drainage, direct non-sewer downspouts away without causing erosion, and minimize water runoff onto vertical walls.",
+    "details": "In practice, Ontario builders must prevent dangerous ice dams, icicles, sliding snow sheets, and ponding water on roofs, balconies, and canopies. Any sloped or horizontal surface where rain or snowmelt collects needs proper drainage meeting Section 7.4 (Plumbing drainage rules). Where roof downspouts are not tied into a storm sewer, they must discharge water away from the foundation onto splash pads, swales, or permeable ground so soil does not wash away. In addition, roof-to-wall, deck-to-wall, and parapet junctions need proper flashing and drip edges so water shedding off a roof or deck does not run down onto siding or masonry below.",
+    "commonScenarios": [
+      "Routing residential eaves trough downspouts onto splash blocks away from a foundation wall where no storm sewer connection exists.",
+      "Installing kick-out flashing where a sloped garage roof meets a stucco or brick house wall.",
+      "Designing a flat roof deck or commercial canopy with drains sized to Section 7.4 to stop standing water."
+    ],
+    "tips": [
+      "Add kick-out flashing at roof-to-wall intersections to steer runoff into the gutter instead of behind cladding.",
+      "Use splash pads or downspout extensions on well-drained soil to prevent erosion near footings.",
+      "Consider snow guards above walkways and entrances on steep metal roofs to reduce sliding snow hazards."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.6.2.3": {
+    "summary": "Solar collector systems are allowed to be installed on top of roofing materials that comply with Table 5.9.1.1.",
+    "details": "This short permission confirms that adding solar photovoltaic (PV) panels or solar thermal collectors above an existing or new roof is permitted under Part 5, provided the underlying roofing materials meet the standards referenced in Table 5.9.1.1. For an Ontario homeowner or small commercial builder installing rooftop solar, the solar array does not replace the roof covering—the roof membrane, shingles, or metal roofing beneath the racking must still conform to Table 5.9.1.1, and all mounting penetrations must maintain the roof's weatherproofing.",
+    "commonScenarios": [
+      "Mounting a grid-tied solar PV racking system over asphalt shingles or standing-seam metal roofing on a Part 5 building.",
+      "Installing solar hot-water collectors above a commercial low-slope membrane roof conforming to Table 5.9.1.1."
+    ],
+    "tips": [
+      "Confirm the underlying roof covering meets Table 5.9.1.1 before mounting solar racking.",
+      "Coordinate solar mounting flashings with the roofing manufacturer so weatherproofing and warranties stay intact."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

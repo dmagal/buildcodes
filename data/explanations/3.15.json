@@ -1,0 +1,100 @@
+{
+  "3.15.1.1": {
+    "summary": "Section 3.15 of the Ontario Building Code governs the erection of all signs, except for the specific exemptions listed in Article 3.15.1.2.",
+    "details": "Article 3.15.1.1 establishes the baseline rule that any new sign erected on or near a building must comply with the structural, material, clearance, and egress-protection standards of Section 3.15 unless specifically exempted under Article 3.15.1.2. For example, an Ontario small business owner mounting a fascia signboard or freestanding pylon sign at a retail plaza must ensure the sign meets Section 3.15 building code rules in addition to any local municipal sign bylaw requirements.",
+    "commonScenarios": [
+      "Installing an illuminated storefront fascia sign on a strip mall unit.",
+      "Erecting a new freestanding commercial pylon sign near a commercial driveway.",
+      "Adding a projecting blade sign above a downtown retail sidewalk."
+    ],
+    "tips": [
+      "Check both Section 3.15 of the OBC and your local Ontario municipality's sign bylaw before fabricating.",
+      "Verify whether your planned sign qualifies for an exemption under Article 3.15.1.2 first."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.15.1.2": {
+    "summary": "Traffic signs, legal notices, window lettering, small directional signs, painted wall signs, and certain municipally approved incidental signs are exempt from Section 3.15.",
+    "details": "Article 3.15.1.2 exempts five specific sign types from Section 3.15 Building Code sign rules: traffic or railroad warning signs and legal notices; display-window signs, lettering painted directly on glass doors or windows, or unattached interior display signs; small public directional signs such as washroom or freight entrance markers; signs painted directly onto a building wall; and incidental signs approved by the municipality. For example, an Ontario café owner painting a logo directly onto a brick wall or applying vinyl hours to the front window does not need to meet Section 3.15 sign construction rules.",
+    "commonScenarios": [
+      "Applying vinyl store hours and business logos directly onto retail window glass.",
+      "Painting a heritage mural or business name directly onto an exterior brick wall.",
+      "Mounting small directional plaques for washrooms or delivery entrances."
+    ],
+    "tips": [
+      "Even when exempt from Section 3.15, confirm local municipal sign bylaws and heritage permits still allow the sign.",
+      "Keep window signs unattached to structural framing if relying on the display-window exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.15.2.1": {
+    "summary": "Changing movable sign parts designed for updates or repainting a sign's display face does not count as an alteration under Section 3.15.",
+    "details": "Under Article 3.15.2.1, routine sign updates—such as swapping interchangeable letter tracks, sliding in new tenant panels designed to be changed, or repainting the display graphics—are not treated as structural or code alterations. For example, an Ontario convenience store owner replacing removable price numerals on an existing marquee or repainting an existing wooden signboard does not trigger new Section 3.15 alteration approvals, provided the sign cabinet and supports are unchanged.",
+    "commonScenarios": [
+      "Updating removable plastic letters on a restaurant or church marquee sign.",
+      "Swapping out a slide-in tenant panel on an existing multi-unit plaza pylon.",
+      "Repainting faded lettering on an existing permitted storefront signboard."
+    ],
+    "tips": [
+      "Avoid modifying the sign's structural frame, mounting brackets, or electrical wiring when updating display panels.",
+      "Confirm with your local building department if changing a static face to an illuminated or digital panel."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.15.3.1": {
+    "summary": "Unless Section 3.15 specifies otherwise, every sign structure must be structurally designed to satisfy Part 4 of the Ontario Building Code.",
+    "details": "Article 3.15.3.1 requires sign frames, foundations, anchorage, and supports to withstand wind, snow, ice, and seismic loads in accordance with Part 4 structural engineering standards. In practice, an Ontario contractor erecting a tall freestanding pylon sign or heavy projecting wall sign will typically need stamped structural drawings from a licensed Ontario engineer (P.Eng.) covering wind uplift, foundation piers, and wall fasteners before the municipality issues a sign permit.",
+    "commonScenarios": [
+      "Pouring concrete footings for a new freestanding commercial plaza sign.",
+      "Anchoring a heavy steel channel-letter raceway onto a masonry facade.",
+      "Designing a roof-mounted or cantilevered blade sign exposed to high wind loads."
+    ],
+    "tips": [
+      "Engage an Ontario structural engineer early for freestanding signs or heavy wall-mounted assemblies.",
+      "Check wind and snow load data for your specific Ontario municipality when sizing anchors and footings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.15.4.1": {
+    "summary": "Plastic sign faces must meet strict burning-rate limits and follow area, height, separation, and flame-spread caps depending on wall combustibility, sprinklers, and exit locations.",
+    "details": "Article 3.15.4.1 limits plastic sign faces to slow-burning plastics (max 65 mm/min [about 2.56 in/min] in 1.5 mm [about 1/16 in] sheets per ASTM D635, or 140 mm/min [about 5.51 in/min] per ASTM D3801, measured per ASTM D374/D374M Method B). On walls requiring noncombustible cladding, contiguous plastic faces cannot exceed 30% of the storey's wall area, 15 m² (about 161 sq ft) in area, or 1 200 mm (about 4 ft) in height, and upper-storey faces need 1 200 mm (about 4 ft) vertical noncombustible separation or a full-width noncombustible canopy projecting at least 900 mm (about 3 ft)—unless mounted on a metal sign box at least 200 mm (about 8 in) deep. Inside corridors or above-grade walkways, plastic signs need metal-encased edges, a flame-spread rating of 250 or less, max 15% wall area, and at least 600 mm (about 2 ft) clearance from ceilings and adjacent tenant lines (area may double and clearances halve if sprinklered); in exits and underground walkways, flame-spread rating cannot exceed 25.",
+    "commonScenarios": [
+      "Installing an illuminated acrylic storefront sign on a multi-storey noncombustible brick commercial building.",
+      "Mounting a metal-edged directory sign inside a sprinklered indoor mall corridor.",
+      "Placing directional signage inside a commercial building stairwell or underground walkway."
+    ],
+    "tips": [
+      "Mount exterior plastic faces on a metal sign box at least 200 mm (8 in) deep to bypass exterior area and height caps.",
+      "Verify ASTM D635/D3801 burning-rate and flame-spread data sheets from your plastic supplier before ordering."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.15.5.1": {
+    "summary": "Signs must never block windows or openings required for light and ventilation, required exits or paths of travel, or required firefighting access openings.",
+    "details": "Article 3.15.5.1 prohibits placing any sign where it interferes with life-safety openings or building ventilation. Specifically, a sign cannot cover operable windows needed for natural light or air, block doors or corridors forming a required means of egress, or obstruct firefighting access panels required under Sentence 3.2.5.3.(2). For example, an Ontario shopkeeper renovating a storefront cannot mount a large fascia signboard across second-storey fire-department access windows or hang a banner across a rear exit door.",
+    "commonScenarios": [
+      "Mounting a wide storefront fascia sign that partially covers second-floor windows.",
+      "Hanging an interior promotional sign near a retail exit door or corridor.",
+      "Installing window graphics over an upper-storey firefighting access panel."
+    ],
+    "tips": [
+      "Map all exit doors, operable ventilation windows, and fire-access panels before finalizing sign dimensions.",
+      "Confirm with your designer that brackets and electrical raceways stay clear of Sentence 3.2.5.3.(2) access openings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.15.5.2": {
+    "summary": "Exterior signs must maintain at least 2 400 mm clearance above sidewalks, stay clear of vehicle lanes unless 4.25 m high, and keep safe clearance from overhead power lines.",
+    "details": "Article 3.15.5.2 sets strict physical clearances for exterior signs so pedestrians, trucks, and electrical lines stay safe. Any sign overhanging a sidewalk or pedestrian walkway needs at least 2 400 mm (about 7 ft 10.5 in) vertical clearance from the pavement to the sign bottom. No sign face may sit within 600 mm (about 2 ft) horizontally of a private driveway, roadway, or parking area unless its underside is at least 4.25 m (about 13 ft 11 in) above grade—though if vehicle heights are permanently restricted on-site, clearance may match that posted height limit. All signs must also meet Article 3.1.20.1 clearances from above-ground electrical conductors. For example, an Ontario plaza owner adding a projecting corner sign over a walkway and delivery lane must hang it at least 2 400 mm (7.9 ft) over the walk and either keep it 600 mm (2 ft) back from the curb or raise it to 4.25 m (13.9 ft).",
+    "commonScenarios": [
+      "Hanging a projecting blade sign over a municipal sidewalk or storefront walkway.",
+      "Placing a pylon or monument sign beside a commercial plaza driveway or parking stall.",
+      "Erecting a tall roadside sign near overhead hydro distribution lines."
+    ],
+    "tips": [
+      "Measure from the highest point of the sidewalk or driveway grade to the lowest bracket or trim on the sign.",
+      "Contact the local Ontario hydro utility early if your sign sits anywhere near overhead power lines."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

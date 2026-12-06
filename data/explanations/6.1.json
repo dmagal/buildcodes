@@ -1,0 +1,45 @@
+{
+  "6.1.1.1": {
+    "summary": "Defines Part 6's scope by referencing Division A Subsection 1.3.3 and requires alterations, repairs, or component replacements that change an existing HVAC system's method of operation, capacity, or safety to conform to the Code.",
+    "details": "Part 6 governs heating, ventilating, and air-conditioning (HVAC) systems within the building scope set out in Division A, Subsection 1.3.3. Sentence (2) establishes a critical rule for renovations to existing buildings: whenever an existing HVAC system's method of operation is altered, any repairs or component replacements that change the system's heating/cooling capacity or affect its extent of safety must comply with the current Ontario Building Code. Routine like-for-like maintenance that keeps the same operation, capacity, and safety level does not trigger full upgrades, whereas changing how the system runs or upsizing equipment does. For example, if an Ontario commercial building owner replaces an older rooftop unit with a higher-capacity unit or reconfigures ventilation controls, the affected components and safety controls must meet current Part 6 standards.",
+    "commonScenarios": [
+      "Determining whether a building project falls under Part 6 HVAC rules via Division A Subsection 1.3.3.",
+      "Replacing an aging commercial furnace, boiler, or rooftop unit with equipment of a different capacity.",
+      "Altering dampers, controls, or operating sequences in an existing building's ventilation system."
+    ],
+    "tips": [
+      "Check Division A Subsection 1.3.3 first to confirm whether Part 6 or Part 9 HVAC rules govern your building.",
+      "Do not assume existing-building HVAC replacements are grandfathered if capacity, operation, or safety changes.",
+      "Obtain a mechanical permit before modifying HVAC system capacity or safety controls."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.1.1.2": {
+    "summary": "States that Part 6 applies to all systems and equipment used for heating, ventilating, and air-conditioning (HVAC) services.",
+    "details": "This application provision clarifies that every system and piece of equipment providing heating, ventilating, or air-conditioning services—within the building scope of Part 6—is governed by Part 6 requirements. It encompasses the full mechanical installation, including heat-producing appliances, cooling equipment, ventilation fans, makeup-air units, ductwork, piping, and associated controls, rather than only major primary equipment. For example, when an Ontario mechanical contractor installs a new rooftop unit, exhaust fans, and distribution ductwork for a retail fit-out in a building covered by Part 6, both the equipment and all connected HVAC distribution components must comply with Part 6 rules.",
+    "commonScenarios": [
+      "Installing new heating, cooling, or ventilation equipment during a commercial tenant fit-out.",
+      "Adding exhaust or makeup-air systems for a restaurant, shop, or workshop under Part 6.",
+      "Integrating new heat pumps or hydronic heating equipment into an existing building's mechanical system."
+    ],
+    "tips": [
+      "Apply Part 6 rules to both primary HVAC equipment and connected ductwork, piping, and ventilation fans.",
+      "Coordinate equipment schedules and ventilation layouts early for building permit mechanical review."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.1.2.1": {
+    "summary": "Directs readers to Article 1.4.1.2 of Division A for the official legal definitions of any words printed in italics throughout Part 6.",
+    "details": "Throughout the Ontario Building Code, italicized words carry specific legal meanings rather than ordinary dictionary or informal trade definitions. Article 6.1.2.1 tells designers, contractors, and inspectors to look up every italicized term used in Part 6 inside Division A, Article 1.4.1.2. Relying on casual job-site meanings for italicized terms—such as building classifications, occupancy types, or mechanical terms—can lead to applying the wrong Part 6 clearance, duct, or safety rule. For example, before an Ontario HVAC designer or contractor interprets a Part 6 provision containing an italicized term, checking the exact definition in Division A Article 1.4.1.2 ensures the design matches what the municipal building inspector will enforce.",
+    "commonScenarios": [
+      "Checking the exact legal meaning of an italicized mechanical or building term while reading Part 6.",
+      "Resolving a disagreement during permit review over how a Part 6 HVAC rule applies to a specific component.",
+      "Training apprentices or estimators to verify italicized terms in Division A before pricing mechanical work."
+    ],
+    "tips": [
+      "Watch for italicized words in every Part 6 sentence and verify them in Division A Article 1.4.1.2.",
+      "Never assume everyday trade slang matches a defined term in the Ontario Building Code."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

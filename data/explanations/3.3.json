@@ -1,0 +1,1034 @@
+{
+  "3.3.1.1": {
+    "summary": "Most suites must be separated from adjoining suites by a 1-hour fire separation, though 45 minutes is allowed in lower-rated buildings and sprinklered office/retail suites may be exempt.",
+    "details": "To slow fire spread between tenants or units, each suite—other than business and personal services (Group D) occupancies—must be separated from neighbouring suites by a fire separation rated at least 1 h (60 minutes). That rating may drop to 45 min if Subsection 3.2.2. allows less than a 1 h fire-resistance rating for the floor assembly above (or the floor below if there is no floor above). Additionally, in a building sprinklered throughout and served by open public corridors meeting Clause 3.3.1.4.(4)(b), no fire separation is needed between suites of business and personal services, mercantile retail, or seat-free fast food vending operations. For instance, an unsprinklered Ontario mixed-use building needs 1-hour (or qualifying 45-minute) walls between retail and residential suites, while a sprinklered mall food-court kiosk next to retail shops may need none.",
+    "commonScenarios": [
+      "Demising tenant units in an Ontario retail strip plaza or mixed-use building with residential apartments above shops.",
+      "Configuring open-front retail shops and takeout food kiosks along a sprinklered mall concourse."
+    ],
+    "tips": [
+      "Check Subsection 3.2.2. floor ratings before designing a 45-minute demising wall instead of a 1-hour wall.",
+      "Remember that Group D office suites are generally exempt from suite-to-suite fire separations unless another Code rule applies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.2": {
+    "summary": "Hazardous substances must follow the Ontario Fire Code, non-dwelling grease-producing cooking ventilation must meet specific OBC articles, and fuel-fired appliances are banned from exit-access corridors.",
+    "details": "This article controls three distinct hazards inside floor areas. First, except as covered by Subsections 3.3.5. and 3.3.6., storing, handling, or using hazardous substances must comply with the Ontario Fire Code under the Fire Protection and Prevention Act, 1997 (or the National Fire Code of Canada where provincial regulations do not apply). Second, exhaust and ventilation systems for commercial or non-dwelling cooking equipment that produces grease-laden vapours must conform to Articles 3.6.3.5., 6.3.1.6., and 6.9.1.3. Third, no fuel-fired appliance may ever be installed in a corridor serving as an access to exit. For example, an Ontario restaurant tenant cannot put a gas-fired unit heater in a rear exit corridor and must design its fryer hood to commercial grease-exhaust standards.",
+    "commonScenarios": [
+      "Installing commercial fryers, griddles, or charbroilers in an Ontario restaurant or community hall kitchen.",
+      "Locating natural gas or propane furnaces, water heaters, or makeup-air units near shared commercial hallways."
+    ],
+    "tips": [
+      "Place all gas- or oil-fired mechanical equipment inside dedicated service rooms, never inside an access-to-exit corridor.",
+      "Verify commercial kitchen hood ductwork and fire suppression designs against Articles 3.6.3.5., 6.3.1.6., and 6.9.1.3."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.3": {
+    "summary": "Floor areas, occupied roofs, terraces, rooftop enclosures, and large service spaces must provide compliant access to exits, with two exits required past specific size or occupant limits.",
+    "details": "Article 3.3.1.3. sets core egress rules across floor areas, roofs, and service spaces. Every occupied roof, podium, terrace, platform, or contained open space needs means of egress, and a roof with an occupant load over 60 requires at least two separate paths to Section 3.4. exit stairs. Rooftop enclosures must reach an exit at roof level or one storey below, and need at least 2 means of egress if larger than 200 m² (about 2,153 sq ft). Service spaces under Sentence 3.2.1.1.(8) also need two egress points if over 200 m² (about 2,153 sq ft) or if travel distance exceeds 25 m (about 82 ft). In multi-suite floors, suites generally open to an exterior exit, public corridor, or exterior passageway where occupants can travel in opposite directions to two separate exits; maintenance-only roof or below-ground service access may use stairs or fixed ladders. For example, an Ontario condo rooftop patio for 80 guests needs two separate stair exits.",
+    "commonScenarios": [
+      "Designing a rooftop amenity patio or mechanical penthouse on a new Ontario mid-rise building.",
+      "Laying out a multi-tenant office floor where suite doors open onto a shared public corridor."
+    ],
+    "tips": [
+      "Check rooftop enclosure area and patio occupant load early so a second exit stair can be framed into the roof plan.",
+      "Ensure suite doors in multi-suite floors allow two-way travel to separate exits unless a single-exit exception applies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.4": {
+    "summary": "Public corridors generally require a 45-minute fire separation from the rest of the storey, though sprinklered buildings qualify for reduced ratings or no separation under specific limits.",
+    "details": "Except where waived or modified, every public corridor must be separated from the rest of the storey by a fire separation having at least a 45-minute fire-resistance rating. If the storey is sprinklered throughout, no fire-resistance rating is required for that separation—provided the corridor does not serve a care, care and treatment, detention, or residential occupancy. Furthermore, in a sprinklered floor area, no fire separation at all is needed between a public corridor and the rest of the storey (with exceptions for care/residential rules) if travel distance from any point to an exit is 45 m (about 148 ft) or less, or if the corridor meets the wide open-corridor rules in Sentence 3.3.1.9.(4) and Clause 3.4.2.5.(1)(d). Washroom spaces required by Subsection 3.7.4. may also open to the corridor if the combined washroom-and-corridor zone maintains the required separation from the rest of the floor.",
+    "commonScenarios": [
+      "Building an unsprinklered two-storey Ontario office or retail building with a central shared public hallway.",
+      "Designing an open-concept sprinklered office floor where tenants want glazed or open fronts onto the corridor."
+    ],
+    "tips": [
+      "In sprinklered residential, care, or detention buildings, still provide the required fire-resistance rating on public corridor walls.",
+      "Verify that maximum exit travel stays within 45 m (about 148 ft) before omitting corridor separations on a sprinklered floor."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.5": {
+    "summary": "Rooms and suites (except dwelling units) need at least two well-separated egress doorways once they exceed specific area, travel distance, occupant load, or hazard thresholds.",
+    "details": "Except for individual dwelling units, a room or suite must have at least 2 egress doorways—spaced at least one-third of its maximum diagonal dimension apart along the shortest smoke path—if its occupant load exceeds 60, if it is a high-hazard industrial or hazardous room over 15 m² (about 161 sq ft), or if it is a hazardous school classroom over 100 m² (about 1,076 sq ft). In unsprinklered floor areas, Table 3.3.1.5.-A caps single-doorway rooms or suites in Groups A, C, D, E, F2, and F3 at 100 m² (about 1,076 sq ft) area and 15 m (about 49 ft) travel distance. In sprinklered floor areas (non-high-hazard), Table 3.3.1.5.-B raises the area cap to 150 m² (about 1,615 sq ft) across Groups A, B1, B2/B3, C, D, E, F2, and F3, with a 25 m (about 82 ft) travel limit. Hotel assembly rooms need 3 doors over 600 occupants and 4 doors over 1,000 occupants. For example, an unsprinklered 120 m² (about 1,292 sq ft) Ontario retail shop needs two separate egress doors.",
+    "commonScenarios": [
+      "Fitting out an Ontario retail store, office suite, or restaurant dining room over 100 m² (about 1,076 sq ft) in an unsprinklered plaza.",
+      "Laying out a banquet hall inside an Ontario hotel serving more than 600 or 1,000 guests."
+    ],
+    "tips": [
+      "Measure door spacing along the shortest path smoke could travel, ensuring at least one-third of the room's diagonal.",
+      "Check both area and travel distance limits in Table 3.3.1.5.-A or -B—exceeding either one triggers a second door."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.6": {
+    "summary": "When a room or suite requires more than one egress doorway under Article 3.3.1.5., internal travel distance to the nearest door cannot exceed Section 3.4. exit travel limits.",
+    "details": "Once a room or suite triggers two or more egress doorways under Article 3.3.1.5., you cannot place the doors so far from the back corners that occupants face an overly long walk to safety. Article 3.3.1.6. requires that the travel distance from any point inside that room or suite to the nearest egress doorway must not exceed the maximum exit travel distances set out in Clauses 3.4.2.5.(1)(a), (b), (c), and (f) for that building's occupancy group and sprinkler protection. For example, in a large Ontario grocery store, warehouse, or open-plan office suite with multiple egress doors, the designer must trace the actual walking path around shelving or workstations to confirm the distance to the closest egress doorway stays within the applicable Clause 3.4.2.5.(1) limit.",
+    "commonScenarios": [
+      "Arranging racking aisles in a large Ontario retail store or warehouse suite that has two or more egress doors.",
+      "Planning cubicle and partition layouts in a multi-exit open-plan commercial office suite."
+    ],
+    "tips": [
+      "Measure travel distance along the actual unobstructed walking path around furniture or shelving, not as a straight line.",
+      "Cross-check Clauses 3.4.2.5.(1)(a), (b), (c), and (f) early before finalizing partition and racking layouts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.7": {
+    "summary": "Upper or basement floors with barrier-free access must have a fire-protected elevator or fire-separated refuge zones, unless the building is fully sprinklered or residential suites have qualifying balconies.",
+    "details": "Every floor area above or below the first storey with a barrier-free path of travel must protect people with disabilities during a fire unless the building is sprinklered throughout. Where unsprinklered, the floor must either be served by a fire- and smoke-protected elevator (meeting Article 3.2.6.5. rules, including limiting contaminated air in the hoistway to 1% by volume for 2 h in buildings over 3 storeys using the SB-1 2.5% January design temperature) or be split into at least two refuge zones by 1-hour fire separations (45 min where Subsection 3.2.2. allows lower floor ratings) with barrier-free exit access. In residential buildings, suites on non-entrance storeys are exempt if each suite has a balcony at least 1.5 m (about 4 ft 11 in) deep, providing 0.5 m² (about 5.4 sq ft) per occupant, with an 800 mm (about 31.5 in) clear door and thresholds no higher than 13 mm (about 1/2 in).",
+    "commonScenarios": [
+      "Designing an unsprinklered two-storey Ontario office or clinic with an accessible second floor.",
+      "Adding compliant refuge balconies to an unsprinklered low-rise Ontario apartment building with elevator access."
+    ],
+    "tips": [
+      "Full building sprinklering waives these refuge-zone, protected-elevator, and refuge-balcony requirements.",
+      "Where using residential refuge balconies, verify the 1.5 m (about 4 ft 11 in) clear depth and 13 mm (about 1/2 in) max threshold projection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.8": {
+    "summary": "Access-to-exit headroom must match exit stair clearances (except in storage garages), and wall-mounted objects below 1,980 mm (about 6 ft 6 in) cannot protrude more than 100 mm (about 4 in) unless near the floor.",
+    "details": "To prevent head injuries and protect people with vision loss, Article 3.3.1.8. regulates overhead clearances and wall projections along paths of travel. Except inside storage garage floor areas, minimum headroom in every access to exit must meet the Article 3.4.3.4. exit headroom rules. In addition, outside of dwelling units and service rooms, any building element mounted within 1,980 mm (about 6 ft 6 in) of the floor cannot project horizontally more than 100 mm (about 4 in) into a path of travel in a hazardous way—unless its underside sits less than 680 mm (about 26.8 in) above the floor where it is cane-detectable. For example, in an Ontario medical clinic or school corridor, wall-mounted fire extinguisher cabinets, drinking fountains, or display cases above 680 mm (about 26.8 in) must be recessed so they protrude no more than 100 mm (about 4 in).",
+    "commonScenarios": [
+      "Mounting drinking fountains, AED cabinets, wall sconces, or fire alarm bells in an Ontario public hallway.",
+      "Installing under-stair soffits or low-hanging ductwork along a commercial corridor."
+    ],
+    "tips": [
+      "Recess wall-mounted fixtures into stud bays so projections between 680 mm (about 26.8 in) and 1,980 mm (about 6 ft 6 in) stay within 100 mm (about 4 in).",
+      "Keep low-mounted planters or wings under 680 mm (about 26.8 in) off the floor if an upper object projects farther."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.9": {
+    "summary": "Public and classroom corridors must be at least 1,100 mm (about 43.3 in) wide unobstructed, and dead-end corridors are restricted or banned depending on occupancy.",
+    "details": "Every public corridor, classroom corridor, and non-patient/non-resident corridor in Group B, Division 2 or 3 occupancies must have an unobstructed width of at least 1,100 mm (about 43.3 in), and any occupancy placed inside a corridor cannot reduce that minimum width. In open-corridor malls conforming to Clause 3.4.2.5.(1)(d), an unobstructed 3 m (about 9 ft 10 in) walkway must remain parallel to all fronting suites, and corridor occupancies cannot cover more than 15% of the corridor area. Dead-end corridors are prohibited in assembly (Group A) and high-hazard industrial (Group F, Div 1) buildings unless rooms have a second door bypassing the dead end. Residential (Group C) dead-end public corridors are capped at 6 m (about 19 ft 8 in) with no doors to fuel-fired or hazardous rooms, while Group D, E, and F2/F3 dead ends are capped at 9 m (about 29 ft 6 in) for up to 30 occupants with self-closing doors (unless a second exit door bypasses them).",
+    "commonScenarios": [
+      "Laying out tenant hallways in a new Ontario office, retail, or multi-unit residential building.",
+      "Placing café seating or kiosks inside an enclosed Ontario shopping mall concourse."
+    ],
+    "tips": [
+      "Measure the 1,100 mm (about 43.3 in) minimum width clear of column wraps, radiators, and open door swings where restricted.",
+      "Keep Group C residential dead-end hallways within 6 m (about 19 ft 8 in) and Group D/E dead-ends within 9 m (about 29 ft 6 in)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.10": {
+    "summary": "Where not otherwise specified in OBC Section 3.3., aisles within floor areas must comply with the Ontario Fire Code.",
+    "details": "While OBC Section 3.3. sets specific aisle rules for places like assembly seating in Subsection 3.3.2., many commercial, mercantile, and industrial floor areas—such as retail display floors, warehouses, and workshops—are not given detailed aisle dimensions directly in the Building Code. Article 3.3.1.10. bridges this gap by requiring all other aisles to conform to the Fire Code made under Ontario's Fire Protection and Prevention Act, 1997. For example, an Ontario hardware store or warehouse owner setting up merchandise shelving or pallet racking must ensure aisle widths, straightness, and clear access to exits satisfy both OBC Section 3.3. (where applicable) and ongoing Ontario Fire Code requirements.",
+    "commonScenarios": [
+      "Configuring merchandise shelving aisles in an Ontario retail store or showroom.",
+      "Laying out storage racking and work aisles in a commercial warehouse or manufacturing floor."
+    ],
+    "tips": [
+      "Check both OBC Subsection 3.3.2. (for seating) and the Ontario Fire Code before finalizing shelving or fixture plans.",
+      "Keep aisles completely free of temporary stock pallets or display bins so fire inspection compliance is maintained."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.11": {
+    "summary": "Doors opening into access-to-exit corridors must swing on a vertical axis, and must swing in the direction of exit travel when serving over 60 people or high-hazard spaces.",
+    "details": "To prevent doors from jamming or blocking evacuating crowds, any door opening into an access-to-exit corridor from a suite or standalone room must swing on a vertical axis (side-hinged), except for individual self-storage units up to 28 m² (about 301 sq ft) in area. Furthermore, doors from a room or suite—or doors dividing a corridor outside a suite—must swing in the direction of exit travel if the space serves an occupant load over 60, a high-hazard industrial occupancy, or a hazardous school classroom (plus Group B, Division 2 or 3 occupancies and retirement homes for corridor-dividing doors). Where a pair of cross-corridor doors serves exit travel in both directions, the two leaves must swing in opposite directions so the right-hand door always swings with the direction of travel. For instance, an Ontario banquet room for 80 people must have out-swinging exit-access doors.",
+    "commonScenarios": [
+      "Selecting hardware and swing direction for an Ontario restaurant or assembly hall holding more than 60 people.",
+      "Installing roll-up doors on 20 m² (about 215 sq ft) lockers inside an Ontario self-storage facility."
+    ],
+    "tips": [
+      "Verify room occupant load early: crossing 60 persons switches suite doors from inward-swinging to outward-swinging.",
+      "In double-leaf cross-corridor fire doors, specify opposite-swinging leaves so the right-hand leaf opens in the travel direction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.12": {
+    "summary": "Sliding doors on access-to-exit paths must swing outward on a vertical axis when pushed and carry a swinging-door decal, with narrow exceptions for detention/impeded egress or redundant retail partitions.",
+    "details": "Standard sliding doors can trap people during an emergency push toward an exit. Therefore, except for small self-storage units under Sentence 3.3.1.11.(5) and Group B, Division 1 or impeded-egress zones, any sliding door used in an Article 3.3.1.11. exit-access location must be a breakaway model that swings on a vertical axis in the direction of exit travel when pressure is applied, and must display a label or decal identifying it as a swinging door. In addition, movable storefront partitions separating a public corridor from a Group D office or Group E retail suite are exempt from these swinging requirements so long as they are not located in the only means of egress. For example, an automatic bi-parting sliding glass door at an Ontario grocery store or office lobby must include breakout panels and a visible swinging-door sticker.",
+    "commonScenarios": [
+      "Installing automatic sliding glass doors at the main entrance/exit path of an Ontario supermarket or office building.",
+      "Using folding or sliding storefront security grilles in an enclosed Ontario shopping mall."
+    ],
+    "tips": [
+      "Specify emergency breakaway hardware and confirm the swinging-door decal is applied before final inspection.",
+      "If using a non-swinging folding storefront grille, verify that the suite has another compliant exit route."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.13": {
+    "summary": "Access-to-exit doors need an 850 mm (about 33.5 in) clear opening, thresholds no higher than 13 mm (about 1/2 in), no steps, and single-hand single-motion hardware reachable without keys.",
+    "details": "Unless modified by healthcare, residential, or barrier-free articles, doors along a public corridor or suite access to exit must provide at least an 850 mm (about 33.5 in) clear opening on a single leaf (or on the active leaf of double doors), cannot open onto a step, and cannot have a threshold more than 13 mm (about 1/2 in) high (except for spill containment or non-refuge exterior balconies). Occupants heading toward an exit must be able to open the door with one hand and one releasing motion without keys or special knowledge—except residential units (not retirement homes) may have an extra keyless inside lock, and secure/impeded areas or qualifying electromagnetic locks under Sentence 3.4.6.16.(5) follow strict release and emergency-power rules (prohibited in schools, Group F1, and certain assembly panic-hardware doors, with a gaming-premise provision). Sentence (5) states door release hardware must be installed at \"not more than 900 mm and 1 100 mm\" (900 mm to 1,100 mm, about 35.4 in to 43.3 in) above the finished floor.",
+    "commonScenarios": [
+      "Specifying commercial suite entry doors, lever handles, and thresholds in a new Ontario office or condo building.",
+      "Adding electromagnetic access-control locks on exit-access doors in an Ontario commercial building."
+    ],
+    "tips": [
+      "Use at least a 915 mm (36 in) door slab so the clear opening still measures 850 mm (about 33.5 in) past stops and hardware.",
+      "Mount levers and panic bars within the 900 mm to 1,100 mm (about 35.4 in to 43.3 in) zone and avoid key-operated deadbolts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.14": {
+    "summary": "Non-exit ramps and stairways inside floor areas must still meet Section 3.4. exit stair and ramp safety standards, except occasional-use equipment-servicing stairs in service or industrial spaces.",
+    "details": "Even when an interior stair or ramp is not counted as a required exit—such as a convenience stair linking two levels of a large store or an access ramp inside a lobby—it still poses the same fall and evacuation risks as an exit stair. Except as adjusted by Article 3.3.4.7. and Subsection 3.3.2., Article 3.3.1.14. requires non-exit ramps and stairways to comply with the exit requirements in Sentence 3.4.3.2.(8) (minimum width), Article 3.4.3.4. (headroom), and Articles 3.4.6.1. to 3.4.6.9. (slip resistance, landings, curved stairs, risers/treads, handrails, guards, and ramp slopes). The only exception here is for ramps or stairs in service rooms, service spaces, or industrial occupancies used only occasionally to service equipment and machinery, provided they do not serve as exits. For example, a feature stair inside a two-storey Ontario retail flagship must meet commercial exit tread, riser, handrail, and guard rules.",
+    "commonScenarios": [
+      "Designing an open architectural feature stair connecting two floors inside an Ontario office or retail suite.",
+      "Installing an occasional-use steel catwalk stair to reach rooftop or mezzanine HVAC equipment in a plant."
+    ],
+    "tips": [
+      "Never assume an interior 'convenience stair' can use residential Part 9 tread/riser dimensions inside a Part 3 building.",
+      "Verify headroom, tactile indicators/slip resistance, handrails, and guards against Articles 3.4.3.4. and 3.4.6.1.–3.4.6.9."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.15": {
+    "summary": "Any exterior passageway leading to a required exit must meet all Section 3.4. requirements for exterior exit passageways.",
+    "details": "Open-air walkways and balconies are commonly used on the outside of motels, apartment buildings, and strip plazas to connect suite doors to exit stairs. Under Article 3.3.1.15., any exterior passageway that leads to a required exit is held to the full Section 3.4. standards governing exterior exit passageways—covering structural design, minimum clear width, guards, non-slip/drained walking surfaces, and fire-exposure protection from adjacent building openings. For example, if a two-storey Ontario motel or commercial plaza uses an outdoor second-floor walkway along suite fronts to reach exterior stairs at each end, the walkway and the windows or doors opening onto it must satisfy the Section 3.4. exterior exit passageway provisions.",
+    "commonScenarios": [
+      "Designing a second-storey exterior breezeway serving motel rooms or small commercial suites in Ontario.",
+      "Connecting a suite's rear exit-access door via an outdoor balcony walkway to an exterior exit stair."
+    ],
+    "tips": [
+      "Review Section 3.4. exterior exit passageway fire-separation and opening-protection rules before placing windows along the walkway.",
+      "Ensure outdoor walkways are designed for winter slip resistance, drainage, and compliant guard heights."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.16": {
+    "summary": "Curved stair flights with tapered treads are only allowed where the stair is not a required exit, and all tapered treads must meet minimum run, riser, and consistency rules.",
+    "details": "Stair flights must be either straight or curved. Curved flights with tapered treads are prohibited in required exits, and when used in non-exit stairs they must have a minimum run of 150 mm (about 6 in) at the narrow end, a run of at least 280 mm (11 in) measured 300 mm (about 12 in) from the handrail centre line at the narrow end, and risers conforming to Sentence 3.4.6.8.(2). Every tapered tread in the flight must turn in the same direction and keep a consistent angle, uniform rise, and uniform run within Article 3.4.6.8. tolerances. For example, a builder installing a curved feature staircase between two office floors cannot taper treads tighter than 150 mm (6 in) at the inside edge or reverse the curve mid-flight.",
+    "commonScenarios": [
+      "Designing a curved monumental lobby stair connecting two floors of a commercial building.",
+      "Checking whether a curved stair can count as one of the building's required fire exits."
+    ],
+    "tips": [
+      "Measure the 280 mm (11 in) walk-line run exactly 300 mm (12 in) from the inner handrail centre line.",
+      "Use straight flights for all required exits since tapered treads are not allowed in exit stairs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.17": {
+    "summary": "Corridors, doorways, ramps, and stairs in an access to exit must be wide enough for the occupant load they serve, with wider allowances for steeper ramps and healthcare spaces.",
+    "details": "Access-to-exit widths depend on the occupant load of the floor area served. Doorways, corridors, and ramps sloped 1 in 8 or flatter require at least 6.1 mm (about 1/4 in) of width per person, while ramps steeper than 1 in 8 require 9.2 mm (about 3/8 in) per person. In Group B, Division 2 or 3 care or treatment occupancies used by patients or residents, corridors, doorways, and ramps must provide at least 18.4 mm (about 3/4 in) per person. Stairs in an access to exit follow Sentences 3.4.3.2.(1) to (3), and an unsprinklered dance hall or licensed beverage establishment holding over 250 people needs a principal-entrance access to exit at least half the total required exit width. For example, a 200-person office corridor needs at least 1,220 mm (48 in) of width at 6.1 mm (1/4 in) per person.",
+    "commonScenarios": [
+      "Calculating minimum corridor and doorway widths for an office floor, restaurant, or banquet hall.",
+      "Sizing patient-corridor doors and ramps in a long-term care home or hospital."
+    ],
+    "tips": [
+      "Verify whether the building is sprinklered when sizing the main entrance of a large bar or dance hall.",
+      "Check minimum clear width rules too, because occupant-load math alone can fall below code minimums."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.18": {
+    "summary": "Guards at least 1,070 mm (42 in) high are required at raised edges, occupied roofs, smoke shaft openings, and roof skylights to prevent falls.",
+    "details": "Except for stages, loading docks, repair garage floor pits, and maintenance-only areas, a guard at least 1,070 mm (42 in) high is required around accessible roofs, smoke shaft openings lower than 1,070 mm (42 in), accessible roof skylights (unless structurally load-rated or covered by a screen with max 100 mm / 4 in openings holding 1.3 kN / 292 lb without breaking the glass), and any drop greater than 600 mm (about 24 in) or adjacent slope steeper than 1 in 2 within 1.2 m (about 4 ft). Required guard openings must block a 100 mm (about 4 in) sphere—or 200 mm (about 8 in) in industrial occupancies—and avoid climbable elements between 140 mm (5.5 in) and 900 mm (35.4 in) high. For example, a commercial rooftop patio needs 1,070 mm (42 in) non-climbable guards around its perimeter and any unprotected skylights.",
+    "commonScenarios": [
+      "Installing perimeter railings on a commercial mezzanine, exterior ramp, or rooftop amenity terrace.",
+      "Protecting a skylight located within an occupied rooftop patio area."
+    ],
+    "tips": [
+      "Avoid horizontal rails or footholds between 140 mm (5.5 in) and 900 mm (35.4 in) above the deck.",
+      "Check if a decorative non-required guard still must meet the 100 mm (4 in) or over-200 mm (8 in) opening rule."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.19": {
+    "summary": "Tactile attention indicators must be installed at the top of unenclosed stair flights and at unguarded drop-off edges taller than 300 mm (12 in).",
+    "details": "To warn people with visual impairments of sudden level changes, tactile attention indicators conforming to Article 3.8.3.18. are required at the top landing of unenclosed stair flights and along any drop-off edge exceeding 300 mm (about 12 in) in elevation change that has no guard. This requirement does not apply inside dwelling units, on stairs or drop-offs serving no more than two dwelling units, or in service spaces, bleachers covered by Subsection 3.3.2., stages, loading docks, and industrial occupancies. For example, an open lobby stair in a municipal community centre or an unguarded 450 mm (18 in) sunken plaza step outside an office building requires compliant tactile warning strips along the top edge.",
+    "commonScenarios": [
+      "Adding truncated-dome tactile strips at the top of an open feature stair in a retail or office lobby.",
+      "Marking an unguarded raised seating platform or sunken walkway deeper than 300 mm (12 in)."
+    ],
+    "tips": [
+      "Confirm tactile strips meet Article 3.8.3.18. depth, spacing, and visual contrast rules before ordering.",
+      "Remember that enclosed exit stairwells and stairs serving one or two homes are exempt from this clause."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.20": {
+    "summary": "Glass doors, wide transparent sidelights, and low public-area windows must use safety glazing, clear visual markings, or protective barriers so people do not walk through or fall out.",
+    "details": "Except inside dwelling units, glass doors need visually contrasting hardware or bars, and fully glazed doors plus transparent sidelights or panels wider than 300 mm (about 12 in) must carry markings per Sentence 3.8.3.3.(15). Glass doors must use laminated or tempered safety glazing (CAN/CGSB-12.1) or wired safety glass (CAN/CGSB-12.11-M), while vision panels, sidelights, and dwelling-area glass must meet Sentences 3.8.3.3.(14) and Article 9.6.1.4. Transparent panels in an access to exit that look like doors need barriers or railings (unless they are open sliding partitions during business hours with markings). In residential buildings above the second storey, public-area windows extending below 1,000 mm (about 39.4 in) need a barrier to 1,070 mm (42 in) or non-openable glazing built to balcony guard loads.",
+    "commonScenarios": [
+      "Specifying frameless glass storefront doors and full-height sidelights along an office corridor.",
+      "Designing floor-to-ceiling hallway windows on the fourth floor of an apartment building."
+    ],
+    "tips": [
+      "Include contrasting decals or transom bars on all sidelights wider than 300 mm (12 in) so they stay visible.",
+      "Above the second floor in residential lobbies or hallways, guard low windows to 1,070 mm (42 in) or make them load-rated fixed glass."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.21": {
+    "summary": "Spaces with fire- or explosion-prone dusts, fumes, or vapours require Part 6 exhaust ventilation, continuous fire-rated duct enclosures for lab enclosures, and explosion venting where applicable.",
+    "details": "Any building area where dust, fumes, gases, vapours, or contaminants could create a fire or explosion hazard must have a Part 6 exhaust ventilation system. When exhaust ducts from power-ventilated laboratory enclosures penetrate a rated fire separation, the ducts must be continuously enclosed from the first penetrated fire separation through any others and concealed spaces straight outdoors—maintaining the highest penetrated fire-resistance rating—and are exempt from fire, smoke, and combination dampers under Article 3.1.8.7. If the building's principal use creates an explosion hazard, explosion relief vents or protective measures conforming to Subsection 6.3.1. and Article 6.9.1.2. are required. For example, a university chemistry lab running fume-hood ducts across two fire-rated floors uses a continuous 2-hour shaft enclosure instead of fire dampers.",
+    "commonScenarios": [
+      "Routing fume-hood exhaust ducts from a commercial or school laboratory through fire-rated floors.",
+      "Designing ventilation and explosion relief panels for a grain-handling or chemical storage facility."
+    ],
+    "tips": [
+      "Do not install fire dampers in lab fume-hood exhaust ducts; enclose the duct to the outdoors instead.",
+      "Coordinate Part 3 fire-separation ratings early with Part 6 mechanical engineers on hazardous rooms."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.22": {
+    "summary": "Janitors' supply rooms must be enclosed in a 1-hour (or permitted 45-minute) fire separation unless the floor area is sprinklered throughout.",
+    "details": "A room or space storing janitorial supplies must be separated from the rest of the building by a fire separation with at least a 1-hour fire-resistance rating. That rating may drop to 45 minutes if Subsection 3.2.2. permits less than a 1-hour rating for the floor assembly above the room (or the floor below if there is no floor above). If the entire floor area containing the janitor's room is sprinklered throughout, no fire-resistance rating is required for the room's separation. For example, in an unsprinklered two-storey community building with 45-minute floor assemblies, a basement janitor's closet needs 45-minute drywall and a rated door, whereas in a sprinklered office building standard partitions suffice.",
+    "commonScenarios": [
+      "Adding a custodial supply closet in an unsprinklered retail plaza or small office building.",
+      "Checking whether a janitor's room in a fully sprinklered condo building needs a rated door."
+    ],
+    "tips": [
+      "Confirm whether the entire floor area—not just inside the closet—is sprinklered before omitting the fire rating.",
+      "Remember that rated fire separations also require appropriately rated self-closing doors and firestopping."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.23": {
+    "summary": "Shared laundry rooms outside dwelling units in residential buildings need a 1-hour (or permitted 45-minute) fire separation unless the floor area is sprinklered throughout.",
+    "details": "In a residential building, any common laundry room located outside an individual dwelling unit must be separated from the rest of the building by a fire separation with at least a 1-hour fire-resistance rating. The rating may be reduced to 45 minutes if Subsection 3.2.2. permits less than 1 hour for the floor assembly above (or below if there is no floor above). If the floor area where the laundry room sits is sprinklered throughout, the separation does not need a fire-resistance rating. For example, a shared coin-laundry room in an unsprinklered low-rise apartment building with 45-minute floors must have at least a 45-minute fire-rated enclosure and rated door to protect hallway exits.",
+    "commonScenarios": [
+      "Building a shared basement laundry room in an unsprinklered three-storey apartment building.",
+      "Renovating a common amenity laundry room in a sprinklered residential tower."
+    ],
+    "tips": [
+      "In-suite washers and dryers inside a dwelling unit are not governed by this common-laundry rule.",
+      "Verify the floor assembly rating under Subsection 3.2.2. before assuming a 45-minute wall is acceptable."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.24": {
+    "summary": "Nothing may obstruct a normal egress path to less than 750 mm (29.5 in) wide unless a clearly visible, accessible alternate route is right beside it.",
+    "details": "In any occupancy, no fixture, display, equipment, or furniture may narrow a normal means of egress from any part of a floor area to less than 750 mm (about 29.5 in) clear width, unless an alternate egress path is provided immediately adjacent to, accessible from, and plainly visible from the blocked path. Note that other sections of the Code may require wider corridors or doors based on occupant load or accessibility, so 750 mm (29.5 in) is an absolute floor against localized obstructions rather than a universal corridor width. For example, a restaurant cannot place a host podium that pinches the main exit aisle down to 600 mm (23.6 in) unless an unobstructed, visible alternate aisle runs right beside it.",
+    "commonScenarios": [
+      "Placing retail display racks, security turnstiles, or host stands near a store's exit path.",
+      "Reviewing furniture layouts in an open-plan office to keep workstation aisles clear."
+    ],
+    "tips": [
+      "Keep at least 750 mm (29.5 in) clear even at pinch points around columns, displays, or open doors.",
+      "Where wider accessible or occupant-load widths apply, enforce the larger required width."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.25": {
+    "summary": "Service spaces covered by Sentence 3.2.1.1.(8) must have illuminated directional signs pointing toward egress points.",
+    "details": "Where a building contains a service space referred to in Sentence 3.2.1.1.(8)—such as an occupied interstitial mechanical floor, attic service walkway, or large equipment space—illuminated signs complying with Sentences 3.4.5.1.(2) and (6) must be installed to clearly show the direction to egress points. These signs ensure maintenance staff or contractors working among pipes, ducts, and equipment can quickly locate the way out during a power failure or smoke event. For example, a large hospital or arena with a catwalk service space above the ceiling needs illuminated exit-direction signs mounted along the catwalk path leading to each exit hatch or stair.",
+    "commonScenarios": [
+      "Installing exit-direction signage inside an interstitial mechanical floor of a hospital or lab.",
+      "Marking egress routes along catwalks in a large commercial attic or mechanical penthouse."
+    ],
+    "tips": [
+      "Check Sentences 3.4.5.1.(2) and (6) for required sign illumination, lettering/pictogram style, and emergency power.",
+      "Place signs at every turn or equipment obstruction so the path out is never ambiguous."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.1.26": {
+    "summary": "Welding and cutting work must take place in a 1-hour fire-separated room or one with automatic fire extinguishing protection, unless it poses no hazard in an industrial building.",
+    "details": "Welding and cutting operations must be confined to a room that is either separated from the rest of the building by a fire separation with at least a 1-hour fire-resistance rating, or protected by an automatic fire extinguishing system. This rule does not apply in industrial occupancies where the welding and cutting work creates no fire or explosion hazard to adjacent areas. For example, a trade school or commercial maintenance shop adding a welding bay inside a multi-use building must either enclose the bay in 1-hour fire-rated walls and ceiling with a rated door, or install an automatic suppression system such as sprinklers.",
+    "commonScenarios": [
+      "Setting up a dedicated welding booth inside a commercial maintenance facility or vocational centre.",
+      "Evaluating open-floor welding stations inside a steel-fabrication industrial plant."
+    ],
+    "tips": [
+      "Document why no fire or explosion hazard exists to adjacent spaces if claiming the industrial exemption.",
+      "Enclosing a welding bay with a 1-hour rating also helps contain sparks and ultraviolet arc glare."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.1": {
+    "summary": "Subsection 3.3.2. sets the specialized fire-separation, seating, aisle, corridor, and door rules for assembly occupancies and outdoor assembly venues.",
+    "details": "This scope article establishes that all requirements in Subsection 3.3.2. apply to Group A assembly occupancies—such as theatres, arenas, restaurants, schools, churches, and banquet halls—as well as outdoor places of assembly like grandstands, stadiums, and outdoor concert seating. While general floor-area rules in Subsection 3.3.1. still apply, Subsection 3.3.2. adds stricter life-safety provisions because large crowds gather in one space and often sit in fixed rows or darkened rooms. For example, an outdoor municipal amphitheatre with fixed bleachers and an indoor high school auditorium are both governed by Subsection 3.3.2.",
+    "commonScenarios": [
+      "Determining which Code subsection governs a new community arena, cinema, or outdoor stadium.",
+      "Checking whether outdoor fixed seating venues fall under Part 3 assembly rules."
+    ],
+    "tips": [
+      "Apply both Subsection 3.3.1. general rules and Subsection 3.3.2. assembly-specific rules to Group A projects.",
+      "Watch for specific cross-references in 3.3.2. for bleachers, stages, and outdoor venues."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.2": {
+    "summary": "Large assembly seating areas, under-bleacher spaces, and school hazardous or high-capacity classrooms require specific fire separations based on use and sprinklers.",
+    "details": "Group A, Division 1 seating areas exceeding 200 occupants need a 1-hour fire separation from adjacent occupancies (or 45 minutes if Subsection 3.2.2. allows under 1 hour for the floor assembly). Arena under-seat usable spaces need a 45-minute separation or sprinklers. In elementary and secondary schools, hazardous classrooms and rooms over 200 occupants (excluding kitchens, which are prohibited inside that compartment) need 1-hour separations unsprinklered or 30 minutes if sprinklered throughout; auto repair classrooms need 2 hours unsprinklered or 1 hour sprinklered; and spray-painting classrooms need 2 hours, or 1 hour if the spray booth area has its own 1-hour separation. Complementary hazardous classrooms may be grouped inside one outer separation.",
+    "commonScenarios": [
+      "Separating a high school woodworking shop, auto shop, or 300-seat cafeteria from school corridors.",
+      "Adding storage or locker rooms beneath tiered arena seating."
+    ],
+    "tips": [
+      "Keep kitchens outside the fire compartment enclosing a school room over 200 occupants.",
+      "Group related shop classrooms and tool rooms together to avoid redundant internal fire walls."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.4": {
+    "summary": "Fixed assembly seats must be secured to the floor, spaced for at least 400 mm (15.75 in) of clear row passage, and arranged within strict row-length limits.",
+    "details": "Except for benches (3.3.2.8.) and specific exceptions (3.3.2.11., 3.3.2.12.), fixed seats must be fastened to the floor or riser, have backs and arms, and leave at least 400 mm (about 15.75 in) clear passage horizontally between seat backs and the furthest projection of unoccupied seats behind. Tablet arms count in the open position unless limited to 7 seats per aisle in instructional halls with gravity-folding arms. Normally, rows allow at most 7 seats with backs or 20 without backs to an aisle. Longer rows are allowed with egress doors at both ends (max 3 rows of 100 seats per door), or with two aisles up to 20 seats away if passage widens by 6.1 mm (1/4 in) per seat past 16 and travel stays within 45 m (about 148 ft).",
+    "commonScenarios": [
+      "Laying out fixed theatre, cinema, or auditorium rows and calculating seat counts between aisles.",
+      "Specifying lecture-hall chairs with folding tablet arms in a college auditorium."
+    ],
+    "tips": [
+      "Measure the 400 mm (15.75 in) clear passage plumb between the front seat back and rear seat tip.",
+      "Alternative seating layouts are permitted under Sentence (6) only if safety and egress time are uncompromised."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.5": {
+    "summary": "Assembly aisles must meet minimum widths, limit dead ends, stay within 45 m (148 ft) travel distance, and follow strict slope, step, and visibility rules.",
+    "details": "Aisles must terminate at a converging aisle, egress doorway, or exit. Standard minimum clear width is 1,100 mm (about 43.3 in)—reducible to 750 mm (29.5 in) for 60 or fewer seats or 900 mm (35.4 in) with seats on one side—and widens by 25 mm per metre (about 0.3 in per ft) toward the exit (except bleachers), while converging aisles and doors take the widest aisle plus 50% of others (or use the Sentence 11 occupant-load method, min 900 mm / 35.4 in one-sided or 1,200 mm / 47.2 in two-sided). Dead-end aisles cap at 6 m (about 20 ft), or 10 m (33 ft) to 13 m (43 ft) with sprinklers, separation, 25 m (82 ft) travel, lighting/AV interlocks, and smoke/voice systems. Travel caps at 45 m (148 ft). Aisles sloped over 1 in 8 must be stepped with 110–200 mm (4.3–7.9 in) risers, >= 230 mm (9.1 in) runs, >= 250 mm (9.8 in) treads, marked nosings, and 800 mm (31.5 in) square row-entry platforms if stepped.",
+    "commonScenarios": [
+      "Designing sloped and stepped aisles for a movie theatre, church sanctuary, or arena bowl.",
+      "Checking whether a rear-row dead-end aisle can exceed 6 m (20 ft) in a sprinklered cinema."
+    ],
+    "tips": [
+      "Add aisle lighting or contrasting step-edge stripes visible from both up and down directions.",
+      "Keep adjacent step riser variations within 6 mm (1/4 in) and provide >= 430 mm (17 in) tread/platform depth."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.6": {
+    "summary": "Public access-to-exit corridors in assembly buildings need a 1-hour (or permitted 45-minute) fire separation unless the floor area is sprinklered or within direct exit travel distance.",
+    "details": "A public corridor serving as an access to exit in an assembly occupancy must be separated from the rest of the floor area by at least a 1-hour fire separation. That rating may be 45 minutes if Subsection 3.2.2. allows less than 1 hour for the floor assembly above (or below if there is no floor above). Two major waivers apply: the fire-resistance rating is waived if the floor area containing the corridor is sprinklered throughout, and the fire separation itself is waived if the travel distance from any point on the floor area to an exit stays within Article 3.4.2.5. limits. For example, a fully sprinklered banquet hall lobby corridor does not need rated corridor walls, though smoke-tight construction or other rules may still apply.",
+    "commonScenarios": [
+      "Designing a main concourse or lobby corridor serving meeting rooms in a community centre.",
+      "Evaluating whether an unsprinklered restaurant hallway requires 1-hour fire-rated walls."
+    ],
+    "tips": [
+      "Check Article 3.4.2.5. exit travel distances—short direct paths may waive the corridor fire separation entirely.",
+      "Even when sprinklered, confirm whether adjacent spaces like Group A-1 seating still need fire separations under 3.3.2.2."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.7": {
+    "summary": "Any latching door along an access to exit from an assembly room or suite holding over 100 people must have panic hardware complying with Sentence 3.4.6.16.(3).",
+    "details": "If a door equipped with a latch lies on an access to exit serving an assembly room or suite with an occupant load greater than 100 people, the door must be fitted with a release device conforming to Sentence 3.4.6.16.(3)—commonly known as panic hardware or a crash bar—so occupants pushing against the door in a crowd can unlatch it immediately without turning a knob or lever. This applies to interior access-to-exit doors leaving the room or suite, not just final exterior exit doors. For example, double doors leading out of a 150-seat church sanctuary or school gymnasium into a hallway cannot use standard lever latches; they require code-compliant panic bars across the door leaf.",
+    "commonScenarios": [
+      "Specifying door hardware for a 120-seat restaurant, banquet room, or school gymnasium.",
+      "Inspecting interior double doors between an auditorium and the main lobby for proper panic bars."
+    ],
+    "tips": [
+      "Install panic hardware on any latched access-to-exit door whenever the room or suite holds more than 100 people.",
+      "If doors do not latch at all (such as push/pull doors without latches), verify whether fire-rating or security rules allow them."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.8": {
+    "summary": "Sets minimum seat widths, row spacing, and legroom clearances for fixed bench seating without armrests in assembly occupancies.",
+    "details": "When designing fixed bench-style seating without arms—such as church pews, arena benches, or auditorium bleachers—you must calculate occupant load using 450 mm (about 17.7 in) of bench length per person. Row spacing measured centre-to-centre must be at least 760 mm (about 30 in) when backrests are installed, or at least 550 mm (about 21.7 in) when there are no backrests. Regardless of backrest design, at least 300 mm (about 11.8 in) of clear space must remain between the back of one seat and the front of the seat directly behind it. For example, an Ontario contractor installing new 4.5 m (about 14.8 ft) wooden pews with backrests in a community hall can count 10 seats per pew and must space the rows at least 760 mm (about 30 in) apart on centre while preserving 300 mm (about 11.8 in) of clear legroom.",
+    "commonScenarios": [
+      "Calculating occupant capacity for wooden pews in an Ontario church or chapel renovation.",
+      "Laying out backless bleacher benches in a municipal arena or school gymnasium."
+    ],
+    "tips": [
+      "Verify clear legroom of 300 mm (about 11.8 in) after accounting for seat thickness and backrest angle.",
+      "Divide total bench length by 450 mm (about 17.7 in) per person to determine egress demand."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.9": {
+    "summary": "Specifies minimum guard heights and opening limits for balconies, stepped tiers, cross aisles, and bleachers in assembly seating areas.",
+    "details": "Indoor and outdoor assembly venues with fixed seating need guards to prevent falls without blocking sightlines. At the front fascia of a box, balcony, or gallery where seats reach the edge, guards must be at least 760 mm (about 30 in) high in front of seats, rising to 920 mm (about 36.2 in) at aisle ends or the foot of steps. Along cross aisles not at a balcony fascia, guards must be at least 660 mm (about 26 in) high unless the seat backs in front are at least 600 mm (about 23.6 in) above the aisle floor. On tiered platforms where the rise exceeds 450 mm (about 17.7 in), a 660 mm (about 26 in) guard is required along the entire row edge. For bleachers more than 1 200 mm (about 3 ft 11 in) above the ground or floor and not against a wall, back and end guards must be at least 1 070 mm (about 42.1 in) above aisles or footrests and 920 mm (about 36.2 in) above seat centres, while bleacher fronts over 600 mm (about 23.6 in) high need an 840 mm (about 33.1 in) guard above the front footrest—with no bleacher guard opening larger than a 300 mm (about 11.8 in) sphere. For example, an Ontario builder erecting outdoor park bleachers 1 500 mm (about 4 ft 11 in) high must add 1 070 mm (about 42.1 in) rear and end guards with pickets spaced under 300 mm (about 11.8 in).",
+    "commonScenarios": [
+      "Installing balcony fascia railings in a community theatre or auditorium renovation.",
+      "Adding perimeter fall protection to elevated outdoor sports bleachers at a municipal field."
+    ],
+    "tips": [
+      "Check whether seat backs along cross aisles reach 600 mm (about 23.6 in) before omitting a cross-aisle guard.",
+      "Keep bleacher guard openings strictly under 300 mm (about 11.8 in) in diameter."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.10": {
+    "summary": "Requires handrails along stepped aisles in assembly seating, with placement determined by aisle width and seating layout.",
+    "details": "Under Table 3.3.2.10, stepped aisles under 1 100 mm (about 43.3 in) wide require either a continuous handrail on the side opposite the seats (if seating is on one side only) or a handrail on one side at the end of each seat row (if seating is on both sides), complying with Sentences 3.4.6.5.(5) to (8), (11), (13), and (14). Stepped aisles 1 100 mm (about 43.3 in) or wider serving seating on both sides require a centre-line handrail; if serving seating on one side, they may use either a centre-line handrail or a continuous wall-side handrail paired with row-end handrails. Every centre-line handrail must follow Sentences 3.4.6.5.(5) to (7), (11), and (14), provide horizontal access gaps between 560 mm (about 22 in) and 915 mm (about 36 in) wide at least every five rows, and include an intermediate rail 305 mm (about 12 in) below the main rail. For example, an Ontario contractor fitting a 1 350 mm (about 4 ft 5 in) wide stepped centre aisle in a lecture hall must install a discontinuous centre handrail with 600 mm (about 23.6 in) crossing gaps every four or five rows and a mid-rail 305 mm (about 12 in) down.",
+    "commonScenarios": [
+      "Designing centre-aisle handrails for sloped theatre, cinema, or lecture hall seating.",
+      "Retrofitting stepped side aisles in an existing Ontario banquet hall or church balcony."
+    ],
+    "tips": [
+      "Leave horizontal gaps of 560 mm to 915 mm (about 22 in to 36 in) at least every five rows on centre handrails.",
+      "Include the required intermediate rail 305 mm (about 12 in) below any centre-line handrail."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.11": {
+    "summary": "Establishes exit counts, travel distances, exit spacing, egress capacity, and aisle dimensions for outdoor assembly venues like grandstands.",
+    "details": "Group A, Division 4 outdoor places of assembly—such as stadiums, grandstands, and outdoor arenas—must provide at least three separate exits when the venue or any tier or balcony holds more than 1 000 persons, and at least four separate exits when capacity exceeds 4 000 persons. Exits in outdoor stadia or grandstands cannot be spaced more than 25 m (about 82 ft) apart, and egress capacity must meet Sentence 3.4.3.2.(3). Travel distance from any seat along the path of travel to the ground, an exit, a passageway opening, or a vomitory or deck portal cannot exceed 45 m (about 147.6 ft). Aisles must be laid out so there are never more than 20 seats between any seat and the nearest aisle, and aisles must be at least 1 200 mm (about 47.2 in) wide, though an aisle serving fewer than 60 persons can be 750 mm (about 29.5 in) wide. For example, an Ontario builder constructing a 1,500-seat outdoor grandstand needs at least three exits spaced within 25 m (about 82 ft) of one another and 1 200 mm (about 47.2 in) main aisles.",
+    "commonScenarios": [
+      "Designing egress stairs, vomitories, and aisles for a municipal stadium or fairground grandstand.",
+      "Reviewing seating layouts for a seasonal outdoor amphitheatre holding over 1,000 spectators."
+    ],
+    "tips": [
+      "Keep exit portals within 25 m (about 82 ft) of each other and seat travel distance under 45 m (about 147.6 ft).",
+      "Limit row lengths so no spectator passes more than 20 seats to reach an aisle."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.12": {
+    "summary": "Regulates step geometry, intermediate aisle steps, footboards, and under-seat openings for fixed and telescopic bleachers.",
+    "details": "Aisle steps in telescopic (retractable) bleachers must have risers no higher than 250 mm (about 9.8 in) and tread runs at least 280 mm (about 11 in) deep. In any bleachers, if the vertical rise between seating platforms exceeds 280 mm (about 11 in), you must add one full-width intermediate aisle step to create two equal risers; if the vertical rise exceeds 450 mm (about 17.7 in), two full-width intermediate steps are needed to form three equal risers. Where rows do not have a closed deck, footboards must span at least three-quarters of the centre-to-centre row spacing with gaps between footboard planks no wider than 25 mm (about 1 in). In addition, spaces above footboards and below seats must have intermediate construction so no opening allows a sphere larger than 100 mm (about 3.9 in) in diameter to pass through. For example, an Ontario school board replacing telescopic gym bleachers with a 400 mm (about 15.7 in) tier rise must include one full-width intermediate step yielding two 200 mm (about 7.9 in) risers and install toe-boards closing gaps over 100 mm (about 3.9 in).",
+    "commonScenarios": [
+      "Installing retractable telescopic bleachers in an Ontario high school or community gymnasium.",
+      "Upgrading open-deck wooden or aluminum bleachers at a local sports complex."
+    ],
+    "tips": [
+      "Add intermediate aisle steps whenever platform-to-platform rise exceeds 280 mm (about 11 in) or 450 mm (about 17.7 in).",
+      "Test all under-seat and footboard openings with a 100 mm (about 3.9 in) sphere check."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.13": {
+    "summary": "Sets fire-separation rules for non-public library book storage rooms and height limits for open shelves on library mezzanines.",
+    "details": "In a library, a book storage room not normally open to the public must be separated from the rest of the building by a fire separation with at least a 2 h fire-resistance rating if the room exceeds 250 m² (about 2,691 sq ft) in area, or if it holds book stacks taller than 10 m (about 32.8 ft) or passing through more than one floor assembly. However, that 2 h fire separation is waived completely if the book storage room is sprinklered. Separately, open bookshelves are allowed both above and below a mezzanine floor in a library as long as shelf height does not exceed 2.1 m (about 6 ft 11 in) and stays within 75% of the floor-to-ceiling height of the space above or below the mezzanine assembly. For example, an Ontario college library with a 300 m² (about 3,229 sq ft) archival book vault can omit the 2 h fire wall by sprinklering the room, while keeping open mezzanine shelving under 2.1 m (about 6 ft 11 in) and below 75% of the 2.6 m (about 8 ft 6 in) ceiling height—or 1.95 m (about 6 ft 5 in) max.",
+    "commonScenarios": [
+      "Designing an off-limits archival book storage vault in a municipal or university library.",
+      "Installing open shelving above and below a steel mezzanine in a renovated public library."
+    ],
+    "tips": [
+      "Sprinkler non-public book storage rooms over 250 m² (about 2,691 sq ft) to avoid a 2 h fire separation.",
+      "Check both limits on mezzanine shelving: max 2.1 m (about 6 ft 11 in) and max 75% of ceiling height."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.14": {
+    "summary": "Mandates sprinklers, 1 h fire separations, and proscenium protection such as deluge systems or fire curtains for theatrical stages.",
+    "details": "A stage for theatrical performances and its ancillary spaces—including workshops, dressing rooms, and storage areas—must be fully sprinklered and separated from one another by at least a 1 h fire-resistance rated fire separation. Except as permitted by Sentence (6), the stage and ancillary spaces must also have a 1 h fire-resistance rated separation from the audience seating area, except at the proscenium opening, which must be protected by an NFPA 13 sprinkler deluge system, an unframed fire curtain (for openings up to 20 m, about 65.6 ft, wide), or a semi-rigid fire curtain (for openings wider than 20 m, about 65.6 ft). Required fire curtains must be acceptable to the principal authority and close automatically when sprinklers or the fire alarm activate, as well as manually from remote controls at the curtain panel and each side of the stage. For example, a small Ontario performing arts centre building a stage with a 12 m (about 39.4 ft) proscenium opening must sprinkler the stage and backstage rooms, build 1 h fire walls between them and the house, and install either a deluge curtain or an unframed automatic fire curtain.",
+    "commonScenarios": [
+      "Building a theatrical stage with fly space, scene shop, and dressing rooms in a community theatre.",
+      "Upgrading fire protection at the proscenium arch of a historic Ontario playhouse."
+    ],
+    "tips": [
+      "Include sprinklers in all backstage workshops, dressing rooms, and prop storage areas, not just over the stage.",
+      "Wire proscenium fire curtains to close on both sprinkler activation and fire alarm signals, plus manual pulls."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.15": {
+    "summary": "Allows short interior stairs with fewer than three risers in restaurants and bars if width, lighting, and handrail rules are met.",
+    "details": "While building codes normally discourage one- or two-step elevation changes because they create tripping hazards, Sentence (1) allows an interior stair flight with fewer than 3 risers inside a Group A, Division 2 occupancy used to serve food and beverages—such as a restaurant, pub, cafe, or banquet hall—provided three safeguards are met. The stair flight must be at least 900 mm (about 35.4 in) wide, stay continuously illuminated whenever occupants are on the premises, and have a handrail on both sides. For example, an Ontario restaurateur creating a raised dining mezzanine two steps above the main bar floor can keep the two-riser flight if it is at least 900 mm (about 35.4 in) wide, fitted with dedicated step lighting that stays on during operating hours, and flanked by handrails on both sides.",
+    "commonScenarios": [
+      "Adding a one- or two-step split-level seating platform in an Ontario restaurant or craft brewery.",
+      "Renovating a historic tavern with a two-riser transition between dining rooms."
+    ],
+    "tips": [
+      "Provide handrails on both sides of any 1- or 2-riser restaurant stair, even if open on one side.",
+      "Keep step lighting wired on an unswitched or occupied-hours circuit so it stays lit whenever people are inside."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.16": {
+    "summary": "Requires Fire Code-mandated flammable or combustible liquid storage rooms in assembly occupancies to sit on the first storey only.",
+    "details": "Whenever the Ontario Fire Code (made under the Fire Protection and Prevention Act, 1997) requires a dedicated room to store flammable or combustible liquids inside an assembly occupancy, that room must be located on the first storey—it cannot be placed in a basement below grade or on an upper floor above the first storey. Keeping volatile liquids on the main ground-level storey reduces vertical fire spread and gives firefighters direct exterior access. For example, a builder renovating a multi-storey Ontario curling club or community theatre that stores Fire Code-regulated paints, solvents, or stage fuels cannot put that storage room in the basement or on the second floor and must plan it on the first storey.",
+    "commonScenarios": [
+      "Locating a paint and solvent storage room for a theatrical scene shop or arena maintenance crew.",
+      "Reviewing basement storage plans during an assembly building tenant fit-out."
+    ],
+    "tips": [
+      "Place Fire Code-required flammable or combustible liquid rooms strictly on the first storey during early floor-plan layout.",
+      "Confirm with your local fire prevention officer whether your stored quantities trigger a Fire Code storage room."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.2.17": {
+    "summary": "Requires Class A safety glazing in doors and windows of assembly occupancies unless specific height, size, or setback exemptions apply.",
+    "details": "In assembly occupancies, every fixed and operable glazed panel in doors and windows must meet Class A of CAN/CGSB-12.1 ('Safety Glazing'), such as tempered or laminated safety glass, to protect occupants from severe lacerations during impacts. Door glazing is exempt only if the bottom exposed edge of the glass sits more than 1 525 mm (about 60 in) above the walking surface on both sides, or if the glazed opening is too small for a 75 mm (about 3 in) sphere to pass through. Window glazing is exempt only if its bottom exposed edge sits more than 1 525 mm (about 60 in) above the walking surface on both sides, or if the glass is more than 915 mm (about 36 in) away from the walking surface on both sides measured perpendicular to the glass plane. For example, an Ontario contractor installing full-lite vestibule doors and sidelite windows 400 mm (about 15.7 in) above a lobby floor in a community centre must use Class A safety glazing because they fall well below 1 525 mm (about 60 in).",
+    "commonScenarios": [
+      "Replacing storefront windows, lobby doors, or interior glass partitions in a restaurant or hall.",
+      "Installing narrow vision lites in solid-core assembly exit or washroom doors."
+    ],
+    "tips": [
+      "Verify the permanent CAN/CGSB-12.1 Class A etch stamp on all door and low window glass before inspection.",
+      "Keep vision panels narrower than 75 mm (about 3 in) or higher than 1 525 mm (about 60 in) if non-safety glass is proposed."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.1": {
+    "summary": "Establishes that Subsection 3.3.3 governs care occupancies, care and treatment occupancies, and detention occupancies.",
+    "details": "This scope article directs designers, builders, and building officials to apply all safety, fire-separation, corridor, doorway, and compartmentation rules in Subsection 3.3.3 whenever a building or floor area houses a care occupancy (Group B, Division 3, such as retirement homes or group homes), a care and treatment occupancy (Group B, Division 2, such as hospitals or long-term care homes), or a detention occupancy (Group B, Division 1, such as correctional or secure holding facilities). Because occupants in these buildings may be sleeping, bedridden, medically fragile, or unable to exit on their own, these requirements are stricter than standard residential or office rules. For example, an Ontario small builder converting a large house into a licensed residential care home for seniors must check whether the occupancy classifies as Group B, Division 3 and follow Subsection 3.3.3 accordingly.",
+    "commonScenarios": [
+      "Determining which Part 3 rules apply when designing a retirement home, clinic, or long-term care wing.",
+      "Evaluating a change-of-use permit from a single-family house to a staffed group care residence."
+    ],
+    "tips": [
+      "Confirm the exact Group B division (Division 1, 2, or 3) early in design to know which Subsection 3.3.3 articles apply.",
+      "Pair Subsection 3.3.3 with general floor-area rules in Subsection 3.3.1 and building-size rules in Subsection 3.2.2."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.2": {
+    "summary": "Requires unpierced separations from repair garages and fire-separated sleeping rooms and corridors in Group B, Division 3 care occupancies.",
+    "details": "Where a care, care and treatment, or detention occupancy shares a building with a repair garage, the fire separation required under Sentence 3.3.5.5.(1) must have zero openings—no doors, windows, or pass-throughs. In Group B, Division 3 care occupancies, walls between sleeping rooms and adjacent rooms, and walls separating sleeping-room corridors from adjacent rooms, must be fire separations with at least a 1 h fire-resistance rating—or 45 min where the floor assembly itself is only required to have a 45 min rating. However, if a part of a Group B, Division 3 floor area houses no more than 10 sleeping persons and no more than 6 occupants need evacuation assistance in an emergency, those sleeping-room and corridor walls must still be built as fire separations (smoke-tight barriers) without needing a fire-resistance rating, and doors in them may use roller latches without self-closers. For example, an Ontario builder renovating an 8-bed group home where 4 residents need evacuation help can build smoke-tight fire-separation walls with roller-latched doors rather than 1 h rated walls and self-closing hardware.",
+    "commonScenarios": [
+      "Converting a house into a small 8- to 10-bed Group B, Division 3 retirement or group home.",
+      "Designing rated corridor and bedroom partitions for a larger 30-bed care residence."
+    ],
+    "tips": [
+      "Verify both thresholds—max 10 sleepers and max 6 needing evacuation help—before omitting fire-resistance ratings.",
+      "Never place any door or opening in a fire separation between a Group B occupancy and a repair garage."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.3": {
+    "summary": "Prohibits dead-end corridors without a second exit and sets minimum corridor widths and double-door swing rules for care facilities.",
+    "details": "Corridors used by the public or serving patients or residents in Group B occupancies cannot have dead-end portions unless the area served by the dead-end has a second, separate means of egress. Minimum corridor width depends on the facility: hospital patient corridors must be at least 2 400 mm (about 7 ft 10 in) wide, and corridors serving non-ambulatory residents in Group B, Division 2 or 3 occupancies must be at least 1 650 mm (about 5 ft 5 in) wide—unless it is a small Group B, Division 3 area sleeping no more than 10 persons with at most 6 requiring evacuation assistance. Where paired doors cross a corridor serving patients or residents, the doors must be at least 1 100 mm (about 43.3 in) wide and swing in opposite directions, with the right-hand leaf swinging in the direction of travel. For example, an Ontario contractor fitting out a Group B, Division 2 nursing wing with non-ambulatory residents must maintain a 1 650 mm (about 5 ft 5 in) clear corridor and install double egress doors at least 1 100 mm (about 43.3 in) wide.",
+    "commonScenarios": [
+      "Laying out hospital inpatient corridors wide enough for two beds or stretchers to pass.",
+      "Replacing cross-corridor fire doors in an Ontario long-term care home or retirement residence."
+    ],
+    "tips": [
+      "Eliminate dead-end corridors in patient or resident wings unless a second separate exit serves the dead-end rooms.",
+      "Check both the 1 100 mm (about 43.3 in) minimum width and opposite-swing orientation on paired corridor doors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.4": {
+    "summary": "Mandates a minimum 1 050 mm (about 41.3 in) clear doorway width wherever patients or residents must be moved in a bed.",
+    "details": "In Group B, Division 2 (care and treatment) and Group B, Division 3 (care) occupancies, any doorway through which staff may need to wheel a patient or resident in a bed must provide a clear opening width of at least 1 050 mm (about 41.3 in). This measurement is the actual unobstructed clear width when the door is open—not the nominal door slab size—so door stops, frame rabbets, and projecting hardware must be accounted for when selecting the frame and leaf. For example, an Ontario builder framing bedroom and treatment-room entrances in a rehabilitation clinic cannot rely on standard 915 mm (36 in) residential doors and must specify an oversize single door (such as a 1 100 mm or 44 in leaf) or unequal-pair doors to guarantee 1 050 mm (about 41.3 in) of clear width.",
+    "commonScenarios": [
+      "Specifying bedroom, ICU, and procedure-room doors in a hospital or long-term care home.",
+      "Retrofitting resident doorways in a Group B, Division 3 facility accommodating bedridden residents."
+    ],
+    "tips": [
+      "Measure clear opening between the door stop and the face of the open door at 90 degrees, targeting at least 1 050 mm (about 41.3 in).",
+      "Watch for protruding exit hardware or door closers that can reduce clear opening below 1 050 mm (about 41.3 in)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.5": {
+    "summary": "Requires hospital and long-term care sleeping floors to be divided into defend-in-place fire compartments with limited size and travel distance.",
+    "details": "Floor areas containing patients' or residents' sleeping rooms in hospitals or long-term care homes must be divided into at least two fire compartments, each no larger than 1 000 m² (about 10,764 sq ft), or separated by a horizontal exit conforming to Article 3.4.6.10. Compartment separations require at least a 1 h fire-resistance rating—or at least 45 min if Subsection 3.2.2 permits under 1 h for the floor assembly above (or below if none is above). Travel distance from anywhere in a compartment to an adjoining compartment door cannot exceed 45 m (about 147.6 ft), and each compartment must be large enough to hold its own occupants plus those of the largest adjacent compartment at 2.5 m² (about 26.9 sq ft) of clear floor space per adjacent patient or resident. Sleeping-room walls to the rest of the floor must be fire separations without grilles, louvres, or openings (though roller latches are allowed and fire-resistance ratings are only needed if required elsewhere), except inside intercommunicating room groups serving at most 5 people with no shared washrooms or storage for non-occupants. For example, a 1 600 m² (about 17,222 sq ft) Ontario long-term care floor with 30 beds per half needs a 1 h smoke-tight compartment wall dividing it into two 800 m² (about 8,611 sq ft) zones, with at least 75 m² (about 807 sq ft) of clear refuge space on each side.",
+    "commonScenarios": [
+      "Designing multi-zone defend-in-place wings on a new Ontario hospital or long-term care floor.",
+      "Remodeling a suite of adjoining patient rooms sharing a private bathroom for up to five residents."
+    ],
+    "tips": [
+      "Size corridors, lounges, and common areas in each compartment to hold 2.5 m² (about 26.9 sq ft) per adjacent resident.",
+      "Do not install transfer grilles or undercut louvres in sleeping-room fire-separation walls or doors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.6": {
+    "summary": "Protects critical medical suites like operating and ICU rooms with 1 h fire separations and smoke-control air supplies.",
+    "details": "Rooms from which it is impracticable to evacuate patients during an emergency—specifically including operating rooms, recovery rooms, delivery rooms, intensive care units, and critical care units—must be grouped in specially protected compartments. Each compartment must be separated from adjacent spaces by fire separations rated for at least 1 h, and served by a dedicated mechanical air supply engineered so that for a full 2 h period after a fire starts elsewhere in the building, contaminated air from the fire area cannot exceed 1% by volume inside the compartment. For example, an Ontario hospital renovating a surgical suite and 6-bed ICU cannot simply tie those rooms into a standard floor HVAC loop; the mechanical engineer must design positive-pressure smoke-control ventilation alongside continuous 1 h rated walls, slabs, and dampers.",
+    "commonScenarios": [
+      "Constructing or renovating hospital operating theatres, delivery suites, and intensive care units.",
+      "Upgrading HVAC smoke-control pressurization for a critical care wing in an existing Ontario hospital."
+    ],
+    "tips": [
+      "Coordinate early with fire protection and HVAC engineers to verify the 1% contaminated-air limit over 2 hours.",
+      "Seal all slab-to-slab penetrations and install rated dampers across the required 1 h compartment boundary."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.7": {
+    "summary": "Sets 1 h fire separations, whole-building sprinklering (with narrow smoke-control exceptions), and dead-end corridor bans for contained use areas.",
+    "details": "A contained use area—a supervised space where occupants' movement is restricted by locked doors, such as a detention cell block or secure psychiatric unit—must be separated from the rest of the building by at least a 1 h fire-resistance rated fire separation, and corridors serving it cannot have dead-end portions unless the served area has a second, separate means of egress. As a general rule, the entire building containing a contained use area must be sprinklered. However, if Articles 3.2.2.20. to 3.2.2.93. do not otherwise require sprinklers in the building, sprinklering may be omitted only when four conditions are all met: contaminated air exchange between the contained use area and other fire compartments stays at or below 1% by volume for 2 h during a fire in either space, all doors release remotely under Sentence 3.3.1.13.(6), and no rooms are lined with combustible padding. For example, an Ontario contractor building a small police holding room inside a non-sprinklered municipal detachment must either sprinkler the whole building or prove 2 h 1% air-containment, install remote door releases, omit combustible wall padding, and build a 1 h enclosure.",
+    "commonScenarios": [
+      "Building holding cells inside an Ontario municipal police station or courthouse.",
+      "Designing a locked psychiatric intensive-observation suite inside a healthcare facility."
+    ],
+    "tips": [
+      "Plan full-building sprinklers early, as meeting the 1% smoke-control exception in a non-sprinklered building is complex.",
+      "Confirm every locked door has compliant remote release hardware under Sentence 3.3.1.13.(6) and loop corridors have no dead ends."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.3.8": {
+    "summary": "Corridors and ramps used by residents in long-term care homes must have handrails installed on both sides. These handrails must meet specific graspability, height, and continuity standards.",
+    "details": "In a long-term care home, every corridor and ramp accessible to residents must be equipped with handrails on each side. Those handrails must comply with Sentences 3.4.6.5.(5) to (7) and (11) to (13) of the Code, which govern handrail height, clearances, continuous graspability, termination, and structural attachment. This article introduces no standalone dimensions of its own, instead applying the Part 3 exit handrail criteria directly to resident circulation paths.",
+    "commonScenarios": [
+      "Designing wide resident dining-wing corridors in a new long-term care facility.",
+      "Adding a sloped interior ramp connecting two care wings used by residents with mobility aids."
+    ],
+    "tips": [
+      "Specify continuous handrails on both walls even along wide care-home corridors.",
+      "Cross-check handrail mounting height, wall clearance, and returns against Sentences 3.4.6.5.(5)–(7) and (11)–(13)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.1": {
+    "summary": "This article defines the scope of Subsection 3.3.4., establishing that its life-safety and building rules apply specifically to residential occupancies.",
+    "details": "Article 3.3.4.1. establishes that all requirements in Subsection 3.3.4. apply to Group C residential occupancies, such as apartment buildings, townhouses under Part 3, hotels, and retirement homes. While it contains no numeric dimensions or fire-resistance ratings itself, it serves as the gateway to residential-specific rules covering suite fire separations, dwelling egress, window guards, sound control, and accessibility reinforcement.",
+    "commonScenarios": [
+      "Classifying a multi-unit apartment tower to determine which Part 3 occupancy rules govern floor layouts.",
+      "Checking whether a mixed-use building's upper residential storeys trigger Subsection 3.3.4. requirements."
+    ],
+    "tips": [
+      "Confirm your building's major occupancy classification before applying Subsection 3.3.4. rules.",
+      "Apply Subsection 3.3.4. alongside general floor-area requirements in Subsection 3.3.1. for residential projects."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.2": {
+    "summary": "Residential suites must be separated from each other and the rest of the building by rated fire separations, with specific exceptions for multi-level dwelling interiors and attached garages.",
+    "details": "Except where Sentence 3.2.2.9.(2) applies, residential suites must have at least a 1 h fire-resistance rating separating them from other suites and building spaces, reducible to 45 min where Subsection 3.2.2. allows under 1 h for the floor assembly above (or below if none is above). Internal floors within a single dwelling unit need no fire separation if the vertical distance between the lowest and uppermost floor is at most 6 m (19 ft 8 in.) and the unit's perimeter separation is at least 1 h—or 45 min when sprinklered throughout and at most 3 storeys high. Outside retirement homes, the 3.3.5.6.(1) separation to an attached storage garage is waived either when serving only that unit or when holding up to 5 vehicles with both spaces sprinklered, provided there are no connecting air ducts, a gas- and exhaust-fume barrier exists, and connecting doors are tight-fitting, weather-stripped, self-closing, and outside sleeping rooms.",
+    "commonScenarios": [
+      "Designing a two-storey condo loft with an open internal stair not exceeding 6 m vertically.",
+      "Detailing the wall and self-closing door between a Part 3 townhouse and its private garage.",
+      "Calculating demising wall ratings in a 3-storey sprinklered wood-frame apartment building."
+    ],
+    "tips": [
+      "Keep garage-to-unit doors out of bedrooms and install weather-stripping plus self-closers.",
+      "Verify building sprinkler status and storey count before dropping suite separations from 1 h to 45 min."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.3": {
+    "summary": "Tenant storage rooms located outside individual residential suites must be sprinklered and fire-separated, while flammable liquid storage is restricted to the first storey.",
+    "details": "Any shared or individual tenant storage room located within a residential floor area—such as locker rooms off a corridor or garage—but outside a suite must be equipped with automatic sprinklers. It must also be separated from the rest of the building by a fire separation rated at least 1 h, though this may be reduced to 45 min if Subsection 3.2.2. allows less than 1 h for the floor assembly above (or below if no floor exists above). Additionally, except inside a dwelling unit, any room storing flammable or combustible liquids required under the Ontario Fire Code cannot be located above or below the first storey.",
+    "commonScenarios": [
+      "Adding tenant storage locker rooms in the basement or on residential corridor floors of an apartment building.",
+      "Locating a maintenance room for Fire Code-regulated flammable liquids in a multi-unit residential complex."
+    ],
+    "tips": [
+      "Include sprinkler heads inside all out-of-suite tenant locker rooms, even in otherwise lightly sprinklered areas.",
+      "Place building flammable-liquid storage rooms strictly on the first storey, never in basements or upper floors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.4": {
+    "summary": "Dwelling units must provide safe, accessible exit or egress routes, with tailored options for multi-storey units, balconies, direct exterior doors, and smaller buildings.",
+    "details": "In apartments, single-storey units can connect via private stairs to public exit access immediately above and below, while multi-storey dwelling units generally need an exit or egress door within 1.5 m (4 ft 11 in.) vertically of both their uppermost and lowest floors. A single exit is allowed if it is an exterior door at most 1.5 m (4 ft 11 in.) above grade and either requires traveling at most 1 storey or has an uppermost floor opening to a balcony no more than 6 m (19 ft 8 in.) above grade. Upper or lower egress doors can also be omitted via a 45 min fire-separated stair, when the unit is at most 2 storeys above the first storey, when travel to the egress door is at most 18 m (59 ft 1 in.) and 1 storey, or in buildings up to 6 storeys with a compliant balcony within 2 storeys of the unit's egress door. Such rescue balconies must have a solid floor matching suite-to-suite fire ratings, at least 1.5 m² (16.1 sq ft) per occupant, and a 1 200 mm (47.2 in.) minimum dimension; buildings up to 3 storeys may open into an exit stair if a second egress exists, while Subclause 3.2.2.50.(1)(a)(ii) units require direct exterior exits or 1 h separated stairs to doors within 1.5 m (4 ft 11 in.) of grade.",
+    "commonScenarios": [
+      "Planning egress for two-storey stacked townhouses where upper levels rely on ground-level doors or balconies.",
+      "Sizing a rescue balcony for a mid-rise duplex apartment unit under 6 storeys.",
+      "Designing a three-storey walk-up apartment with a unit door opening directly into an exit stair."
+    ],
+    "tips": [
+      "Ensure rescue balconies provide at least 1.5 m² (16.1 sq ft) per occupant and 1 200 mm depth.",
+      "Verify travel distance stays under 18 m (59 ft 1 in.) when omitting a second-level egress door."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.5": {
+    "summary": "Except in hotels, doors leading from residential suites into public exit corridors must not lock automatically behind occupants.",
+    "details": "To prevent residents from accidentally locking themselves out in a corridor without keys during an emergency or routine exit, any door opening onto a public corridor that provides access to exit from a residential suite must be designed so it does not lock automatically. Hotels are explicitly exempted from this prohibition, allowing hotel guestroom doors to use self-locking hardware.",
+    "commonScenarios": [
+      "Selecting entrance door locksets for apartment and condominium suites along a shared corridor.",
+      "Choosing keycard self-latching hardware for a new hotel versus a residential apartment building."
+    ],
+    "tips": [
+      "Specify storeroom or hotel-style auto-locking latches only for hotels, never for apartment suite entry doors.",
+      "Confirm residential suite corridor doors require deliberate key or thumb-turn action to lock from outside."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.6": {
+    "summary": "Buildings with dwelling units must be built to control airborne sound transmission in accordance with Section 5.8.",
+    "details": "Article 3.3.4.6. mandates that any building containing dwelling units be constructed so airborne noise between spaces is controlled in conformance with Section 5.8 of the Code. While this article specifies no numeric sound ratings itself, it enforces the acoustic performance assemblies, flanking control, and STC/ASTC criteria detailed in Section 5.8 across party walls and floor-ceiling assemblies.",
+    "commonScenarios": [
+      "Detailing wall and floor assemblies between stacked condo units or adjacent townhouses.",
+      "Reviewing acoustic separation between a noisy mechanical shaft or commercial space and an apartment."
+    ],
+    "tips": [
+      "Check Section 5.8 early to coordinate fire-rated wall assemblies with required acoustic ratings.",
+      "Seal electrical boxes and flanking paths in suite demising walls to preserve Section 5.8 compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.7": {
+    "summary": "Stairs, ramps, landings, handrails, and guards inside or exclusively serving a single dwelling unit generally follow Section 9.8 rules, with Part 4 structural loads applying to exterior guards.",
+    "details": "Except for the openable window protections in Article 3.3.4.8., interior stairs, ramps, landings, handrails, and guards located inside a dwelling unit must comply with Section 9.8 rather than standard Part 3 exit stair rules. Exterior stairs, ramps, landings, handrails, and guards serving a single dwelling unit must follow both Sentence 3.1.21.1.(1) and Section 9.8, except that structural loads on those exterior guards must meet the stricter engineering requirements of Part 4.",
+    "commonScenarios": [
+      "Designing a private interior staircase inside a multi-level Part 3 penthouse suite.",
+      "Engineering a private balcony guard and exterior stair serving a single Part 3 townhouse unit."
+    ],
+    "tips": [
+      "Use Section 9.8 geometry for in-suite private stairs instead of Part 3 public stair rules.",
+      "Always have exterior single-unit guards engineered for Part 4 structural loads, not Part 9 loads."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.8": {
+    "summary": "Openable windows in residential suites must have guards or limiting hardware to prevent falls, unless positioned high above the floor or close to the ground outside.",
+    "details": "Openable windows in residential suites require fall protection via either a guard at least 1 070 mm (42.1 in.) high conforming to Article 3.3.1.18., or a limiting mechanism—releasable only with tools or special knowledge—that restricts any clear unobstructed opening to no more than 100 mm (3.9 in.) vertically or horizontally. This protection is waived if any opening exceeding 100 mm (3.9 in.) sits higher than 1 070 mm (42.1 in.) above the finished floor, or if the bottom edge of the openable window is less than 1 800 mm (70.9 in. / 5 ft 11 in.) above the floor or ground outside.",
+    "commonScenarios": [
+      "Specifying casement or awning window restrictors for a second-storey or high-rise apartment bedroom.",
+      "Installing floor-to-ceiling operable patio windows in a residential condo tower above grade."
+    ],
+    "tips": [
+      "Check window sill heights early: sills at or below 1 070 mm (42.1 in.) need restrictors or guards.",
+      "Ensure window limiters require tools or special knowledge to release, not simple finger latches."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.9": {
+    "summary": "Wood or steel stud walls enclosing a dwelling unit's main bathroom must include structural backing for future grab bars at toilets, showers, and bathtubs.",
+    "details": "Whenever wood or sheet steel wall studs enclose the main bathroom in a dwelling unit, solid reinforcement must be built into the walls during construction to allow easy future grab bar installation. Specifically, backing must accommodate water closet grab bars per Clauses 3.8.3.8.(3)(a) and (c), shower grab bars per Clause 3.8.3.13.(2)(g), and bathtub grab bars per Clause 3.8.3.13.(7)(e). No standalone dimensions appear in this article, as exact bar locations and lengths are governed by Section 3.8.",
+    "commonScenarios": [
+      "Framing the main bathroom of new apartment suites using steel studs and drywall.",
+      "Inspecting residential bathroom rough-in framing prior to drywall installation for future accessibility."
+    ],
+    "tips": [
+      "Install blocking per Section 3.8 grab bar layouts in every unit's main bathroom before drywalling.",
+      "Document main bathroom wall reinforcement locations in as-built drawings for future resident retrofits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.10": {
+    "summary": "Dwelling units must incorporate forced-entry resistance measures for doors and windows conforming to Part 9 security requirements.",
+    "details": "Article 3.3.4.10. requires all dwelling units in Part 3 residential buildings to meet the resistance-to-forced-entry standards in Articles 9.7.5.2. and 9.7.5.3. While this article lists no dimensions directly, it incorporates Part 9 requirements for deadbolts, strike plates, door frame strength, glazing security, and window hardware designed to resist prying and forced entry at exterior or suite entry points.",
+    "commonScenarios": [
+      "Specifying suite entry door hardware, frames, and ground-floor patio windows for an apartment building.",
+      "Verifying hardware compliance on exterior townhouse doors in a Part 3 residential development."
+    ],
+    "tips": [
+      "Check Articles 9.7.5.2. and 9.7.5.3. when ordering suite entry doors, frames, and accessible windows.",
+      "Ensure locksets, strike plates, and sliding door anti-lift features meet Part 9 forced-entry criteria."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.4.11": {
+    "summary": "Retirement home sleeping floors for over 10 residents must be divided into smoke-tight fire compartments with refuge space, wide doors, short dead ends, and voice communication.",
+    "details": "Floors with sleeping rooms for more than 10 residents in a retirement home must be split into at least 2 fire compartments, each at most 1 000 m² (10,764 sq ft) (or separated by a 3.4.6.10. horizontal exit), using smoke-retarding weather-stripped closures and 1 h fire separations—reducible to 45 min where Subsection 3.2.2. allows under 1 h for the floor above (or below if none above). Maximum travel distance to an adjoining compartment door is 45 m (147 ft 8 in.), and each compartment must hold its own occupants plus the largest adjacent compartment at 1.5 m² (16.1 sq ft) clear floor space per resident. Additionally, repair garage separations (3.3.5.5.(1)) must have no openings, dead-end public corridors cannot exceed 3 m (9 ft 10 in.), resident doorways require 850 mm (33.5 in.) minimum clear width, and a 3.2.4.22. voice communication system is mandatory.",
+    "commonScenarios": [
+      "Laying out resident sleeping floors in a 60-bed retirement residence with defend-in-place zones.",
+      "Sizing resident suite entry doors and dead-end corridor alcoves in a new senior living facility."
+    ],
+    "tips": [
+      "Size each compartment to shelter adjacent compartment residents at 1.5 m² (16.1 sq ft) per person.",
+      "Keep dead-end corridors within 3 m (9 ft 10 in.) and door clear widths at least 850 mm (33.5 in.)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.1": {
+    "summary": "This article defines the scope of Subsection 3.3.5., establishing that its safety rules apply specifically to industrial occupancies.",
+    "details": "Article 3.3.5.1. establishes that all provisions within Subsection 3.3.5. apply to Group F industrial occupancies, including factories, warehouses, repair garages, and storage garages. Although it contains no numeric dimensions or ratings itself, it directs designers to the specialized hazard controls in subsequent articles governing fire extinguishing systems, explosive basement prohibitions, garage ventilation, guardrails, and separations.",
+    "commonScenarios": [
+      "Identifying applicable Part 3 rules for a new manufacturing plant, warehouse, or parking structure.",
+      "Determining occupancy-specific safety requirements for a repair garage beneath another building use."
+    ],
+    "tips": [
+      "Verify whether your industrial space is Group F1, F2, or F3 before applying Subsection 3.3.5.",
+      "Apply Subsection 3.3.5. alongside general floor-area requirements in Subsection 3.3.1. for industrial projects."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.2": {
+    "summary": "Industrial floor areas must include automatic fire extinguishing systems whenever required by the Ontario Fire Code or, where silent, the National Fire Code of Canada.",
+    "details": "Beyond the sprinkler and suppression rules already in Division B of the Building Code, Article 3.3.5.2. requires an appropriate automatic fire extinguishing system in any industrial occupancy floor area whenever mandated by the Ontario Fire Code (made under the Fire Protection and Prevention Act, 1997). If the Ontario Fire Code lacks a provision for the specific hazard or process, the requirements of the National Fire Code of Canada (CCBFC NRCC-CONST-56437E) apply instead.",
+    "commonScenarios": [
+      "Designing a warehouse storing high-piled combustible plastics or hazardous industrial chemicals.",
+      "Installing specialized suppression in an industrial spray-finishing or manufacturing floor area."
+    ],
+    "tips": [
+      "Review Ontario Fire Code storage and process rules early—they can trigger suppression beyond Building Code tables.",
+      "Check the National Fire Code of Canada whenever the Ontario Fire Code has no specific provision."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.3": {
+    "summary": "Basements cannot house volatile materials or explosive dust processes, and buildings with those hazards must isolate basements and service rooms with separate entrances and vapour-tight walls.",
+    "details": "Basements in industrial occupancies are strictly prohibited from storing, manufacturing, or handling volatile solids, liquids, or gases capable of forming explosive air-vapour mixtures, as well as processes involving explosive dusts. Furthermore, in any building where such volatile materials or explosive dust processes occur elsewhere, entrances and exits to basements and to building service rooms must be completely separate from the rest of the building, and those basements and service rooms must be enclosed with a vapour-tight separation.",
+    "commonScenarios": [
+      "Planning electrical or boiler rooms in a grain milling facility with combustible dust hazards.",
+      "Prohibiting flammable solvent dispensing inside the lower basement level of an industrial plant."
+    ],
+    "tips": [
+      "Never place flammable solvent handling or dust-producing machinery in a basement.",
+      "Provide dedicated exterior access and vapour-tight enclosures for service rooms in explosive-hazard buildings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.4": {
+    "summary": "Storage and repair garages require enclosed stair/elevator vestibules, ventilation, minimum headroom, vehicle barriers on elevated levels, and sprinklers below grade.",
+    "details": "Storage garage access to stairs or elevators serving upper occupancies requires a 3.3.5.7.(4) vestibule, interior stairs to garage roofs must stay ice- and snow-free, and mechanical garages up to 4 storeys with only attendants above street level need no exit fire separation. Both storage and repair garages require ventilation per 6.3.1. and 6.9.1.2., storage garages need at least 2 m (6 ft 7 in.) clear height (except per 3.8.2.2.(2)), and below-grade non-open-air storeys must be sprinklered. Floors or ramps 600 mm (23.6 in.) or more above adjacent ground or floor levels need either a full-height wall or a curb at least 140 mm (5.5 in.) high, guard at least 1 070 mm (42.1 in.) high, and vehicle guardrail at least 500 mm (19.7 in.) high engineered to Sentence 4.1.5.15.(1).",
+    "commonScenarios": [
+      "Designing an underground parking garage beneath an apartment or office building.",
+      "Detailing perimeter curbs, pedestrian guards, and vehicle barriers on a multi-level parking ramp.",
+      "Checking duct clearance and minimum 2 m headroom under structural beams in a parkade."
+    ],
+    "tips": [
+      "Maintain 2 m (6 ft 7 in.) clear headroom below all pipes, sprinklers, and signage in garages.",
+      "Coordinate structural vehicle guardrail loads (4.1.5.15.(1)) at every drop-off of 600 mm (23.6 in.) or more."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.5": {
+    "summary": "Repair garages and all their supporting rooms must be separated from other occupancies by a minimum 2-hour fire separation.",
+    "details": "Any repair garage, together with all ancillary spaces serving it—including waiting rooms, reception areas, tool and parts storage rooms, and supervisory offices—must be separated from all other building occupancies by a fire separation having a fire-resistance rating of not less than 2 h. This ensures high-hazard vehicle repair operations and their interconnected support spaces are fully compartmentalized from adjacent uses.",
+    "commonScenarios": [
+      "Building an automotive service bay and customer lounge on the ground floor under apartments or offices.",
+      "Separating a fleet maintenance repair shop and parts room from an adjacent commercial retail unit."
+    ],
+    "tips": [
+      "Include waiting rooms, offices, and parts storage inside the 2 h fire-rated repair garage envelope.",
+      "Remember Article 3.3.4.11.(9) prohibits any openings in the 2 h separation next to a retirement home."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.6": {
+    "summary": "Parking garages must be separated from other building uses by a fire-rated barrier lasting at least 1.5 hours, with limited residential exceptions.",
+    "details": "Under Article 3.3.5.6, a storage garage must be separated from all other occupancies by a fire separation having a fire-resistance rating of not less than 1.5 h (90 min). The only exceptions are those permitted under Sentences 3.3.4.2.(4) and (5) for certain residential configurations. This 1.5 h rating contains vehicle fires, fuel hazards, and smoke before they spread into adjacent occupied spaces.",
+    "commonScenarios": [
+      "Underground parking garage located directly beneath a commercial retail podium or office lobby.",
+      "Attached multi-car parking garage sharing a wall with a Group A assembly or Group B care occupancy."
+    ],
+    "tips": [
+      "Check Sentences 3.3.4.2.(4) and (5) before designing residential-garage separations to see if reduced ratings apply.",
+      "Ensure all firestop penetrations, doors, and dampers through the garage separation maintain the full 1.5 h rating."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.7": {
+    "summary": "Doorways connecting a storage garage to assembly, care, retirement, or taller residential buildings must pass through a ventilated, self-closing vestibule.",
+    "details": "Article 3.3.5.7 requires a protective vestibule whenever access is provided through a fire separation between a storage garage and a Group A, Division 1 occupancy, Group B occupancy, or retirement home, as well as in buildings over 3 storeys connecting to Group A (Divisions 2, 3, or 4) or Group C occupancies. Required vestibules (including those under Sentence 3.3.5.4.(1)) must be at least 1.8 m (5 ft 11 in) long and have self-closing doors without hold-open devices on openings to adjoining occupancies. Ventilation must be either natural to outside air via an unobstructed vent of at least 0.1 m² (1.08 sq ft) per door entering the vestibule—with a 0.4 m² (4.31 sq ft) minimum—or mechanical at 14 m³/h per square metre (45.9 ft³/h per sq ft, or ~0.77 cfm/sq ft) of vestibule floor area.",
+    "commonScenarios": [
+      "Lobby vestibule connecting a 6-storey apartment building's underground garage to the residential elevator corridor.",
+      "Access vestibule between a basement parking level and a hospital, long-term care home, or retirement residence.",
+      "Direct doorway from a public parking garage into a theatre or Group A, Division 1 assembly venue."
+    ],
+    "tips": [
+      "Never install magnetic hold-open devices on vestibule doors, even if tied into the fire alarm system.",
+      "Verify natural vent sizing accounts for the 0.4 m² (4.31 sq ft) minimum, even with just two doors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.10": {
+    "summary": "Industrial occupancies (excluding storage garages) may use simplified open guards with a top rail and intermediate rails spaced to block a 535 mm sphere.",
+    "details": "Under Article 3.3.5.10, guards in industrial occupancies—except those serving storage garages—are permitted to use a simple rail design rather than closely spaced pickets or solid panels. The guard may consist of a top rail paired with one or more intermediate rails spaced so that openings prevent the passage of a 535 mm (21 in) diameter spherical object. Tighter standard guard opening limits still apply to storage garages and non-industrial areas.",
+    "commonScenarios": [
+      "Elevated maintenance catwalk or mezzanine platform inside a manufacturing plant or warehouse.",
+      "Open-sided equipment platform in a factory where public or child access is not expected."
+    ],
+    "tips": [
+      "Do not apply this 535 mm (21 in) spacing relaxation to storage garages, which must meet standard guard rules.",
+      "Check whether floor elevation differences also trigger toe-board requirements under Article 3.3.5.11."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.5.11": {
+    "summary": "Upper-level floor edges in Group F industrial spaces need a 125 mm high toe-board wherever tools or objects could fall to a lower level.",
+    "details": "Article 3.3.5.11 mandates edge protection against falling objects in any room or space intended for use as a Group F industrial occupancy. Wherever tools or other objects could fall from an upper floor level to a lower level, the edge of the upper floor must be provided with a toe-board extending from the floor surface to a height of at least 125 mm (4.9 in) above the floor surface.",
+    "commonScenarios": [
+      "Storage mezzanine overlooking an active shipping and receiving floor in an industrial warehouse.",
+      "Elevated assembly platform or catwalk above workstations in a metal fabrication shop."
+    ],
+    "tips": [
+      "Install the 125 mm (4.9 in) toe-board flush with the floor surface so small fasteners cannot roll underneath.",
+      "Include toe-boards on industrial mezzanines and catwalks whenever workers occupy or pass below."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.1": {
+    "summary": "Subsection 3.3.6 sets design and fire protection rules for buildings storing, handling, using, or processing dangerous goods and explosive, flammable, or reactive materials.",
+    "details": "Article 3.3.6.1 establishes the scope of Subsection 3.3.6 for buildings or parts of buildings intended for storing, handling, using, or processing hazardous materials. It specifically covers dangerous goods, materials involving a risk of explosion or high flammability, and materials that are highly reactive. Projects involving these substances must satisfy the specialized fire separations, explosion venting, flooring, and layout rules of Subsection 3.3.6.",
+    "commonScenarios": [
+      "Chemical manufacturing facility blending solvents, oxidizers, or reactive industrial feedstocks.",
+      "Distribution warehouse dedicating rooms to compressed flammable gases, aerosols, or bulk dangerous goods."
+    ],
+    "tips": [
+      "Identify all hazardous material classes early, since Ontario Fire Code quantities often trigger Building Code room requirements.",
+      "Coordinate Subsection 3.3.6 design rules with Fire Code storage limits before finalizing floor plans."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.2": {
+    "summary": "Solid and liquid oxidizers, organic peroxides, and reactive materials need a 2-hour fire separation, while explosives storage must follow federal Explosives Act rules.",
+    "details": "Under Article 3.3.6.2, areas storing solid or liquid dangerous goods classified as oxidizers or organic peroxides must be separated from the remainder of the building by a fire separation having a fire-resistance rating of not less than 2 h (120 min). The same minimum 2 h (120 min) fire separation applies to reactive materials. Buildings or parts of buildings intended for storing dangerous goods classified as explosives must conform to the federal Explosives Act (Canada) and its regulations.",
+    "commonScenarios": [
+      "Dedicated chemical room storing oxidizers or organic peroxides inside a commercial warehouse.",
+      "Laboratory or industrial storage vault housing reactive chemical materials.",
+      "Magazine or bunker facility designed to store commercial explosives under federal licensing."
+    ],
+    "tips": [
+      "Confirm chemical Safety Data Sheets for oxidizer, organic peroxide, or reactive classifications before specifying wall ratings.",
+      "Engage federal explosives regulators early whenever dangerous goods classified as explosives are stored."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.3": {
+    "summary": "Indoor flammable compressed gas rooms generally require a 2-hour gas-tight exterior room with explosion venting, though small heavier-than-air cylinder rooms have a 45-minute option.",
+    "details": "When required by the Ontario Fire Code, Article 3.3.6.3 requires indoor flammable compressed gas storage rooms to be dedicated solely to gas storage, located on an exterior wall with exterior entry, free of fuel-fired equipment or high-temperature heating elements, ventilated per Sentence (4), and enclosed by a gas-tight 2 h (120 min) fire separation with self-closing, gas-tight closures. An exterior wall must provide explosion venting at 0.2 m² per m³ (0.061 sq ft per cu ft) of room volume, or per NFPA 68 with at least 0.065 m² per m³ (0.020 sq ft per cu ft). Alternatively, a room storing at most 3 cylinders of heavier-than-air flammable gas totalling no more than 100 kg (220 lb) may be at or above grade, ventilated per Sentence (4), and enclosed by a 45 min gas-tight fire separation.",
+    "commonScenarios": [
+      "Exterior-wall cylinder room storing flammable compressed gases inside a manufacturing facility.",
+      "Small ground-floor storage room holding three heavier-than-air flammable gas cylinders totalling under 100 kg (220 lb)."
+    ],
+    "tips": [
+      "Keep all gas-separation closures self-closing and sealed so leaking gases cannot migrate into adjacent building spaces.",
+      "Verify whether Sentence (3)'s 45 min option applies by checking both cylinder count (max 3) and total capacity (max 100 kg / 220 lb)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.4": {
+    "summary": "Flammable and combustible liquid rooms need Fire Code-rated separations, explosion-damage protection for Class IA/IB open containers, and dual exits for larger regulated dispensing rooms.",
+    "details": "Article 3.3.6.4 requires flammable and combustible liquid storage rooms to have fire separations meeting Ontario Fire Code ratings. Rooms storing or dispensing Class IA or IB liquids in open containers—except distilled beverage alcohol storage—must be designed to prevent critical structural and mechanical explosion damage using good engineering practice such as NFPA 68. In occupancies or facilities covered by Ontario Regulation 851, rooms storing closed Class IA liquids or dispensing/storing open Class I liquids also need explosion-damage protection; if such a dispensing room exceeds 15 m² (161 sq ft) or 4.5 m (14 ft 9 in) travel to an egress door, it must be in a floor area with at least 2 exits and have at least 2 self-closing, outward-swinging egress doors spaced at least three-quarters of the room's maximum diagonal, with max 23 m (75 ft 6 in) travel inside the room.",
+    "commonScenarios": [
+      "Solvent dispensing room larger than 15 m² (161 sq ft) inside an industrial paint or coatings facility.",
+      "Warehouse aging distilled beverage alcohol, which is exempt from the open Class IA/IB explosion-protection rule."
+    ],
+    "tips": [
+      "Measure the room's maximum diagonal carefully to separate dual egress doors by at least three-quarters of that distance.",
+      "Check the exact Ontario Fire Code fire-separation rating required for the liquid class and container quantity."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.5": {
+    "summary": "Any indoor area designed to store more than 375 m³ of tires must be isolated from the rest of the building by a 2-hour fire separation.",
+    "details": "Under Article 3.3.6.5, any tire storage area intended for storing more than 375 m³ (13,243 cu ft) of tires must be separated from the remainder of the building by a fire separation having a fire-resistance rating of not less than 2 h (120 min). Because bulk tire fires burn intensely and generate heavy smoke, this 2 h barrier isolates the hazard from adjacent spaces.",
+    "commonScenarios": [
+      "Dedicated tire storage bay inside a large automotive service centre or regional distribution warehouse.",
+      "Seasonal tire-storage room exceeding 375 m³ (13,243 cu ft) within a multi-tenant industrial building."
+    ],
+    "tips": [
+      "Calculate maximum stacked tire volume—not just floor area—to see if storage exceeds 375 m³ (13,243 cu ft).",
+      "Detail all openings and structural supports in the 2 h separation to preserve full fire resistance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.6": {
+    "summary": "Fire Code-regulated ammonium nitrate storage buildings must be single-storey without basements or floor traps, use noncombustible compatible floors, and include venting.",
+    "details": "When regulated by the Ontario Fire Code, Article 3.3.6.6 limits an ammonium nitrate storage building to 1 storey in building height with no basement or crawl space. It must have no open floor drains, tunnels, elevator pits, or pockets that could trap molten ammonium nitrate, and storage areas must use noncombustible flooring. Building materials must be kept from contacting ammonium nitrate if they would make it unstable, corrode or deteriorate, or become impregnated with it. Unless mechanical ventilation is provided, the building needs at least 0.007 m² of vent area per square metre (0.007 sq ft per sq ft, or ~1 sq in per sq ft) of storage area.",
+    "commonScenarios": [
+      "Single-storey agricultural fertilizer depot storing bulk ammonium nitrate.",
+      "Industrial chemical warehouse built on slab-on-grade with sealed floors and high-level passive roof vents."
+    ],
+    "tips": [
+      "Eliminate trench drains, sumps, and pits inside the storage zone so molten material cannot pool during a fire.",
+      "Avoid porous or reactive building materials where ammonium nitrate dust or spills could cause impregnation or corrosion."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.7": {
+    "summary": "Floors in dangerous goods storage areas must be made of impermeable materials so spilled chemicals cannot soak into the floor.",
+    "details": "Article 3.3.6.7 requires floors in areas where dangerous goods are stored to be constructed of impermeable materials to prevent the absorption of chemicals. Using non-absorbent, sealed flooring prevents spilled hazardous liquids from soaking into porous substrates, reducing fire, contamination, and chemical-reaction hazards during and after spills.",
+    "commonScenarios": [
+      "Sealed concrete floor inside a warehouse bay storing liquid acids, bases, or industrial chemicals.",
+      "Chemical-resistant flooring in a facility's dangerous-goods holding or drum-storage room."
+    ],
+    "tips": [
+      "Select chemical-resistant sealants and floor coatings compatible with the specific dangerous goods stored on site.",
+      "Seal expansion joints and slab-to-wall coves so spilled liquids cannot bypass an otherwise impermeable floor finish."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.8": {
+    "summary": "Areas in process plants handling unstable liquids or running small-scale unit chemical processes must have at least a 2-hour fire separation.",
+    "details": "Under Article 3.3.6.8, within process plants, areas where unstable liquids are handled or where small-scale unit chemical processes occur must be separated from the remainder of the building by a fire separation having a fire-resistance rating of not less than 2 h (120 min). This 2 h barrier isolates higher-risk reaction and instability zones from general plant areas.",
+    "commonScenarios": [
+      "Pilot-scale reactor room inside a specialty chemical plant running batch synthesis processes.",
+      "Enclosed processing suite handling unstable liquid intermediates in a manufacturing facility."
+    ],
+    "tips": [
+      "Identify all unit chemical process rooms and unstable-liquid zones early so 2 h fire walls fit the structural grid.",
+      "Protect process piping and ductwork crossing the 2 h separation with approved firestopping and fire dampers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.3.6.9": {
+    "summary": "Process plants handling Class I or II flammable and combustible liquids are prohibited from having basements or covered pits.",
+    "details": "Article 3.3.6.9 prohibits constructing basements or covered pits in process plants where Class I and Class II flammable liquids and combustible liquids are handled. Because heavier-than-air vapours and spilled liquids can accumulate in below-grade pockets, eliminating basements and covered pits prevents hidden explosive atmospheres from forming.",
+    "commonScenarios": [
+      "Solvent-extraction or chemical-refining plant designed strictly on slab-on-grade without underground levels.",
+      "Industrial blending facility eliminating covered service trenches and below-floor pits in Class I/II liquid zones."
+    ],
+    "tips": [
+      "Route process piping and utilities overhead rather than in covered floor trenches or sub-floor pits.",
+      "Check basement prohibitions before repurposing an existing building with a lower level into a process plant."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

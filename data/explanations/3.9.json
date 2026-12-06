@@ -1,0 +1,158 @@
+{
+  "3.9.1.1": {
+    "summary": "General Division B building code requirements apply to portable classrooms unless Section 3.9 provides a specific exception or alternative.",
+    "details": "Except where Section 3.9 provides specific alternatives or exemptions, all requirements of Division B apply to portable classrooms. This scoping article establishes baseline compliance without listing specific ratings or dimensions.",
+    "commonScenarios": [
+      "Installing a temporary modular classroom on an existing elementary or secondary school site.",
+      "Determining which Part 3 rules remain mandatory when adding portable classrooms instead of a permanent school wing."
+    ],
+    "tips": [
+      "Start with full Division B compliance and then apply only the specific modifications permitted under Section 3.9.",
+      "Confirm the structure qualifies as a portable classroom before relying on any Section 3.9 relaxations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.1.2": {
+    "summary": "Heating systems and equipment in portable classrooms must be designed and installed according to Section 6.2.",
+    "details": "All heating systems and equipment installed in a portable classroom must be designed and installed in full compliance with Section 6.2 of the Code. No specific dimensions or ratings are stated directly in this article, as all mechanical design criteria are governed by Section 6.2.",
+    "commonScenarios": [
+      "Specifying a new furnace or packaged heating unit for a modular portable classroom.",
+      "Replacing an existing heating system inside a school portable during a mechanical upgrade."
+    ],
+    "tips": [
+      "Verify all heating equipment, ductwork, and ventilation designs against Section 6.2 before ordering portable units.",
+      "Coordinate Section 6.2 heating layouts with Article 3.9.3.7. clearance rules when using fuel-fired appliances."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.2.1": {
+    "summary": "Interior wall and ceiling finishes in a portable classroom must have a flame-spread rating of 150 or less.",
+    "details": "Any interior finish material used on a wall or ceiling inside a portable classroom must have a flame-spread rating of 150 or less. This flame-spread limit is a dimensionless fire-test rating, so no unit conversions apply, and all wall and ceiling surface materials must meet or fall below 150.",
+    "commonScenarios": [
+      "Selecting pre-finished interior wall paneling or ceiling tiles for a newly built portable classroom.",
+      "Installing tackboards, wood paneling, or acoustic linings on portable classroom walls during refurbishment."
+    ],
+    "tips": [
+      "Obtain test documentation confirming a flame-spread rating of 150 or less for all wall and ceiling finishes.",
+      "Watch out for decorative wall coverings or combustible tackboards added after installation that could exceed the 150 rating limit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.1": {
+    "summary": "Each portable classroom is limited to 100 m² and 1 storey, and portables spaced under 6 m apart may be treated as one combined building for Subsection 3.2.2.",
+    "details": "An individual portable classroom must not exceed 100 m² (1,076 sq ft) in building area and must not be more than 1 storey in building height. For Subsection 3.2.2. evaluations, if the horizontal distance between portable classrooms is less than 6 m (19 ft 8 in), a group of portables may be treated as a single building whose building area is the combined sum of all portable classrooms in that group.",
+    "commonScenarios": [
+      "Siting a single-storey portable classroom with a building area at or below 100 m² (1,076 sq ft) on school grounds.",
+      "Clustering multiple portables less than 6 m (19 ft 8 in) apart and summing their areas for Subsection 3.2.2. analysis."
+    ],
+    "tips": [
+      "Keep every standalone portable classroom at or below 100 m² (1,076 sq ft) and strictly 1 storey high.",
+      "Measure spacing carefully; portables closer than 6 m (19 ft 8 in) require summing their areas under Subsection 3.2.2."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.2": {
+    "summary": "Subsection 3.2.3. spatial separations are waived between portables spaced 6 m or more apart, or within qualifying groups of up to 6 portables spaced 12 m from other groups.",
+    "details": "Subsection 3.2.3. spatial separation requirements are waived between individual portable classrooms spaced 6 m (19 ft 8 in) or more apart. They are also waived within a group of up to 6 portable classrooms separated by at least 12 m (39 ft 4 in) from other groups if either: (a) the classrooms within the group are less than 6 m (19 ft 8 in) apart, or (b) every classroom in the group exits through a common corridor or passageway.",
+    "commonScenarios": [
+      "Spacing standalone portables at least 6 m (19 ft 8 in) apart across a school yard to avoid Subsection 3.2.3. separation calculations.",
+      "Arranging up to 6 portables along a shared exit corridor with at least 12 m (39 ft 4 in) between separate clusters."
+    ],
+    "tips": [
+      "Maintain at least 6 m (19 ft 8 in) between individual portables or 12 m (39 ft 4 in) between 6-unit groups to bypass Subsection 3.2.3.",
+      "Cap closely spaced or corridor-linked portable clusters at 6 classrooms maximum."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.3": {
+    "summary": "The main school fire alarm must extend to portables with a separate annunciator zone unless portables are 6 m apart or meet a 12-portable site exemption.",
+    "details": "The main school building's fire alarm system must generally be extended to portable classrooms with a separate zone indicator on the annunciator. However, extension is not required if portables are spaced 6 m (19 ft 8 in) or more apart, or if there are not more than 12 portables on site and either: (a) portables less than 6 m (19 ft 8 in) apart comply with Subsection 3.2.3. between classrooms, or (b) portables are in groups of up to 6 spaced less than 6 m (19 ft 8 in) apart, separated by at least 12 m (39 ft 4 in) between groups, with facing walls inside the group having a 45-minute fire-resistance rating from inside each classroom.",
+    "commonScenarios": [
+      "Adding portable classrooms on a site exceeding 12 units without 6 m (19 ft 8 in) spacing, requiring connection to the main school fire alarm.",
+      "Grouping up to 6 portables with 45-minute interior-rated facing walls and 12 m (39 ft 4 in) group gaps on a site with 12 or fewer portables."
+    ],
+    "tips": [
+      "Count total site portables early; exceeding 12 units requires fire alarm extension unless every portable has 6 m (19 ft 8 in) spacing.",
+      "Verify facing walls inside exempted groups carry a 45-minute fire-resistance rating tested from the interior side."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.4": {
+    "summary": "Firefighting provisions in Articles 3.2.2.10. and 3.2.5.1. to 3.2.5.7. are waived for sites with 12 or fewer portables meeting spacing or grouping rules.",
+    "details": "The firefighting access and water supply requirements in Article 3.2.2.10. and Articles 3.2.5.1. to 3.2.5.7. are waived when there are not more than 12 portable classrooms on a site and one of three layout rules is met: (a) portables are spaced 6 m (19 ft 8 in) or more apart; (b) portables are spaced less than 6 m (19 ft 8 in) apart with Subsection 3.2.3. applied between them; or (c) portables are grouped in compliance with Clause 3.9.3.2.(2)(a) or (b) (maximum 6 classrooms per group and at least 12 m (39 ft 4 in) between groups).",
+    "commonScenarios": [
+      "Placing up to 12 detached portables spaced 6 m (19 ft 8 in) apart on a school field without adding new firefighting access routes.",
+      "Evaluating firefighting access and water supply upgrades when a school site expands beyond 12 portable classrooms."
+    ],
+    "tips": [
+      "Keep total site portable counts at 12 or fewer to retain the exemption from Articles 3.2.2.10. and 3.2.5.1. to 3.2.5.7.",
+      "Confirm the layout satisfies 6 m (19 ft 8 in) spacing, Subsection 3.2.3. separation, or 3.9.3.2.(2) grouping with 12 m (39 ft 4 in) gaps."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.5": {
+    "summary": "Every portable classroom must have a portable fire extinguisher installed in accordance with Article 3.2.5.16.",
+    "details": "Each portable classroom must be equipped with a portable fire extinguisher installed in accordance with Article 3.2.5.16. No specific dimensions or ratings are listed directly in this article, as extinguisher sizing, class, mounting height, and placement criteria are governed by Article 3.2.5.16.",
+    "commonScenarios": [
+      "Outfitting a newly delivered portable classroom with fire safety equipment before school occupancy inspection.",
+      "Installing extinguishers inside each classroom of a multi-unit portable pod rather than only in a shared hallway."
+    ],
+    "tips": [
+      "Provide a dedicated fire extinguisher inside every individual portable classroom rather than relying on main-building equipment.",
+      "Check Article 3.2.5.16. for proper extinguisher rating, travel distance, and mounting requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.6": {
+    "summary": "Portable classrooms must provide means of egress meeting Sections 3.3. and 3.4., except as required in Sentence 3.9.3.7.(1).",
+    "details": "A portable classroom must be provided with means of egress conforming to Sections 3.3. and 3.4., except as required by Sentence 3.9.3.7.(1). No specific dimensions or ratings appear directly in this article, as egress widths, door swings, travel distances, and exit counts are defined in Sections 3.3. and 3.4. and Sentence 3.9.3.7.(1).",
+    "commonScenarios": [
+      "Designing exit doorways, door hardware, and exterior stairs for a standalone portable classroom.",
+      "Laying out an exit corridor serving a cluster of linked portable classrooms."
+    ],
+    "tips": [
+      "Check exit widths, door hardware, and travel distances against Sections 3.3. and 3.4. for all portable classroom layouts.",
+      "Review Sentence 3.9.3.7.(1) alongside Sections 3.3. and 3.4. before finalizing portable exit arrangements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.7": {
+    "summary": "Fuel-fired appliances in portables need no fire separation from the classroom if placed at least 4.5 m from exits and meeting spacing or sealed-combustion group limits.",
+    "details": "Under Sentence (3), if the horizontal distance between portable classrooms is 6 m (19 ft 8 in) or more, a fuel-fired appliance need not have a fire separation from the classroom if there is at most 1 appliance per portable and it is at least 4.5 m (14 ft 9 in) from any egress doorway or exit. Under Sentence (4), sealed-combustion fuel-fired appliances need no fire separation from the classroom if there are at most 4 portable classrooms in a group and each appliance is at least 4.5 m (14 ft 9 in) from any egress doorway or exit.",
+    "commonScenarios": [
+      "Installing a single fuel-fired furnace inside a standalone portable spaced 6 m (19 ft 8 in) from other units without a fire-rated furnace room.",
+      "Using sealed-combustion fuel-fired heaters inside a group of up to 4 portables without enclosing the appliances in fire separations."
+    ],
+    "tips": [
+      "Locate every unseparated fuel-fired appliance at least 4.5 m (14 ft 9 in) away from any egress door or exit.",
+      "Limit clusters using unseparated sealed-combustion appliances to 4 portables maximum, or keep 6 m (19 ft 8 in) spacing for single non-sealed units."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.8": {
+    "summary": "Portable classrooms do not need washrooms if the main school building's washrooms satisfy Subsection 3.7.4. for the combined occupant load of both.",
+    "details": "Washroom facilities are not required inside a portable classroom as long as the washrooms in the main school building comply with Subsection 3.7.4. for the combined total occupant load of both the main school building and all portable classrooms. This article contains no direct dimensions or fixture counts, relying instead on the fixture ratios in Subsection 3.7.4.",
+    "commonScenarios": [
+      "Adding portable classrooms to a school whose existing main-building washrooms have surplus fixture capacity.",
+      "Assessing whether a large portable expansion requires adding a washroom portable or renovating main-building washrooms."
+    ],
+    "tips": [
+      "Recalculate total occupant load for the main school plus all portables against Subsection 3.7.4. before omitting portable washrooms.",
+      "Include main-building fixture capacity calculations in permit submissions to substantiate the exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.9.3.9": {
+    "summary": "Portable classrooms are exempt from Section 3.8. barrier-free access requirements if the main school building complies with Section 3.8.",
+    "details": "The barrier-free access requirements of Section 3.8. need not be provided for a portable classroom provided that the main school building complies with Section 3.8. No specific dimensions or accessibility criteria are listed in this article, as all technical accessibility requirements reside in Section 3.8.",
+    "commonScenarios": [
+      "Placing stepped-entry portable classrooms at a fully accessible school building that already meets Section 3.8.",
+      "Checking whether portable additions at an older, non-accessible school building require full Section 3.8. ramps and features."
+    ],
+    "tips": [
+      "Confirm the main school building fully complies with Section 3.8. before applying this portable accessibility exemption.",
+      "Verify whether school board policies or accessibility standards still require ramped portable access even when the Code exempts it."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

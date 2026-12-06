@@ -1,0 +1,71 @@
+{
+  "5.8.1.1": {
+    "summary": "Dwelling units must be separated from noisy spaces by assemblies providing at least ASTC 47 overall, or STC 50 with Article 9.11.1.4 flanking protection, and at least STC 55 next to elevator shafts or refuse chutes.",
+    "details": "To keep everyday noise from travelling between apartments, townhouses, or mixed-use spaces in Ontario, Article 5.8.1.1 gives builders two main compliance options for walls and floors separating a dwelling unit from other noise-generating spaces: either achieve an Apparent Sound Transmission Class (ASTC) rating of at least 47 for the separating wall/floor plus adjoining flanking walls and floors together, OR use a separating wall/floor with a Sound Transmission Class (STC) rating of at least 50 paired with flanking-path construction meeting Article 9.11.1.4. Where a dwelling unit directly borders an elevator shaft or garbage/refuse chute, stronger isolation of at least STC 55 is mandatory.",
+    "commonScenarios": [
+      "Designing party walls and floor-ceiling assemblies between stacked condos or side-by-side townhouse units.",
+      "Separating a second-floor apartment from a ground-floor retail shop, restaurant, or mechanical room.",
+      "Detailing the wall between a residential condo suite and an adjacent elevator shaft or garbage chute to reach STC 55."
+    ],
+    "tips": [
+      "Remember that ASTC 47 accounts for sound sneaking around edges (flanking), not just straight through the wall.",
+      "Keep electrical boxes staggered and sealed on party walls so you do not compromise the STC 50 or STC 55 rating.",
+      "Always check elevator shaft and refuse chute walls separately because they require STC 55 instead of STC 50."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.8.1.2": {
+    "summary": "STC ratings must be determined from ASTM E90 lab tests classified under ASTM E413, while ASTC ratings must be field-measured under ASTM E336 or calculated using Article 5.8.1.4 or 5.8.1.5.",
+    "details": "This article sets the official testing and calculation standards for sound ratings. Sound Transmission Class (STC) measures only direct sound through a wall or floor sample tested in an acoustic laboratory per ASTM E90 and rated under ASTM E413. Apparent Sound Transmission Class (ASTC) captures total real-world sound between rooms—including flanking noise travelling through connected floors, ceilings, and side walls—and is determined either by field testing per ASTM E336 (classified under ASTM E413) or by engineering calculation using the detailed method in Article 5.8.1.4 or simplified method in Article 5.8.1.5.",
+    "commonScenarios": [
+      "Reviewing an acoustic lab report (ASTM E90 / ASTM E413) for a proposed party wall assembly before permit submission.",
+      "Commissioning post-construction field sound testing (ASTM E336) or an acoustic engineer's ASTC calculation for a mid-rise building."
+    ],
+    "tips": [
+      "Check that manufacturer acoustic test reports cite ASTM E90 and ASTM E413 for STC values.",
+      "Engage an acoustic consultant early if you plan to comply via ASTC calculations rather than prescriptive assemblies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.8.1.3": {
+    "summary": "Builders can demonstrate compliance with required STC or ASTC ratings either through testing/calculations under Article 5.8.1.2 or by building pre-rated assemblies from MMAH Supplementary Standard SB-3 Tables 1 or 2.",
+    "details": "Article 5.8.1.3 gives Ontario designers and builders a practical prescriptive shortcut instead of hiring a lab or running complex acoustic models for every project. To prove STC compliance, you can either supply ASTM E90/E413 test data or construct a wall or floor matching Table 1 or Table 2 of MMAH Supplementary Standard SB-3 (Fire and Sound Resistance of Building Assemblies). To prove ASTC compliance, you can either supply ASTM E336 field measurements or ASTC calculations per 5.8.1.2.(2), OR build an SB-3 Table 1 or 2 separating assembly rated at least STC 50 combined with flanking-path construction conforming to Article 9.11.1.4.",
+    "commonScenarios": [
+      "Selecting a double-stud or resilient-channel wood-frame party wall from SB-3 Table 1 for an Ontario duplex or townhouse.",
+      "Proving ASTC compliance on permit drawings by pairing an STC 50+ SB-3 assembly with Article 9.11.1.4 flanking details."
+    ],
+    "tips": [
+      "Follow every layer—stud spacing, insulation, resilient channels, and drywall thickness—exactly as listed in SB-3 Table 1 or 2.",
+      "Do not forget Article 9.11.1.4 flanking junction details when using an STC 50 SB-3 assembly for ASTC compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.8.1.4": {
+    "summary": "Article 5.8.1.4 defines the detailed engineering calculation method for determining a building's ASTC rating using ASTM E90, ISO 10848, ISO 15712-1, and ASTM E413.",
+    "details": "When an acoustic engineer uses the detailed calculation method permitted by Subclause 5.8.1.2.(2)(b)(i) to predict real-world ASTC performance, this article prescribes the exact step-by-step workflow. Lab-measured ASTM E90 transmission loss replaces the ISO 15712-1 sound reduction index, and junction vibration reduction indices and normalized flanking level differences come from ISO 15712-1 Annex E or ISO 10848 Parts 1 to 4 tests. Direct and flanking sound reduction indices are then calculated differently depending on whether the separating and flanking assemblies are lightweight wood/steel framing, heavyweight concrete/masonry, or a mix of both, before computing the apparent sound reduction index per ISO 15712-1 and converting it to a single ASTC rating under ASTM E413.",
+    "commonScenarios": [
+      "Calculating ASTC performance for a hybrid Ontario mid-rise building combining concrete transfer slabs with wood-frame or steel-stud suite walls.",
+      "Evaluating custom mass-timber or non-standard wall-to-floor junctions that are not covered by SB-3 prescriptive tables."
+    ],
+    "tips": [
+      "Use this detailed method through a qualified acoustic engineer when designing mixed concrete-and-framing or mass-timber buildings.",
+      "Gather ASTM E90 and ISO 10848 test data for proprietary acoustic mats or connectors before starting the calculation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.8.1.5": {
+    "summary": "Sets out the simplified calculation method for determining Apparent Sound Transmission Class (ASTC) ratings of separating assemblies and adjoining construction, accounting for both direct transmission and flanking sound paths.",
+    "details": "When designers calculate an Apparent Sound Transmission Class (ASTC) rating instead of field testing or detailed modeling, this article defines the inputs required under ISO 15712-1. You use the assembly's Sound Transmission Class (STC) directly—without correction—as the direct weighted sound reduction index, and determine junction vibration reduction indices from Annex E equations in ISO 15712-1 or measurements under Parts 1 to 4 of ISO 10848 (with weighted normalized flanking level differences classified per ASTM E413). Edge flanking sound paths are calculated by construction type: lightweight wood- or steel-framed separating and flanking assemblies use re-normalized flanking level differences per Annex F of ISO 15712-1, whereas heavyweight concrete or masonry assemblies use ISO 15712-1's simplified structure-borne method. For example, an Ontario designer planning wood-framed separating walls and floors in a multi-unit building uses published STC values and ISO 10848 junction data to calculate the final ASTC rating before permit submission.",
+    "commonScenarios": [
+      "Calculating ASTC for wood-framed party walls and floor-ceiling assemblies in a new Ontario multi-unit residential building.",
+      "Evaluating flanking sound transmission across concrete slab and masonry block junctions in a mixed-use building.",
+      "Documenting acoustic compliance for permit review using lab STC and ISO 10848 test data instead of post-construction field testing."
+    ],
+    "tips": [
+      "Confirm whether connected framing is lightweight wood/steel or heavyweight concrete/masonry before choosing the flanking method.",
+      "Do not adjust the lab STC rating when substituting it for the direct weighted sound reduction index.",
+      "Collect ISO 10848 junction test data early so Annex F re-normalization calculations match your framing details."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

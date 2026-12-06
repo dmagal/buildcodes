@@ -1,0 +1,122 @@
+{
+  "5.7.1.1": {
+    "summary": "Subsection 5.7.1 governs how buildings are positioned, how building sites are graded, how surface water is directed away from building assemblies, and how site drainage is provided.",
+    "details": "This scope article sets the boundaries for all surface-water drainage rules in Subsection 5.7.1. Rather than specifying pipe sizes or waterproofing membranes, it establishes that lot grading, building placement, and surface drainage paths are regulated together as the first line of defence against rain and snowmelt. For an Ontario builder planning a custom home or small commercial building, Subsection 5.7.1 means site grading plans and perimeter drainage must be considered before water ever reaches the foundation walls.",
+    "commonScenarios": [
+      "Preparing a municipal lot grading plan for a new infill home or small commercial building.",
+      "Evaluating whether an existing building addition alters surface water flow across a sloped lot."
+    ],
+    "tips": [
+      "Treat site grading and surface drainage as part of the building envelope design from the start.",
+      "Check municipal lot grading bylaws alongside Subsection 5.7.1 before finalizing finished floor elevations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.1.2": {
+    "summary": "Sites must be graded or buildings positioned to keep surface water from pooling against the building or harming neighbouring properties, and drainage must protect below-grade assemblies unless specific exceptions apply.",
+    "details": "Under Sentence (1), an Ontario property must either direct surface water away from foundation walls without flooding adjacent lots, or safely retain and manage surface water on-site (such as in a designed swale or stormwater basin) without damaging either the building or neighbouring properties. Under Sentence (2), positive drainage is required to steer surface water away from walls and slabs separating interior space from soil, unless the assembly is engineered for continuous hydrostatic water pressure under Subsection 5.7.2, or it is demonstrated that omitting drainage will not harm occupant health and safety, the building's intended use, or building services.",
+    "commonScenarios": [
+      "Sloping finished landscaping and perimeter swales away from a new basement foundation without flooding the neighbour's yard.",
+      "Building an underground parking garage or elevator pit engineered for continuous hydrostatic pressure under Subsection 5.7.2.",
+      "Incorporating an engineered on-site stormwater retention area when municipal lots cannot drain directly to the street."
+    ],
+    "tips": [
+      "Design lot swales so runoff flows to the street or municipal storm system, never onto an adjacent property.",
+      "Keep finished soil and mulch levels below siding and weep holes while maintaining positive slope away from walls.",
+      "If relying on a Sentence (2) exception, document the engineering justification for the building official."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.2.1": {
+    "summary": "Subsection 5.7.2 applies to waterproofing materials, components, assemblies, and systems installed on building assemblies that separate different environments and face hydrostatic water pressure.",
+    "details": "This application article defines when the heavy-duty waterproofing rules of Subsection 5.7.2 kick in. Whenever a foundation wall, basement slab, or below-grade structural assembly separates an interior space from saturated soil or a high water table where standing water exerts continuous pressure (hydrostatic pressure), the waterproofing system falls under Subsection 5.7.2. For example, a home or small apartment building built near a lake, wetland, or perched water table in Ontario cannot rely on standard dampproofing—it triggers Subsection 5.7.2 waterproofing requirements.",
+    "commonScenarios": [
+      "Constructing a deep basement or underground parking level below the local seasonal water table.",
+      "Building on a clay or waterfront Ontario lot where perched groundwater creates sustained pressure against foundation walls."
+    ],
+    "tips": [
+      "Check geotechnical soil and water-table reports early to find out whether hydrostatic pressure applies.",
+      "Never substitute basic dampproofing when Subsection 5.7.2 hydrostatic conditions are present."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.2.2": {
+    "summary": "Waterproofing systems exposed to hydrostatic pressure must be designed under Subsection 5.1.4, and hydrostatic design loads must be determined under Subsection 5.2.2.",
+    "details": "When a basement wall, slab, or below-grade tanking system is subjected to standing groundwater pressure as described in Article 5.7.2.1, the waterproofing assembly cannot just be slapped onto concrete—it must be engineered to handle all environmental and structural demands under Subsection 5.1.4. In addition, the water pressure loads themselves must be calculated in accordance with Subsection 5.2.2. For an Ontario builder constructing a deep foundation in a high-water-table area, this means a structural or building-envelope engineer must size both the structure and the waterproofing membrane to resist uplift and lateral water pressure.",
+    "commonScenarios": [
+      "Engineering an elevator pit or sub-basement slab subjected to seasonal groundwater uplift.",
+      "Designing a blind-side waterproofing membrane for a poured concrete foundation wall in saturated soil."
+    ],
+    "tips": [
+      "Have your structural and envelope engineers coordinate Subsection 5.2.2 water loads with Subsection 5.1.4 membrane selection.",
+      "Verify that waterproofing seams and substrates can withstand calculated hydrostatic pressure without peeling or rupturing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.2.3": {
+    "summary": "Waterproofing materials, components, assemblies, and systems subjected to hydrostatic pressure under Article 5.7.2.1 must comply with Article 5.7.3.2.",
+    "details": "This cross-reference links hydrostatic waterproofing directly to the protection rules in Article 5.7.3.2. In practice, it means any waterproofing system protecting a below-grade assembly from hydrostatic pressure must minimize water entry into the building and prevent water accumulation against it using a compliant waterproofing barrier under Article 5.7.3.3, unless one of the narrow exceptions in Sentence 5.7.3.2.(2) applies (such as a structure specifically designed to accommodate groundwater).",
+    "commonScenarios": [
+      "Selecting a continuous below-grade waterproofing membrane for a walkout or deep basement experiencing groundwater pressure.",
+      "Designing an unconditioned parking structure or utility vault intended to safely handle minor groundwater seepage."
+    ],
+    "tips": [
+      "Follow Article 5.7.3.3 continuous waterproofing rules whenever hydrostatic pressure is present.",
+      "Remember that the dampproofing option in Article 5.7.3.4 does not apply under hydrostatic pressure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.3.1": {
+    "summary": "Subsection 5.7.3 applies to protecting any building assembly that separates interior building space from the ground.",
+    "details": "This scope article establishes that Subsection 5.7.3 covers every part of a building envelope in direct contact with soil or bedrock—including basement walls, crawlspace walls, slab-on-grade floors, and buried roof decks over conditioned space. Whether an Ontario builder is putting up a custom house basement or a small commercial slab-on-grade shop, any assembly separating indoor space from the earth must follow Subsection 5.7.3 moisture-protection rules.",
+    "commonScenarios": [
+      "Protecting poured concrete or masonry basement walls enclosing finished living space.",
+      "Protecting a concrete slab-on-grade floor separating a heated workshop or retail unit from soil."
+    ],
+    "tips": [
+      "Identify every below-grade wall, footing junction, and slab separating indoor space from soil on your permit drawings.",
+      "Check whether your project qualifies for dampproofing under 5.7.3.4 or requires full waterproofing under 5.7.3.3."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.3.2": {
+    "summary": "Building assemblies separating interior space from the ground must be waterproofed under Article 5.7.3.3 to block groundwater, unless dampproofing is allowed under Article 5.7.3.4 or groundwater will not cause harm.",
+    "details": "By default, foundations and below-grade slabs separating indoor space from soil require full waterproofing per Article 5.7.3.3 to keep groundwater out and stop it from pooling against the structure. There are only two pathways around full waterproofing: vertical cast-in-place concrete walls without hydrostatic pressure may use dampproofing with a drainage layer under Article 5.7.3.4, or waterproofing can be skipped under Sentence (2) if the building is designed to accept groundwater or it is proven that water ingress will not negatively affect occupant health and safety, the building's intended use, or building services.",
+    "commonScenarios": [
+      "Waterproofing concrete block foundation walls or below-grade slabs that do not qualify for dampproofing under 5.7.3.4.",
+      "Using dampproofing plus a drainage membrane on a residential poured-concrete basement wall with perimeter weeping tile.",
+      "Omitting waterproofing in an open-sided or sacrificial agricultural/utility structure designed to tolerate ground moisture."
+    ],
+    "tips": [
+      "Check all three conditions in 5.7.3.4 before assuming dampproofing is allowed instead of full waterproofing.",
+      "Never leave habitable basements or mechanical rooms unwaterproofed under Sentence (2) without formal engineering proof."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.3.3": {
+    "summary": "Required waterproofing must create a continuous, impervious barrier against groundwater that accommodates surface imperfections, joints, assembly junctions, and service penetrations.",
+    "details": "Unlike basic dampproofing, true waterproofing under Article 5.7.3.3 must form an unbroken, watertight barrier capable of keeping liquid groundwater out even under pressure. The system must stretch or seal across concrete form tie holes, surface imperfections, construction joints, control joints, and expansion joints; transition cleanly between different building assemblies (such as where a foundation wall meets a footing or suspended slab); and seal tightly around penetrating pipes, conduits, and structural elements. For an Ontario builder, detailing those joints and penetrations carefully is where leaks are actually prevented.",
+    "commonScenarios": [
+      "Installing sheet-applied or liquid-applied waterproofing across a cold joint between a concrete footing and foundation wall.",
+      "Detailing waterproof boots and sealants around incoming water main and electrical conduit penetrations through a basement wall."
+    ],
+    "tips": [
+      "Patch honeycombing, form-tie holes, and sharp concrete fins before applying waterproofing membranes.",
+      "Use manufacturer-approved flashing tapes, waterstops, or pipe boots at every joint and penetration."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.7.3.4": {
+    "summary": "Vertical assemblies separating interior space from the ground may use dampproofing instead of waterproofing only when there is no hydrostatic pressure, the wall is cast-in-place concrete, and a drainage layer is installed.",
+    "details": "Dampproofing is a lighter moisture coating (such as asphaltic emulsion) that resists soil dampness rather than pressurized liquid water. Article 5.7.3.4 allows builders to use dampproofing on vertical below-grade walls only when all three criteria are met: (a) the wall is not subject to hydrostatic water pressure, (b) the wall substrate is cast-in-place concrete (so concrete block masonry or preserved-wood foundations do not qualify), and (c) a drainage layer (such as a dimpled drainage membrane or free-draining layer) sits between the wall and backfill soil. Sentence (2) also requires joints, junctions, and pipe penetrations to keep the dampproofing continuous.",
+    "commonScenarios": [
+      "Applying dampproofing and a dimpled plastic drainage board to a poured concrete house basement wall above the water table.",
+      "Realizing a concrete block (CMU) foundation wall must be waterproofed under 5.7.3.3 because it is not cast-in-place concrete."
+    ],
+    "tips": [
+      "Verify all three conditions—no hydrostatic pressure, cast-in-place concrete, and a drainage layer—before specifying dampproofing.",
+      "Seal footing-to-wall joints, tie-rod holes, and utility penetrations so the dampproofing stays continuous."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

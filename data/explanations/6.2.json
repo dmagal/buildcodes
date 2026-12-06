@@ -1,0 +1,151 @@
+{
+  "6.2.1.1": {
+    "summary": "All heating, ventilating, air-conditioning, and mechanical refrigeration systems must be designed, built, and installed using recognized good engineering practices such as ASHRAE, HRAI, NFPA, SMACNA, and CSA standards.",
+    "details": "In practice, Ontario building officials expect HVAC designers and installers to follow established industry manuals rather than guesswork. Article 6.2.1.1 lists key reference standards—including ASHRAE Handbooks and Standards, the HRAI Digest, Hydronics Institute Manuals, NFPA Standards, SMACNA Manuals, the ACGIH Industrial Ventilation manual, CSA B214 for hydronic heating, CAN/CSA-Z317.2 for health care facilities, EPA 625/R-92/016 for radon prevention in schools and large buildings, and ASHRAE Guideline 12 for Legionellosis risk reduction—while noting the list is not exhaustive. For example, an Ontario HVAC contractor sizing ductwork and heat-load calculations for a custom home or small commercial storefront uses the HRAI Digest or ASHRAE fundamentals so permit drawings pass municipal plan review.",
+    "commonScenarios": [
+      "Sizing furnaces, heat pumps, and ductwork for a new custom home or major addition.",
+      "Designing hydronic radiant floor heating or commercial kitchen and workshop exhaust ventilation systems.",
+      "Installing cooling towers or building water systems requiring Legionella risk mitigation measures."
+    ],
+    "tips": [
+      "Include HRAI or ASHRAE heat-loss and heat-gain calculations and duct layouts with your Ontario permit application.",
+      "Verify your installer holds HRAI or TSSA credentials and follows CSA B214 for hydronic piping."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.2": {
+    "summary": "All HVAC heating, cooling, and ventilation design calculations in Ontario must use the official local weather data in MMAH Supplementary Standard SB-1.",
+    "details": "Because Ontario's winter and summer temperatures vary dramatically from Windsor to Ottawa or Thunder Bay, Article 6.2.1.2 requires designers to pull outdoor design temperatures and climatic values directly from Ministry of Municipal Affairs and Housing (MMAH) Supplementary Standard SB-1, \"Climatic and Seismic Data.\" Rather than guessing a generic outdoor temperature, engineers and HVAC contractors look up the specific municipality's design temperatures and climatic data in SB-1 before calculating heating or cooling loads. For example, a builder constructing identical homes in Hamilton and Sudbury must use two different SB-1 winter design temperatures, resulting in noticeably larger heating equipment requirements in Sudbury.",
+    "commonScenarios": [
+      "Preparing heat-loss and heat-gain calculations for a building permit in any Ontario municipality.",
+      "Selecting furnace, boiler, or air-source heat pump capacity for a rural or northern Ontario build."
+    ],
+    "tips": [
+      "Check the exact municipality in MMAH Supplementary Standard SB-1 rather than using nearby major city figures.",
+      "Confirm your HVAC designer lists the SB-1 outdoor design temperatures on the permit load summary sheet."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.3": {
+    "summary": "Heating and cooling systems must accommodate thermal expansion and contraction of fluids while keeping operating pressure within every component's rated working limit.",
+    "details": "Water, glycol mixtures, and refrigerants expand when heated and contract when cooled, creating major pressure swings inside closed-loop piping. Under Article 6.2.1.3, hydronic heating, radiant floor, chilled-water, and solar thermal systems must include properly sized expansion tanks, pressure relief valves, and air-elimination devices so fluid volume changes never exceed the rated working pressure of boilers, pumps, manifolds, or piping. For example, an Ontario homeowner installing a closed-loop hydronic radiant slab in a basement renovation needs a correctly sized diaphragm expansion tank and pressure relief valve matched to the boiler and PEX tubing pressure ratings so heating cycles do not trip the relief valve or damage fittings.",
+    "commonScenarios": [
+      "Installing a closed-loop hydronic boiler, snow-melt driveway loop, or radiant floor heating system.",
+      "Adding glycol antifreeze loops for geothermal heat pumps or commercial chilled-water air handlers."
+    ],
+    "tips": [
+      "Size expansion tanks for the full system fluid volume, maximum operating temperature, and glycol concentration.",
+      "Verify the lowest-rated component's working pressure and set relief valves at or below that limit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.4": {
+    "summary": "Mechanical piping, ductwork, and equipment must be installed so they can absorb expected building structural movement without breaking, leaking, or binding.",
+    "details": "Buildings shift over time due to wood-frame shrinkage, concrete slab settlement, thermal expansion, wind sway, and seismic movement. Article 6.2.1.4 requires HVAC ducts, hydronic lines, and mechanical units to be detailed with flexible connectors, expansion loops, slotted hangers, or movement joints wherever the structure is designed to move. For example, in a multi-storey Ontario wood-frame apartment building where cross-grain lumber shrinkage can compress floor-to-floor heights, vertical risers and main ducts need flexible couplings or slip joints so floor settling does not crush ductwork, snap rigid pipes, or stress rooftop unit connections.",
+    "commonScenarios": [
+      "Running vertical HVAC risers and hydronic pipes through multi-storey wood-frame residential buildings.",
+      "Crossing structural expansion joints in schools, commercial plazas, or large concrete buildings.",
+      "Connecting rigid ducts or piping to vibration-isolated chillers, fans, or rooftop units."
+    ],
+    "tips": [
+      "Use flexible duct connectors and braided pipe offsets at building expansion joints and equipment connections.",
+      "Confirm with the structural engineer where control or movement joints occur before routing rigid mains."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.5": {
+    "summary": "Specific CSA and EPA standards govern wood and solid-fuel appliances, geothermal earth energy systems, and hydronic heating installations, including strict particulate emission limits for non-coal solid-fuel units.",
+    "details": "Article 6.2.1.5 ties specialized HVAC equipment directly to mandatory Canadian and US technical codes. Solid-fuel central heating appliances must meet CSA B366.1, while all solid-fuel stoves, ranges, space heaters, and central appliances (including combustion air) must follow CSA B365 and manufacturer instructions; non-coal solid-fuel stoves, furnaces, and hydronic heaters must also meet particulate emission limits under CSA B415.1 or the US EPA New Residential Wood Heaters standard (40 CFR Part 60, Subpart AAA, as of March 16, 2015). Earth energy systems using groundwater or submerged/ground heat exchangers must follow CAN/CSA-C448.2 for houses (with or without a secondary unit) and buildings with conditioned space up to 1,400 m² (about 15,070 sq ft), and CAN/CSA-C448.1 for non-house buildings over 1,400 m² (about 15,070 sq ft). Hydronic heating must comply with CSA B214 or good engineering practice under Article 6.2.1.1. For example, a rural Ontario homeowner adding an indoor wood stove and a geothermal loop for a 230 m² (about 2,475 sq ft) farmhouse must install an EPA- or CSA B415.1-certified stove to CSA B365 clearances and have the ground-source loop designed to CAN/CSA-C448.2.",
+    "commonScenarios": [
+      "Installing an EPA-certified wood stove, pellet stove, or solid-fuel central furnace in a rural home.",
+      "Designing a vertical or horizontal geothermal ground-loop heat pump for a house or small commercial building.",
+      "Installing a radiant floor or baseboard hydronic heating system powered by a boiler or heat pump."
+    ],
+    "tips": [
+      "Keep the CSA B415.1 or EPA certification label visible on wood-burning appliances for permit and WETT inspections.",
+      "Always check both CSA B365 clearances and manufacturer manuals, as the stricter clearance typically governs.",
+      "Verify your geothermal contractor designs loops to CAN/CSA-C448.2 for homes or buildings up to 1,400 m² (15,070 sq ft)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.6": {
+    "summary": "HVAC equipment must be accessible for routine service and cleaning, fitted with protective guards to prevent injury, and safeguarded against freezing where exposed to cold.",
+    "details": "Even high-quality HVAC equipment fails prematurely or becomes hazardous if installed in an unreachable spot or without basic safeguards. Article 6.2.1.6 sets three practical installation rules: first, any component needing periodic maintenance—such as filters, HRV/ERV cores, dampers, fans, or coils—must have clear access for inspection, maintenance, repair, and cleaning; second, mechanical equipment must have guards to prevent injury from moving or hazardous parts; and third, any HVAC system that could be damaged by cold temperatures must be protected from freezing. For instance, an Ontario homeowner finishing a basement must leave a removable access panel or service clearance in front of the furnace, HRV, and duct dampers—never drywalled shut—and insulate or heat-trace any condensate lines running through an unheated garage.",
+    "commonScenarios": [
+      "Framing and drywalling a basement mechanical room around a furnace, water heater, and HRV.",
+      "Installing rooftop air handlers, belt-driven exhaust fans, or air-handling units with exposed moving parts.",
+      "Routing hydronic heating pipes, cooling coils, or condensate drains near exterior walls or unheated attics."
+    ],
+    "tips": [
+      "Install properly sized hinged access doors wherever balancing dampers, fire dampers, or inline fans are concealed.",
+      "Keep freeze-vulnerable water coils and condensate lines inside the conditioned envelope or protect with glycol or heat tracing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.7": {
+    "summary": "Asbestos is strictly prohibited in any heating, ventilating, or air-conditioning system or equipment.",
+    "details": "Because HVAC airstreams circulate air directly into occupied rooms, friable or deteriorating asbestos fibres pose a serious respiratory health hazard. Article 6.2.1.7 imposes an absolute ban on using asbestos anywhere in heating, ventilating, or air-conditioning systems or equipment—including duct wrap, tape, gaskets, flue insulation, and vibration connectors. While older Ontario homes built before the mid-1980s sometimes still contain legacy asbestos duct tape or boiler insulation, contractors performing renovations, replacements, or new installations cannot install any asbestos-containing materials and must follow safe abatement rules when disturbing existing asbestos.",
+    "commonScenarios": [
+      "Replacing an older furnace, boiler, or ductwork in a pre-1985 Ontario home.",
+      "Specifying high-temperature gaskets, duct insulation, or acoustic liners for new commercial HVAC systems."
+    ],
+    "tips": [
+      "Have suspected white paper duct tape or old boiler wrap tested before cutting into legacy ductwork.",
+      "Confirm all new high-temperature gaskets, sealants, and duct wraps are certified asbestos-free."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.8": {
+    "summary": "In buildings required to have noncombustible construction, combustible tubing may still be used for pneumatic HVAC controls if its outside diameter is 10 mm (about 3/8 in) or less.",
+    "details": "Large multi-storey apartments, hospitals, and commercial towers in Ontario must generally be built of noncombustible materials so fire and smoke cannot spread rapidly through concealed plenums. Article 6.2.1.8 provides a narrow exception for pneumatic HVAC control lines (such as small plastic air tubes running to damper actuators and thermostats): combustible tubing is permitted inside noncombustible buildings as long as its outside diameter does not exceed 10 mm (about 3/8 in). For example, a mechanical contractor retrofitting pneumatic VAV damper controls above a T-bar ceiling in a noncombustible Toronto office tower can run 6 mm (about 1/4 in) or 9.5 mm (about 3/8 in) polyethylene control tubing, but cannot use combustible tubing larger than 10 mm (about 3/8 in) outside diameter.",
+    "commonScenarios": [
+      "Running plastic pneumatic control tubing above ceilings in a concrete or steel-framed office building.",
+      "Replacing or extending pneumatic damper and thermostat lines in an older institutional building."
+    ],
+    "tips": [
+      "Measure tubing outside diameter—not inside diameter—to verify it stays at or below 10 mm (about 3/8 in).",
+      "Remember this exception applies only to pneumatic control tubing, not fuel gas, hydronic, or plumbing piping."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.1.1A": {
+    "summary": "Year-round residential and care buildings must be insulated and heated to maintain 22°C (71.6°F) indoors during winter design weather, while most other heated buildings require at least 18°C (64.4°F).",
+    "details": "Heating systems cannot simply be sized by rule of thumb; they must keep rooms comfortable during the coldest design days listed in MMAH Supplementary Standard SB-1 (referenced in Article 6.2.1.2). Group C residential buildings (such as houses, apartments, and secondary suites) and Group B, Division 2 or 3 care or treatment occupancies used continuously in winter must be insulated and equipped to hold an indoor air temperature of 22°C (71.6°F). All other continuously occupied winter buildings—like offices, retail shops, or workshops—must be equipped to maintain at least 18°C (64.4°F), or a temperature commensurate with the building's use, and should be insulated. For instance, a builder converting an unheated Toronto garage into a legal laneway suite must insulate the envelope and size the heat pump or furnace to hold 22°C (71.6°F) at Toronto's winter design temperature.",
+    "commonScenarios": [
+      "Designing insulation and heating capacity for a new home, basement apartment, or laneway suite.",
+      "Converting a seasonal cottage or detached garage into a year-round heated residential dwelling.",
+      "Sizing unit heaters for a winter-occupied commercial retail unit, office, or light industrial shop."
+    ],
+    "tips": [
+      "Use the 22°C (71.6°F) indoor design target for all residential heat-loss calculations under SB-1 winter data.",
+      "Do not overlook supplemental heating in rooms over garages or walkout basements to maintain 22°C (71.6°F)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.2.1": {
+    "summary": "Any indoor incinerator—including new installations and material alterations—must be designed, built, and installed in accordance with NFPA 82.",
+    "details": "Indoor incinerators present severe fire, flue-gas, and radiant-heat hazards if improperly built or vented. Article 6.2.2.1 requires every indoor incinerator, whether newly constructed or undergoing a material alteration, to conform to NFPA 82, \"Standard on Incinerators and Waste and Linen Handling Systems and Equipment.\" That standard governs combustion chambers, refractory linings, charging chutes, spark arresters, chimneys, and clearances to combustibles. For example, an Ontario hospital, veterinary clinic, or commercial facility installing or modifying a specialized indoor waste incinerator must submit engineering drawings demonstrating full compliance with NFPA 82 alongside municipal and environmental approvals.",
+    "commonScenarios": [
+      "Installing or modifying a specialized indoor waste or pathological incinerator at an institutional facility.",
+      "Altering the flue, charging room, or refractory chamber of an existing indoor incinerator."
+    ],
+    "tips": [
+      "Engage a qualified fire-protection or mechanical engineer familiar with NFPA 82 before altering legacy incinerator rooms.",
+      "Check Ontario environmental approvals alongside Ontario Building Code NFPA 82 requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.2.3.1": {
+    "summary": "Solid-fuel storage bins (such as wood pellet, wood chip, or coal bins) cannot sit above a sewer or drain opening and must stay below 50°C (122°F).",
+    "details": "Bulk solid fuels like wood pellets, wood chips, or coal can drop fines or leachates into plumbing drains and can smoulder or self-heat if stored against hot boiler surfaces or pipes. Under Article 6.2.3.1, a solid-fuel storage bin must never be located above a sewer opening or drain opening, and it must be designed and built so both the air inside the bin and every surface of its floor and walls remain below 50°C (122°F). For instance, an Ontario homeowner or small commercial building installing a bulk wood-pellet hopper room in a basement must keep floor drains outside the bin footprint and insulate or separate any nearby hydronic boiler headers or hot-water pipes so bin surfaces stay well under 50°C (122°F).",
+    "commonScenarios": [
+      "Building an indoor bulk wood-pellet storage room or hopper beside a biomass boiler.",
+      "Constructing a firewood or coal storage bin in a basement mechanical room with floor drains."
+    ],
+    "tips": [
+      "Locate floor drains outside the solid-fuel bin perimeter so fuel dust or fines cannot clog sewers.",
+      "Maintain clear airspace or insulation between boilers, hot pipes, and bin walls to stay below 50°C (122°F)."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

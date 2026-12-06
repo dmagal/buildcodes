@@ -1,0 +1,121 @@
+{
+  "2.3.1.1": {
+    "summary": "Farm buildings follow Part 4 structural design rules under the Low Importance Category, except liquid manure storage tanks use the Normal Importance Category, and site soil checks may be done by a qualified person.",
+    "details": "Unless Section 2.3. states otherwise, farm buildings must be structurally engineered to Part 4 of the Ontario Building Code. Under Table 4.1.2.1., most farm buildings qualify for the Low Importance Category (which allows reduced wind and snow load importance factors compared to occupied public or residential buildings), whereas liquid manure storage tanks must be designed to the stricter Normal Importance Category because a tank failure poses serious environmental and safety risks. In place of a full geotechnical report under Article 4.2.2.1., Sentence (4) allows a subsurface investigation of the building site to be carried out by a suitably qualified person before or during construction. For example, an Ontario farmer building a machinery shed can engineer the trusses under Low Importance loads, while a new concrete manure tank on the same farm must use Normal Importance loads.",
+    "commonScenarios": [
+      "Engineering snow and wind loads for a new livestock barn, hay storage, or greenhouse.",
+      "Designing reinforced concrete walls for an outdoor or below-floor liquid manure storage tank.",
+      "Verifying soil bearing capacity during excavation for farm building footings instead of drilling deep boreholes beforehand."
+    ],
+    "tips": [
+      "Make sure your structural engineer classifies liquid manure storage tanks as Normal Importance, not Low Importance.",
+      "Arrange for a suitably qualified person to inspect and document soil conditions before pouring footings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.2.1": {
+    "summary": "Floors, ceilings, and floor slats in farm buildings must support minimum specified live loads from Table 2.3.2.1—ranging from 2.0 to 5.0 kPa (42 to 104 psf)—in addition to Article 4.1.5.3.",
+    "details": "Along with general Part 4 live load rules in Article 4.1.5.3., structural floors, suspended ceiling loads, and livestock floor slats must meet the minimums in Table 2.3.2.1. For floor or ceiling area loads, the minimums are: Cattle 5.0 kPa (about 104 psf), Horses 5.0 kPa (about 104 psf), Swine 3.5 kPa (about 73 psf), Sheep 2.5 kPa (about 52 psf), Greenhouses 2.5 kPa (about 52 psf), and Poultry 2.0 kPa (about 42 psf). For slotted/slatted floors, minimum line loads are: Cattle 4.5 kN/m (about 308 lb/ft), Swine 2.5 kN/m (about 171 lb/ft), and Sheep 2.0 kN/m (about 137 lb/ft); Table 2.3.2.1. specifies no slat load values for horses, poultry, or greenhouses. For example, an Ontario dairy producer ordering precast concrete gang slats over a manure pit must ensure the slats carry at least 4.5 kN/m (about 308 lb/ft) and the floor system supports 5.0 kPa (about 104 psf).",
+    "commonScenarios": [
+      "Specifying precast concrete floor slats for a new cattle or hog barn over a manure pit.",
+      "Designing suspended equipment, feed lines, or crop loads from greenhouse or poultry-barn roof trusses.",
+      "Converting an existing lower-load poultry or sheep barn floor to house heavier cattle or horses."
+    ],
+    "tips": [
+      "Confirm whether a barn floor could hold cattle or horses later, as 5.0 kPa (104 psf) is more than double poultry's 2.0 kPa (42 psf).",
+      "Check both area loads (kPa / psf) and slat loads (kN/m / lb/ft) when ordering precast livestock slats."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.2.2": {
+    "summary": "Floors and dropping pits holding poultry manure must support at least 1 kPa (about 20.9 lb/sq ft) per 100 mm (about 4 in) of manure depth, plus a 6 kN (about 1,349 lb) two-wheel load if clean-out machinery up to 1,000 kg (about 2,205 lb) is used.",
+    "details": "In poultry barns, manure buildup beneath wire floors, slotted floors, or cages adds significant weight over time. Under Article 2.3.2.2, solid floors and dropping pits must be designed for a minimum specified live load of 1 kPa (about 20.9 lb/sq ft) for every 100 mm (about 4 in) of manure accumulation. If workers drive clean-out equipment or vehicles weighing up to 1,000 kg (about 2,205 lb) gross weight onto the floor, the structure must also handle an additional two-wheel concentrated live load of at least 6 kN (about 1,349 lb) on top of the manure load. For example, an Ontario poultry producer designing a dropping pit for 400 mm (about 16 in) of manure with a compact clean-out loader under 1,000 kg (about 2,205 lb) must design for 4 kPa (about 83.5 lb/sq ft) of manure load plus the 6 kN (about 1,349 lb) two-wheel load.",
+    "commonScenarios": [
+      "Building a raised slotted-floor layer barn with a deep manure dropping pit underneath.",
+      "Using a compact clean-out loader weighing under 1,000 kg (about 2,205 lb) inside a poultry barn."
+    ],
+    "tips": [
+      "Multiply maximum manure depth in 100 mm (about 4 in) increments by 1 kPa (about 20.9 lb/sq ft) early in structural design.",
+      "Confirm the loaded operating weight of any clean-out machine before assuming the 1,000 kg (about 2,205 lb) limit applies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.2.3": {
+    "summary": "Floors supporting stored farm products must be designed for the actual intended storage load, and never for less than 5 kPa (about 104 lb/sq ft).",
+    "details": "Article 2.3.2.3 sets a structural baseline for any floor area in a farm building used to hold harvested crops, feed, or other stored goods. Designers must calculate the specified live load based on the actual density and stacking height of the planned products, while ensuring the floor can support at least 5 kPa (about 104 lb/sq ft) as an absolute minimum. For example, an Ontario farm builder framing a second-storey storage loft over a workshop for bagged grain or stacked hay cannot use typical light-duty floor loads; even for lighter goods, the floor must meet at least 5 kPa (about 104 lb/sq ft), and heavier palletized produce would require an even higher design load.",
+    "commonScenarios": [
+      "Designing a barn loft or storage room for bagged feed, seed pallets, or stacked hay bales.",
+      "Converting part of an equipment shed into a bulk root-crop or bin storage area."
+    ],
+    "tips": [
+      "Calculate the heaviest product stack height expected during peak harvest, not just average year-round storage.",
+      "Never use standard 1.9 kPa or 2.4 kPa (about 40 or 50 lb/sq ft) floor framing for farm product storage."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.2.4": {
+    "summary": "Farm machinery and vehicle floors must support 2.4 to 12 kPa (about 50 to 251 lb/sq ft) depending on gross weight, plus 50% more for processing or loading areas.",
+    "details": "Under Article 2.3.2.4, floors supporting farm machinery or vehicles must be designed for tiered uniformly distributed live loads based on gross vehicle weight: at least 2.4 kPa (about 50 lb/sq ft) for equipment up to 4,000 kg (about 8,818 lb); at least 6 kPa (about 125 lb/sq ft) for weights exceeding 4,000 kg up to 9,000 kg (about 8,818 to 19,842 lb); and at least 12 kPa (about 251 lb/sq ft) for equipment exceeding 9,000 kg (about 19,842 lb). Concentrated wheel loads must also satisfy Article 4.1.5.9, and any floor zone used for processing, loading, or unloading vehicles requires a 50% increase to both the distributed and concentrated minimum loads. For instance, an Ontario dairy farmer building a drive-through feed alley for a mixer wagon over 9,000 kg (about 19,842 lb) must design for at least 12 kPa (about 251 lb/sq ft), rising to 18 kPa (about 376 lb/sq ft) in a loading bay.",
+    "commonScenarios": [
+      "Pouring a concrete slab for a tractor and combine drive shed exceeding 9,000 kg (about 19,842 lb).",
+      "Building a produce packing floor with a truck loading and unloading dock."
+    ],
+    "tips": [
+      "List the heaviest tractor, loaded wagon, or delivery truck expected over the building's life before sizing slabs.",
+      "Remember to apply the 50% load increase specifically to loading, unloading, and processing zones."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.2.5": {
+    "summary": "Liquid manure tanks must be built of steel or reinforced/prestressed concrete, resist fluid, ice, earth, and surcharge pressures, minimize leakage, and sit on undisturbed soil or compacted granular fill.",
+    "details": "Article 2.3.2.5 sets strict structural and durability requirements for liquid manure storage tanks. Tanks must be made of steel, reinforced concrete, or prestressed concrete; concrete must use sulfate-resistant HS or HSb cement, achieve at least 32 MPa (about 4,640 psi) at 28 days, and keep the water-to-cementitious-materials ratio at or below 0.45. Tank tops supporting vehicles or serving as a floor must resist occupancy loads, while outdoor non-traffic tops must handle dead load plus snow and rain loads (Subsection 4.1.6) or dead load plus 2 kPa (about 41.8 lb/sq ft), whichever is more critical. Walls and partitions must resist an internal liquid manure equivalent fluid density of 10 kN/m³ (about 63.7 lb/cu ft) plus ice pressure; below-ground outer walls must also resist earth pressure (without reducing internal pressure effects) and a uniform 5 kPa (about 104 lb/sq ft) lateral surcharge if earth within 1.5 m (about 5 ft) experiences vehicle loads. All tanks, piping, and joints must minimize leakage and bear on undisturbed soil or granular fill compacted to at least 95% Standard Proctor density—such as an Ontario hog farm installing an outdoor concrete pit next to a tractor lane.",
+    "commonScenarios": [
+      "Constructing a below-ground concrete manure tank beside a farmyard driveway or tanker loading pad.",
+      "Installing a covered outdoor steel or concrete liquid manure tank in a snowy region."
+    ],
+    "tips": [
+      "Specify HS or HSb cement, 32 MPa (about 4,640 psi) strength, and 0.45 max water-cement ratio on concrete orders.",
+      "Keep heavy tankers at least 1.5 m (about 5 ft) back unless walls are designed for the 5 kPa (about 104 lb/sq ft) surcharge."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.3.1": {
+    "summary": "Unobstructed slippery farm building roofs sloped between 15° and 60° where snow and ice can slide completely off qualify for a calculated slope factor (Cs).",
+    "details": "Article 2.3.3.1 applies to farm buildings with unobstructed, slippery roof surfaces—such as smooth metal roofs without snow guards, roof vents, or valleys that trap snow—when the roof slope (α) is greater than 15° and not more than 60° from horizontal. When snow and ice can slide completely clear of the roof, the designer is permitted to reduce the design snow load using the slope factor Cs calculated according to the Code formula. For example, a builder constructing an Ontario machinery barn with an unencumbered, steep standing-seam steel roof at a 30° pitch can account for snow shedding in the truss design, provided nothing on the roof or an adjacent lower roof blocks the sliding snow.",
+    "commonScenarios": [
+      "Designing a steep metal-roofed pole barn or hay shed with no roof obstructions.",
+      "Evaluating snow loads on a smooth-surfaced agricultural barn pitched between 15° and 60°."
+    ],
+    "tips": [
+      "Do not use the slippery-roof reduction if you plan to install snow guards, solar panels, or roof-mounted vents.",
+      "Ensure eaves are clear so sliding snow and ice cannot pile up against walls or onto lower roofs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.3.2": {
+    "summary": "Heated Group G, Division 3 greenhouses with proper drainage may design light-transmitting roofs for a minimum 1 kPa (about 20.9 lb/sq ft) snow load if backup power maintains 10°C (50°F).",
+    "details": "Under Article 2.3.3.2, a greenhouse classified as a Group G, Division 3 farm building can use a reduced specified roof snow load of not less than 1 kPa (about 20.9 lb/sq ft) for its light-transmitting roof structure instead of full ambient snow loads, provided snowmelt and water cannot accumulate. To qualify, the building must have drainage and a heating system capable of keeping the entire interior at least 10°C (50°F), backed up by an emergency power supply—such as batteries, a generator, or a combination—that keeps the heating running if regular power fails. For example, an Ontario grower building a gutter-connected glass or poly greenhouse can size roof framing for 1 kPa (about 20.9 lb/sq ft) only if an automatic standby generator keeps heaters operating through winter power outages.",
+    "commonScenarios": [
+      "Designing a heated poly-covered or glass commercial greenhouse in southern or central Ontario.",
+      "Adding a standby generator to qualify a greenhouse roof for reduced snow-load design."
+    ],
+    "tips": [
+      "Confirm your emergency generator or battery system can run all pumps, fans, and burners to hold 10°C (50°F).",
+      "Make sure roof gutters and downspouts are sized and drained so melted snow cannot refreeze and pond."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.3.4.1": {
+    "summary": "Farm buildings do not need Subsection 4.1.8 earthquake design if they fall in Seismic Category SC1, or in SC2 with an SFRS RdRo value of 3.0 or higher.",
+    "details": "Article 2.3.4.1 simplifies structural design by exempting qualifying farm buildings from full seismic load calculations under Subsection 4.1.8. An exemption applies if the building is in Seismic Category SC1, or if it is in Seismic Category SC2 and uses a seismic force resisting system (SFRS) with an RdRo value of at least 3.0. To make classification easier for rural projects, the Code lets designers determine the Seismic Category using IES(0.2) alone and assign Site Class D without paying for a subsurface geotechnical investigation. For example, an Ontario farmer building a timber-frame dairy barn in a low-seismic area can rely on Site Class D and IES(0.2) to confirm SC1 status and skip full seismic analysis.",
+    "commonScenarios": [
+      "Checking whether a new pole barn or livestock facility in Ontario requires full Subsection 4.1.8 seismic engineering.",
+      "Using assumed Site Class D to classify a rural barn without commissioning borehole testing."
+    ],
+    "tips": [
+      "Verify your municipality's IES(0.2) value first to see if SC1 or SC2 exemption criteria are met.",
+      "If your site falls into SC2, select a bracing system with RdRo of at least 3.0 to keep the exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

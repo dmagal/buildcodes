@@ -1,0 +1,100 @@
+{
+  "3.5.1.1": {
+    "summary": "Section 3.5 governs vertical transportation systems such as elevators, escalators, and dumbwaiters, while high-building elevators must also meet Subsection 3.2.6 rules.",
+    "details": "Article 3.5.1.1 defines the scope of Part 3 Section 3.5, applying to vertical transportation facilities installed in a building, including elevators, escalators, and dumbwaiters. Sentence (2) further specifies that elevators in a building within the scope of Subsection 3.2.6 (high buildings) must also conform to Articles 3.2.6.4 and 3.2.6.5.",
+    "commonScenarios": [
+      "Installing passenger elevators and escalators in a multi-storey shopping mall or transit hub.",
+      "Designing high-rise residential or office elevators that trigger Subsection 3.2.6 emergency and firefighter rules."
+    ],
+    "tips": [
+      "Check building height against Subsection 3.2.6 early to determine if firefighter elevators under 3.2.6.5 are required.",
+      "Coordinate Section 3.5 building enclosure rules with mechanical elevating-device code requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.5.2.1": {
+    "summary": "Multi-level Group B2 and B3 care occupancies without compliant ramps generally need at least one stretcher-sized elevator, unless small Group B3 limits apply.",
+    "details": "Under Article 3.5.2.1, in a Group B, Division 2 or Division 3 occupancy where sleeping rooms or patient/resident services are provided on more than one floor level without ramps conforming to Article 3.8.3.4, those levels must be served by at least 1 elevator large enough to accommodate a stretcher in a horizontal position. However, this requirement does not apply to portions of a Group B, Division 3 floor area that contain sleeping accommodation for not more than 10 persons and where not more than 6 occupants require evacuation assistance in an emergency.",
+    "commonScenarios": [
+      "Two-storey hospital wing or long-term care home needing a deep cab elevator for horizontal patient stretchers.",
+      "Small two-storey Group B3 group home for up to 10 residents where at most 6 need evacuation help, qualifying for exemption."
+    ],
+    "tips": [
+      "Confirm actual horizontal stretcher dimensions with the elevator supplier before finalizing hoistway and cab sizes.",
+      "Document both the 10-person sleeping limit and 6-assisted-occupant limit when claiming the Group B3 exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.5.2.2": {
+    "summary": "All passenger elevators must meet the barrier-free accessibility provisions in Appendix E of the ASME A17.1 / CSA B44 elevator safety code.",
+    "details": "Article 3.5.2.2 mandates that passenger elevators conform to Appendix E of ASME A17.1 / CSA B44, \"Safety Code for Elevators and Escalators.\" That referenced appendix establishes the detailed barrier-free accessibility requirements for passenger elevators (no specific dimensions are stated directly in Article 3.5.2.2 itself).",
+    "commonScenarios": [
+      "Specifying passenger elevator cab features and controls for a new commercial office building.",
+      "Modernizing a multi-unit residential passenger elevator to meet barrier-free accessibility standards."
+    ],
+    "tips": [
+      "Reference ASME A17.1 / CSA B44 Appendix E directly when reviewing elevator shop drawings for barrier-free compliance.",
+      "Confirm with the elevator consultant that both Building Code and elevating-device safety code requirements align."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.5.3.1": {
+    "summary": "Elevator and dumbwaiter shafts must be fire-separated per Table 3.5.3.1 (45 min to 1.5 h) based on floor ratings, though non-firefighter elevators in interconnected floor space can omit shaft enclosures.",
+    "details": "Article 3.5.3.1 requires elevator hoistways to be fire-separated from adjacent storeys per Table 3.5.3.1 based on the Subsection 3.2.2 rating of the floor above (or below if none is above): less than 45 min floors require a 45 min elevator hoistway (dumbwaiter not listed); 45 min floors require 45 min for both; 1 h (60 min) floors require 1 h for elevators and 45 min for dumbwaiters; 1.5 h (90 min) floors require 1 h for both; and 2 h (120 min) or more floors require 1.5 h (90 min) for elevators and 1 h for dumbwaiters. Passenger elevators (except firefighter elevators under Article 3.2.6.5) may run unenclosed in interconnected floor space if the elevator machinery room has the required hoistway fire separation.",
+    "commonScenarios": [
+      "Three-storey office building with 1 h rated floors requiring a 1 h fire-rated elevator hoistway enclosure.",
+      "Glass scenic passenger elevator operating unenclosed inside a multi-storey shopping mall interconnected floor space.",
+      "High-rise building with 2 h floors needing 1.5 h (90 min) elevator shafts and 1 h (60 min) dumbwaiter shafts."
+    ],
+    "tips": [
+      "Never leave a firefighter elevator unenclosed in an atrium—the Sentence (2) exception excludes Article 3.2.6.5 elevators.",
+      "Note that for 1.5 h and 2 h+ floor assemblies, Table 3.5.3.1 allows elevator shafts 0.5 h lower than the floor rating."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.5.3.2": {
+    "summary": "A vertical shaft containing a dumbwaiter must be enclosed on every storey with a fire separation whose fire-resistance rating matches Table 3.5.3.1 based on the adjacent floor assembly.",
+    "details": "In practice, a dumbwaiter shaft acts like a mini-elevator shaft that could carry smoke and flames between floors if left unenclosed. You must wrap the shaft on each storey with a rated fire separation matching Table 3.5.3.1 for the Subsection 3.2.2 floor-assembly rating—using the floor above the storey, or the floor below if there is no floor above (such as at a top storey). For example, an Ontario builder installing a dumbwaiter between a ground-floor kitchen and a second-storey dining area in a small restaurant must frame and drywall or masonry-enclose the shaft to meet the Table 3.5.3.1 rating tied to that floor's required fire separation.",
+    "commonScenarios": [
+      "Installing a kitchen-to-second-floor dumbwaiter in a multi-storey Ontario restaurant or café.",
+      "Adding a small dumbwaiter for files or supplies between floors in an office building.",
+      "Retrofitting a multi-unit residential building with a dumbwaiter serving upper storeys."
+    ],
+    "tips": [
+      "Check Subsection 3.2.2 first to determine the required floor-assembly fire-resistance rating.",
+      "Verify the exact shaft rating in Table 3.5.3.1 before framing or ordering rated doors.",
+      "Protect dumbwaiter access doors with properly rated closures matching the shaft fire separation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.5.3.3": {
+    "summary": "An elevator machine room must have a fire separation at least equal to the elevator hoistway shaft rating, unless it opens only to the hoistway it serves.",
+    "details": "Elevator machinery rooms house hydraulic pumps, motors, and electrical controls that pose fire risks and connect directly to the vertical hoistway. Under Sentence (1), the machine room must be separated from the rest of the building by a fire separation with at least the same fire-resistance rating required for the elevator hoistway's vertical service space. However, Sentence (2) allows you to omit the fire separation between the machine room and the hoistway itself if both are enclosed together from the rest of the building at that same rating. For example, a builder constructing a four-storey Ontario condo can put a roof-level machine room directly above the shaft without a rated ceiling slab between them, provided the combined enclosure meets the hoistway rating.",
+    "commonScenarios": [
+      "Building a dedicated rooftop or basement elevator machine room in a low-rise apartment.",
+      "Designing a machine-room-less or top-of-shaft machinery enclosure connected to the hoistway.",
+      "Converting a commercial building with a new passenger elevator and hydraulic pump room."
+    ],
+    "tips": [
+      "Match the machine room wall, floor, and door ratings to the hoistway shaft rating.",
+      "If combining the machine room and hoistway enclosure, keep all other rooms separated from both.",
+      "Remember to seal cable and pipe penetrations through the machine room fire separation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.5.4.1": {
+    "summary": "Buildings over three storeys with elevators, or elevators required under Article 3.3.1.7, must provide at least one car on each served floor sized for a 2,010 mm by 610 mm (about 79 in by 24 in) stretcher.",
+    "details": "To ensure paramedics can evacuate an immobilized patient lying flat, at least one elevator serving every elevator-accessible storey in buildings more than three storeys in building height—or where installed under Article 3.3.1.7—must fit and provide clear access for a stretcher measuring 2,010 mm (about 79 in or 6 ft 7 in) long by 610 mm (24 in or 2 ft) wide in the prone position. That stretcher-sized elevator must also be clearly identified on the main entrance level. Limited-use/limited-application (LU/LA) elevators installed to ASME A17.1 / CSA B44 are exempt from these stretcher dimensions. For example, an Ontario builder putting an elevator in a four-storey mixed-use building must specify a stretcher-capable cab and post clear signage at the main lobby.",
+    "commonScenarios": [
+      "Designing a four-storey or taller residential or office building with passenger elevators.",
+      "Installing an elevator for barrier-free floor access required under Article 3.3.1.7.",
+      "Adding a compact LU/LA elevator in a small two-storey church or community hall."
+    ],
+    "tips": [
+      "Check both cab interior dimensions and door clear width so a stretcher can manoeuvre inside.",
+      "Post clear identification signage for the stretcher elevator at the main entrance level.",
+      "Confirm whether a planned LU/LA lift complies with ASME A17.1 / CSA B44 before claiming the exemption."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

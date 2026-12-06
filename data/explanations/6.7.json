@@ -1,0 +1,92 @@
+{
+  "6.7.1.1": {
+    "summary": "HVAC piping must withstand system temperatures and pressures, allow thermal expansion and contraction, and use supports that do not overstress the building structure.",
+    "details": "All piping in a heating or air-conditioning system must be made of materials rated for the temperatures and pressures the system can reach, installed so pipes can expand and contract freely as temperatures swing, and anchored or supported without placing undue stress on framing or structure. For example, an Ontario installer running long copper or PEX hydronic heating lines across basement floor joists must use oversized or cushioned hangers and expansion loops rather than clamping hot pipes rigidly, preventing creaking, joint fatigue, or excessive pull on wood joists.",
+    "commonScenarios": [
+      "Running long hydronic baseboard heating loops across a basement ceiling in an Ontario home.",
+      "Hanging heavy commercial chilled-water or steam mains from roof trusses or concrete slabs.",
+      "Connecting rigid copper or steel risers through multiple storeys of a building."
+    ],
+    "tips": [
+      "Allow room for thermal movement with expansion loops, swing joints, or sliding pipe hangers.",
+      "Confirm pipe material and fittings match peak boiler temperature and pressure relief settings.",
+      "Distribute heavy pipe loads across structural members so joists or trusses are not overloaded."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.7.1.2": {
+    "summary": "Bare pipes carrying steam or hot water must maintain the minimum clearances to combustible materials specified in Table 6.7.1.2.",
+    "details": "Uninsulated (bare) pipes carrying steam or hot water must keep the minimum distance from wood framing, drywall paper, or other combustible materials shown in Table 6.7.1.2. According to the parsed Table 6.7.1.2, bare pipes operating up to 95 °C (203 °F) require no clearance, whereas the minimum clearance values for pipes above 95 °C to 120 °C (203 °F to 248 °F) and above 120 °C (248 °F) are blank in the parsed source table and must be verified directly in the official published OBC Table 6.7.1.2. For an Ontario homeowner running bare copper hydronic lines at 80 °C (176 °F) through wood joists, the pipe falls in the up-to-95 °C (203 °F) category with no required Code clearance.",
+    "commonScenarios": [
+      "Routing uninsulated copper hydronic heating pipes through wood floor joists in a house.",
+      "Installing high-temperature commercial hot-water or steam lines near wood framing.",
+      "Checking clearances behind bare radiator risers running along timber trim."
+    ],
+    "tips": [
+      "Confirm the system's maximum operating temperature before drilling holes through wood framing.",
+      "Check the official published OBC Table 6.7.1.2 whenever pipe temperature exceeds 95 °C (203 °F).",
+      "Consider insulating pipes or using larger bored holes to give extra thermal separation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.7.1.3": {
+    "summary": "The exposed surface temperature of a steam or hot-water radiator cannot exceed 70 °C (158 °F) unless precautions are taken to prevent human contact.",
+    "details": "To prevent contact burns, any exposed surface of a steam or hot-water radiator must stay at or below 70 °C (158 °F), unless guards, covers, or other physical precautions are installed so people cannot touch the hot surface. For example, in an Ontario home, apartment hallway, or daycare heated by older cast-iron steam radiators—which easily exceed 70 °C (158 °F)—the owner or builder must install protective radiator enclosures or lower the hydronic supply temperature so exposed metal never tops 70 °C (158 °F).",
+    "commonScenarios": [
+      "Installing or retaining cast-iron steam radiators in an Ontario home, school, or daycare.",
+      "Running high-temperature hydronic baseboards in a narrow hallway or bathroom.",
+      "Designing radiator enclosures for an older multi-unit residential building retrofit."
+    ],
+    "tips": [
+      "Keep low-temperature hydronic supply water below 70 °C (158 °F) where radiators are uncovered.",
+      "Install vented enclosures or guards over steam radiators that run hotter than 70 °C (158 °F).",
+      "Pay special attention to radiators in bedrooms, hallways, and child-accessible spaces."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.7.1.4": {
+    "summary": "Steam or hot-water pipes hotter than 120 °C (248 °F) passing through combustible floors, ceilings, or walls need a noncombustible sleeve at least 50 mm (about 2 in) wider.",
+    "details": "Whenever a pipe carrying steam or hot water above 120 °C (248 °F) passes through a combustible floor, ceiling, or wall assembly, the surrounding wood or combustible construction must be shielded by a metal or other noncombustible sleeve whose diameter is at least 50 mm (about 2 in) larger than the pipe's outside diameter. For instance, an Ontario industrial or institutional building routing a 50 mm (2 in) high-temperature steam pipe above 120 °C (248 °F) through a wood-framed partition must install a steel sleeve at least 100 mm (about 4 in) in diameter to provide the required air gap and thermal protection.",
+    "commonScenarios": [
+      "Passing a high-pressure steam line above 120 °C (248 °F) through a wood-framed wall.",
+      "Routing high-temperature process hot-water piping across a combustible timber floor.",
+      "Retrofitting sleeves around existing high-temperature steam risers in an older Ontario building."
+    ],
+    "tips": [
+      "Size the noncombustible sleeve at least 50 mm (about 2 in) larger in diameter than the pipe.",
+      "Remember to check firestopping rules separately if the wall or floor is also a fire separation.",
+      "Centre the pipe inside the sleeve so combustible framing never touches hot metal."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.7.1.5": {
+    "summary": "Heating or air-conditioning piping enclosed inside a vertical or horizontal shaft must meet the shaft enclosure rules of Article 3.6.3.1.",
+    "details": "When heating or air-conditioning pipes are grouped and enclosed within a building shaft rather than exposed or firestopped individually at each floor, the shaft itself must satisfy all requirements of OBC Article 3.6.3.1. For example, an Ontario builder running chilled-water, condenser-water, or hydronic risers through a multi-storey pipe chase in a mid-rise apartment or office building must construct the shaft walls, access doors, and top/bottom enclosures to meet Article 3.6.3.1 fire-separation rules.",
+    "commonScenarios": [
+      "Running hydronic heating risers through a multi-storey pipe shaft in an Ontario apartment building.",
+      "Enclosing commercial HVAC piping inside a vertical chase spanning several fire-separated floors.",
+      "Adding new refrigerant or chilled-water lines inside an existing building service shaft."
+    ],
+    "tips": [
+      "Coordinate HVAC pipe chases with the architect early so shaft fire ratings match Article 3.6.3.1.",
+      "Ensure any access doors into the pipe shaft maintain the required fire-protection rating.",
+      "Verify whether floor-by-floor firestopping is needed if piping exits the shaft."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.7.2.1": {
+    "summary": "Service pipes in solid-fuel storage bins must be protected from damage, and any pipe at 50 °C (122 °F) or hotter must be kept out of contact with fuel.",
+    "details": "If service pipes pass through a storage bin for solid fuel—such as firewood, wood pellets, or coal—they must be shielded or routed so falling or shifting fuel cannot damage them. In addition, every pipe designed to operate at 50 °C (122 °F) or above must be placed where solid fuel cannot be stored against it, with the sole exception of dedicated fuel-thawing pipes. For example, a rural Ontario homeowner with a bulk wood-pellet bin in the basement must box in or relocate nearby domestic hot-water or hydronic heating pipes operating at 50 °C (122 °F) or higher so pellets cannot pile against them.",
+    "commonScenarios": [
+      "Routing heating or plumbing pipes through a basement wood-pellet or coal storage bin.",
+      "Locating a solid-fuel boiler feed bin near existing 60 °C (140 °F) hydronic supply lines.",
+      "Installing dedicated fuel-thawing pipes inside an outdoor or unheated solid-fuel bunker."
+    ],
+    "tips": [
+      "Re-route pipes around solid-fuel storage bins whenever possible to avoid crushing or heat hazards.",
+      "Build a physical barrier around any pipe at 50 °C (122 °F) or hotter so fuel cannot touch it.",
+      "Protect cold service pipes inside bins with sturdy metal guards or structural boxing."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

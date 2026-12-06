@@ -1,0 +1,644 @@
+{
+  "4.2.1.1": {
+    "summary": "Establishes that Section 4.2 governs the design, investigation, materials, and construction review of excavations and foundation systems for Part 4 buildings.",
+    "details": "Article 4.2.1.1 defines the scope of Section 4.2: every excavation and foundation system designed under Part 4 of the Ontario Building Code must follow Section 4.2's geotechnical and structural rules. While most standard detached homes and small residential additions fall under Part 9's prescriptive footing rules, Part 4 and Section 4.2 apply to larger commercial, industrial, and multi-unit buildings, as well as custom homes or additions on poor soil where an engineer designs the foundation. For an Ontario builder constructing a mid-rise apartment or an engineered commercial garage, this means subsurface investigations, foundation materials, and field reviews are all governed by Section 4.2.",
+    "commonScenarios": [
+      "Planning excavations, retaining walls, or deep foundations for a Part 4 commercial or multi-residential building.",
+      "Designing an engineered foundation system for a custom house when Part 9 prescriptive soil assumptions do not apply."
+    ],
+    "tips": [
+      "Check whether your project falls under Part 9 or requires Part 4 engineered design before pricing excavation and footings.",
+      "Align architectural, structural, and geotechnical drawings with Section 4.2 early in permit preparation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.2.1": {
+    "summary": "Requires a subsurface and groundwater investigation led by an experienced professional engineer before designing Part 4 foundations or excavations.",
+    "details": "Before designing a foundation or excavation under Part 4, a subsurface investigation—explicitly including groundwater conditions—must be completed by or under the direction of a professional engineer with suitable experience. The investigation's scope must match the building type, its intended use, the ground conditions, and surrounding site features such as neighbouring structures or slopes. In practice, an Ontario developer building a commercial plaza or a custom builder on soft clay or high-water-table land hires a geotechnical engineer to drill boreholes, test soil bearing capacity, and measure water levels so footings, basements, and dewatering plans are properly engineered.",
+    "commonScenarios": [
+      "Drilling boreholes and installing monitoring wells before designing a commercial building or multi-unit basement.",
+      "Investigating high groundwater or variable fill on an urban Ontario infill lot prior to excavation design."
+    ],
+    "tips": [
+      "Commission the geotechnical investigation before finalizing building elevations or basement depths to avoid costly redesigns.",
+      "Make sure the engineer's report explicitly covers groundwater levels and surrounding site conditions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.2.3": {
+    "summary": "Mandates field reviews by the designer or a qualified person during foundation and excavation work, with continuous monitoring for deep foundations, retaining structures, and engineered fills.",
+    "details": "Construction cannot rely on drawings alone—the designer or another suitably qualified person must inspect the site to verify that soil, rock, and groundwater match the design assumptions and that work follows good engineering practice. Continuous, full-time review is required when installing deep foundation units (recording pertinent data for every pile or caisson), installing or removing retaining structures and backfilling them, and placing engineered fills that will support foundations. For shallow foundations, excavating, and dewatering, review is carried out on an as-required basis unless the chief building official directs otherwise. On an Ontario job site, this means having the geotechnical engineer on site continuously while driving piles or compacting engineered fill, and calling them to inspect shallow footing trenches before pouring concrete.",
+    "commonScenarios": [
+      "Driving steel piles or pouring caissons where every unit's depth and resistance must be recorded continuously.",
+      "Compacting engineered fill beneath a commercial slab or installing temporary shoring next to a neighbouring building.",
+      "Inspecting excavated shallow footing bearing surfaces before concrete placement."
+    ],
+    "tips": [
+      "Schedule continuous geotechnical inspection before starting deep foundations, shoring, or engineered fill placement.",
+      "Keep all pile logs, compaction test records, and bearing inspection reports on site for municipal building inspectors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.2.4": {
+    "summary": "Requires the designer to reassess the foundation or excavation design whenever actual site soil, rock, or groundwater conditions differ from design assumptions or change during construction.",
+    "details": "Even after boreholes are drilled, excavation often reveals surprises. If soil, rock, or groundwater encountered during construction does not match the type or condition shown on the drawings, work assumptions are no longer valid and the designer must formally reassess the design. The same reassessment is required if weather or other construction events alter ground properties—for example, heavy rain softening a clay trench bottom, frost heave disturbing exposed subgrade, or unexpected perched water flooding an excavation in Southern Ontario. Contractors must pause and notify the engineer rather than pouring footings over altered ground.",
+    "commonScenarios": [
+      "Excavating for footings and hitting loose organic peat, unexpected rock, or groundwater seepage not shown on drawings.",
+      "Heavy spring rain or winter freezing softening or heaving an open foundation subgrade before concrete is poured."
+    ],
+    "tips": [
+      "Stop work in the affected area and contact the designer immediately if soil or water looks different from the geotechnical report.",
+      "Protect open clay or silt subgrades from rain and frost so ground properties do not degrade."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.1": {
+    "summary": "Requires any wood used in foundations or to support soil or rock to meet the structural wood design rules in Subsection 4.3.1.",
+    "details": "When wood is used structurally below grade—such as in preserved wood foundations, timber piles, or wood lagging in retaining walls—it must satisfy the structural timber design requirements of Subsection 4.3.1 in addition to foundation durability rules. This ensures lumber grades, species, member sizing, and fasteners are engineered for actual soil, water, and building loads. For an Ontario builder installing timber soldier-pile lagging for an excavation or an engineered permanent wood foundation on a sloped lot, the wood members cannot just be standard framing lumber selected by rule of thumb; they must meet Part 4 timber engineering standards.",
+    "commonScenarios": [
+      "Using timber lagging between steel soldier piles to hold back earth during a deep basement excavation.",
+      "Building an engineered permanent wood foundation or timber pile system for a Part 4 structure."
+    ],
+    "tips": [
+      "Verify that structural wood grades and fastener schedules in foundation drawings comply with Subsection 4.3.1.",
+      "Pair this structural requirement with preservative treatment rules under Article 4.2.3.2 when wood contacts soil or air."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.2": {
+    "summary": "Requires wood foundations or earth-retaining wood exposed to soil, rock, or air above the lowest water table to be preservative-treated and handled per CSA O80 standards.",
+    "details": "Wood exposed to soil, rock, or air above the lowest anticipated groundwater table faces decay and must be pressure-treated with preservatives under the CAN/CSA-O80 Series ('Wood preservation'), meeting CAN/CSA-O80.1, O80.2, or O80.3 as applicable. In addition, the treated wood must be cared for, stored, and field-cut according to Clause 4 of CAN/CSA-O80.0 so its protective envelope stays intact. For an Ontario builder constructing a preserved wood foundation or permanent wood retaining wall, this means ordering certified ground-contact CSA O80 treated lumber and brushing approved field-cut preservative onto any end cuts or bored holes before backfilling.",
+    "commonScenarios": [
+      "Constructing a permanent wood foundation wall or timber crib retaining wall in contact with damp Ontario soil.",
+      "Cutting or drilling pressure-treated foundation timbers on site and protecting exposed untreated wood fibres."
+    ],
+    "tips": [
+      "Require mill certificates or stamps showing CAN/CSA-O80 Series ground-contact treatment before installation.",
+      "Apply compatible field-treatment preservative to all jobsite cuts and drilled holes per CAN/CSA-O80.0."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.3": {
+    "summary": "Requires plain or reinforced masonry used in foundations or soil- and rock-retaining structures to conform to the masonry design rules in Subsection 4.3.2.",
+    "details": "Any plain or reinforced masonry (such as concrete block foundation walls or masonry earth-retaining walls) used under Part 4 must comply with Subsection 4.3.2 for structural masonry design. This covers unit strength, mortar types, grout, reinforcing steel placement, and lateral load resistance against earth pressure. For an Ontario contractor building a concrete block foundation for a commercial warehouse or a reinforced masonry retaining wall, the blocks, mortar, and rebar must be engineered and built to Subsection 4.3.2 standards rather than casual above-grade masonry practices.",
+    "commonScenarios": [
+      "Building reinforced concrete block (CMU) foundation walls for a commercial building or warehouse.",
+      "Constructing a structural masonry retaining wall holding back sloped soil or rock."
+    ],
+    "tips": [
+      "Check structural drawings for specified masonry unit strength, mortar type, grout consolidation, and rebar spacing.",
+      "Remember to also provide moisture or chemical deterioration protection where required under Article 4.2.3.4."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.4": {
+    "summary": "Requires protective measures whenever plain or reinforced masonry in foundations or earth-retaining structures is exposed to conditions that could cause deterioration.",
+    "details": "Below-grade masonry faces moisture, freeze-thaw cycles, de-icing salts, and aggressive soil chemicals that can crumble mortar or corrode embedded rebar. Article 4.2.3.4 mandates that whenever foundation or earth-supporting masonry may face deteriorating conditions, appropriate protection must be installed to prevent damage. In Ontario's climate—where damp soil freezes and winter road salt runs off driveways and parking lots—a builder using concrete block foundation walls near a salted ramp or damp grade must add measures such as dampproofing or waterproofing membranes, perimeter drainage, and corrosion protection as specified by the designer.",
+    "commonScenarios": [
+      "Protecting concrete block foundation walls exposed to wet clay soil, freeze-thaw cycles, and winter de-icing salts.",
+      "Waterproofing and draining a masonry retaining wall supporting damp backfill."
+    ],
+    "tips": [
+      "Install continuous waterproofing or dampproofing and weeping tile drainage on earth-retaining masonry walls.",
+      "Specify corrosion-resistant reinforcement or extra protection near salted driveways and loading docks."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.5": {
+    "summary": "Requires plain, reinforced, or pre-stressed concrete used in foundations or soil- and rock-retaining structures to conform to Subsection 4.3.3.",
+    "details": "All plain, reinforced, and pre-stressed concrete used in footings, foundation walls, piles, caissons, or retaining structures under Part 4 must satisfy Subsection 4.3.3 (which references CSA A23.3 and CSA A23.1 standards). This governs concrete compressive strength, air entrainment for freeze-thaw durability, rebar cover, and pre-stressing details. For an Ontario builder pouring cast-in-place foundation walls or precast concrete piles, the concrete mix design and rebar detailing must match Subsection 4.3.3 specifications—especially air-entrained mixes for exposed frost-prone elements.",
+    "commonScenarios": [
+      "Pouring reinforced concrete spread footings, grade beams, or foundation walls for an engineered building.",
+      "Installing pre-stressed concrete piles or post-tensioned tieback anchors."
+    ],
+    "tips": [
+      "Order concrete using the exact CSA exposure class, strength, and air content listed on the structural drawings.",
+      "Maintain required concrete cover over rebar, especially where concrete is cast directly against soil."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.6": {
+    "summary": "Requires foundation concrete exposed to potential chemical attack to be treated and specified in accordance with CSA A23.1.",
+    "details": "Soils and groundwater in parts of Ontario can contain sulphates, chlorides, industrial contaminants, or acidic conditions that break down ordinary concrete. When foundation concrete may face chemical attack, Article 4.2.3.6 requires following the material and construction protections in CSA A23.1 ('Concrete materials and methods of concrete construction'). In practice, if a geotechnical report flags high soil sulphates or de-icing salt exposure—such as in an underground parking garage or industrial brownfield site—the concrete supplier must provide an appropriate CSA A23.1 sulphate-resistant cement or low-permeability mix with proper curing.",
+    "commonScenarios": [
+      "Pouring footings or slabs in Ontario soils or groundwater with elevated sulphate levels.",
+      "Building foundation walls and garage slabs exposed to chloride de-icing salts or contaminated brownfield soils."
+    ],
+    "tips": [
+      "Ask the geotechnical engineer to test soil and groundwater for sulphates, chlorides, and pH during the site investigation.",
+      "Verify that the ready-mix concrete ticket matches the CSA A23.1 exposure class specified for chemical resistance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.7": {
+    "summary": "Requires steel used in foundations or soil- and rock-supporting structures to conform to Subsection 4.3.3 or 4.3.4, unless Section 4.2 specifies otherwise.",
+    "details": "Steel used below grade—whether as reinforcing steel in concrete (Subsection 4.3.3) or structural steel members like H-piles, sheet piling, soldier piles, and struts (Subsection 4.3.4)—must follow the Code's structural design rules for concrete or steel unless another Section 4.2 article sets specific rules (such as steel pile standards in 4.2.3.8). For an Ontario contractor installing steel soldier piles and wales to shore up a deep excavation, or helical steel piers supporting an engineered addition, the steel grades, welding, and member design must follow Subsection 4.3.4.",
+    "commonScenarios": [
+      "Installing structural steel soldier piles and bracing for an urban excavation shoring wall.",
+      "Using structural steel grillages, steel piers, or concrete reinforcing bars in an engineered foundation."
+    ],
+    "tips": [
+      "Check whether below-grade steel falls under specific Section 4.2 rules (like 4.2.3.8 for piles) before sourcing materials.",
+      "Ensure all structural welds and connections on below-grade steel meet Subsection 4.3.4."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.8": {
+    "summary": "Requires permanent load-carrying steel piles in deep foundations to meet one of five specified ASTM or CSA structural steel standards.",
+    "details": "Where steel pipe piles, H-piles, or sheet piles act as permanent load-bearing members in a deep foundation, the steel cannot be ungraded scrap or mystery stock—it must conform to one of five listed standards: ASTM A252 (welded and seamless steel pipe piles), ASTM A283/A283M (carbon steel plates), ASTM A1008/A1008M (cold-rolled carbon/HSLA sheet steel), ASTM A1011/A1011M (hot-rolled carbon/HSLA sheet and strip), or CSA G40.21 (structural quality steel). For an Ontario builder driving pipe piles to bedrock for a commercial building or waterfront structure, mill test certificates proving compliance with one of these standards should be collected before driving begins.",
+    "commonScenarios": [
+      "Driving steel pipe piles (ASTM A252) or steel H-piles (CSA G40.21) to bedrock for a multi-storey building.",
+      "Installing permanent load-bearing steel sheet piles along a waterfront or sloped site."
+    ],
+    "tips": [
+      "Collect mill test reports verifying ASTM A252, A283, A1008, A1011, or CSA G40.21 compliance before driving piles.",
+      "Pair material compliance with corrosion protection under Article 4.2.3.10 if soil or water is aggressive."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.9": {
+    "summary": "Requires high-strength steel tendons in permanent foundation anchors or temporary excavation soil/rock anchors to conform to CSA A23.1.",
+    "details": "Tieback anchors and rock bolts rely on high-strength steel strands or bars under heavy tension to hold retaining walls or anchor foundations against uplift. Article 4.2.3.9 requires that high-strength steel used for tendons in permanent foundation anchor systems or temporary excavation support systems conform to CSA A23.1 ('Concrete materials and methods of concrete construction'). For an Ontario excavation contractor installing temporary tiebacks into rock or dense till next to a city street, the tendons must meet CSA A23.1 quality and testing rules so an anchor does not snap under tension.",
+    "commonScenarios": [
+      "Installing post-tensioned rock anchors to resist uplift on a deep basement below the water table.",
+      "Installing temporary tieback tendons to brace an excavation shoring wall beside a sidewalk or neighbouring lot."
+    ],
+    "tips": [
+      "Confirm tendon material certificates meet CSA A23.1 before grouting or stressing any permanent or temporary anchors.",
+      "Have the engineer witness or review anchor proof-testing and lock-off records as part of continuous field review."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.3.10": {
+    "summary": "Requires adequate corrosion protection for exposed steel whenever soil, groundwater, or site conditions are corrosive to steel.",
+    "details": "Buried or exposed steel in piles, anchors, connectors, or shoring can rust and lose load-carrying capacity in acidic soils, high-chloride groundwater, stray-current zones, or fluctuating water tables. Article 4.2.3.10 requires adequate protection whenever conditions are corrosive to steel—such as thicker sacrificial steel, epoxy or galvanized coatings, concrete encasement, or cathodic protection as designed by the engineer. For example, an Ontario builder installing steel screw piles or pipe piles in salty fill near a highway or waterfront must include the engineer's corrosion allowance or protective coating so the foundation lasts the life of the building.",
+    "commonScenarios": [
+      "Installing steel piles or helical piers in contaminated fill, marshy soil, or high-salt groundwater.",
+      "Protecting exposed steel tiebacks, pile caps, or retaining wall elements at a fluctuating waterline."
+    ],
+    "tips": [
+      "Have the geotechnical report assess soil resistivity, pH, chlorides, and sulphates when steel foundations are planned.",
+      "Do not damage protective coatings while driving piles or backfilling; touch up any field scratches as specified."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.1": {
+    "summary": "Sets the engineering basis for foundations and excavations, requiring subsurface investigation, qualified geotechnical ULS/SLS determinations, limit states design, and designer-geotech coordination.",
+    "details": "Foundation, excavation, and retaining-wall designs must rest on a Section 4.2 subsurface investigation plus one of three bases: accepted geotechnical engineering principles applied by a specially qualified professional engineer, proven local practice with similar ground and similar foundations, or competent in-situ load testing (such as pile or footing load tests). Foundations must resist all Section 4.1 loads under Subsection 4.1.3 limit states design. A suitably qualified, experienced professional engineer must determine geotechnical load components and factored resistances at Ultimate Limit States (ULS) for Table 4.1.3.2.-A load combinations, as well as service loads and reactions at Serviceability Limit States (SLS). The foundation must keep total and differential settlement, heave, lateral movement, tilt, and rotation within what the building can tolerate, with ongoing coordination between the structural designer and geotechnical engineer matched to project complexity.",
+    "commonScenarios": [
+      "Coordinating structural footing sizes and settlement limits between a structural engineer and a geotechnical engineer on soft Ontario clay.",
+      "Performing an in-situ pile load test to verify factored ULS resistance and SLS settlement on a commercial project."
+    ],
+    "tips": [
+      "Ensure the geotechnical report provides both factored ULS resistances and SLS settlement reactions, not just a single bearing number.",
+      "Document formal communication between the structural and geotechnical engineers whenever loads, depths, or ground assumptions change."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.2": {
+    "summary": "Subsurface investigations must reach deep and wide enough to cover all soil or rock stressed by the building or excavation and gather complete design data.",
+    "details": "Before designing foundations or excavations under Part 4, a subsurface investigation must extend both vertically and horizontally throughout the zone where the new structure or dig will significantly alter stresses in the soil or rock. It must also gather every piece of soil, rock, and groundwater data needed for safe foundation and excavation design and construction. For example, an Ontario builder planning a multi-storey addition or deep underground parking level cannot rely on shallow surface test pits alone; boreholes must go deep enough to check softer soil layers below the footing influence zone.",
+    "commonScenarios": [
+      "Drilling deep boreholes to verify soil layers beneath a proposed multi-storey building footprint.",
+      "Investigating soil and rock conditions before designing shoring for a deep basement excavation.",
+      "Checking how far building load stresses spread into weak clay beneath spread footings."
+    ],
+    "tips": [
+      "Have a qualified geotechnical engineer scope borehole depth based on building loads and excavation depth.",
+      "Share finalized footprint, basement depth, and structural loads before field drilling begins."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.3": {
+    "summary": "Soil, rock, groundwater, and their physical and engineering properties must be identified and described using a widely accepted classification system.",
+    "details": "Geotechnical reports and foundation designs cannot rely on informal or inconsistent site descriptions such as 'hard dirt' or 'wet sand.' Soil, rock, and groundwater conditions—along with their engineering and physical properties—must be classified and described according to a recognized, widely accepted system. In practice across Ontario, geotechnical engineers use established standards such as the Unified Soil Classification System (USCS) or the Canadian Foundation Engineering Manual conventions so municipal plan examiners and structural engineers interpret bearing and drainage conditions consistently.",
+    "commonScenarios": [
+      "Preparing a geotechnical report for a Part 4 building permit submission in Ontario.",
+      "Logging borehole samples of glacial till, silty clay, and bedrock for foundation design.",
+      "Documenting groundwater elevation and soil permeability for basement drainage engineering."
+    ],
+    "tips": [
+      "Ensure your geotechnical report explicitly states the standard classification system used in its borehole logs.",
+      "Verify that lab and field descriptions match the parameters referenced by the structural engineer."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.4": {
+    "summary": "Foundation bearing surfaces must sit below potential damage levels such as frost action and resist adfreezing and frost jacking, unless specifically exempted.",
+    "details": "Under Sentence (1), foundations must bear below the depth where frost or other ground hazards could cause damage, and must be designed so frozen soil cannot grip the sides and lift the structure (adfreezing and frost jacking). Sentence (2) provides two exceptions where shallow bearing above the frost-damage level is permitted: (a) the foundation is specifically designed against frost action (such as an engineered frost-protected shallow foundation), or (b) it rests directly on material not susceptible to frost action (such as sound bedrock or clean non-frost-susceptible granular material). For an Ontario detached garage or deck pier, this means placing footings below local frost depth unless an engineer designs a frost-protected alternative.",
+    "commonScenarios": [
+      "Setting perimeter footings below the local frost penetration line for an Ontario home addition.",
+      "Using smooth sonotubes or engineered protection on exterior piers to prevent adfreezing lift.",
+      "Bearing a shallow foundation directly on sound bedrock or engineered non-frost-susceptible fill."
+    ],
+    "tips": [
+      "Confirm local frost depth requirements with your Ontario municipality before excavating footings.",
+      "If using shallow frost-protected foundations, submit stamped engineering details proving compliance with Sentence (2)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.5": {
+    "summary": "Foundations built on, in, or near sloping ground must be specifically designed to account for the slope condition.",
+    "details": "When a building sits on a hillside, beside a ravine, or near an embankment, soil does not provide the same level of support as flat ground, and the slope itself may be prone to sliding or creep. This rule requires the foundation design to explicitly address the sloping geometry, reduced lateral confinement, and overall slope stability. For example, an Ontario homeowner building a walkout basement overlooking a sloped ravine lot needs a geotechnical and structural design that prevents downhill soil movement and accounts for stepped footings or retaining walls.",
+    "commonScenarios": [
+      "Designing a walkout basement foundation on a sloped Ontario ravine or waterfront lot.",
+      "Stepping footings down a hillside grade while maintaining adequate bearing support.",
+      "Building a garage or addition near the top edge of an existing embankment."
+    ],
+    "tips": [
+      "Include global slope stability analysis in your geotechnical study whenever building near slopes.",
+      "Check municipal and conservation authority slope setback rules before finalizing foundation placement."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.6": {
+    "summary": "When loads hit a foundation off-centre or at an angle, those eccentric and inclined loading effects must be fully investigated and designed for.",
+    "details": "Not all structural loads push straight down through the exact centre of a footing. Eccentric loads (applied off-centre) create overturning moments that concentrate pressure on one edge of the soil, while inclined loads introduce sideways sliding forces in addition to vertical weight. Both effects must be thoroughly investigated and incorporated into the foundation design. A classic Ontario infill example is a property-line wall sitting right at the edge of a strip footing because the footing cannot cross onto the neighbour's lot—the structural engineer must design for the resulting off-centre load.",
+    "commonScenarios": [
+      "Supporting an exterior wall along the edge of an eccentric lot-line footing.",
+      "Designing footings under angled steel braces, arches, or earth-retaining walls.",
+      "Resisting combined wind overturning moments and gravity loads on tall narrow walls."
+    ],
+    "tips": [
+      "Flag lot-line walls early so engineers can design strap beams or wider footings for eccentricity.",
+      "Verify sliding resistance as well as bearing pressure whenever lateral or angled loads are present."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.7": {
+    "summary": "Where foundations face dynamic loads such as machinery or traffic vibration, a special investigation is required and the design must account for them.",
+    "details": "Static building weight is only part of the picture if the ground or structure experiences repeated shaking, impact, or vibration. Where dynamic loading applies, a special investigation must assess how those forces affect both the foundation structure and the supporting soil—especially loose saturated sands that can settle or lose strength under vibration. For an Ontario builder constructing near a busy rail corridor or installing heavy vibrating industrial equipment on a slab, the design must isolate or resist those dynamic forces.",
+    "commonScenarios": [
+      "Building a residential or commercial structure adjacent to active railway tracks or transit lines.",
+      "Designing foundations for heavy reciprocating compressors, presses, or large HVAC machinery.",
+      "Assessing soil settlement risk from repeated highway or construction vibration."
+    ],
+    "tips": [
+      "Engage a geotechnical specialist early if the site borders rail lines or heavy industrial corridors.",
+      "Consider isolation pads or separate equipment foundations to limit vibration transfer into building walls."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.8": {
+    "summary": "Any foundation or building component exposed to upward groundwater pressure (hydrostatic uplift) must be designed to resist those buoyancy forces.",
+    "details": "When a basement floor, elevator pit, or underground tank extends below the water table, groundwater pushes upward on the underside just like water buoys a boat hull. This article requires the design to account for hydrostatic uplift so slabs do not heave, crack, or float, and foundation walls stay stable. On a high-water-table Ontario lakeside lot, for example, a builder may need a thicker structural slab, permanent sub-slab drainage, or rock/soil tie-down anchors to counteract seasonal high groundwater.",
+    "commonScenarios": [
+      "Constructing a deep basement or underground parking garage below the seasonal water table.",
+      "Designing deep elevator pits or stormwater detention vaults in wet soils.",
+      "Installing an empty underground tank or pool that could float during spring thaw."
+    ],
+    "tips": [
+      "Base uplift calculations on peak seasonal or flood groundwater levels, not dry summer readings.",
+      "Remember that empty basements or unfinished structures weigh less and are most vulnerable during construction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.9": {
+    "summary": "If construction will temporarily or permanently raise or lower groundwater levels, its effects on neighbouring buildings must be fully investigated and addressed.",
+    "details": "Pumping groundwater during excavation or installing permanent perimeter drains can lower the water table well beyond your property line, while blocking natural groundwater flow can cause water levels to rise upstream. Because changing groundwater levels can shrink clay soils, settle neighbouring shallow footings, or expose buried timber piles to rot, those impacts on adjacent buildings must be fully investigated and mitigated in the design. In older Ontario urban neighbourhoods, for instance, dewatering for a deep infill basement often requires monitoring nearby houses and using watertight shoring or recharge wells.",
+    "commonScenarios": [
+      "Dewatering a deep foundation excavation next to older neighbouring houses in a dense urban area.",
+      "Installing permanent foundation subdrains that permanently lower the local water table.",
+      "Constructing a deep watertight basement that dams natural groundwater flow uphill."
+    ],
+    "tips": [
+      "Survey neighbouring structures and groundwater levels before starting any construction dewatering.",
+      "Use cut-off shoring walls when needed to limit drawdown under adjacent properties."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.10": {
+    "summary": "Where permafrost exists or is encountered, foundations must be designed based on an analysis by a specialist qualified in permafrost engineering.",
+    "details": "Permafrost—ground that stays frozen year-round—loses its bearing strength and settles dramatically if building heat or surface disturbance causes it to thaw. Wherever permafrost conditions are found or known to exist, standard foundation practice is not enough; the design must rely on a dedicated analysis by a professional especially qualified in permafrost work. For remote projects in far northern Ontario, this typically means specialized measures such as ventilated air spaces, thermosyphons, or deep piles anchored below the active thaw layer.",
+    "commonScenarios": [
+      "Designing building foundations in remote northern Ontario communities underlain by permafrost.",
+      "Replacing a settled foundation after building heat thawed underlying frozen ground.",
+      "Installing elevated structural floor systems to keep warm interiors isolated from frozen soil."
+    ],
+    "tips": [
+      "Retain a geotechnical engineer with documented permafrost experience before selecting a foundation type.",
+      "Design heated buildings to prevent heat transfer and snow-melt ponding around permafrost supports."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.11": {
+    "summary": "Where swelling or shrinking soils could move enough to damage a building, those moisture-driven soil changes must be fully investigated and engineered for.",
+    "details": "Certain fine-grained clay soils swell noticeably when wet and shrink when dried out by drought or nearby tree roots. Where those volume changes are large enough to crack walls or tilt slabs, the condition must be thoroughly investigated and addressed in the foundation design. In parts of eastern Ontario—such as areas underlain by sensitive Champlain Sea (Leda) clay—builders often manage this risk through deeper footings, stiffened structural slabs, void forms, or careful tree and drainage setbacks.",
+    "commonScenarios": [
+      "Building a home on sensitive clay soils in Ottawa or eastern Ontario near mature moisture-drawing trees.",
+      "Experiencing seasonal foundation settlement and wall cracking during prolonged dry summers.",
+      "Designing a structural slab-on-grade over expansive clay that swells after wet weather."
+    ],
+    "tips": [
+      "Test clay plasticity and shrink-swell potential during the geotechnical investigation.",
+      "Maintain consistent soil moisture around clay foundations through proper grading and tree placement."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.12": {
+    "summary": "Where rock can expand or deteriorate from stress release or environmental exposure, the condition must be fully investigated and provided for in the design.",
+    "details": "Not all bedrock remains solid once uncovered. Certain shales and mudstones common in parts of Ontario can swell, slake, or crumble when exposed to air, moisture, frost, or the release of pressure after overlying soil and rock are excavated. Where such rock is known to exist, the design must investigate and protect against this behaviour so footings and floor slabs do not heave or lose support—for example, by sealing freshly cut shale immediately with mud slabs or designing void space beneath structural slabs.",
+    "commonScenarios": [
+      "Excavating a basement into Ontario shale that begins flaking or swelling when exposed to air and water.",
+      "Designing floor slabs over bedrock prone to time-dependent expansion after rock excavation.",
+      "Protecting freshly cut bedrock bearing surfaces before pouring concrete footings."
+    ],
+    "tips": [
+      "Ask the geotechnical engineer whether local bedrock is susceptible to swelling, slaking, or chemical heave.",
+      "Cover exposed shale bearing surfaces promptly with concrete or protective mud slabs as specified."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.13": {
+    "summary": "Buildings may sit on fill only if subsurface investigation proves the fill can support the load without harmful movement and explosive gases are absent or controlled.",
+    "details": "Building over placed soil, demolition rubble, or old fill carries major settlement and gas risks unless properly verified. This article allows foundations on fill only when a subsurface investigation demonstrates all three conditions: (a) the fill can safely support the building or be improved to do so, (b) neither the building nor underground utility lines entering it will experience damaging movement, and (c) explosive gases like methane do not exist or are controlled. For an Ontario infill project on a former commercial or regraded lot, this may require sub-excavation, engineered compaction, flexible utility connections, or sub-slab gas venting.",
+    "commonScenarios": [
+      "Constructing a home or commercial building on a previously regraded or backfilled urban lot.",
+      "Building near a closed landfill or organic fill layer where methane gas could migrate indoors.",
+      "Preventing buried water and sewer pipes from shearing where they cross from fill onto native soil."
+    ],
+    "tips": [
+      "Never place footings on undocumented or organic fill without geotechnical testing and approval.",
+      "Check both soil bearing/settlement and methane gas screening when reviewing historical fill sites."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.4.14": {
+    "summary": "Structural design, materials, and construction practices for foundations must follow all applicable sections of the Ontario Building Code unless Section 4.2 specifies otherwise.",
+    "details": "Section 4.2 governs how foundations interact with soil, rock, and groundwater, while the structural materials themselves—concrete strength, reinforcing steel, masonry, timber piles, and workmanship—must still comply with the rest of the Code unless Section 4.2 overrides a rule. In practice for an Ontario Part 4 project, the geotechnical engineer sets allowable soil pressures and ground conditions under Section 4.2, and the structural engineer sizes concrete footings, walls, and reinforcement to meet Section 4.3 and other structural Code requirements.",
+    "commonScenarios": [
+      "Designing reinforced concrete spread footings using soil bearing values from the geotechnical report.",
+      "Applying Part 4 structural concrete and steel standards to drilled caissons and grade beams.",
+      "Ensuring construction tolerances and curing practices follow referenced Code material standards."
+    ],
+    "tips": [
+      "Coordinate geotechnical bearing recommendations directly with the structural engineer's concrete and steel drawings.",
+      "Confirm both Section 4.2 ground requirements and material-specific design sections are addressed in permit packages."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.1": {
+    "summary": "All excavations and excavation wall support systems must be designed to meet both Subsection 4.2.4 foundation rules and Subsection 4.2.5 excavation requirements.",
+    "details": "Temporary and permanent excavations cannot be designed in isolation from the site's soil, rock, and groundwater conditions. This rule ties excavation design—including shoring walls, tiebacks, and bracing—directly to all Subsection 4.2.4 requirements (such as subsurface investigation, sloping ground, groundwater changes, and expanding rock) alongside the specific excavation provisions of Subsection 4.2.5. For an Ontario infill project digging a deep basement, the shoring engineer must rely on proper borehole and water-table data, not guesswork.",
+    "commonScenarios": [
+      "Engineering a soldier-pile and lagging shoring wall for a deep urban basement excavation.",
+      "Designing temporary rock anchors or bracing for a multi-level underground parking dig.",
+      "Accounting for nearby groundwater drawdown and soil layers in excavation support calculations."
+    ],
+    "tips": [
+      "Provide the shoring engineer with the full Subsection 4.2.4 geotechnical report before excavation begins.",
+      "Verify that shoring design accounts for groundwater pressures and adjacent surcharge loads."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.2": {
+    "summary": "Excavations must prevent damaging movement of adjacent buildings at every stage, and materials or equipment must not endanger excavation stability.",
+    "details": "Sentence (1) requires excavation work to be sequenced and controlled so ground movement never damages neighbouring buildings during any phase of digging, shoring, or backfilling. Sentence (2) prohibits placing stockpiled soil, construction materials, or heavy machinery in or near an excavation where their weight or vibration could overload and collapse the cut or its shoring. On a tight Ontario city lot, this means keeping dump trucks, excavators, and dirt piles back from the edge unless the shoring wall was specifically engineered to carry those surcharge loads.",
+    "commonScenarios": [
+      "Excavating beside an existing neighbouring house on a narrow Toronto or Ottawa residential lot.",
+      "Positioning a concrete pump truck or excavator near the crest of a shored basement wall.",
+      "Stacking excavated soil or pallets of rebar along the edge of an open foundation trench."
+    ],
+    "tips": [
+      "Establish clear setback zones around excavation edges for heavy equipment and material stockpiles.",
+      "Monitor neighbouring buildings with pre-construction surveys and movement targets throughout digging."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.3": {
+    "summary": "The sides of any excavation in soil or rock must be supported by a compliant retaining structure unless Article 4.2.5.4 permits an unsupported cut.",
+    "details": "By default, vertical or steep excavation walls in soil or rock cannot be left standing on their own; they must be braced by a retaining structure (such as shoring, sheet piling, or caisson walls) designed and built in accordance with Articles 4.2.5.1 and 4.2.5.2. The only exception is where an unsupported excavation meets the specific conditions permitted under Article 4.2.5.4. For Ontario builders working near lot lines or sidewalks where open-cut sloping is impossible, engineered retaining support is mandatory.",
+    "commonScenarios": [
+      "Installing caisson walls or soldier piles along property lines for a zero-lot-line basement.",
+      "Shoring vertical soil faces next to municipal sidewalks, buried utilities, or neighbouring garages.",
+      "Supporting fractured rock walls in a deep quarry-cut foundation pit."
+    ],
+    "tips": [
+      "Do not cut vertical walls near property lines without engineered shoring unless Article 4.2.5.4 conditions are proven.",
+      "Schedule progressive shoring inspections as excavation proceeds downward in lifts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.4": {
+    "summary": "Excavation walls in soil or rock can be left unbraced only when properly designed to remain safe and stable without shoring.",
+    "details": "In practice, you do not always need shoring or retaining walls for an excavation, provided a qualified designer prepares a sloped or rock-cut design that meets Articles 4.2.5.1 and 4.2.5.2. That design must account for soil or rock conditions, groundwater, nearby loads, and safe stability throughout construction. For example, an Ontario builder digging a new commercial basement on a spacious lot might slope the clay walls back rather than install sheet piling, but only under an engineered excavation design.",
+    "commonScenarios": [
+      "Sloping back excavation walls on a large suburban site instead of installing costly shoring.",
+      "Cutting vertical faces in sound bedrock for a multi-storey building foundation without temporary bracing."
+    ],
+    "tips": [
+      "Have a geotechnical engineer confirm safe slope angles before starting any unbraced dig.",
+      "Do not park heavy machinery or stockpile excavated soil near the top edge of an unbraced slope."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.5": {
+    "summary": "Surface runoff, normal groundwater, perched water, and pressurized artesian water must be actively controlled throughout all excavation and construction phases.",
+    "details": "Water entering an excavation can weaken soil, wash out fines, or lift the base of the hole, especially where pressurized artesian groundwater is present beneath clay layers. Builders must keep dewatering systems, perimeter grading, or cutoff measures working continuously from initial digging until backfilling and drainage are complete. For example, an Ontario contractor excavating a deep basement near a high water table must run wellpoints or sump pumps reliably until the foundation is watertight and backfilled.",
+    "commonScenarios": [
+      "Installing wellpoints or perimeter sump pumps to lower a high water table before pouring footings.",
+      "Diverting spring snowmelt and heavy rain away from an open foundation hole with berms and ditches."
+    ],
+    "tips": [
+      "Investigate seasonal groundwater and artesian pressure in the geotechnical report before mobilizing equipment.",
+      "Keep backup pumps and power available so dewatering never stops unexpectedly during a storm."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.6": {
+    "summary": "Soil and ground loss caused by water flow, piping, or any other construction activity must be prevented throughout excavation and building.",
+    "details": "Loss of ground happens when soil washes through gaps in shoring, erodes under groundwater flow, or caves in behind bracing, leaving hidden voids under neighbouring yards, utilities, or sidewalks. Builders must seal lagging joints, filter pumped water, and carefully control excavation methods so surrounding soil stays in place from start to finish. For example, on a tight Toronto infill lot, a builder must pack gaps in soldier-pile lagging and control seepage so the neighbour's driveway does not sink.",
+    "commonScenarios": [
+      "Sealing gaps between timber lagging boards to stop sandy soil from washing into a shored pit.",
+      "Using proper filter fabric around dewatering sumps so pumps remove water without sucking out fine silt."
+    ],
+    "tips": [
+      "Watch discharge water from sump pumps—cloudy or muddy water signals soil loss that needs immediate correction.",
+      "Inspect adjacent sidewalks, driveways, and foundations regularly for cracks or settlement during digging."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.7": {
+    "summary": "Both braced and unbraced excavation walls must be continuously maintained and protected from weather and construction damage.",
+    "details": "Once an excavation is opened, exposure to rain, wind, freezing temperatures, or heavy equipment vibrations can rapidly weaken soil or loosen rock faces. Contractors must protect and monitor all sides continuously—whether shored or sloped—using measures like tarps, insulated blankets, shotcrete, or drainage control until work is backfilled. For example, an Ontario builder leaving an excavation open over winter must insulate frost-susceptible clay slopes and clear snowmelt so freeze-thaw cycles do not trigger a collapse.",
+    "commonScenarios": [
+      "Covering exposed clay slopes with plastic sheeting or tarps before heavy autumn rains.",
+      "Protecting shored walls from frost heave with insulated blankets during an Ontario winter build."
+    ],
+    "tips": [
+      "Inspect excavation walls daily and immediately after heavy rain, snowmelt, or freeze-thaw swings.",
+      "Keep heavy equipment traffic away from fragile edges to avoid shaking loose soil or rock."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.5.8": {
+    "summary": "Backfill must support surrounding soil, prevent harmful movement, and stay stable in volume through moisture and temperature changes when supporting foundations or slabs.",
+    "details": "When filling an excavation back in, the material must be placed and compacted properly so adjacent soil stays laterally supported and does not settle or shift nearby structures. Any fill supporting a footing, foundation, or floor slab on grade must also resist swelling or shrinking as moisture or temperatures change—excluding expansive clays or frost-susceptible silts. For example, a builder placing an interior slab-on-grade in Ottawa uses clean, compacted granular fill rather than native clay that would heave in winter.",
+    "commonScenarios": [
+      "Compacting clean crushed stone or sand in lifts under a new garage slab-on-grade.",
+      "Backfilling carefully behind a new foundation wall so neighbouring walkways and utilities do not settle."
+    ],
+    "tips": [
+      "Never use frozen soil, organic topsoil, or swelling clay under footings, slabs, or foundation walls.",
+      "Compact backfill in controlled lifts and verify density when supporting structural slabs or footings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.6.1": {
+    "summary": "Shallow foundations such as spread footings, strip footings, and rafts must meet both general foundation rules and specific shallow-foundation requirements.",
+    "details": "This umbrella rule requires designers of shallow foundations—like strip footings, pad footings, or structural mat foundations under Part 4 buildings—to satisfy all general design criteria in Subsection 4.2.4 along with the specific rules in Subsection 4.2.6. In practice, the structural and geotechnical engineers must verify bearing capacity, settlement limits, frost protection, and construction quality together. For example, an engineer designing footings for a four-storey Ontario apartment building applies both general geotechnical safety checks and shallow-foundation construction controls.",
+    "commonScenarios": [
+      "Designing reinforced concrete strip and pad footings for a low-rise commercial or retail building.",
+      "Engineering a reinforced concrete mat foundation over uniform soil conditions for a mid-rise structure."
+    ],
+    "tips": [
+      "Coordinate structural and geotechnical engineers early so footing drawings match tested site soil capacities.",
+      "Confirm whether a project falls under Part 4 engineered design rather than Part 9 prescriptive house rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.6.2": {
+    "summary": "Soil or rock beneath a shallow foundation must be cleaned of loose, unsound material and verified capable of carrying design loads under site conditions.",
+    "details": "Before pouring concrete for footings, all mud, standing water, disturbed soil, frost-damaged earth, or loose fractured rock must be removed down to sound bearing material. The subgrade must safely support the design load while accounting for weather, precipitation, temperature changes, and construction disturbance that could weaken it. For example, if rain turns the bottom of a footing trench in Hamilton into soft mud overnight, the builder must excavate the softened layer before pouring concrete.",
+    "commonScenarios": [
+      "Scraping away rain-softened clay or loose gravel from a footing trench just before concrete arrives.",
+      "Scaling loose, fractured bedrock and washing the surface clean before pouring a foundation pad."
+    ],
+    "tips": [
+      "Pour a thin mud-slab (lean concrete skim coat) right after excavation if exposed clay softens quickly.",
+      "Have the geotechnical engineer inspect and approve the cleaned bearing surface before placing rebar."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.6.3": {
+    "summary": "If a shallow foundation is built in the wrong spot or misaligned from drawings, it must be corrected or recalculated by the designer.",
+    "details": "Footing layout mistakes—such as forming a pad footing off-centre from a column line or pouring it at the wrong elevation—cannot simply be ignored or covered up. The contractor must either fix the physical error (such as removing and repouring or extending the footing) or have the structural designer recalculate the foundation under the as-built conditions. For example, if an excavator digs a column footing slightly off-grid in a Brampton warehouse, the structural engineer must evaluate eccentricity before steel erection proceeds.",
+    "commonScenarios": [
+      "A concrete pad footing is poured slightly off-centre from the steel column anchor bolts.",
+      "A strip footing is placed at a slightly different elevation than shown on the structural plans."
+    ],
+    "tips": [
+      "Survey and double-check footing layout lines and elevations before pouring concrete.",
+      "If a placement error happens, stop work on that element and get a written sign-off from the designer."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.6.4": {
+    "summary": "Any shallow foundation unit that is damaged during construction must be properly repaired or re-evaluated by the designer.",
+    "details": "Shallow foundations can suffer damage from frost exposure, impact from heavy equipment, premature loading, or honeycombing during concrete placement. When damage occurs, the contractor cannot simply patch over it cosmetically; it must either be properly repaired to restore full performance or recalculated by the designer in its damaged state. For example, if a loader cracks the corner of a newly poured footing on an Ontario site, the structural engineer must specify an approved repair or verify the remaining capacity.",
+    "commonScenarios": [
+      "Green concrete footings exposed to freezing temperatures before adequate curing and protection.",
+      "Heavy machinery striking and cracking a footing edge or damaging protruding reinforcement."
+    ],
+    "tips": [
+      "Protect fresh footings from frost, impact, and excessive early loads until concrete reaches required strength.",
+      "Document any honeycombing or cracking and consult the structural engineer before backfilling."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.7.1": {
+    "summary": "Deep foundations support buildings by transferring loads down to strong soil or rock via end-bearing, skin friction/adhesion, or both.",
+    "details": "When surface soils are too weak or compressible for shallow footings, deep foundations—such as driven piles, drilled caissons, or helical piles—carry building loads deeper underground. They work either by resting their tips on a strong deep stratum like bedrock or dense till (end-bearing), by gripping surrounding soil or rock along their sides (adhesion or friction), or through a combination of both. For example, a mid-rise condo built near Lake Ontario's soft shoreline clays often relies on caissons socketed into deep bedrock.",
+    "commonScenarios": [
+      "Drilling concrete caissons through soft fill and clay down to sound bedrock for a mid-rise building.",
+      "Driving friction piles into deep sand or glacial till where bedrock is too deep to reach economically."
+    ],
+    "tips": [
+      "Confirm with your geotechnical engineer whether piles rely on end-bearing, shaft friction, or both.",
+      "Understand the load mechanism early because installation quality affects tip cleaning and shaft friction differently."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.7.2": {
+    "summary": "Deep foundations require coordinated geotechnical and structural engineering covering load testing, installation method, inspection, group effects, bracing, and driving stresses.",
+    "details": "Designing piles or caissons under Subsection 4.2.4 and 4.2.7 goes beyond soil capacity alone. Any required load testing must be planned and interpreted by a specially qualified professional engineer, and the design must reflect installation methods, inspection level, pile spacing and group effects, and structural requirements from Section 4.1 and Subsections 4.3.1, 4.3.3, and 4.3.4. Portions permanently in soil or rock are designed as laterally supported compression members, unembedded portions (like piles in water or air) as unsupported compression members, and prefabricated units must handle driving, handling, and testing stresses. For example, an engineer designing precast driven piles in Windsor sizes them for hammer impacts as well as permanent building loads.",
+    "commonScenarios": [
+      "Engaging a specialist engineer to design and interpret static load tests for high-capacity caissons.",
+      "Designing exposed steel piles supporting a waterfront building above water as laterally unsupported columns."
+    ],
+    "tips": [
+      "Keep structural and geotechnical teams aligned on pile spacing so group effects do not reduce capacity.",
+      "Account for crane lifting and pile-driving hammer stresses when specifying precast concrete or steel piles."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.7.3": {
+    "summary": "Allowable alignment and location tolerances for the tops of deep foundation units must be calculated and shown on structural drawings.",
+    "details": "Piles and caissons rarely install with pinpoint perfection because boulders, sloping rock, or equipment drift can push them slightly off-centre or out of plumb. Rather than guessing on site, the designer must calculate how much deviation in alignment and top location the pile cap and structure can safely tolerate and mark those limits clearly on the drawings. For example, structural drawings for a Kitchener commercial building will state the exact permissible offset and plumb tolerances for drilled piers.",
+    "commonScenarios": [
+      "Reviewing structural pile drawings before drilling begins to understand exact cut-off and centreline tolerances.",
+      "Using surveyor layout hubs to track pile head locations against the tolerances printed on the plans."
+    ],
+    "tips": [
+      "Verify that pile alignment and location tolerances are clearly noted on drawings before tendering.",
+      "Survey every pile head right after installation so deviations are caught before pouring pile caps."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.7.4": {
+    "summary": "If a deep foundation unit falls outside the permitted alignment or location tolerances on the drawings, the designer must assess it.",
+    "details": "Whenever a driven pile or drilled shaft shifts beyond the tolerance limits set under Article 4.2.7.3, the builder cannot proceed as normal without engineering review. The designer must evaluate the out-of-tolerance condition to determine whether the pile cap can absorb the extra bending, whether tie beams are needed, or whether a replacement pile must be installed. For example, if a driven pile hits a boulder in Markham and drifts off location, the structural engineer must recheck the pile cap before concrete is placed.",
+    "commonScenarios": [
+      "A driven pile deflects sideways after striking a buried boulder or cobble layer.",
+      "A drilled caisson ends up noticeably out of plumb or off-grid on the as-built survey."
+    ],
+    "tips": [
+      "Submit accurate as-built pile surveys promptly so the engineer can check tolerances before cap forming.",
+      "Do not cut off, bend, or load an out-of-tolerance pile without written engineering instructions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.7.5": {
+    "summary": "Deep foundations must be installed without damaging the units themselves, weakening surrounding soil beyond design limits, or harming nearby piles and buildings.",
+    "details": "Installing piles or caissons generates vibration, soil displacement, heave, or ground relaxation that can affect the work and neighbouring properties. Contractors must select and control installation methods—such as pre-drilling, casing, or low-vibration techniques—so they do not over-stress the piles, excessively disturb soil or rock, damage previously driven piles nearby, or crack adjacent buildings. For example, on a tight downtown Ottawa lot beside an older brick building, a builder may switch from impact-driven piles to drilled caissons to avoid vibration damage.",
+    "commonScenarios": [
+      "Monitoring vibrations on an adjacent heritage building while installing sheet piles or driven piles.",
+      "Checking previously driven concrete piles for uplift heave when driving adjacent piles in dense clay."
+    ],
+    "tips": [
+      "Conduct pre-construction condition surveys and vibration monitoring near sensitive neighbouring structures.",
+      "Adjust driving sequences or pre-bore holes if soil heave starts lifting earlier piles."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.7.6": {
+    "summary": "Any deep foundation unit found to be damaged or inconsistent with the design or good engineering practice must be reassessed and corrected.",
+    "details": "Field inspection, concrete testing, or integrity checks sometimes uncover defects like necked shafts, soil inclusions in concrete, buckled steel tips, or fractured precast piles. Whenever inspection reveals damage or poor workmanship, the designer must reassess the unit's structural and geotechnical capacity, and the contractor must carry out whatever repairs, supplemental piles, or design changes are required. For example, if low-strain integrity testing flags a void in a drilled shaft, the engineer decides whether to core and grout it or install a replacement shaft.",
+    "commonScenarios": [
+      "Concrete contamination or necking discovered inside a drilled caisson during casing extraction.",
+      "A driven steel or concrete pile buckling or fracturing after hitting sudden hard refusal."
+    ],
+    "tips": [
+      "Maintain detailed pile-driving logs and concrete placement records to spot potential defects immediately.",
+      "Keep damaged units accessible until the designer finishes reassessment and approves remediation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.8.1": {
+    "summary": "Special or non-standard foundation systems must meet general foundation rules as well as Code provisions for alternative solutions and specialized designs.",
+    "details": "Innovative or specialized ground-support approaches—such as rammed aggregate piers, micropile networks, soil improvement systems, or proprietary foundation elements not explicitly detailed elsewhere in Section 4.2—can still be used in Ontario. However, they must comply with Subsection 4.2.4 (general foundation design), Sentence 4.1.1.5.(2) for specialized structural designs, and Division A Article 1.2.1.1. governing acceptable and alternative solutions. For example, a builder proposing ground-improvement stone columns under a warehouse slab in London must provide full engineering documentation showing Code-equivalent performance.",
+    "commonScenarios": [
+      "Using engineered rammed aggregate piers or stone columns instead of deep piles to support a commercial warehouse.",
+      "Proposing proprietary micropile underpinning or innovative foundation systems needing alternative-solution approval."
+    ],
+    "tips": [
+      "Discuss special foundation systems with the local Ontario building department early to confirm approval documentation.",
+      "Ensure the engineer provides complete test data and calculations proving compliance with Division A Article 1.2.1.1."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "4.2.8.2": {
+    "summary": "Existing foundations can be reused to support a new or altered building only if they meet all applicable structural and foundation requirements of Section 4.2.",
+    "details": "When renovating, adding a storey, or rebuilding on an existing footprint, you do not automatically have to demolish and pour new footings or foundation walls. Under Sentence 4.2.8.2.(1), however, the existing foundation must comply with all pertinent rules of Section 4.2 (Foundations), meaning it must safely carry the new or changed loads without excessive settlement or instability. For example, an Ontario builder adding a new floor onto an existing Part 4 commercial building must have a structural or geotechnical engineer evaluate the existing footings, walls, and bearing soil against current Section 4.2 requirements before reusing them.",
+    "commonScenarios": [
+      "Adding an upper floor onto an existing Part 4 commercial or multi-unit residential building.",
+      "Constructing a new building over remaining foundation walls after demolishing an older structure.",
+      "Changing a building's use in a way that increases floor or roof loads on existing footings."
+    ],
+    "tips": [
+      "Have a structural or geotechnical engineer inspect and verify existing foundation capacity before submitting permit drawings.",
+      "Document footing dimensions, concrete condition, and soil bearing via test pits to satisfy municipal inspectors."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

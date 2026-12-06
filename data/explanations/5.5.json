@@ -1,0 +1,30 @@
+{
+  "5.5.1.1": {
+    "summary": "Requires building assemblies exposed to temperature and water vapour pressure differences to include a vapour barrier (or allow exterior venting) to minimize hidden condensation, unless uncontrolled vapour diffusion is proven harmless.",
+    "details": "Even in an airtight wall, water vapour naturally diffuses slowly from warmer, more humid spaces toward colder, drier ones—such as from a heated Ontario home outward in winter. Sentence (1) requires assemblies facing temperature and vapour pressure differences to either slow vapour diffusion or vent safely to the outdoors so moisture does not build up inside the structure. Sentence (2) makes a vapour barrier the standard primary control. Under Sentence (3), a vapour barrier may be omitted only if it is demonstrated that uncontrolled vapour diffusion will not harm user health or safety, the building's intended use, or building services. For example, a conditioned house wall normally requires a vapour retarder on the warm side, while an open-air unheated carport or dry industrial shell may qualify for an exception.",
+    "commonScenarios": [
+      "Installing a vapour barrier on the warm interior side of insulated wood-frame or steel-stud exterior walls in an Ontario home.",
+      "Evaluating whether an unconditioned garage or seasonal outbuilding requires a vapour barrier.",
+      "Designing a vented roof or wall assembly that lets trace amounts of moisture escape safely to the exterior."
+    ],
+    "tips": [
+      "Understand the difference between an air barrier (blocks air leaks) and a vapour barrier (slows moisture diffusion)—some materials do both, others do only one.",
+      "Avoid accidentally creating a 'double vapour barrier' that traps construction moisture or summer sun-driven vapour inside a wall cavity."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.5.1.2": {
+    "summary": "Requires a vapour barrier to have sufficiently low permeance and be positioned in the assembly so moisture diffusing toward cold surfaces cannot condense and cause deterioration, health hazards, or service failures.",
+    "details": "A vapour barrier works only if it has the right resistance to vapour flow (low permeance) and sits in the right layer of the wall or roof. It must be positioned to either minimize vapour diffusion from reaching any surface inside the assembly that is cold enough to cause condensation at design conditions, or slow diffusion down enough that moisture cannot accumulate to cause rot, mould, corrosion, or harm to occupant health, building use, or building services. In Ontario's cold winters, this typically means placing the vapour barrier on the warm side of the insulation—or adding enough exterior insulation outboard of the sheathing so the sheathing stays warm above the dew point. For example, putting polyethylene sheet on the cold exterior side of a wall would trap indoor winter moisture against the cold sheathing and cause rot.",
+    "commonScenarios": [
+      "Deciding where to place a polyethylene or smart vapour retarder in a wall that uses both cavity batts and exterior rigid foam.",
+      "Choosing vapour-retarding primer or low-permeance interior finishes in a renovation where wall cavities are insulated from inside.",
+      "Checking dew-point temperatures in a high-humidity room to ensure moisture will not condense on cold exterior sheathing."
+    ],
+    "tips": [
+      "Place low-permeance vapour barriers on the warm-in-winter side of the assembly, or ensure exterior continuous insulation keeps the sheathing warm.",
+      "Check material perm ratings carefully—closed-cell spray foam or thick rigid foam may already provide low permeance, making extra plastic sheet unnecessary or harmful."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

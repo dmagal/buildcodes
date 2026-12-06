@@ -1,0 +1,80 @@
+{
+  "2.1.1.1": {
+    "summary": "Part 2 governs fire safety, structural strength, heating, ventilation, and air-conditioning for Ontario farm buildings, including processes involving explosion or high flammability risks.",
+    "details": "This article sets the overall scope of Part 2 of Division B for agricultural structures. It covers how a farm building performs structurally and under fire conditions, how its heating, ventilating, and air-conditioning (HVAC) systems operate, and how hazardous farm operations—such as dust explosions, flammable vapour buildup, or volatile chemical storage—are controlled to protect human life safety. For example, an Ontario farmer planning a large automated dairy barn or a grain-handling facility must satisfy Part 2's life-safety and structural provisions rather than treating the building as an unregulated outbuilding.",
+    "commonScenarios": [
+      "Building a large livestock barn with mechanical ventilation and manure-gas hazards.",
+      "Designing a grain storage or feed mill facility with combustible dust explosion risks."
+    ],
+    "tips": [
+      "Confirm early with your municipal building official whether your agricultural project falls under Part 2 or the National Farm Building Code.",
+      "Identify any flammable, dust-producing, or explosive farm processes during schematic design so fire and HVAC controls are included."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.1.2.1": {
+    "summary": "Part 2 applies to Group G Division 1–3 farm buildings over 600 m² (about 6,458 sq ft) or over 3 storeys, and to unmanned Group G Division 4 buildings.",
+    "details": "Not every agricultural building uses the full Part 2 rules. Part 2 applies when a building has an agricultural occupant load of no more than 1 person per 40 m² (about 430 sq ft) and is either: (a) a Group G, Division 1, 2, or 3 farm building exceeding 600 m² (about 6,458 sq ft) in building area or exceeding 3 storeys in building height, or (b) a Group G, Division 4 agricultural building with no human occupants (though Subsections 2.2.6 and 2.2.7 do not apply to Division 4). Smaller Group G Division 1–3 farm buildings at or below 600 m² and 3 storeys follow Article 2.1.2.3 instead. For example, an Ontario builder constructing a 930 m² (about 10,010 sq ft) single-storey equipment and hay barn must follow Part 2, whereas a 450 m² (about 4,844 sq ft) barn uses Article 2.1.2.3.",
+    "commonScenarios": [
+      "Constructing a 750 m² (about 8,073 sq ft) commercial greenhouse or livestock barn.",
+      "Erecting an unmanned grain silo or automated storage structure classified as Group G, Division 4."
+    ],
+    "tips": [
+      "Calculate both building area and storey height carefully before deciding whether Part 2 or Article 2.1.2.3 applies.",
+      "Remember that Group G, Division 4 unmanned buildings still fall under Part 2, except Subsections 2.2.6 and 2.2.7."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.1.2.2": {
+    "summary": "Agricultural buildings with 1 person or fewer per 40 m² (about 430 sq ft) are classified in Group G; higher occupant densities must follow Part 3 classifications.",
+    "details": "Occupant density determines whether a farm-related building qualifies as a Group G agricultural occupancy or must meet stricter commercial or industrial Part 3 rules. If the agricultural space has an occupant load of not more than 1 person per 40 m² (about 430 sq ft), it is classified under Group G (Division 1, 2, 3, or 4). If the occupant load exceeds 1 person per 40 m² (about 430 sq ft), the building or portion of the building must be classified under the standard major occupancy groups in Table 3.1.2.1 of Division B. For example, an Ontario apple orchard barn used strictly for cold storage with two workers over 800 m² (about 8,611 sq ft) stays Group G, while a busy 200 m² (about 2,153 sq ft) farm market packing and retail hall holding 30 people exceeds the threshold and must be classified under Table 3.1.2.1.",
+    "commonScenarios": [
+      "Determining whether a low-staffed dairy barn qualifies as Group G agricultural occupancy.",
+      "Reclassifying a high-occupancy farm produce sorting line or retail barn under Part 3."
+    ],
+    "tips": [
+      "Document your expected peak occupant load per 40 m² (about 430 sq ft) on permit drawings to justify Group G classification.",
+      "Separate high-occupancy retail or processing zones from low-occupancy agricultural storage so each part is classified correctly."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.1.2.3": {
+    "summary": "Farm buildings up to 600 m² (about 6,458 sq ft) and 3 storeys generally follow the National Farm Building Code of Canada, with Ontario climatic and structural standards.",
+    "details": "Small Group G, Division 1, 2, or 3 farm buildings that are not more than 600 m² (about 6,458 sq ft) in building area and not more than 3 storeys in building height must comply with CCBFC NRCC 38732, the National Farm Building Code of Canada, rather than the full Part 2 rules—subject to specific Ontario modifications. Certain sections of that national code (Articles 1.1.1.2 and 3.1.8.1, and Subsections 3.1.4 and 4.1.4) do not apply, design climatic values must come from Ontario Supplementary Standard SB-1, and low-human-occupancy buildings up to 600 m² (about 6,458 sq ft) and 3 storeys are deemed structurally compliant if built to Supplementary Standard SB-11. Any floor area used for hazardous cannabis extraction must still meet Article 2.2.8.9. For example, an Ontario landowner building a 370 m² (about 3,983 sq ft), 1-storey horse barn can use SB-11 for structural framing and SB-1 for local snow loads.",
+    "commonScenarios": [
+      "Building a 500 m² (about 5,382 sq ft), 1-storey tractor shed or horse stable on an Ontario farm.",
+      "Adding a small cannabis extraction room inside an otherwise small farm building."
+    ],
+    "tips": [
+      "Use MMAH Supplementary Standard SB-1 for Ontario snow, wind, and climatic loads rather than national defaults.",
+      "Check SB-11 prescriptive framing details for low-human-occupancy barns up to 600 m² (about 6,458 sq ft) to simplify structural design."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.1.3.1": {
+    "summary": "Italicized words throughout Part 2 have specific legal definitions set out in Article 1.4.1.2 of Division A.",
+    "details": "Whenever a term appears in italics in Part 2 of the Ontario Building Code, it carries the exact defined meaning given in Article 1.4.1.2 of Division A rather than an everyday dictionary definition. Terms such as building area, building height, fire separation, firewall, major occupancy, and storey have precise technical meanings that control which rules apply. For instance, an Ontario builder estimating whether a barn is under 600 m² (about 6,458 sq ft) must calculate 'building area' as defined in Division A—measured by horizontal projection at grade—rather than simply summing interior floor space.",
+    "commonScenarios": [
+      "Checking how building area or building height is measured when determining if Part 2 applies.",
+      "Verifying the exact legal meaning of 'farm building' or 'fire separation' during permit review."
+    ],
+    "tips": [
+      "Always look up italicized terms in Division A Article 1.4.1.2 before assuming standard construction terminology applies.",
+      "Pay close attention to defined terms like 'floor area' versus 'building area' when checking size thresholds."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "2.1.4.1": {
+    "summary": "Every farm building or part of a farm building must be classified into one of four Group G agricultural divisions listed in Table 2.1.4.1.",
+    "details": "Article 2.1.4.1 establishes the four subcategories of Group G agricultural major occupancies using Table 2.1.4.1: Group G, Division 1 covers high-hazard agricultural occupancies; Group G, Division 2 covers all other agricultural occupancies not listed elsewhere in Group G; Group G, Division 3 covers greenhouse agricultural occupancies; and Group G, Division 4 covers agricultural occupancies with no human occupants. For example, an Ontario grower building a large glasshouse for tomatoes is classified as Group G, Division 3, while an adjacent general hay and machinery barn falls under Group G, Division 2, and a high-hazard solvent extraction or volatile dust facility is Group G, Division 1.",
+    "commonScenarios": [
+      "Classifying a commercial vegetable greenhouse as Group G, Division 3.",
+      "Distinguishing a high-hazard agricultural chemical or dust facility (Division 1) from a standard barn (Division 2)."
+    ],
+    "tips": [
+      "State the exact Group G Division (1, 2, 3, or 4) on the building permit application and title block.",
+      "Verify whether high-hazard processes push a building from Division 2 into the stricter Division 1 category."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

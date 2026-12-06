@@ -1,0 +1,41 @@
+{
+  "1.3.1.1": {
+    "summary": "Unless the Code specifies otherwise, referenced documents include all amendments, revisions, reaffirmations, reapprovals, addenda, and supplements effective up to July 15, 2019.",
+    "details": "Industry standards from outside organizations are updated frequently, which could create uncertainty about whether recent updates automatically change legal Code requirements. Article 1.3.1.1 sets a firm cutoff date: unless another Code provision says otherwise, every referenced document incorporates all official amendments, revisions, reaffirmations, reapprovals, addenda, and supplements that took effect on or before July 15, 2019. For instance, an engineer specifying concrete anchors or ventilation equipment for a project in Guelph must ensure any standard addendum relied upon was effective by July 15, 2019, rather than assuming later industry updates are automatically adopted.",
+    "commonScenarios": [
+      "Checking whether a 2019 addendum or revision to a referenced CSA or ANSI standard applies under the Code.",
+      "Verifying manufacturer test reports submitted for permit approval against the July 15, 2019 cutoff."
+    ],
+    "tips": [
+      "Do not assume a post-July 15, 2019 standard update automatically applies unless specified in the Code.",
+      "Ask your local building official before relying on a newer standard edition as an alternative solution."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "1.3.1.2": {
+    "summary": "Whenever the Code references an external standard or technical document, you must use the specific edition designated in Table 1.3.1.2.",
+    "details": "Technical standards evolve across multiple editions, and older or newer versions can have different test criteria. Article 1.3.1.2 removes guesswork by requiring every referenced document to match the exact edition listed in Table 1.3.1.2. Examples designated in Table 1.3.1.2 include ACGIH 2013 (28th Edition) for industrial ventilation, ACI 355.2-19 and 355.4M-19 for post-installed concrete anchors, AISI S201-12 for cold-formed steel framing product data, ANSI A135.6-2012 for engineered wood siding, ANSI A208.1-2009 for particleboard, ANSI E1.21-2013 for temporary outdoor event structures, ANSI/ASHRAE 62.1-2016 for indoor air quality ventilation, ANSI Z21.22-2015 / CSA 4.4-2015 for hot water relief valves, APHA/AWWA/WEF 2023 (24th Edition) for water and wastewater testing, and ASCE/SEI 49-12 for wind tunnel testing. For example, an Ontario builder ordering engineered wood siding must confirm it complies with ANSI A135.6-2012.",
+    "commonScenarios": [
+      "Verifying that particleboard or engineered wood siding matches the exact ANSI edition in Table 1.3.1.2.",
+      "Confirming that hot water relief valves or ventilation systems meet the designated ANSI/CSA or ASHRAE edition."
+    ],
+    "tips": [
+      "Match product data sheets and engineering specs to the exact edition year listed in Table 1.3.1.2.",
+      "Check the Code Reference column in Table 1.3.1.2 to see which articles invoke each standard."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "1.3.2.1": {
+    "summary": "Abbreviations of proper names used in the Code carry the exact organizational meanings assigned in Table 1.3.2.1.",
+    "details": "Building specifications, grade stamps, and product certifications rely on dozens of institutional acronyms. Article 1.3.2.1 defines 54 proper-name abbreviations in Table 1.3.2.1 so builders, suppliers, and inspectors read them consistently. The table covers Ontario ministries like MMAH (Ontario Ministry of Municipal Affairs and Housing) and MOE (Ontario Ministry of the Environment), Canadian and international organizations such as CSA Group, CWC (Canadian Wood Council), NLGA (National Lumber Grades Authority), TPIC (Truss Plate Institute of Canada), ULC (Underwriters' Laboratories of Canada), NRCan, ASTM, and NFPA, plus National Standard of Canada designations where CAN1 means CGA, CAN2 means CGSB, CAN3 means CSA, and CAN4 means ULC. For example, an Ontario framer checking roof-truss drawings stamped by TPIC or lumber graded under NLGA rules can confirm those agencies in Table 1.3.2.1.",
+    "commonScenarios": [
+      "Identifying standards bodies such as CSA, ULC, ASTM, or NFPA on material certifications and drawings.",
+      "Decoding CAN1, CAN2, CAN3, and CAN4 prefixes on National Standards of Canada."
+    ],
+    "tips": [
+      "Check Table 1.3.2.1 when an unfamiliar agency acronym appears in product specs or Code text.",
+      "Remember that CAN1–CAN4 prefixes identify CGA, CGSB, CSA, and ULC standards respectively."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

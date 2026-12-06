@@ -1,0 +1,186 @@
+{
+  "3.11.1.1": {
+    "summary": "Applies Section 3.11 to all site-built and manufactured public pools, as well as material alterations affecting bottom slope, water volume, recirculation capacity, or tank fittings.",
+    "details": "Section 3.11 governs the design and construction of every public pool in Ontario, covering both site-assembled pools and factory-manufactured pools intended for public use. It also regulates pool renovations: where material alterations to an existing public pool or its equipment affect the bottom slope, water volume, or recirculation system capacity, any adversely affected portions must comply with Division B (Section 3.11). In addition, where material alterations or repairs involve any fitting passing water and/or air into or out of the pool tank—such as main drains, return inlets, or vacuum ports—the affected fitting must comply with Sentences 3.11.8.1.(14) to (20). For example, an Ontario hotel or condominium replacing a public pool's circulation pump with a different-capacity unit or modifying suction outlets must bring affected circulation capacities and tank fittings into compliance with Section 3.11.",
+    "commonScenarios": [
+      "Installing a manufactured fibreglass or stainless-steel pool at an Ontario hotel or multi-unit residential building.",
+      "Upgrading pool pumps, main drains, or return fittings during renovation of an existing public pool."
+    ],
+    "tips": [
+      "Check Article 3.11.2.1 before starting work, as pools serving hotels or six or more dwellings are regulated as public pools.",
+      "Ensure any repaired or altered tank water/air fitting meets Sentences 3.11.8.1.(14) to (20) anti-entrapment safety requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.2.1": {
+    "summary": "Classifies every public pool as Class A (general public, publicly funded educational/athletic institutions, or recreational camps) or Class B (condos, hotels, clubs, campgrounds, mobile home parks, or Group B institutions).",
+    "details": "Every public pool must be designated as either a Class A pool or a Class B pool. A Class A pool is one open to the general public, or operated with an educational, instructional, physical fitness, or athletic institution or association supported in whole or in part by public funds or public subscription, or operated at a recreational camp for campers, visitors, and camp staff. A Class B pool is one operated for defined residents, guests, members, or occupants and their visitors: pools serving six or more dwelling units, suites, or single-family residences (or any combination); mobile home parks; hotels; campgrounds; clubs; or Group B (Division 1, 2, or 3) care, treatment, or detention occupancies under Table 3.1.2.1. For example, a municipal community centre pool is Class A (requiring lifeguard stations above 150 m² or about 1,615 sq ft), whereas an Ontario condominium pool serving eight townhouse units is Class B.",
+    "commonScenarios": [
+      "Classifying an outdoor or indoor pool serving a condominium or townhouse development with six or more units.",
+      "Distinguishing a Class B hotel or private-club pool from a Class A municipal or summer-camp pool."
+    ],
+    "tips": [
+      "Remember that a shared pool for just six or more dwelling units or homes is a Class B public pool, not a private residential pool.",
+      "Confirm Class A vs. Class B status early, since lifeguard station requirements and certain care-facility exemptions depend on it."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.3.1": {
+    "summary": "Establishes comprehensive construction requirements for Class A and B public pools, covering water depths, bottom slopes, decks, barriers, finishes, steps/ladders, signage, and lifeguard stations.",
+    "details": "Unless modified by Subsections 3.11.4 to 3.11.7 or exempted for specific Class B care, treatment, or club pools in Sentences (2)-(3), Class A and B pools must meet Sentences (2)-(28). Minimum water depth is 750 mm (about 29.5 in.)—except modified, wave-action, therapeutic, 3.11.5.2.(1) pools, and beach entry ramps gated by 900 mm to 1 200 mm (about 35.5 in. to 47 in.) barriers until 750 mm (about 29.5 in.) depth. Bottom slopes cannot exceed 8% up to 1 350 mm (about 53 in.) depth, 33% between 1 350 mm and 2 000 mm (about 53 in. to 79 in.), and 50% at 2 000 mm (about 79 in.) or more, with recessed buoy-line anchors 300 mm (about 12 in.) toward the shallow end where slopes exceed 8%. Walls must be vertical within 150 mm (about 6 in.) of the bottom (except steps, ladders, or depths >= 1 350 mm/53 in.), and any underwater ledge must be in water >= 1 350 mm (53 in.) deep, <= 200 mm (about 8 in.) wide, >= 1 000 mm (about 39 in.) below water, tapered toward the shallow end, with a contrasting-colour edge band. Decks must be >= 1 800 mm (about 71 in.) wide—including a 1 100 mm (about 43 in.) barrier-free path—sloped 2%-4% outdoors or 1%-4% (impervious) indoors, overhanging <= 50 mm (about 2 in.), gated from spectator areas, and bordered by tactile attention indicators and painted lines where adjacent areas look similar (or a 900 mm/35.5 in. wide, 75 mm/3 in. high non-slip elevated platform with 6 mm/1/4 in. drainage gaps for level-surface above-ground pools <= 1 100 mm/43 in. deep and <= 100 m²/1,076 sq ft). Pools also require runoff drainage, hose bibbs, foot sprays at unsanitized accesses, lockable deck barriers, cleanable light-coloured finishes, a 150 mm (about 6 in.) black disc on white at maximum depth, steps/ladders in both ends plus barrier-free access, steps with handrails/non-slip treads/contrasting edges, ladder tread gaps of 75 mm to 150 mm (about 3 in. to 6 in.), 100 mm (about 4 in.) deck depth/SHALLOW AREA/DEEP AREA (>2 500 mm or 98 in.) figures, 150 mm (about 6 in.) no-diving signs where max depth <= 2 500 mm (about 98 in.), and Class A lifeguard stations (1 for >150–230 m² or 1,615–2,476 sq ft; 2 for >230 m² or 2,476 sq ft). For example, an Ontario hotel building a 1 500 mm (59 in.) max-depth rectangular pool must include a 1 800 mm (71 in.) deck, 150 mm (6 in.) no-diving warnings, and a 150 mm (6 in.) black bottom disc.",
+    "commonScenarios": [
+      "Designing pool deck width, drainage slopes, tactile perimeter strips, and spectator gates for a hotel or condo pool.",
+      "Installing depth markings, no-diving signs, safety-line anchors, and entry steps or ladders in a public pool.",
+      "Providing lifeguard control stations for a Class A municipal or athletic-club pool over 150 m² (about 1,615 sq ft)."
+    ],
+    "tips": [
+      "Check Sentences (2) and (3) to see if a Class B care, treatment, or club pool qualifies for specific deck or slope exemptions.",
+      "Keep submerged ladder tread-to-wall clearances strictly between 75 mm and 150 mm (about 3 in. to 6 in.) unless flush-mounted.",
+      "Post 150 mm (about 6 in.) high no-diving warnings wherever maximum pool depth is 2 500 mm (about 98 in.) or less."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.3.2": {
+    "summary": "When an outdoor public pool is provided, you must build a barrier-free path of travel leading to and running throughout all normally occupied portions of the pool deck.",
+    "details": "In practice, wheelchair users and people with mobility devices must be able to travel smoothly from the building or site entrance onto and around all normally occupied areas of an outdoor public pool deck. Although this specific article does not list numeric dimensions, the route must satisfy Ontario Building Code barrier-free path rules—avoiding steps, sudden level changes, or narrow pinch points between deck furniture zones, change rooms, and pool edges. For example, an Ontario condo or hotel builder designing an outdoor courtyard pool cannot put stepped patios between the patio doors and the main deck seating area.",
+    "commonScenarios": [
+      "Designing an outdoor pool deck for an Ontario condo complex, hotel, or municipal aquatic centre.",
+      "Renovating an older stepped outdoor pool patio to create a continuous accessible route."
+    ],
+    "tips": [
+      "Keep deck transitions flush or ramped so bathers can reach every occupied deck zone without steps.",
+      "Verify deck drainage slopes stay compatible with barrier-free cross-slope limits before pouring concrete."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.3.3": {
+    "summary": "Public pools on accessible storeys must provide barrier-free water entry and exit using either a compliant ramp or a self-operable pool lift meeting specific clearance and load limits.",
+    "details": "On any storey required to have a barrier-free path of travel, water entry and exit must use either a compliant ramp or a manufacturer-approved pool lift. Unless the entire pool exceeds 1,220 mm (48 in) in depth, at least one lift must sit where water depth is 1,220 mm (48 in) or less, with its raised seat centre line at least 400 mm (15.7 in) back from the pool edge. A clear deck transfer space beside the seat on the dry side must measure at least 915 mm (36 in) wide and extend forward at least 1,220 mm (48 in) from a line 305 mm (12 in) behind the seat back; the lift must support at least 135 kg (298 lb) (tested to 1.5 times rated load) with unobstructed controls operable from both deck and water. An Ontario hotel installing a deck-mounted lift must position the anchor to keep that full 915 mm by 1,220 mm (36 in by 48 in) space clear.",
+    "commonScenarios": [
+      "Anchoring a battery or hydraulic pool lift onto an existing Ontario motel or condo pool deck.",
+      "Choosing between a mechanical lift and an accessible ramp during new community pool design."
+    ],
+    "tips": [
+      "Confirm concrete slab thickness and anchor specs before locating the lift socket near the coping.",
+      "Mark the 915 mm by 1,220 mm (36 in by 48 in) clear transfer pad on plans so furniture never blocks it."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.4.1": {
+    "summary": "Diving boards and platforms are banned in modified and wave pools and must meet strict water depths, wall setbacks, projections, handrails, and overhead clearance envelopes.",
+    "details": "Boards and platforms (starting blocks excluded) must be non-slip and have handrails if over 600 mm (23.6 in) above water. For heights up to 3 m (9.8 ft), water depth within a 3 m (9.8 ft) radius semi-circle in front must be at least 2,750 mm (9 ft) for boards up to 600 mm (23.6 in), 3 m (9.8 ft) up to 1,000 mm (39.4 in), and 3.65 m (12 ft) up to 3 m (9.8 ft), sloping at <=17% change to at least 1,350 mm (4.4 ft) at a 9 m (29.5 ft) arc (or 7.5 m / 24.6 ft in Class B pools <=600 mm / 23.6 in with a 150 mm / 5.9 in warning sign: 'DANGER — AVOID DEEP OR LONG DIVES'). Projections past the wall must be >=900 mm (35.4 in) if <=600 mm (23.6 in) high, or >=1,500 mm (59.1 in) (boards) and >=1,200 mm (47.2 in) (platforms) if higher; centre lines must sit >=2,750 mm (9 ft) apart and >=3 m (9.8 ft) (or 3.6 m / 11.8 ft above 1,000 mm / 39.4 in) from walls, with unobstructed headroom of 3.65 m (12 ft) (boards <=3.65 m), 5 m (16.4 ft) (longer boards), or 3 m (9.8 ft) (platforms) plus 30° side-splay slopes; units over 3 m (9.8 ft) need access gates and FINA FR3 compliance. An Ontario community pool builder adding a 1 m (39.4 in) board must clear ceiling ducts from both the upper height and 30° slope zones.",
+    "commonScenarios": [
+      "Checking roof truss and HVAC clearances above a 1 m (39.4 in) or 3 m (9.8 ft) municipal diving tower.",
+      "Evaluating whether an older Class B apartment pool qualifies for the 7.5 m (24.6 ft) shallow-arc rule."
+    ],
+    "tips": [
+      "Verify overhead ceiling height and 30° downward clearance planes before finalizing structural steel.",
+      "Post the 150 mm (5.9 in) warning sign if using the Class B 7.5 m (24.6 ft) arc allowance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.5.1": {
+    "summary": "Accessible public pool ramps must be at least 1,100 mm (43.3 in) wide with dual handrails, wheelchair edge curbs, a bottom landing, and maximum slope and water-depth limits.",
+    "details": "A barrier-free pool ramp must be at least 1,100 mm (43.3 in) wide, finished with cleanable non-slip surfaces, guarded by side curbs against wheelchair roll-offs, fitted with parallel handrails 865 mm to 965 mm (34.1 in to 38 in) high on both sides, and end in a bottom landing at least 1,500 mm (59.1 in) long. Non-submerged ramps beside a pool wall cannot exceed a 1-in-12 slope, must place the bottom landing 450 mm to 550 mm (17.7 in to 21.7 in) below a 250 mm to 300 mm (9.8 in to 11.8 in) wide wall marked with 100 mm (3.9 in) depth figures, include a floor drain, and accommodate a movable deck barrier. Submerged ramps cannot exceed a 1-in-9 slope, must end in 600 mm to 900 mm (23.6 in to 35.4 in) of water, use contrasting colours on submerged ramps and curbs, and provide a 900 mm (35.4 in) wide hard-surfaced strip for a movable barrier. An Ontario YMCA building a submerged therapy ramp must contrast the curb tile shade from the pool floor.",
+    "commonScenarios": [
+      "Building a dry transfer ramp along an interior pool wall for wheelchair-to-wall entry.",
+      "Constructing a submerged wheelchair ramp into a municipal warm-water therapy pool."
+    ],
+    "tips": [
+      "Choose distinct contrasting tile shades for submerged ramp edges and curbs for underwater visibility.",
+      "Confirm whether your ramp is non-submerged (1-in-12 max) or submerged (1-in-9 max) before laying out runs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.5.2": {
+    "summary": "Small pools up to 1,500 mm (59.1 in) deep and 100 m² (1,076 sq ft) inside Group B, Division 2 or 3 care or treatment buildings may replace up to 50% of perimeter deck with wheelchair ramps.",
+    "details": "Standard public pools must maintain a continuous surrounding deck, but this exception assists hospitals, long-term care homes, and treatment facilities (Group B, Division 2 or 3 major occupancies). Where the pool has a maximum water depth of 1,500 mm (59.1 in) and a water surface area of 100 m² (1,076 sq ft) or less, up to 50% of the total pool perimeter may replace the contiguous deck with one or more compliant ramps allowing bathers to enter in or out of a wheelchair. Those ramps must still meet Article 3.11.5.1 ramp design rules. For example, an Ontario rehabilitation hospital fitting a compact 8 m by 10 m (26 ft by 33 ft) hydrotherapy pool into an indoor room can run a wide recessed ramp along one full side and part of an end wall.",
+    "commonScenarios": [
+      "Designing a compact indoor hydrotherapy pool for an Ontario hospital or long-term care facility.",
+      "Fitting an accessible wheelchair entry ramp into a tight Group B therapy room footprint."
+    ],
+    "tips": [
+      "Verify water depth stays at 1,500 mm (59.1 in) or less and area stays at 100 m² (1,076 sq ft) or less.",
+      "Measure total pool perimeter carefully so ramp openings never replace more than 50% of the edge."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.6.1": {
+    "summary": "Modified pools (such as beach-entry pools) are capped at 1,800 mm (5.9 ft) depth and 1-in-12 slopes, with a 3 m (9.8 ft) raised perimeter deck, large drain grilles, and black depth contour lines.",
+    "details": "Modified pools are exempt from several standard pool deck, gutter, and lift rules if they meet these dedicated design standards. The basin and surrounding deck must be hard-surfaced for thorough cleaning, with bottom slopes no steeper than 1 in 12 and water depth capped at 1,800 mm (5.9 ft). A hard-surfaced deck at least 3 m (9.8 ft) wide must surround all sides, forming a continuous crest at least 100 mm (3.9 in) above the water surface and sloping outward to shed runoff. Two or more drain fittings must carry protective grilles whose openings total at least 10 times the outlet pipe cross-sectional area, lifeguard stations are required every 60 m (197 ft) or less, and continuous black floor contour lines—150 mm (5.9 in) wide at 600 mm (23.6 in) depth and 300 mm (11.8 in) wide at 1,200 mm (47.2 in) depth—must mark the bottom. An Ontario resort developer building a zero-entry lagoon pool must include both outward-sloping crest decks and black depth lines.",
+    "commonScenarios": [
+      "Designing a zero-entry beach-style leisure pool for an Ontario resort or municipal splash park.",
+      "Replacing an older pond-style public swimming basin with a hard-surfaced modified pool."
+    ],
+    "tips": [
+      "Slope the 3 m (9.8 ft) deck outward from the 100 mm (3.9 in) crest so dirty deck water drains away.",
+      "Size main drain sumps early to achieve the 10-times pipe cross-sectional grille opening area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.7.1": {
+    "summary": "Wave action pools must have gentle bottom slopes, vertical walls, wide decks, recessed ladders, side barriers with no-diving signs, emergency wave shut-offs, and a nearby first-aid room.",
+    "details": "Wave pools follow specialized safety provisions instead of several conventional pool rules. Bottom slopes cannot exceed 1 in 12 where still water depth is under 1,000 mm (39.4 in) or 1 in 9 in deeper sections, and walls must remain vertical down to 150 mm (5.9 in) from the floor. Hard-surfaced decks must be at least 3 m (9.8 ft) wide at the shallow end and 1,500 mm (59.1 in) wide along all walls, with at least two lifeguard stations on each side over 1,000 mm (39.4 in) deep and recessed steps or ladders every 7.5 m (24.6 ft) (kept 3 m / 9.8 ft from deep-end corners). Where depth is 2,300 mm (7.5 ft) or less, a 1,000 mm (39.4 in) high barrier must sit within 1,000 mm (39.4 in) of the edge with no-jumping/diving notices every 7.5 m (24.6 ft); calm-period skimmers, wave-deactivation push buttons every 30 m (98.4 ft) along sides and the deep end, and a first-aid room within 50 m (164 ft) are mandatory. An Ontario waterpark builder must keep deep-end corner walls clear of ladders.",
+    "commonScenarios": [
+      "Designing an indoor municipal wave pool or outdoor Ontario waterpark wave basin.",
+      "Locating emergency wave shut-off buttons, lifeguard chairs, and side barriers along deep walls."
+    ],
+    "tips": [
+      "Keep recessed ladders at least 3 m (9.8 ft) away from deep-end corners to avoid wave-pinning hazards.",
+      "Place the first-aid room within 50 m (164 ft) of the pool before locking in facility layouts."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.8.1": {
+    "summary": "Public pool recirculation systems must turn over pool water 3 to 6 times daily, continuously disinfect, prevent backflow, and use dual low-velocity suction outlets with no submerged vacuum ports.",
+    "details": "Because pool water is non-potable, air gaps or backflow preventers must isolate it from drinking water and sewers, backed by flow and make-up water meters. Daily turnover must reach 6 times volume for Class A and wave pools, 4 times for Class B pools, and 3 times for modified pools, with automatic bromine (3 mg/L residual) or chlorine feeders (300 g / 10.6 oz outdoor, 200 g / 7.1 oz indoor, 1,200 g / 42.3 oz outdoor wave, or 800 g / 28.2 oz indoor wave per 10,000 L / 2,642 US gal daily) interlocked to stop if flow stops, plus yellow (chlorine) and green (potable) pipe coding using 25 mm (1 in) bands spaced <=1,200 mm (47.2 in). Except modified pools, dual manifolded suction outlets >=1,200 mm (47.2 in) apart must drain the tank in <=12 hours, carry 50 mm (2 in) contrasting bands, and limit flow to 0.45 m/s (1.48 ft/s) through <=7 mm (0.28 in) openings (with >=0.2 m² / 2.15 sq ft open area within 1,000 mm / 39.4 in of surface; returns within 300 mm / 11.8 in may reach 25 mm / 1 in); submerged vacuum and skimmer equalizer fittings are banned. An Ontario contractor upgrading drains must install dual tool-fastened covers.",
+    "commonScenarios": [
+      "Sizing filtration pumps, chemical controllers, and main drains for a new Ontario condo or community pool.",
+      "Retrofitting an older public pool to remove submerged vacuum ports and single main drains."
+    ],
+    "tips": [
+      "Interlock chemical feeders directly with the recirculation flow switch so dosing stops if pumps fail.",
+      "Eliminate all submerged vacuum and skimmer equalizer lines during pool shell renovations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.9.1": {
+    "summary": "Public pools require washrooms, tempered showers, non-slip coved floors sloped to drains, and dressing rooms routed so bathers pass a shower area before reaching the deck.",
+    "details": "Unless a Class B pool or recreational camp Class A pool has convenient on-site facilities and deck foot sprays, every public pool needs dressing rooms, locker rooms, washrooms, drinking fountains, and at least one showerhead per 40 bathers. Washrooms and dressing rooms must be arranged so bathers pass through or beside a shower area to reach the deck. Showers need at least 140 kPa (20.3 psi) water pressure and tempering valves capped at 40°C (104°F); washroom, shower, and passageway floors must be non-slip when wet, sloped at least 1% to drains, coved at wall joints, and served by washdown hose bibbs, with dressing and washroom partition bottoms held 250 mm to 350 mm (9.8 in to 13.8 in) above the floor. For example, an Ontario campground building a Class B pool may omit a dedicated bathhouse if existing washrooms are nearby and foot sprays are installed.",
+    "commonScenarios": [
+      "Laying out change rooms, showers, and hose bibbs for a new Ontario municipal indoor pool.",
+      "Using the Class B exemption for a hotel or campground pool served by nearby building washrooms."
+    ],
+    "tips": [
+      "Route change room exits past tempered showers so bathers cannot bypass pre-swim rinsing.",
+      "Specify 250 mm to 350 mm (9.8 in to 13.8 in) partition undercuts early for easy daily floor flushing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.10.1": {
+    "summary": "Public pools need bright deck and underwater lighting, 10 lx emergency lighting, an accessible emergency phone, and a signed pump emergency stop button with audio-visual alarms.",
+    "details": "Dressing rooms, showers, washrooms, and indoor pool decks and water surfaces require at least 200 lx (about 18.6 fc) of lighting—or 100 lx (about 9.3 fc) outdoors after sundown—making underwater areas clearly visible from anywhere on deck, backed by automatic 10 lx (about 0.93 fc) emergency lighting. Class A pools need a direct-line emergency telephone beside the deck, Class B pools need an emergency-accessible phone within 30 m (98.4 ft), and wave pools need an interconnected public address and supervision intercom system. Every public pool needs a clearly labelled pump emergency stop button (beside the phone for Class A; on deck for Class B) activating a local audible and visual signal, topped by the mandated sign ('IN THE EVENT OF AN EMERGENCY PUSH EMERGENCY STOP BUTTON AND USE EMERGENCY PHONE, AUDIBLE AND VISUAL SIGNAL WILL ACTIVATE') in 25 mm (1 in) letters with a 5 mm (3/16 in) stroke. An Ontario condo builder wiring an indoor pool must link the E-stop to both an alarm strobe/horn and all recirculation pumps.",
+    "commonScenarios": [
+      "Wiring deck lighting, emergency battery packs, and pump E-stop alarms for an Ontario condo indoor pool.",
+      "Planning underwater fixtures and signage for an outdoor hotel pool open after dusk."
+    ],
+    "tips": [
+      "Order the exact OBC-worded E-stop sign with 25 mm (1 in) lettering early to avoid inspection holds.",
+      "Test lighting after dark to confirm the entire pool bottom is visible from every deck angle."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.11.11.1": {
+    "summary": "Pool service and chemical storage rooms must be lockable, ventilated, and fitted with drains and hose connections, while chlorine gas requires a dedicated gas-tight room with high-rate exhaust.",
+    "details": "All pool service rooms and chemical storage rooms must include secure locks, ventilation, a floor drain, and a water hose connection, alongside general OBC service-room rules. Where compressed chlorine gas is used, cylinders must sit in an at- or above-grade room dedicated solely to chlorine gas equipment, separated from the building by a substantially gas-tight 1-hour fire separation and opening outdoors via an exit door. Cylinders must be individually secured against toppling with a 135 kg (298 lb) weigh scale per active cylinder, paired with screened outdoor vents within 150 mm (5.9 in) of floor and ceiling (each 2% of floor area) and emergency exhaust providing 30 air changes per hour from within 900 mm (35.4 in) of the floor to at least 2,500 mm (8.2 ft) above grade. Most Ontario builders select liquid hypochlorite or salt systems instead of chlorine gas to avoid building this specialized gas-tight room.",
+    "commonScenarios": [
+      "Designing a chemical storage and mechanical room for an Ontario municipal or condo pool.",
+      "Choosing liquid chlorine dosing over compressed chlorine gas to simplify mechanical room construction."
+    ],
+    "tips": [
+      "Use liquid hypochlorite systems where practical to avoid the 1-hour gas-tight chlorine gas room rules.",
+      "Include locks, ventilation, hose bibbs, and floor drains in every pool chemical storage room."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "6.5.1.1": {
+    "summary": "Pipe insulation and coverings must comply with Article 3.6.5.5 and use materials that resist softening, melting, mildew, and mould at operating temperatures.",
+    "details": "Any insulation or protective jacketing wrapped around heating, cooling, or service piping must satisfy the fire-performance requirements of Article 3.6.5.5 and be made of material that will not soften, melt, or grow mildew or mould under normal system temperatures. For example, an Ontario contractor insulating both hot hydronic heating supply pipes and cold chilled-water lines in a humid basement or ceiling plenum must select pipe insulation rated for the highest water or steam temperature without melting, and vapour-sealed or moisture-resistant enough to prevent mould on cold pipes.",
+    "commonScenarios": [
+      "Insulating domestic hot-water or hydronic heating pipes running through an Ontario basement.",
+      "Wrapping chilled-water or refrigerant lines in a humid mechanical room or ceiling plenum.",
+      "Selecting pipe jacketing in a commercial building subject to Article 3.6.5.5 flame-spread rules."
+    ],
+    "tips": [
+      "Check both the maximum temperature rating and Article 3.6.5.5 flame-spread compliance of pipe wrap.",
+      "Use closed-cell or properly vapour-sealed insulation on cold pipes to prevent condensation and mould.",
+      "Keep insulation data sheets on site for the building inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

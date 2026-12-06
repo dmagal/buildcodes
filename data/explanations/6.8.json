@@ -1,0 +1,43 @@
+{
+  "6.8.1.1": {
+    "summary": "Any access opening cover big enough for a person to enter must open from the inside without a key if it could accidentally close during servicing.",
+    "details": "Whenever HVAC systems or equipment have an access door or hatch large enough for a technician to climb inside, that cover must be openable from the inside without using a key if there is any chance the opening could swing shut or latch while someone is inside servicing the equipment. For example, an Ontario commercial building with a walk-in air-handling unit, filter chamber, or large duct plenum must have inside release handles or non-keyed latches on all personnel access doors so a worker cannot be trapped inside.",
+    "commonScenarios": [
+      "Installing personnel access doors on a walk-in commercial air-handling unit or fan plenum.",
+      "Servicing large rooftop HVAC housings or ductwork chases large enough to enter.",
+      "Securing mechanical equipment access hatches against unauthorized entry without trapping workers."
+    ],
+    "tips": [
+      "Check that every walk-in HVAC access door has a reliable inside latch release requiring no key.",
+      "If outside padlocks are used for security, remove them before anyone enters for maintenance.",
+      "Test inward- and outward-swinging plenum latches during commissioning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.8.1.2": {
+    "summary": "Air duct systems cannot have unsealed or unnecessary openings, except those needed for operation and maintenance, and must include access openings for cleaning out accumulated debris.",
+    "details": "In practice, supply and return ducts must stay sealed and closed except for grilles, registers, dampers, and service panels required to operate or maintain the HVAC system. Plenums and ductwork also need dedicated access openings so technicians can remove accumulated dust, lint, or debris. For example, an Ontario builder finishing a custom home or small commercial unit should install gasketed access doors in main trunk lines and plenums rather than leaving unsealed gaps or relying only on register boots for duct cleaning.",
+    "commonScenarios": [
+      "Installing removable access panels in a main supply plenum during a new home build.",
+      "Sealing off unused branch takeoffs or open cavities in an existing basement duct trunk."
+    ],
+    "tips": [
+      "Place access openings near coils, turning vanes, and dampers where dust collects most.",
+      "Keep duct access doors tightly sealed when closed so conditioned air does not leak."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "6.8.1.3": {
+    "summary": "Adsorption-type odour removal units must be accessible for media renewal and protected by upstream dust filters, with flushing and drainage provided for wash-in-place filters.",
+    "details": "When an HVAC system uses adsorption odour removal equipment—such as activated carbon filter banks—it must be installed with enough clearance and access to reactivate or replace the adsorption media. Air filters must also be mounted on the inlet side to stop dust from clogging the media, and any filters designed to be washed in place require built-in flushing and drainage facilities. For example, an Ontario restaurant or salon adding an activated carbon odour-control module must mount a pre-filter upstream and provide a water connection and drain if washable filters are specified.",
+    "commonScenarios": [
+      "Installing an activated carbon odour-control unit in a commercial kitchen or salon exhaust system.",
+      "Adding washable pre-filters inside a mechanical room air-handling unit."
+    ],
+    "tips": [
+      "Leave clear service panel space on the unit for removing and replacing adsorption cartridges.",
+      "Change or wash inlet pre-filters regularly so dust never coats the odour-control media."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

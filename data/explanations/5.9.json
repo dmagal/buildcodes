@@ -1,0 +1,163 @@
+{
+  "5.9.1.1": {
+    "summary": "Requires materials, components, and their installation in environmental separators or exterior-exposed assemblies to comply with the applicable standards in Table 5.9.1.1 when installed to meet Part 5, while limiting insulation flame-spread rules to Part 3.",
+    "details": "Any material or component installed to fulfill Part 5 building-envelope requirements—and incorporated into an environmental separator or exterior-exposed assembly—must meet both the material specification and installation rules of the applicable ANSI, ASME, ASTM, BNQ, CGSB, CSA, HPVA, or ULC standard in Table 5.9.1.1. Covered products include siding, fasteners, galvanized coatings, foundation drain pipes, brick and mortar, gypsum sheathing, sealants, roofing membranes and asphalt shingles (such as CSA A123.51 for roof slopes of 1:6, or a 2-in-12 pitch, and steeper), breather sheathing membranes (CAN/CGSB-51.32-M), polyethylene vapour barriers (CAN/CGSB-51.34-M), plywood/OSB, and thermal insulation or spray foams (such as CAN/ULC-S705.1 and S705.2). Sentence (2) clarifies that flame-spread rating requirements inside thermal insulation standards apply only where required by Part 3. For example, an Ontario builder constructing a small commercial addition must use listed sheathing membranes, sealants, and spray foam installed per their Table 5.9.1.1 standards to pass envelope inspection.",
+    "commonScenarios": [
+      "Specifying polyethylene vapour barriers, breather sheathing membranes, and joint sealants for an exterior wall assembly.",
+      "Installing asphalt shingles on a 1:6 (2-in-12 pitch) or steeper roof under CSA A123.51.",
+      "Applying medium-density spray polyurethane foam insulation and air barrier per CAN/ULC-S705.1 and S705.2."
+    ],
+    "tips": [
+      "Check product data sheets for exact Table 5.9.1.1 standard numbers before ordering envelope materials.",
+      "Verify installation requirements in the referenced standard, not just the material specification.",
+      "Check Part 3 separately to see when insulation flame-spread ratings apply to your building."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.2.1": {
+    "summary": "Applies Subsection 5.9.2 to windows, doors, and skylights separating indoor space from outdoors or between environmentally dissimilar indoor spaces, defines skylights broadly, and exempts wired glass in required fire separations.",
+    "details": "Subsection 5.9.2 governs windows, doors, and skylights—and all of their components—whenever they separate interior space from the outdoors or separate two indoor spaces with different environmental conditions (such as heated versus unheated zones). Under Sentence (2), the term \"skylight\" covers unit skylights, roof windows, and tubular daylighting devices, ensuring all three roof-penetrating daylighting products follow the same envelope rules. Sentence (3) creates an explicit exemption for wired glass assemblies installed inside a required fire separation so fire-protection glazing is not blocked by exterior fenestration standards. For example, when an Ontario contractor installs a door between a heated commercial office and an unheated storage garage, or adds a tubular daylighting device through an insulated roof, those products must meet Subsection 5.9.2, whereas a wired-glass vision panel in an interior corridor fire separation does not.",
+    "commonScenarios": [
+      "Installing exterior windows, patio doors, unit skylights, or tubular daylighting devices in a building envelope.",
+      "Fitting an interior door or window between a conditioned office and an unconditioned warehouse or garage.",
+      "Installing a wired-glass glazing assembly inside a required interior fire separation."
+    ],
+    "tips": [
+      "Treat doors and windows between heated and unheated interior rooms as environmental separators under Subsection 5.9.2.",
+      "Remember that tubular daylighting devices and roof windows count as skylights under this Subsection.",
+      "Apply fire-separation glazing rules rather than Subsection 5.9.2 when using wired glass in a required fire separation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.2.2": {
+    "summary": "Requires windows, doors, and skylights to conform to the North American Fenestration Standard (NAFS) and its Canadian Supplement (CSA A440S1), with performance grades chosen for the project's location and verified by testing.",
+    "details": "Every window, door, and skylight governed by Subsection 5.9.2 must meet both AAMA/WDMA/CSA 101/I.S.2/A440 (NAFS) and CSA A440S1, the Canadian Supplement. Rather than using a single province-wide product rating, designers or builders must select performance grades under CSA A440S1 tailored to the specific Ontario municipality's wind, rain, and exposure conditions, and the installed units must be tested to meet those grades under NAFS. For example, an Ottawa builder ordering operable windows and glazed exterior doors for a low-rise commercial building uses CSA A440S1 to determine the required local performance grade for wind load, air leakage, and water penetration, then verifies that the manufacturer's NAFS test certification label meets or exceeds that grade before installation.",
+    "commonScenarios": [
+      "Selecting window and exterior door performance grades for a building in a high-wind or exposed Ontario location.",
+      "Reviewing manufacturer NAFS test labels before purchasing skylights or roof windows for a new commercial build.",
+      "Replacing exterior windows in a Part 5 building where municipal inspectors check CSA A440S1 ratings."
+    ],
+    "tips": [
+      "Calculate required CSA A440S1 performance grades for the exact municipality and building exposure before ordering.",
+      "Keep manufacturer NAFS and CSA A440S1 test labels intact on units until the building inspector reviews them.",
+      "Do not substitute unrated or U.S.-only window ratings without Canadian Supplement CSA A440S1 verification."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.2.3": {
+    "summary": "Establishes two compliance paths for structural loads, air leakage, and water penetration of windows, doors, and skylights: follow Article 5.9.2.2 when covered by NAFS/CSA A440S1, or Part 5's general sections when outside their scope.",
+    "details": "This article links fenestration standards directly to Part 5's core load, air-barrier, and water-penetration requirements. If a window, door, skylight, or component falls within the scope of AAMA/WDMA/CSA 101/I.S.2/A440 and CSA A440S1 (cited in Sentence 5.9.2.2(1)), meeting Article 5.9.2.2 satisfies structural load, air leakage, and water penetration requirements all at once. However, if a specialized window, door, or skylight falls outside the scope of those standards, it must be designed and constructed directly under Article 5.1.4.1 (structural and environmental loads), Section 5.4 (air leakage), and Section 5.6 (precipitation and water penetration). For example, a factory-built casement window on an Ontario clinic complies through its NAFS/CSA A440S1 grade under Article 5.9.2.2, while an oversized custom skylight beyond NAFS scope requires site-specific engineering under Article 5.1.4.1 and Sections 5.4 and 5.6.",
+    "commonScenarios": [
+      "Using factory-rated NAFS/CSA A440S1 windows and doors to satisfy structural, air, and water rules.",
+      "Designing a custom or oversized skylight that exceeds the size or product scope of NAFS.",
+      "Submitting permit drawings for specialty exterior doors not covered by standard fenestration testing."
+    ],
+    "tips": [
+      "Confirm early with your supplier whether custom-sized units remain inside NAFS and CSA A440S1 scope.",
+      "Budget for engineer-sealed design calculations under Article 5.1.4.1 and Sections 5.4 and 5.6 if units fall outside NAFS scope."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.2.4": {
+    "summary": "Requires windows, doors, and skylights to meet Section 5.3 heat-transfer rules and incorporate a thermal break in metal-framed glazed assemblies separating conditioned space from unconditioned or exterior space, except for storm or fire-rated units.",
+    "details": "Windows, doors, and skylights must control conductive heat flow and interior condensation in accordance with Section 5.3. In addition, Sentence (2) mandates that every metal-framed glazed assembly separating conditioned indoor space from unconditioned indoor space or the outdoors must include a thermal break inside the frame to reduce cold bridging and condensation. Only two exceptions are permitted under Sentence (3): storm windows or storm doors, and windows or doors required to have a fire-protection rating (since polymer thermal breaks could weaken fire endurance). For example, an Ontario builder installing an aluminum-framed glass door between a heated lobby and an unheated loading dock—or to the exterior—must specify a thermally broken frame, whereas a fire-rated metal-framed glazed door in a fire separation is exempt from the thermal-break rule.",
+    "commonScenarios": [
+      "Specifying aluminum-framed exterior windows or glazed entrance doors for a heated Ontario office or shop.",
+      "Installing a metal-framed glass door between a heated showroom and an unheated warehouse.",
+      "Using fire-rated steel-framed glazed doors where thermal breaks are exempt under Sentence (3)."
+    ],
+    "tips": [
+      "Specify thermally broken frames on all aluminum windows and glazed doors exposed to unheated spaces or outdoors.",
+      "Confirm Section 5.3 thermal performance compliance alongside frame thermal-break details.",
+      "Check whether a metal-framed door requires a fire-protection rating before excluding a thermal break."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.3.1": {
+    "summary": "Defines \"other fenestration assemblies\" for Subsection 5.9.3 as curtain walls, window walls, storefronts, and glazed architectural structures.",
+    "details": "While Subsection 5.9.2 covers standard factory-manufactured windows, doors, and skylights, Subsection 5.9.3 governs larger or site-assembled glazing systems. Article 5.9.3.1 defines \"other fenestration assemblies\" strictly as curtain walls (glazed cladding hung outside structural floor edges), window walls (glazed panels fitted between floor slabs), storefronts, and glazed architectural structures such as glass canopies or atriums. Identifying whether an assembly belongs in this category is essential because Subsection 5.9.3 imposes dedicated structural engineering, thermal-break, ASTM E283 air-leakage, and ASTM E331/E547 water-penetration rules. For example, a business owner renovating a ground-floor retail facade in Ontario with floor-to-ceiling aluminum framing is installing a storefront under Subsection 5.9.3 rather than standard punched windows under Subsection 5.9.2.",
+    "commonScenarios": [
+      "Installing a multi-bay aluminum storefront system on a ground-floor retail or restaurant building.",
+      "Designing a curtain wall or slab-to-slab window wall for a mid-rise Ontario commercial or residential building.",
+      "Building a glazed architectural canopy, atrium, or conservatory roof structure."
+    ],
+    "tips": [
+      "Classify storefronts, curtain walls, and window walls under Subsection 5.9.3 rather than standard window rules.",
+      "Have your glazing contractor verify which Subsection applies before submitting shop drawings for permit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.3.2": {
+    "summary": "Requires curtain walls, window walls, storefronts, and glazed architectural structures—along with their components—to be designed and constructed according to Article 5.1.4.1.",
+    "details": "All other fenestration assemblies and their supporting components—such as mullions, transoms, anchors, fasteners, and glazing—must satisfy Article 5.1.4.1 for structural and environmental loads. Unlike standard catalog windows that rely primarily on NAFS performance grades, curtain walls, window walls, storefronts, and glazed architectural structures must be engineered to resist dead loads, wind pressures, snow or ice loads, thermal movement, and structural deflections without losing envelope integrity. For example, an Ontario contractor erecting a two-storey glazed storefront or curtain wall on a commercial plaza typically needs engineered shop drawings and slab-edge anchor details demonstrating full compliance with Article 5.1.4.1 before the municipality issues a building permit.",
+    "commonScenarios": [
+      "Engineering wind-load resistance and slab-edge anchors for a multi-storey curtain wall or window wall.",
+      "Designing structural mullions for a tall, wide retail storefront exposed to high wind gusts.",
+      "Calculating snow and wind loads for a glazed architectural atrium or entrance canopy."
+    ],
+    "tips": [
+      "Engage a licensed engineer early to prepare sealed shop drawings and anchor details under Article 5.1.4.1.",
+      "Account for building frame deflection and thermal expansion at perimeter joints and slab edges."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.3.3": {
+    "summary": "Requires curtain walls, window walls, storefronts, and glazed architectural structures to meet Section 5.3 heat-transfer rules and include a thermal break in metal framing separating conditioned space from unconditioned or exterior space.",
+    "details": "Every curtain wall, window wall, storefront, and glazed architectural structure—including opaque spandrel panels and perimeter framing—must meet the heat-transfer and condensation-control requirements of Section 5.3. Under Sentence (2), whenever metal framing in these assemblies separates conditioned indoor space from unconditioned indoor space or the exterior, it must incorporate a continuous thermal break to prevent cold interior metal surfaces and condensation. Unlike Subsection 5.9.2, this article does not list storm or fire-rating exceptions in Sentence (2). For example, an Ontario builder installing an aluminum storefront between a heated cafe and either the outdoors or an unheated enclosed parking garage must specify thermally broken framing and properly insulated spandrels meeting Section 5.3.",
+    "commonScenarios": [
+      "Specifying thermally broken aluminum framing for an exterior retail storefront or office curtain wall.",
+      "Designing a window wall or glazed partition between a heated lobby and an unheated indoor parking garage.",
+      "Detailing spandrel panels and mullion thermal breaks in a glazed atrium."
+    ],
+    "tips": [
+      "Verify that thermal breaks align continuously with the insulated glazing units and spandrel insulation plane.",
+      "Avoid bridging the thermal break with interior metal trim, fasteners, or slab-edge flashing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.3.4": {
+    "summary": "Requires other fenestration assemblies to comply with Section 5.4 and limits ASTM E283 air leakage at 75 Pa (about 1.57 lb/sq ft) to 0.2 L/(s×m²) (about 0.04 cfm/sq ft) for fixed portions and 1.5 L/(s×m²) (about 0.30 cfm/sq ft) for operable portions, with eight exemptions.",
+    "details": "Curtain walls, window walls, storefronts, and glazed architectural structures must follow Section 5.4 air-barrier rules and meet strict lab air-leakage limits when tested per ASTM E283 at a 75 Pa (about 1.57 lb/sq ft, or 0.30 in. of water) pressure difference. Air leakage cannot exceed 0.2 L/(s×m²) (about 0.04 cfm/sq ft) for fixed portions—including opaque spandrels—and 1.5 L/(s×m²) (about 0.30 cfm/sq ft) for operable portions. Sentence (3) exempts eight systems from Sentence (2) testing: interior windows/doors not serving as environmental separators, vehicular access (garage) doors, storm windows/doors, commercial entrance systems, revolving doors, smoke and relief air vents, site-built door systems, and commercial steel doors. For example, an Ontario builder installing a commercial storefront must provide ASTM E283 test data showing the fixed glazing leaks no more than 0.2 L/(s×m²) (about 0.04 cfm/sq ft) at 75 Pa (about 1.57 lb/sq ft), even though the commercial entrance door itself is exempt.",
+    "commonScenarios": [
+      "Submitting ASTM E283 lab test reports for a new curtain wall, window wall, or storefront system.",
+      "Checking air-leakage limits on operable awning vents integrated into a window-wall facade.",
+      "Excluding commercial entrance doors, revolving doors, or garage doors within a storefront under Sentence (3) exemptions."
+    ],
+    "tips": [
+      "Request ASTM E283 test reports at 75 Pa (about 1.57 lb/sq ft) from the glazing manufacturer before purchasing.",
+      "Separate fixed/opaque portions (0.2 L/(s×m²), about 0.04 cfm/sq ft) from operable vents (1.5 L/(s×m²), about 0.30 cfm/sq ft) during review.",
+      "Seal perimeter transitions carefully so air-barrier continuity under Section 5.4 matches lab test performance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.3.5": {
+    "summary": "Requires other fenestration assemblies to comply with Section 5.6 and pass ASTM E331 or ASTM E547 water-penetration testing at the local CSA A440S1 driving-rain wind pressure, subject to eight exemptions.",
+    "details": "Curtain walls, window walls, storefronts, and glazed architectural structures must meet Section 5.6 precipitation-protection requirements and—where not already covered under Article 5.9.2.2—demonstrate resistance to water leakage under either ASTM E331 (uniform static air pressure) or ASTM E547 (cyclic static air pressure). Sentence (3) requires testing at the driving-rain wind pressure calculated for the building's location using CSA A440S1. Sentence (4) exempts eight components from this testing: interior windows and doors, vehicular access (garage) doors, storm windows and doors, commercial entrance systems, revolving doors, smoke and relief air vents, site-built door systems, and commercial steel doors. For example, a developer building a four-storey window-wall condo in Windsor must calculate Windsor's driving-rain wind pressure under CSA A440S1 and confirm the window wall has passing ASTM E331 or E547 reports at or above that pressure.",
+    "commonScenarios": [
+      "Verifying ASTM E331 or ASTM E547 water-penetration test reports for a storefront or curtain wall.",
+      "Calculating site-specific driving-rain wind pressure using CSA A440S1 for exposed Ontario sites.",
+      "Applying Sentence (4) exemptions to commercial entrance doors or overhead garage doors in a glazed facade."
+    ],
+    "tips": [
+      "Calculate your project's CSA A440S1 driving-rain wind pressure early so the chosen glazing system passes at that pressure.",
+      "Check whether your supplier tested under ASTM E331 (static) or ASTM E547 (cyclic), as either is accepted.",
+      "Detail sill pans, weep holes, and end dams carefully to maintain water resistance in the field."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "5.9.4.1": {
+    "summary": "Requires Exterior Insulation and Finish Systems (EIFS) and their components to comply with Subsection 5.1.4 and Sections 5.3 to 5.6, plus CAN/ULC-S716.1 where covered by that standard.",
+    "details": "Exterior Insulation and Finish Systems (EIFS)—synthetic stucco cladding installed over exterior rigid insulation—must satisfy all core Part 5 building-envelope requirements: structural and environmental loads (Subsection 5.1.4), heat transfer (Section 5.3), air leakage (Section 5.4), vapour diffusion (Section 5.5), and precipitation/water penetration (Section 5.6). In addition, wherever an EIFS assembly falls within the scope of CAN/ULC-S716.1, all system components—such as adhesive or mechanical fasteners, insulation boards, drainage plane, base coat, reinforcing mesh, and finish coat—must conform to that standard. For example, an Ontario contractor finishing a commercial office exterior with EIFS cannot mix uncertified foam boards with generic stucco coats; the contractor must install a complete CAN/ULC-S716.1-compliant drainage EIFS assembly integrated with proper air barriers and flashings.",
+    "commonScenarios": [
+      "Cladding a new commercial building or storefront upper facade with a drained EIFS assembly.",
+      "Retrofitting exterior continuous insulation and synthetic stucco finish onto an existing masonry or framed wall.",
+      "Inspecting EIFS flashing, drainage planes, and base-coat mesh details for Part 5 envelope compliance."
+    ],
+    "tips": [
+      "Use a single manufacturer's tested CAN/ULC-S716.1 EIFS system rather than mixing components from different suppliers.",
+      "Confirm how the EIFS drainage plane, air barrier, and vapour control integrate with Sections 5.3 to 5.6.",
+      "Pay close attention to window, roof, and grade flashing terminations to prevent trapped moisture."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

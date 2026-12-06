@@ -1,0 +1,448 @@
+{
+  "3.6.1.1": {
+    "summary": "Section 3.6 rules apply to all building service spaces—including shafts, ducts, attics, crawl spaces, service rooms, and mechanical penthouses—and the equipment inside them.",
+    "details": "This scope article defines what Section 3.6 covers in Part 3 buildings: horizontal service spaces (such as ceiling plenums), vertical service spaces (pipe chases and shafts), attic or roof spaces, ducts, crawl spaces, shaft spaces, service rooms, mechanical penthouses, and any equipment or facilities placed inside them. In practice, it means any hidden void or dedicated mechanical area used to run pipes, wiring, ductwork, or equipment must follow the fire separations, clearances, access, and use restrictions in Section 3.6. For example, an Ontario small-commercial renovator building a drop-ceiling plenum for HVAC ducts or enclosing a plumbing chase between storeys is governed by these Section 3.6 rules.",
+    "commonScenarios": [
+      "Constructing suspended ceiling plenums or pipe chases in an Ontario commercial tenant fit-up.",
+      "Framing a rooftop mechanical penthouse or crawl space in a Part 3 building.",
+      "Evaluating whether a basement furnace room or attic space triggers Section 3.6 rules."
+    ],
+    "tips": [
+      "Check Section 3.6 early whenever designing concealed chases, ceiling plenums, or mechanical rooms.",
+      "Do not assume attic or crawl spaces are exempt from fire-separation and access requirements.",
+      "Coordinate HVAC, plumbing, and electrical layouts so all equipment sits within compliant spaces."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.1.4": {
+    "summary": "Service spaces such as mechanical rooms, shafts, crawl spaces, and ceiling plenums must not be designed so they can later be used for storage.",
+    "details": "Fire and building safety depend on keeping service spaces clear of combustible clutter like boxes, paint cans, or seasonal decorations. Under this rule, designers and builders cannot lay out service spaces with extra shelving, oversized alcoves, or wide empty floor areas intended to make them double as storage closets. For example, if an Ontario builder frames a crawl space or mechanical chase behind a commercial storefront, adding built-in storage racks or designing it as a walk-in supply room violates this article—keeping storage separate reduces ignition risks near furnaces, electrical panels, and unenclosed ductwork.",
+    "commonScenarios": [
+      "Designing a basement crawl space or boiler room in a multi-unit residential building.",
+      "Laying out a rooftop mechanical penthouse or interstitial plenum in a retail plaza.",
+      "Inspecting a tenant renovation where extra floor area around an air handler invites storage."
+    ],
+    "tips": [
+      "Keep mechanical and service rooms sized strictly for equipment access and maintenance clearances.",
+      "Do not install storage shelving, hooks, or cabinets inside service spaces or crawl spaces.",
+      "Provide a separate, properly separated storage room if building occupants need storage space."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.1.5": {
+    "summary": "Outdoor or rooftop fuel-fired appliances must sit at least 1.2 m (about 4 ft) from property lines and 3 m (about 10 ft) from walls with unprotected openings within 3 storeys above and 5 m (about 16 ft 5 in) horizontally.",
+    "details": "When you place a gas-fired rooftop unit, makeup-air unit, or outdoor boiler outside a building, it must be kept at least 1.2 m (about 4 ft) horizontally from any property line. It must also be at least 3 m (about 10 ft) away from an adjacent wall of the same building if that wall has any window, door, or vent opening within 3 storeys above and 5 m (about 16 ft 5 in) horizontally of the appliance—unless every opening inside that zone has at least a 45-minute fire-protection-rated closure under Article 3.1.8.4 or compliant wired glass under SB-2 Article 2.3.15. For example, an Ontario plaza owner adding a rooftop HVAC unit next to a second-storey office wall with operable windows must keep the unit 3 m (about 10 ft) back or install 45-minute rated openings.",
+    "commonScenarios": [
+      "Mounting a gas-fired rooftop unit on a low-rise commercial roof near an upper-storey wall.",
+      "Installing an exterior fuel-fired heating unit in a narrow side yard near a lot line.",
+      "Placing a mechanical unit outside a stepped building where upper windows overlook the roof."
+    ],
+    "tips": [
+      "Measure 1.2 m (about 4 ft) to the property line and 3 m (about 10 ft) from nearby walls before setting curbs.",
+      "Map the 3-storey-up and 5 m (about 16 ft 5 in) horizontal zone around any adjacent wall.",
+      "Upgrade wall openings inside the protected zone to 45-minute closures if clearances cannot be met."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.1.6": {
+    "summary": "Fixed ladders installed for roof access must have their attachment and anchorage systems designed and installed in accordance with MMAH Supplementary Standard SB-8.",
+    "details": "A permanently mounted roof access ladder puts concentrated loads on exterior masonry, steel framing, or parapet walls, especially when workers carry tools up to service rooftop HVAC units. Rather than improvising brackets or lag bolts, Article 3.6.1.6 requires the ladder's attachment and anchorage hardware to comply with Ontario's MMAH Supplementary Standard SB-8, 'Design, Construction and Installation of Anchorage System for Fixed Access Ladders.' For example, an Ontario contractor installing an exterior steel ladder to a flat commercial roof must detail and anchor the wall standoffs and top parapet mounts to meet SB-8 structural and fastener rules.",
+    "commonScenarios": [
+      "Installing a permanent exterior steel ladder for rooftop HVAC maintenance on a retail building.",
+      "Adding an interior vertical ladder to a roof hatch in a warehouse or industrial unit.",
+      "Replacing corroded wall brackets on an existing commercial roof access ladder."
+    ],
+    "tips": [
+      "Reference MMAH Supplementary Standard SB-8 on architectural and structural ladder details.",
+      "Confirm substrate blocking or masonry backing can support SB-8 anchorage pull-out loads.",
+      "Keep SB-8 shop drawings and fastener specifications on site for the building inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.1": {
+    "summary": "Most fuel-fired appliances, equipment using liquids with flash points below 93.3°C (200°F), and regulated electrical equipment require a 1-hour fire-separated service room, while incinerators require 2 hours.",
+    "details": "To contain mechanical and fuel fires, service rooms generally need a 1-hour fire-resistance rating for fuel-fired appliances serving multiple spaces, equipment using liquids with a flash point below 93.3°C (200°F), regulated electrical equipment rooms, and other service equipment on unsprinklered storeys, while incinerator rooms require 2 hours. Key exceptions omit the fire separation for a fuel-fired appliance serving only one room or suite, fireplaces, rooftop appliances, limited low-hazard non-life-safety equipment, and portable classrooms (which follow Article 3.9.3.7). Solid-fuel appliances cannot go in garages or areas with flammable vapours unless in a 1-hour room with direct outdoor combustion air and indirect ducted or piped heat. For example, an Ontario landlord installing a central boiler serving three retail suites must build a 1-hour boiler room, whereas a single-suite furnace needs none.",
+    "commonScenarios": [
+      "Installing a central boiler or water heater serving multiple apartments or commercial suites.",
+      "Enclosing a wood-pellet stove near a repair bay or storage garage.",
+      "Setting up a small single-tenant gas furnace or rooftop unit in a strip plaza."
+    ],
+    "tips": [
+      "Check whether the appliance serves only one suite before framing a 1-hour service room.",
+      "Use a 2-hour fire separation for any service room containing an incinerator.",
+      "Keep solid-fuel appliances out of garages unless given a 1-hour enclosure, outdoor air, and indirect heating."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.2": {
+    "summary": "Service rooms housing equipment with explosion hazards—such as boilers operating over 100 kPa (about 14.5 psi) gauge, certain refrigeration units, or transformers—cannot sit directly under a required exit.",
+    "details": "If high-pressure mechanical equipment fails catastrophically, the blast or collapse could destroy the stairwells or exit passageways occupants rely on to escape. Sentence (1) prohibits placing a service room with explosion-prone equipment—specifically naming boilers operating above 100 kPa (about 14.5 psi) gauge pressure, as well as certain refrigerating machinery and transformers—directly beneath any required exit. For example, an Ontario builder designing a mid-rise apartment or school cannot locate a high-pressure steam boiler room directly underneath the ground-floor exit vestibule or the base of a required exit stair; it must be shifted under non-exit floor areas.",
+    "commonScenarios": [
+      "Locating a basement high-pressure boiler room in an Ontario apartment, school, or hospital.",
+      "Siting an indoor transformer or chiller room beneath the ground floor of an office building.",
+      "Reconfiguring basement mechanical rooms during a major commercial building retrofit."
+    ],
+    "tips": [
+      "Check boiler operating pressure early—anything over 100 kPa (about 14.5 psi) gauge triggers this restriction.",
+      "Overlay exit stair and exit corridor footprints on basement plans before placing heavy equipment rooms.",
+      "Verify with engineers whether proposed chillers or transformers pose an explosion hazard."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.3": {
+    "summary": "A service room housing space heating, cooling, and water heating appliances is allowed to also contain other service equipment, such as electrical service panels.",
+    "details": "Builders do not always need separate rooms for plumbing/HVAC appliances and electrical distribution gear. Under Article 3.6.2.3, a mechanical room that holds space heating, space cooling, and domestic hot water appliances may also house other building service equipment like main electrical panels or switchgear. For example, an Ontario contractor building a small commercial plaza or low-rise apartment can combine the gas boiler, hot water tank, and main electrical service panels inside a single properly fire-separated service room, provided electrical working clearances and fire-separation rules are still respected.",
+    "commonScenarios": [
+      "Combining the main electrical panel, furnace/boiler, and water heater in one utility room.",
+      "Designing a compact mechanical/electrical room for a small multi-unit Ontario building.",
+      "Adding subpanels or telecom equipment inside an existing heating and cooling service room."
+    ],
+    "tips": [
+      "Maintain Ontario Electrical Safety Code working clearances around electrical panels inside shared rooms.",
+      "Ensure the shared room still meets the strictest fire-separation rating required for any equipment inside.",
+      "Remember that incinerator rooms have a separate rule prohibiting other fuel-fired appliances."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.4": {
+    "summary": "A service room that contains an incinerator must not contain any other fuel-fired appliances.",
+    "details": "Incinerators operate at very high temperatures and involve waste loading and ash handling that create heightened fire and ignition hazards. To prevent fire from spreading to gas, oil, or solid-fuel heating equipment—or fuel leaks worsening an incinerator fire—Article 3.6.2.4 prohibits placing any other fuel-fired appliances inside a service room containing an incinerator. For example, an Ontario facility installing an on-site incinerator cannot put its space-heating boiler, gas-fired water heater, or makeup-air furnace in the same 2-hour rated incinerator room; those heating appliances must go in a separate mechanical room.",
+    "commonScenarios": [
+      "Designing a hospital, laboratory, or veterinary facility with an on-site incinerator.",
+      "Replacing a boiler in a building that still has an older incinerator room.",
+      "Planning mechanical layouts for an industrial or institutional waste-handling facility."
+    ],
+    "tips": [
+      "Keep all boilers, furnaces, and gas water heaters in a separate room from any incinerator.",
+      "Verify that the dedicated incinerator room also has the 2-hour fire separation required by 3.6.2.1.(4).",
+      "Check whether an existing abandoned incinerator has been properly decommissioned before reusing the room."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.5": {
+    "summary": "Rooms for temporarily storing combustible garbage or recycling must be sprinklered and enclosed in a 1-hour fire separation, or 45 minutes where the floor assembly rating does not exceed 45 minutes.",
+    "details": "Trash and recycling rooms accumulate cardboard, plastics, and other fast-burning materials, making fires inside them common and dangerous. Except where Sentence 3.6.3.3.(9) applies (for refuse chutes), any room used for temporary storage of combustible refuse and recycling must be both sprinklered and separated from the rest of the building by at least a 1-hour fire separation—though a 45-minute fire separation is permitted if the required floor-assembly fire-resistance rating is 45 minutes or less. For example, an Ontario builder constructing a three-storey wood-frame condo with 45-minute rated floor assemblies must still sprinkler the ground-floor garbage room and enclose it with at least a 45-minute fire separation.",
+    "commonScenarios": [
+      "Building a ground-floor or basement garbage and recycling room in an Ontario condo or apartment.",
+      "Creating an indoor bin storage room inside a restaurant, grocery store, or commercial plaza.",
+      "Adding a separate recycling room during a multi-unit residential building renovation."
+    ],
+    "tips": [
+      "Include automatic sprinklers in every combustible garbage and recycling room, even in small buildings.",
+      "Use a 1-hour fire separation unless the floor assembly is rated 45 minutes or less.",
+      "Fit the garbage room door with a self-closing, positively latching fire-rated assembly."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.6": {
+    "summary": "Swing doors serving a boiler or incinerator room must swing outward, except they must swing inward if opening onto a corridor or an assembly-occupancy room.",
+    "details": "In an emergency inside a boiler or incinerator room—such as a steam leak, flash fire, or smoke buildup—workers need to push the door open quickly in the direction of travel rather than pulling it inward. However, swinging a heavy mechanical room door outward into a hallway or gathering area could block or strike people evacuating. Therefore, the door must swing outward from the service room unless it opens directly onto a corridor or any assembly-occupancy room, in which case it must swing inward. For example, a boiler room opening to an exterior alley or back loading dock in an Ontario building gets an outward-swinging door, whereas one opening off a school hallway or church hall swings inward.",
+    "commonScenarios": [
+      "Framing a boiler room door that opens onto a public corridor in an Ontario apartment building.",
+      "Installing an exterior exit door from a boiler room to a parking lot or service yard.",
+      "Designing a mechanical room door adjacent to a gymnasium, banquet hall, or restaurant dining room."
+    ],
+    "tips": [
+      "Check what space lies outside the boiler room door before ordering the frame and hardware.",
+      "Swing the door inward when it opens onto a corridor or assembly room; swing it outward elsewhere.",
+      "Ensure the door also meets the required fire-protection rating and self-closing rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.7": {
+    "summary": "Electrical equipment vaults required by the Ontario Electrical Safety Code must be solid masonry or concrete enclosures (3-hour rating, or 2-hour if protected) with strict thickness, ventilation, containment, and access rules.",
+    "details": "When the Ontario Electrical Safety Code requires an indoor electrical vault, it must be enclosed in solid masonry or concrete with a 3-hour fire-resistance rating (2 hours if equipped with an automatic fire-extinguishing system, or omitted sprinklers in a sprinklered building if dedicated solely to electrical equipment with a fire-alarm-linked smoke detector). Concrete roofs/ceilings and floors must be at least 150 mm (about 6 in) thick—or 100 mm (about 4 in) for floors at excavation level—and anchored together against explosion, with lockable doors, lighting and a grounded receptacle near the entrance, and only essential penetrations. Ventilation must keep temperatures at or below 40°C (104°F): natural un-ducted outdoor venting requires at least 0.002 m²/kVA (about 3.1 sq in/kVA) and a 0.093 m² (about 1 sq ft) minimum with the fresh-air inlet terminating within 1,000 mm (about 39.4 in or 3 ft 3 in) of the floor, while mechanical systems need separate thermostatically controlled fans, high-temp alarms, fire shut-off, and tamperproof screens. Liquid-tight floors and 100 mm (about 4 in) minimum sills (or a trapped drain to a covered sump) must contain oil spills, plus exterior explosion vents for dielectric liquids and dust seals in Class II, Division 1 areas. For example, an Ontario high-rise builder constructing an indoor transformer vault pours 150 mm (about 6 in) reinforced concrete walls and slab, adds a 100 mm (about 4 in) oil-containment curb, and wires a vault smoke detector.",
+    "commonScenarios": [
+      "Constructing an indoor utility transformer vault in an Ontario commercial tower or condo.",
+      "Designing natural or mechanical cooling ventilation and tamperproof exterior grilles for a vault.",
+      "Providing oil-spill containment curbs or trapped sump drains for liquid-filled transformers."
+    ],
+    "tips": [
+      "Verify first with your electrical engineer whether the Electrical Safety Code mandates a full vault.",
+      "Detail 150 mm (about 6 in) concrete slabs, 100 mm (about 4 in) containment sills, and structural anchorage.",
+      "Keep all unrelated plumbing and building ducts out of the vault enclosure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.8": {
+    "summary": "An indoor emergency power generator serving lighting, fire safety, or life safety systems must be housed in its own dedicated room with at least a 2-hour fire separation.",
+    "details": "Backup generators that power exit signs, emergency lighting, fire pumps, elevators, or alarm systems must stay running during a building fire without being disabled by fire elsewhere—and without spreading a generator fuel fire into the building. Unless the generator sits in a standalone building used exclusively for the generator and its ancillary gear, Article 3.6.2.8 requires it to be placed inside a room separated from the rest of the building by at least a 2-hour fire separation, containing only the generating set and equipment directly related to the emergency power supply system. For example, an Ontario builder installing a diesel emergency generator in the basement of a long-term care home must enclose it in a 2-hour rated room free of unrelated boilers or storage.",
+    "commonScenarios": [
+      "Installing an indoor diesel or natural-gas emergency generator in a mid-rise or high-rise building.",
+      "Adding a dedicated 2-hour generator room during a hospital or retirement home upgrade.",
+      "Checking whether a detached exterior generator enclosure qualifies for the standalone building exception."
+    ],
+    "tips": [
+      "Allow only the generator and directly related transfer or fuel-supply gear inside the 2-hour room.",
+      "Ensure all wall, ceiling, floor, and door assemblies around the room achieve a full 2-hour rating.",
+      "Consider an outdoor weatherproof enclosure or dedicated standalone building if indoor space is tight."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.2.9": {
+    "summary": "In Group B, Division 2 or 3 care/treatment occupancies and retirement homes, oxygen container storage rooms must be 1-hour fire-separated, dedicated, vapour-tight, noncombustible-lined, separately exhausted, and racked.",
+    "details": "Compressed oxygen strongly accelerates fires, making bulk storage especially dangerous in buildings with vulnerable residents such as hospitals, nursing homes, and retirement residences. In any Group B, Division 2 or 3 occupancy or retirement home, a room storing oxygen containers must meet six strict requirements: (a) a minimum 1-hour fire separation from the rest of the building, (b) dedicated use for oxygen containers only, (c) vapour-tight construction, (d) noncombustible interior wall and ceiling finishes, (e) a dedicated exhaust system vented directly to the exterior, and (f) secure racks to hold the cylinders upright. For example, an Ontario retirement home adding a central cylinder storage room cannot finish it with standard combustible wood trim or tie its exhaust fan into the hallway return system.",
+    "commonScenarios": [
+      "Building an oxygen cylinder storage room in an Ontario retirement home or long-term care facility.",
+      "Renovating a clinic or Group B, Division 2 treatment wing to add dedicated medical-gas storage.",
+      "Inspecting existing cylinder closets in care homes for racks, noncombustible linings, and dedicated exhaust."
+    ],
+    "tips": [
+      "Specify noncombustible finishes, sealed vapour-tight joints, and 1-hour rated walls and doors.",
+      "Install an independent exhaust duct running directly outside without mixing with general HVAC.",
+      "Anchor sturdy cylinder racks inside the room so tanks cannot tip over."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.3.1": {
+    "summary": "Vertical service spaces (such as pipe, duct, or wiring shafts) must be enclosed on every storey—and capped top and bottom if not full-height—with fire separations conforming to Table 3.6.3.1.",
+    "details": "Open vertical chases act like chimneys that quickly carry smoke and fire from floor to floor. Except where Articles 3.6.3.3 (linen/refuse chutes), 3.6.3.5 (combustible piping), or Section 3.5 (elevators/dumbwaiters) apply, vertical service spaces must be fire-separated from each adjacent storey based on the floor assembly's required rating under Subsection 3.2.2 (floor above, or floor below if there is no floor above). Per Table 3.6.3.1, floors rated under 45 minutes require no shaft rating, 45-minute and 1-hour floors require a 45-minute shaft, and 1.5-hour or 2-hour-or-more floors require a 1-hour shaft. Shafts stopping short of the roof or bottom of the building (and vents not reaching the roof) must be capped with the same rating, with only necessary openings allowed. For example, an Ontario builder framing a three-storey office with 1-hour floors must enclose a central plumbing chase in 45-minute rated walls and cap it at the top floor ceiling.",
+    "commonScenarios": [
+      "Framing a vertical plumbing, HVAC, or electrical shaft across multiple storeys in a Part 3 building.",
+      "Terminating a vertical duct chase below the top floor instead of continuing through the roof.",
+      "Determining the required drywall rating around a stairwell-adjacent pipe chase in an apartment."
+    ],
+    "tips": [
+      "Look up the floor-assembly fire-resistance rating in Subsection 3.2.2, then read Table 3.6.3.1 for the shaft rating.",
+      "Cap the top and bottom of any shaft that does not run continuously from the lowest level through the roof.",
+      "Allow only essential access doors, pipes, or damper-protected openings through the shaft walls."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.3.2": {
+    "summary": "Foamed plastic insulation installed inside a vertical service space must be protected against fire exposure in accordance with Article 3.1.5.15.",
+    "details": "Vertical service spaces such as plumbing chases, mechanical shafts, and riser enclosures can let fire travel rapidly between storeys if exposed foam insulation ignites. Under this rule, any foamed plastic insulation placed inside a vertical service space must be protected as required by Article 3.1.5.15. For example, an Ontario builder insulating around piping inside a multi-storey service shaft in a Part 3 building cannot leave spray polyurethane foam or rigid foam board bare—it must have the thermal barrier or protective covering specified by Article 3.1.5.15.",
+    "commonScenarios": [
+      "Spray-foaming around water or drain risers inside a multi-storey plumbing chase.",
+      "Installing rigid foam board insulation along the interior wall of a vertical mechanical shaft."
+    ],
+    "tips": [
+      "Check Article 3.1.5.15 for exact thermal barrier materials before insulating vertical shafts.",
+      "Consider mineral wool or other noncombustible insulation inside vertical shafts where practical."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.3.3": {
+    "summary": "Linen and refuse chutes must be noncombustible, vented above the roof, sprinklered, and enclosed in fire-rated shafts with rated intake and discharge rooms.",
+    "details": "Chutes must be smooth, moisture-impervious, corrosion-resistant, and noncombustible, inside a shaft carrying only noncombustible plumbing piping. The shaft needs at least a 1-hour fire-resistance rating if the discharge outlet has an automatic fusible-link closure, or 2 hours without one. Interior chutes must extend at least 1 m (3 ft 3 in) above the roof with a full-area fire vent. Intake openings cannot exceed 60% of the chute's cross-section, must self-close and latch, and sit inside dedicated 45-minute fire-separated rooms at least 750 mm (29.5 in) in any dimension that do not open directly into exits. Sprinklers are required at the top, alternate floors, and the discharge room. Linen discharge rooms need a 1-hour separation; refuse discharge rooms need a 2-hour separation, wash-down spray equipment at the chute top, a water connection, and a floor drain. For example, a four-storey Ontario apartment building installing a garbage chute must build a 2-hour garbage room with a drain and no unrelated equipment.",
+    "commonScenarios": [
+      "Designing a central garbage chute system for a multi-unit residential apartment or condominium.",
+      "Installing a commercial laundry chute connecting upper guest floors to a basement laundry room."
+    ],
+    "tips": [
+      "Keep intake room doors separated from exit stairwells so chutes never open directly into exits.",
+      "Verify sprinkler coverage at the chute top, every second floor, and inside the discharge bin room."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.3.4": {
+    "summary": "An exhaust duct in a vertical service space serving multiple fire compartments must have its fan near the outlet to maintain negative pressure.",
+    "details": "When a single vertical exhaust duct serves rooms or suites separated into different fire compartments, putting the fan at the bottom or middle would pressurize upper sections of the duct and risk pushing smoke or odours into other compartments through leaks. Placing the exhaust fan at or near the discharge outlet keeps the entire riser under negative pressure so air leaks inward rather than outward. For example, in an Ontario mixed-use building where bathroom exhaust branches from several floors tie into a shared vertical shaft duct, the builder must mount the exhaust fan at the rooftop or exterior discharge termination.",
+    "commonScenarios": [
+      "Connecting bathroom or washroom exhaust branches from multiple apartments into one vertical riser.",
+      "Running a shared commercial exhaust duct through a vertical shaft serving different floor compartments."
+    ],
+    "tips": [
+      "Mount the exhaust fan at the roof or exterior outlet rather than in a mechanical room below.",
+      "Confirm each compartment connection still meets fire damper or sub-duct shaft rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.3.5": {
+    "summary": "Fire separations enclosing commercial cooking grease ducts must meet NFPA 96, with enclosure fire-resistance ratings tested to CAN/ULC-S144.",
+    "details": "Commercial kitchen exhaust ducts accumulate flammable grease, so standard drywall shaft walls are not enough on their own. Fire separations enclosing grease ducts for commercial cooking operations must comply with NFPA 96 (Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations). Where field-applied wraps or factory-built grease duct enclosure assemblies are used to achieve the required fire-resistance rating, their rating must be tested and determined in accordance with CAN/ULC-S144. For example, an Ontario restaurant opening on the ground floor of a three-storey building must enclose its hood exhaust duct in an NFPA 96-compliant fire-rated shaft or a CAN/ULC-S144 listed wrap.",
+    "commonScenarios": [
+      "Installing a commercial kitchen hood exhaust duct up through upper-storey offices or apartments.",
+      "Using a factory-built zero-clearance grease duct or field-applied fire-rated wrap in tight spaces."
+    ],
+    "tips": [
+      "Require manufacturer documentation showing CAN/ULC-S144 listing for any field-applied or factory enclosure.",
+      "Coordinate cleanout access doors in the grease duct enclosure with NFPA 96 requirements."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.4.1": {
+    "summary": "Subsection 3.6.4 sets the building code requirements for horizontal service spaces and service facilities, including ceiling, duct, crawl, and attic spaces.",
+    "details": "This scope article defines which concealed horizontal areas must follow the fire separation, plenum, and access rules in Subsection 3.6.4. It covers ceiling spaces (such as dropped T-bar or drywall ceiling cavities), horizontal duct spaces, crawl spaces beneath floors, and attic or roof spaces. For example, a small Ontario commercial plaza or multi-unit residential building with mechanical ductwork in a dropped ceiling cavity and a heated crawl space under the ground floor must meet these horizontal service space rules for fire separation continuity and maintenance access.",
+    "commonScenarios": [
+      "Planning mechanical and electrical distribution above a suspended acoustic tile ceiling.",
+      "Designing an attic truss space or low crawl space that houses HVAC ducts or piping."
+    ],
+    "tips": [
+      "Check both fire separation rules and access hatch sizes before framing dropped ceilings or crawl spaces.",
+      "Verify whether a ceiling cavity will be used as a return-air plenum early in design."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.4.2": {
+    "summary": "A horizontal service space crossing a vertical fire separation must be separated from the space below using an equivalent fire-rated ceiling.",
+    "details": "Normally, vertical fire separations must extend right up to the underside of the floor or roof deck above to stop fire from bypassing the wall through a ceiling cavity. However, except for commercial grease ducts (Article 3.6.3.5), a horizontal service space above a vertical fire separation (other than a vertical shaft) does not need to be partitioned above the ceiling if the construction between the service space and the rooms below has the same fire-resistance rating as the vertical separation—or at least 30 minutes when the vertical separation requires 45 minutes or less. For example, an Ontario builder dividing two retail units with a 45-minute wall can stop the wall at a continuous 30-minute fire-rated ceiling membrane.",
+    "commonScenarios": [
+      "Terminating a 45-minute tenant demising wall at a continuous fire-rated ceiling membrane.",
+      "Running shared services through an unbroken attic or ceiling space above fire-separated suites."
+    ],
+    "tips": [
+      "Verify that any light fixtures, grilles, or openings in the fire-rated ceiling maintain its rating.",
+      "Do not apply this exception where the vertical fire separation encloses a vertical shaft."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.4.3": {
+    "summary": "Ceiling or roof cavities used as plenums must limit flame spread and smoke, use high-melting noncombustible ceiling supports, and include fire stop flaps where rated.",
+    "details": "A concealed floor or roof space used as an air plenum can be exempted from Article 3.1.5.18.(1) and Article 3.6.5.1 if every material inside has a flame-spread rating of 25 or less and a smoke developed classification of 50 or less, and ceiling membrane supports are noncombustible with a melting point of at least 760°C (1,400°F). Specific exceptions cover pneumatic control tubing, compliant voice/sound/data cables and optical fibre, FT6 non-metallic raceways (in noncombustible or encapsulated mass timber buildings), and FT4 raceways (in combustible buildings). Where a return-air plenum uses a ceiling membrane that forms part of a required fire-resistance rating, each opening needs a CAN/ULC-S112.2 fire stop flap activating about 30°C (54°F) above normal maximum plenum temperature. For example, an Ontario office building using its suspended ceiling cavity for return air must install plenum-rated cabling and steel grid hangers.",
+    "commonScenarios": [
+      "Using a suspended acoustic ceiling cavity as an open return-air plenum in an office.",
+      "Installing fire stop flaps at return-air grilles in a fire-rated drywall or acoustic ceiling assembly."
+    ],
+    "tips": [
+      "Specify plenum-rated FT6 or FT4 wiring and raceways based on building construction type.",
+      "Confirm fire stop flaps carry a CAN/ULC-S112.2 listing and match the ceiling's fire-resistance rating."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.4.4": {
+    "summary": "Any attic or roof space taller than 600 mm (about 2 ft) must have access from the floor below via a hatchway or stairway.",
+    "details": "Attic and roof cavities high enough for a person to enter or for building services to be inspected require safe permanent access. When the vertical height of an attic or roof space exceeds 600 mm (23.6 in, or about 2 ft), the builder must provide access directly from the storey immediately below using either a stairway or a hatchway measuring at least 550 mm by 900 mm (21.7 in by 35.4 in, or about 22 in by 35.5 in). For example, an Ontario builder constructing a low-slope commercial unit or walk-up apartment with a 900 mm (3 ft) roof truss cavity must frame an accessible ceiling hatch of at least 550 mm by 900 mm in a corridor or utility closet.",
+    "commonScenarios": [
+      "Framing a trussed attic roof over an upper-storey residential suite or commercial space.",
+      "Creating a sloped roof cavity taller than 600 mm (2 ft) housing ventilation ducts or wiring."
+    ],
+    "tips": [
+      "Keep the clear framed opening at least 550 mm by 900 mm (22 in by 35.5 in) after trim.",
+      "Place the attic hatch in a common hall or accessible utility area rather than above built-in cabinetry."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.4.5": {
+    "summary": "Large horizontal ceiling and duct service spaces over 1 200 mm (4 ft) high and 600 mm (2 ft) wide must have inspection doors.",
+    "details": "Concealed horizontal service spaces, such as large mechanical ceiling plenums and oversized duct chases, must allow periodic visual inspection for maintenance and fire safety. If a horizontal service space consisting of ceiling and duct spaces is more than 1 200 mm (47.2 in, or about 4 ft) high and more than 600 mm (23.6 in, or about 2 ft) wide, it must be equipped with inspection doors measuring at least 300 mm by 300 mm (11.8 in by 11.8 in, or about 12 in by 12 in). These doors must be positioned so the entire interior of the duct or space can be viewed. For example, a wide 1.5 m (5 ft) tall mechanical chase above an Ontario retail corridor needs 300 mm square access doors spaced along its length.",
+    "commonScenarios": [
+      "Building a walk-in or deep mechanical ceiling plenum above a commercial lobby or corridor.",
+      "Constructing large sheet-metal or drywall horizontal duct chases exceeding 1 200 mm by 600 mm."
+    ],
+    "tips": [
+      "Locate 300 mm (12 in) inspection doors on both sides of bends or dampers to see the entire interior.",
+      "Maintain fire-resistance ratings by using fire-rated access doors where installed in rated enclosures."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.4.6": {
+    "summary": "Every crawl space must be built with at least one access opening measuring not less than 550 mm by 900 mm (about 22 in by 35.5 in).",
+    "details": "Crawl spaces beneath floors contain foundation walls, structural framing, plumbing, and ductwork that require inspection and repair access. Regardless of how shallow or small the crawl space is, the building must include at least one access opening with clear dimensions of at least 550 mm by 900 mm (21.7 in by 35.4 in, or about 22 in by 35.5 in). For example, an Ontario homeowner or small builder adding a heated crawl space under a single-storey commercial addition or Part 3 building must ensure the foundation access door or floor hatch provides a full 550 mm by 900 mm clear opening after framing and weatherstripping.",
+    "commonScenarios": [
+      "Constructing a conditioned crawl space beneath a ground-floor addition or raised building section.",
+      "Locating an access hatch in a mechanical closet floor to reach under-floor plumbing lines."
+    ],
+    "tips": [
+      "Measure the clear opening inside the door jambs or hatch frame, not the rough framing size.",
+      "Insulate and weatherstrip crawl space hatches if they separate conditioned space from an unheated crawl space."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.1": {
+    "summary": "Air ducts, fittings, and plenums must generally be noncombustible, with strict limits for Class 1 combustible ducts, flexible connectors, and duct sealants.",
+    "details": "Ductwork, connectors, fittings, and plenums must be steel, aluminum alloy, copper, clay, or other noncombustible material, with narrow exceptions. Combustible ducts and plenums are allowed only if they meet CAN/ULC-S110 Class 1, serve air at 120°C (248°F) or less, conform to Subsection 3.1.9 (and Article 3.1.5.18 in noncombustible or encapsulated mass timber buildings), run horizontally only in noncombustible/mass timber buildings, and do not serve more than 2 storeys vertically in combustible buildings. Combustible ventilation-only ducts wholly inside one dwelling unit are exempt. Duct sealants need a flame-spread rating of 25 or less and smoke developed of 50 or less. Combustible connectors to air outlets must be Class 1, max 4 m (13 ft 1 in) long, horizontal only, and never pierce a fire separation. For example, an Ontario contractor can use a 2 m (6.5 ft) flexible Class 1 connector to a ceiling diffuser, provided it does not pass through a rated wall.",
+    "commonScenarios": [
+      "Using insulated flexible Class 1 duct connectors between trunk lines and ceiling diffusers.",
+      "Running plastic or flexible ventilation ducts entirely inside a single apartment suite."
+    ],
+    "tips": [
+      "Keep flexible combustible outlet connectors under 4 m (13 ft) and strictly horizontal.",
+      "Use duct mastics and sealants labeled with flame-spread 25 or less and smoke developed 50 or less."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.2": {
+    "summary": "Vibration isolation connectors on air ducts must be noncombustible unless made of flame-resistant fabric up to 250 mm (10 in) long in low-heat locations.",
+    "details": "Flexible canvas or fabric collars are commonly installed between HVAC fans or air handlers and sheet-metal ductwork to stop vibration noise from travelling through the building. By default, these vibration isolation connectors must be noncombustible. However, combustible fabric connectors are permitted if they are no longer than 250 mm (9.8 in, or about 10 in), pass the flame-resistance test in CAN/ULC-S109, and are not installed where heated air or radiation from heat sources could raise their exposed surface temperature above 120°C (248°F). For example, an Ontario HVAC installer connecting a rooftop air handler or furnace fan to metal trunk ducts may use a 150 mm (6 in) CAN/ULC-S109 rated flexible connector on the blower outlet, kept well clear of high-temperature heating elements.",
+    "commonScenarios": [
+      "Installing a flexible fabric collar between a commercial air-handling unit and supply ductwork.",
+      "Connecting an exhaust fan to sheet-metal ductwork to dampen fan vibration noise."
+    ],
+    "tips": [
+      "Trim flexible fabric connectors to 250 mm (10 in) or less and verify the CAN/ULC-S109 rating.",
+      "Never install combustible fabric connectors right next to electric resistance heaters or furnace heat exchangers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.3": {
+    "summary": "Tape used to seal joints in air ducts, plenums, and duct systems must meet CAN/ULC-S109 flame-resistance requirements.",
+    "details": "Standard cloth duct tape dries out and burns easily, so it cannot be used on building HVAC ductwork or plenums. Any tape applied to seal seams or joints in air ducts, plenums, or other parts of an air duct system must satisfy the flame-resistance test requirements for fabric under CAN/ULC-S109 (Standard Method for Flame Tests of Flame-Resistant Fabrics and Films). For example, an Ontario builder or HVAC contractor sealing sheet-metal trunk joints or fibrous duct board seams in a commercial or multi-unit building must use listed foil or UL/ULC-rated HVAC sealing tape tested to CAN/ULC-S109 rather than general-purpose hardware store cloth tape.",
+    "commonScenarios": [
+      "Sealing sheet-metal supply and return duct joints during HVAC rough-in.",
+      "Taping seams on insulated plenums or air-handling transitions."
+    ],
+    "tips": [
+      "Look for CAN/ULC-S109 compliance printed directly on foil duct tape rolls or manufacturer spec sheets.",
+      "Never use ordinary cloth utility duct tape on any permanent HVAC duct or plenum joint."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.4": {
+    "summary": "Duct insulation, linings, and adhesives must meet strict flame-spread, smoke, and hot-surface limits, and stop at fire separations and heat sources.",
+    "details": "Duct coverings, linings, adhesives, and insulation exposed to surface temperatures above 120°C (248°F) must be noncombustible. Combustible options require a flame-spread rating of 25 or less (including any cut surface) and smoke developed classification of 50 or less—except outer coverings inside combustible construction assemblies may have flame-spread up to 75 with smoke developed of 50 or less—and all must pass ASTM C411 at maximum service temperature without flaming, glowing, smouldering, or smoking. Foamed plastic insulation is banned from air duct systems except inside a return-air ceiling plenum when protected per Article 3.1.5.15. Crucially, combustible coverings, linings, and adhesives must be interrupted wherever ducts cross a fire separation and right around heat sources like electric or fuel-fired heaters. For example, an Ontario contractor wrapping supply ducts with fibreglass wrap must stop the wrap at rated walls and furnace heat sections.",
+    "commonScenarios": [
+      "Wrapping galvanized supply ducts with foil-faced fibreglass duct insulation in a ceiling space.",
+      "Running insulated ductwork through a 1-hour fire-rated wall or past a duct-mounted electric heater."
+    ],
+    "tips": [
+      "Cut back combustible duct wrap and liners on both sides of every fire separation penetration.",
+      "Do not spray-foam or wrap HVAC ducts with foamed plastic insulation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.5": {
+    "summary": "Pipe insulation and coverings must withstand high fluid temperatures and meet location-based flame-spread and smoke limits, except inside walls, slabs, or noncombustible enclosures.",
+    "details": "Pipe insulation and coverings on lines carrying fluid above 120°C (248°F) must be noncombustible or pass ASTM C411 without flaming, glowing, smouldering, or smoking at maximum service temperature. Inside horizontal or vertical service spaces, combustible pipe insulation (including any cut surface) is limited to a flame-spread rating of 25 in noncombustible or encapsulated mass timber buildings, or 75 in combustible buildings. In occupied rooms or other spaces, it must match the ceiling's interior finish flame-spread limit; in high buildings (Subsection 3.2.6), its smoke developed classification cannot exceed 100. No flame-spread or smoke limits apply when pipe insulation is enclosed inside a wall cavity, floor slab, or noncombustible enclosure. For example, an Ontario plumber insulating domestic hot water pipes in an exposed noncombustible basement ceiling needs insulation with a flame-spread rating of 25 or less, whereas foam pipe sleeves inside a drywall wall cavity are exempt.",
+    "commonScenarios": [
+      "Insulating domestic hot water or chilled water lines exposed in a ceiling service space.",
+      "Installing foam pipe insulation on hydronic heating lines inside framed walls or concrete slabs."
+    ],
+    "tips": [
+      "Use 25-flame-spread-rated pipe insulation (such as fibreglass or rated elastomeric foam) in service spaces of noncombustible buildings.",
+      "Verify ASTM C411 compliance for steam or high-temperature hydronic pipes exceeding 120°C (248°F)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.6": {
+    "summary": "Furnace plenums and supply ducts must maintain minimum clearances from combustible framing based on the furnace's required plenum clearance and distance from the plenum.",
+    "details": "Furnace plenum clearances must follow the standards in Sentence 6.2.1.5.(1). Where required plenum clearance is 75 mm (3 in) or less, supply ducts need that same clearance within 450 mm (18 in) horizontally of the plenum, and 12 mm (1/2 in) beyond 450 mm. Where plenum clearance is over 75 mm to 150 mm (3 to 6 in), ducts need full plenum clearance within 1 800 mm (6 ft), and 12 mm (1/2 in) beyond 1 800 mm. In both cases, clearance may drop to zero after a bend or offset shielding the duct from direct heat-exchanger radiation. Where plenum clearance exceeds 150 mm (6 in), ducts need full plenum clearance within 1 000 mm (3 ft 3 in), 150 mm (6 in) from 1 000 to 1 800 mm, and 25 mm (1 in) beyond 1 800 mm (reducible to 8 mm or 5/16 in after a shielding bend). Over a pipeless furnace, a double-walled floor register box with 100 mm (4 in) between walls, or cold-air-surrounded box, replaces these clearances. For example, an Ontario installer setting a furnace with a 25 mm (1 in) plenum clearance keeps the first 450 mm (18 in) of trunk duct 25 mm away from wood joists.",
+    "commonScenarios": [
+      "Installing sheet-metal supply trunk ducts next to wood floor joists off a gas furnace plenum.",
+      "Mounting a floor register directly above a pipeless furnace in an older building retrofit."
+    ],
+    "tips": [
+      "Check the furnace rating plate for its certified plenum clearance before framing ducts near joists.",
+      "Use a 90-degree elbow or offset early in the trunk run to shield downstream ducts from direct radiant heat."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.7": {
+    "summary": "Combustible grilles, diffusers, and air-opening devices must meet the same flame-spread and smoke limits as the wall or ceiling surface they sit on.",
+    "details": "Plastic or wood supply registers, return grilles, and exhaust diffusers installed in walls, ceilings, or floors can contribute to surface fire spread if they ignite easily. Therefore, any combustible grille, diffuser, or air-opening device in a room must match both the flame-spread rating and the smoke developed classification required for the interior finish of the surface on which it is mounted. For example, in an Ontario corridor or exit lobby where the ceiling finish must meet a flame-spread rating of 25 or less, a builder cannot install standard polystyrene plastic ceiling diffusers—they must switch to metal diffusers or certified low-flame-spread units matching the ceiling rating.",
+    "commonScenarios": [
+      "Choosing supply diffusers and return grilles for rated corridors, lobbies, or assembly rooms.",
+      "Installing decorative wood floor or wall registers in a Part 3 commercial or multi-unit space."
+    ],
+    "tips": [
+      "Use stamped steel or aluminum grilles and diffusers in corridors and spaces with strict interior finish limits.",
+      "Verify manufacturer flame-spread and smoke ratings before ordering plastic or wood registers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.6.5.8": {
+    "summary": "Return-air ducts must generally have a flame-spread rating of 150 or less, with stricter noncombustible construction or lining rules near furnaces, registers, and solid-fuel appliances.",
+    "details": "Under Ontario Building Code Article 3.6.5.8, return ducts must use materials with a flame-spread rating of not more than 150. However, any return duct section exposed to radiant heat from a furnace heat exchanger—directly above or within 600 mm (about 24 in or 2 ft) of the outside furnace casing—must be completely noncombustible, and return ducts serving solid-fuel-burning furnaces (such as wood-fired units) must be noncombustible throughout. If combustible return ducts are used elsewhere, they must be lined with noncombustible material below floor registers, at the bottom of vertical ducts, and under furnaces with a bottom return. For example, an Ontario contractor installing a basement return plenum near a gas furnace must switch from combustible framing or lined cavities to sheet metal within 600 mm (2 ft) of the furnace casing.",
+    "commonScenarios": [
+      "Framing a basement joist space as a return-air plenum near a forced-air furnace.",
+      "Installing return ductwork for a wood-burning or pellet-fired central furnace.",
+      "Connecting floor registers or vertical wall drops into combustible return chases."
+    ],
+    "tips": [
+      "Use sheet metal for all return-air plenums within 600 mm (2 ft) of the furnace.",
+      "Line the bottom of combustible vertical return drops and beneath floor registers with sheet metal.",
+      "Never use combustible panned-joist returns on a solid-fuel-burning furnace system."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

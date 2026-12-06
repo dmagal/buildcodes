@@ -1,0 +1,132 @@
+{
+  "3.17.1.1": {
+    "summary": "Section 3.17 applies to larger or elevated demountable stages and support structures—such as stages over 225 m² (about 2,422 sq ft) or 5 m (about 16 ft 5 in) high—and otherwise exempts them from the rest of Division B.",
+    "details": "Temporary event structures are regulated under Section 3.17 once they cross specific size, height, or load thresholds. A demountable stage triggers these rules if: its total platform area exceeds 60 m² (about 646 sq ft) with any platform part over 3 m (about 9 ft 10 in) above adjacent ground; its total platform area exceeds 225 m² (about 2,422 sq ft); or any platform, roof, wall, or attached structure reaches 5 m (about 16 ft 5 in) or more above ground. A demountable support structure (such as a lighting or speaker tower) triggers Section 3.17 if it exceeds 3 m (about 9 ft 10 in) in height, carries a superimposed specified load over 115 kg (about 254 lb), or creates a public hazard. Once regulated here, these structures are exempt from other Division B building rules unless Section 3.17 states otherwise. For example, an Ontario festival organizer erecting a 70 m² (about 753 sq ft) stage with a 5.5 m (about 18 ft) roof canopy must comply with Section 3.17.",
+    "commonScenarios": [
+      "A municipality or event promoter installs an outdoor concert stage with truss roofing reaching 6 m (about 19 ft 8 in) above grade.",
+      "A staging contractor erects a 4 m (about 13 ft 1 in) speaker or lighting tower carrying 200 kg (about 441 lb) of equipment."
+    ],
+    "tips": [
+      "Check both platform area and total height—including attached roofs, walls, and truss—to see if Section 3.17 applies.",
+      "Remember that support towers carrying over 115 kg (about 254 lb) or standing over 3 m (about 9 ft 10 in) also require compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.1": {
+    "summary": "A demountable stage must be treated as a floor area when calculating its occupant load under OBC Clause 3.1.17.1.(1)(c).",
+    "details": "Even though a demountable stage is a temporary structure, designers cannot guess how many performers, crew, or guests are allowed on it. This article requires treating the stage itself as a floor area and calculating its occupant load using Clause 3.1.17.1.(1)(c), which bases occupancy on the floor area per person for the intended assembly or stage use. That calculated occupant load directly drives exit planning under Article 3.17.2.2—for example, determining whether a single exit stair is allowed or whether two separated exits are mandatory. An Ontario builder setting up a community festival stage must calculate the official occupant load on the permit drawings before laying out stage stairs and ramps.",
+    "commonScenarios": [
+      "An event designer prepares building permit drawings for a temporary outdoor performance stage in a city park.",
+      "A contractor calculates whether a small community stage stays under the 60-person threshold for a single exit."
+    ],
+    "tips": [
+      "Calculate stage occupant load using Clause 3.1.17.1.(1)(c) based on total platform area before choosing the number of exits.",
+      "Include crew and technical staff areas on the stage when determining platform area for occupant load."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.2": {
+    "summary": "Demountable stage platforms generally need at least two separated exits within 45 m (about 148 ft) travel distance, though small stages under 60 occupants may use one exit and fixed ramps may slope up to 1 in 6.",
+    "details": "Each stage platform counts as a floor area and normally requires access to at least two means of egress, spaced apart by at least half the platform's maximum diagonal dimension. Maximum travel distance to an exit is 45 m (about 148 ft), unless exits are spaced no more than 60 m (about 197 ft) apart around the platform perimeter. One exit is allowed only if total occupant load is under 60 persons AND either the aggregate stage area is under 150 m² (about 1,615 sq ft) or travel distance from any point is under 30 m (about 98 ft). Exit stairs, ramps, and handrails must meet Section 3.4 dimensional and slip-resistance rules unless shown not to be hazardous, with fixed stage ramps allowed up to a 1 in 6 slope. For example, a 12 m by 16 m (about 39 ft by 52 ft) Ontario concert stage with a 20 m (about 65 ft 7 in) diagonal needs two exits at least 10 m (about 32 ft 10 in) apart.",
+    "commonScenarios": [
+      "A staging builder places two exit stairways on opposite sides of a large outdoor festival stage platform.",
+      "A small community stage under 150 m² (about 1,615 sq ft) and under 60 occupants is designed with a single exit stair."
+    ],
+    "tips": [
+      "Space two required stage exits at least half the platform's maximum diagonal distance apart.",
+      "Verify Section 3.4 stair tread, riser, handrail, and slip-resistance details even though fixed stage ramps may slope up to 1 in 6."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.3": {
+    "summary": "Demountable stage platforms more than 1,500 mm (about 4 ft 11 in) above the adjacent surface require guards at least 1,070 mm (about 42 in) high on non-audience edges, with openings under 535 mm (about 21 in).",
+    "details": "Unless shown not to present a hazard, any stage platform edge elevated more than 1,500 mm (about 4 ft 11 in) above the adjacent surface must have a guard at least 1,070 mm (about 42 in) high—except along edges facing the audience, where guards are waived. Stair guards must be at least 920 mm (about 36 in) high vertically above the stair nosing line and at least 1,070 mm (about 42 in) high around landings. All guards must resist Part 4 structural loads and include a top rail plus intermediate rails spaced so a 535 mm (about 21 in) diameter sphere cannot pass through. For example, an Ontario stage built 1,800 mm (about 5 ft 11 in) high needs 1,070 mm (about 42 in) rear and side guards, while the front edge facing the crowd can stay open.",
+    "commonScenarios": [
+      "A crew erects a 1.8 m (about 5 ft 11 in) high concert stage with rear loading wings and side access stairs.",
+      "An inspector checks guard rail spacing and landing guard heights on a temporary municipal event stage."
+    ],
+    "tips": [
+      "Leave only audience-facing stage edges unguarded when deck height exceeds 1,500 mm (about 4 ft 11 in); guard all sides and back edges.",
+      "Check that guard rail gaps prevent a 535 mm (about 21 in) sphere from passing through and meet Part 4 load resistance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.4": {
+    "summary": "A demountable stage must be kept at least 3 m (about 9 ft 10 in) away from other demountable stages or other structures, except on fairgrounds or similar open spaces where closer spacing is shown safe.",
+    "details": "To prevent fire spread and preserve emergency movement around temporary event structures, the Code prohibits erecting, assembling, or installing a demountable stage closer than 3 m (about 9 ft 10 in) to another demountable stage or any other building or structure (excluding its own demountable support structures like lighting towers). An exception applies on fairgrounds or similar open spaces, where closer spacing is permitted if the organizer demonstrates it does not create a public hazard. For instance, an Ontario street-festival contractor placing a temporary stage beside an existing retail building wall must keep a 3 m (about 9 ft 10 in) gap unless operating on an open fairground with documented safety clearance.",
+    "commonScenarios": [
+      "An outdoor festival sets up two adjacent performance stages or places a main stage near a permanent pavilion building.",
+      "A county fair positions closely grouped temporary stages on open fairgrounds after demonstrating public safety."
+    ],
+    "tips": [
+      "Maintain a clear 3 m (about 9 ft 10 in) setback from nearby buildings, tents, and other stages on site plans.",
+      "Remember that attached or paired demountable support structures are excluded from this 3 m (about 9 ft 10 in) separation rule."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.5": {
+    "summary": "All tarpaulins, fabrics, decorative materials, and films attached to demountable stages or support structures must meet CAN/ULC-S109 or NFPA 701 flame-resistance standards.",
+    "details": "Stage backdrops, vinyl roof canopies, speaker scrims, wind walls, and decorative banners can ignite rapidly from stage lighting or electrical faults. This article requires all tarpaulins, decorative materials, fabrics, and films attached to a demountable stage or demountable support structure to conform to CAN/ULC-S109 (\"Standard Method for Flame Tests of Flame-Resistant Fabrics and Films\") or NFPA 701 (\"Standard Method for Fire Tests for Flame Propagation of Textiles and Films\"). For example, an Ontario rental company dressing a truss stage with black fabric skirts and a printed vinyl banner must keep manufacturer flame-test certificates on site for the municipal building or fire inspector.",
+    "commonScenarios": [
+      "An event contractor installs vinyl canopy roofs, mesh wind walls, and fabric stage skirting on an outdoor stage.",
+      "A municipal inspector requests flame-resistance documentation for decorative banners hung on a truss support tower."
+    ],
+    "tips": [
+      "Require CAN/ULC-S109 or NFPA 701 compliance certificates from suppliers for every tarp, scrim, skirt, and banner.",
+      "Keep flame-resistance tags or test reports on site during erection for building and fire inspections."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.6": {
+    "summary": "Clear firefighting access must be provided to all demountable stages.",
+    "details": "Temporary stages often sit inside fenced parks, plazas, or festival grounds crowded with vendor tents, barricades, and seating. This article mandates that access be maintained to demountable stages specifically for firefighting purposes so fire crews and equipment can reach the structure during an emergency. While no fixed width is listed in this article, event builders must coordinate site layouts with the local Ontario fire department so fencing, crowd barriers, and vendor booths do not block emergency access lanes. For example, an Ontario street-festival organizer must leave an unobstructed emergency route through perimeter fencing directly to the stage area.",
+    "commonScenarios": [
+      "A summer concert sets up perimeter fencing, beer tents, and vendor booths around a park stage.",
+      "A municipal fire official reviews a temporary event site plan to confirm fire apparatus and crew reach."
+    ],
+    "tips": [
+      "Include clearly marked emergency access routes to the stage on your site plan before installing fencing or booths.",
+      "Confirm local fire department access preferences early, especially in gated parks or narrow downtown streets."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.7": {
+    "summary": "Stage electrical equipment, fuses, and switches must be inaccessible to the public, ground cables in public areas must be trenched or covered, and proximity to overhead power lines must meet Article 3.1.20.1.",
+    "details": "Temporary event power poses electrocution and tripping hazards in crowded public spaces. This article establishes three rules for demountable stages and support structures: first, all electrical equipment—including fuses, panels, and switches—must be physically inaccessible to the public; second, any cables running along the ground in adjacent public areas must be placed in trenches or protected with cable covers to prevent traffic damage; and third, any stage or tower erected near existing above-ground electrical conductors must obey the clearance rules in Article 3.1.20.1. For instance, an Ontario audio-visual contractor running feeder cables across a festival walkway must lock power distribution boxes behind crew barriers and install heavy-duty cable ramps over all public crossings.",
+    "commonScenarios": [
+      "An outdoor event contractor routes power feeder cables from a generator across a pedestrian pathway to a stage.",
+      "A crew erects a tall truss support tower along a street with overhead municipal distribution power lines."
+    ],
+    "tips": [
+      "Keep electrical panels, fuses, and switches inside locked enclosures or fenced crew-only zones away from spectators.",
+      "Check overhead power line clearances under Article 3.1.20.1 before raising any roof canopy or lighting tower."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.8": {
+    "summary": "Demountable stages and support structures must be engineered under Part 4 (Normal Importance Category) or ANSI E1.21 using a 1-in-10 wind velocity pressure with a 2.5 gust factor, with footings designed per Clause 9.4.4.1.(1)(b).",
+    "details": "Because temporary outdoor stages and truss towers can topple in high winds, their structural members must be designed and erected either to OBC Part 4 (with a Normal Importance Category under Table 4.1.2.1) or to recognized engineering practice such as ANSI E1.21 (\"Entertainment Technology - Temporary Structures Used for Technical Production of Outdoor Entertainment Events\"). Wind design uses the Subsection 1.1.2 reference velocity pressure for a 1-in-10 annual exceedance probability multiplied by a 2.5 gust factor, while footings or ground supports must conform to Clause 9.4.4.1.(1)(b). For example, an Ontario structural engineer stamping a portable festival roof stage uses the local 1-in-10 wind pressure with a 2.5 gust factor and verifies ballast or footing bearing capacity on site.",
+    "commonScenarios": [
+      "A professional engineer prepares stamped structural drawings for an outdoor covered stage or truss tower.",
+      "A staging crew sets stage baseplates and ballast blocks on park turf or asphalt."
+    ],
+    "tips": [
+      "Verify that stamped stage drawings use the local 1-in-10 wind velocity pressure and a 2.5 gust factor.",
+      "Ensure ground bearing, mudsills, and footings meet Clause 9.4.4.1.(1)(b) before loading the stage."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "3.17.2.9": {
+    "summary": "If a demountable stage is intended for limited public occupancy, a barrier-free path of travel conforming to Articles 3.8.1.3 and 3.8.3.4 must serve and extend throughout at least one platform.",
+    "details": "When members of the public—not just performers or crew—are permitted onto a demountable stage (for example, award recipients, guest speakers, or community participants), accessibility rules apply. At least one platform of the stage must have a barrier-free path of travel reaching it and extending throughout that platform in accordance with OBC Articles 3.8.1.3 (barrier-free path width and clearance rules) and 3.8.3.4 (ramp design rules). Note that while Article 3.17.2.2 allows general fixed stage ramps up to a 1 in 6 slope, a barrier-free ramp under Article 3.8.3.4 requires a much gentler accessible slope and landings. For instance, an Ontario graduation or civic ceremony stage must provide a compliant accessible ramp up to the main platform.",
+    "commonScenarios": [
+      "A municipality builds a temporary ceremony or graduation stage where audience members walk onto the platform.",
+      "A public festival sets up an accessible viewing or speaker platform as part of a demountable stage."
+    ],
+    "tips": [
+      "Determine whether any public guests will access the stage; if so, design an accessible ramp under Article 3.8.3.4.",
+      "Do not confuse the 1 in 6 exit ramp allowance with barrier-free ramp slope limits required for public stage access."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

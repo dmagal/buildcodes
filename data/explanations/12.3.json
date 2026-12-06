@@ -1,0 +1,80 @@
+{
+  "12.3.1.1": {
+    "summary": "Section 12.3.1 applies to the energy efficiency of Part 9 residential buildings (or residential parts of buildings) intended for continuous occupancy during the winter months.",
+    "details": "Article 12.3.1.1 defines where the prescriptive residential energy rules in Articles 12.3.1.2 through 12.3.1.6 apply: any residential occupancy within the scope of Part 9 that is meant to be occupied continuously through the winter. This captures typical Ontario houses, semi-detached homes, townhouses, secondary suites, and winterized dwellings, as well as the Part 9 residential portion of a mixed-use building. For example, an Ontario homeowner converting a three-season cottage into a full-time winterized home brings the project under Section 12.3.1, requiring compliant windows, programmable thermostats, hot water pipe insulation, a brushless-motor furnace if forced-air is used, and kitchen/laundry energy hookups.",
+    "commonScenarios": [
+      "Constructing a new year-round Part 9 detached home or adding a legal basement secondary suite in Ontario.",
+      "Winterizing and insulating an existing seasonal cottage for full-time year-round residential living."
+    ],
+    "tips": [
+      "Apply Articles 12.3.1.2 through 12.3.1.6 to every year-round Part 9 dwelling unit, including secondary suites.",
+      "Check whether upgrading a seasonal cottage for winter occupancy triggers full Section 12.3.1 compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.3.1.2": {
+    "summary": "Windows and sliding glass doors in covered Part 9 homes must have their energy rating and heat transfer coefficient (U-factor) determined under CSA A440.2 or NFRC 100 and 200.",
+    "details": "Article 12.3.1.2 ensures window and patio door energy performance claims are backed by recognized North American testing standards. For year-round Part 9 residential buildings, the required energy rating and overall coefficient of heat transfer (U-factor) for windows and sliding glass doors must be determined according to either CSA A440.2, \"Fenestration Energy Performance,\" or both NFRC 100 (for U-factors) and NFRC 200 (for solar heat gain coefficient and visible transmittance). For example, an Ontario builder ordering custom vinyl windows and a sliding glass patio door for a new home obtains certified CSA A440.2 or NFRC 100/200 data sheets from the manufacturer so the building inspector can verify performance on site.",
+    "commonScenarios": [
+      "Ordering new windows and sliding patio doors for a new Part 9 custom home or heated addition in Ontario.",
+      "Providing fenestration energy performance documentation to a municipal inspector during framing or rough-in."
+    ],
+    "tips": [
+      "Leave CSA A440.2 or NFRC performance labels attached to new windows until the building inspector completes inspection.",
+      "Request written U-factor and energy rating certificates from your window supplier before placing your order."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.3.1.3": {
+    "summary": "Each year-round Part 9 dwelling unit—including secondary suites—needs an in-unit programmable thermostat with setback schedules and override, except for small 2 kW systems, single-room controls, solid-fuel heaters, or ground-source heat pumps.",
+    "details": "Except where space heating comes from a solid fuel-burning appliance or a ground source heat pump, every dwelling unit (and each unit in a house with a secondary suite) must have at least one programmable thermostat inside that unit. It must allow at least four time periods per day and two day-types per week, include a manual override, and allow setpoints of 13°C (about 55°F) or lower in heating mode and 29°C (about 84°F) or higher in cooling mode if air-conditioning is provided. Manual thermostats are permitted only if they serve an individual room or space, or control heating or cooling capacity of 2 kW (about 6,824 BTU/h) or less. For example, an Ontario homeowner building a basement secondary suite must give the basement unit its own programmable thermostat rather than sharing the main-floor control.",
+    "commonScenarios": [
+      "Adding a legal basement secondary suite where both the main unit and suite require separate programmable thermostats.",
+      "Installing a manual thermostat for a single-room electric baseboard heater rated at 2 kW (about 6,824 BTU/h) or less."
+    ],
+    "tips": [
+      "Install an independent programmable thermostat inside every secondary suite rather than relying on a single whole-house thermostat.",
+      "Check thermostat specs to confirm 4 daily periods, 2 day-types, manual override, and 13°C–29°C (about 55°F–84°F) setpoint range."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.3.1.4": {
+    "summary": "Vertical pipes on hot water storage tanks need heat traps unless built in or recirculating, plus RSI 0.62 (about R-3.5) insulation on the inlet trap section and first 2.5 m (about 8 ft 2 in) of outlet pipe.",
+    "details": "To prevent warm water from rising and wasting energy when taps are off, hot water pipes connected vertically to a storage tank must have heat traps on both inlet and outlet lines as close to the tank as practical, unless the tank has an integral heat trap or serves a recirculating system. On non-recirculating systems, you must insulate the first 2.5 m (about 8 ft 2 in) of the hot water outlet piping and the cold inlet pipe between the heat trap and the tank to at least RSI 0.62 (about R-3.5). For example, an Ontario plumber installing a storage water heater in a new house wraps the inlet pipe below the heat trap and the first 2.5 m (about 8 ft 2 in) of hot supply pipe with R-3.5 or higher foam pipe insulation.",
+    "commonScenarios": [
+      "Installing a gas or electric hot water storage tank in a new Ontario home without a recirculation loop.",
+      "Replacing a storage water heater and insulating the first 2.5 m (about 8 ft 2 in) of hot outlet piping."
+    ],
+    "tips": [
+      "Check the water heater manual to confirm whether heat traps are built in before installing external pipe-loop traps.",
+      "Use foam pipe insulation clearly rated at least RSI 0.62 (about R-3.5) on both the inlet stub and first 2.5 m (about 8 ft 2 in) of outlet pipe."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.3.1.5": {
+    "summary": "Any furnace serving an individual dwelling unit in a covered Part 9 house must be equipped with a brushless direct current motor.",
+    "details": "Article 12.3.1.5 requires a forced-air furnace serving an individual dwelling unit in a year-round Part 9 house to use a brushless direct current (BLDC / ECM) blower motor. Compared with older conventional blower motors, brushless DC motors use substantially less electricity during heating, cooling, and continuous air circulation, lowering household energy bills. For example, when an Ontario builder or homeowner installs a new forced-air gas furnace for a detached house—or a separate furnace dedicated to a basement secondary suite—they must verify from the manufacturer's specification sheet that the unit includes a brushless DC motor before installation.",
+    "commonScenarios": [
+      "Selecting a high-efficiency forced-air furnace for a new detached house, semi-detached home, or townhouse in Ontario.",
+      "Installing a dedicated furnace for a newly built secondary suite inside an existing Part 9 house."
+    ],
+    "tips": [
+      "Confirm the furnace specification sheet explicitly lists a brushless DC (ECM) motor before purchasing or installing.",
+      "Keep the furnace cut sheet on site so the municipal inspector can verify compliance during mechanical inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.3.1.6": {
+    "summary": "Every kitchen and laundry space in a covered Part 9 home must be supplied with an electrical outlet, a natural gas line, or a propane line for cooking appliances and clothes dryers.",
+    "details": "Article 12.3.1.6 requires every kitchen and every laundry space in a year-round Part 9 dwelling to be equipped with an energy supply connection—either an electrical outlet, a natural gas line, or a propane line—to power cooking appliances and clothes dryers. This ensures essential living spaces are properly roughed in for standard household appliances during construction rather than relying on improvised wiring or unpermitted fuel lines later. For example, an Ontario contractor framing a new home or a basement secondary suite must include a proper receptacle or gas piping in both the kitchen area and the laundry closet during rough-in.",
+    "commonScenarios": [
+      "Roughing in electrical outlets or gas lines for a stove and clothes dryer in a new Ontario home.",
+      "Adding a kitchen and laundry space when building a legal basement secondary suite."
+    ],
+    "tips": [
+      "Show dedicated range and dryer outlets or gas lines clearly on electrical and mechanical permit plans.",
+      "Confirm planned appliance fuel types (electric, natural gas, or propane) before rough-in so the right hookup is installed."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

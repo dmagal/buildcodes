@@ -1,0 +1,132 @@
+{
+  "8.2.1.1": {
+    "summary": "Subsection 8.2.1. establishes the scope for general design standards that govern all sewage systems designed under Part 8.",
+    "details": "Article 8.2.1.1. states simply that Subsection 8.2.1. applies to the design of sewage systems. In practice, this subsection sets the foundational engineering inputs required before sizing any tank or leaching bed: site and soil evaluation (8.2.1.2.), daily sewage design flows (8.2.1.3.), and minimum clearance setbacks (8.2.1.4. through 8.2.1.6.). For example, an Ontario designer laying out a new cottage septic system must complete all applicable Subsection 8.2.1. steps before selecting specific tank capacities under Subsection 8.2.2. or leaching bed dimensions under later sections.",
+    "commonScenarios": [
+      "Preparing a sewage system permit design package for a new rural home or cottage.",
+      "Redesigning a replacement septic system after a bedroom addition increases daily sewage flow."
+    ],
+    "tips": [
+      "Follow Subsection 8.2.1. in sequence: evaluate the site first, calculate design flow, then verify all setbacks.",
+      "Confirm your designer holds a valid Ontario BCIN qualification for Part 8 sewage systems."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.1.2": {
+    "summary": "Every new or replacement sewage system requires a site evaluation, with soil percolation time determined either by at least three field percolation tests or approved soil classification.",
+    "details": "Before designing a new or replacement sewage system, Article 8.2.1.2. requires a full site evaluation. Soil percolation time (how fast water drains through the soil) must be determined either by running field percolation tests or by classifying the soil using the Unified Soil Classification System in MMAH Supplementary Standard SB-6 or the USDA Soil Survey Manual (Chapter 3) Soil Texture Classification. When field percolation tests are used, at least 3 suitably spaced test locations across the proposed leaching bed area are mandatory, and the designer must use the highest percolation time—meaning the slowest-draining result—to size the bed safely. For instance, if three test holes on a Muskoka lot yield percolation times of 8, 12, and 18 minutes, the design must use 18 minutes.",
+    "commonScenarios": [
+      "Testing soil across a proposed leaching bed footprint before applying for a rural building permit.",
+      "Evaluating an existing lot to locate a replacement septic bed when the original bed fails."
+    ],
+    "tips": [
+      "Space the minimum 3 test locations across the actual leaching bed area, not in one corner of the lot.",
+      "Always design using the highest (slowest) percolation time recorded among the test holes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.1.3": {
+    "summary": "Daily sewage design flows must meet minimum Code values from Table 8.2.1.3.-A for residences or Table 8.2.1.3.-B for other buildings, summed for mixed uses.",
+    "details": "Article 8.2.1.3. sets the minimum total daily design sanitary sewage flow used to size tanks and leaching beds. Residential occupancies follow Table 8.2.1.3.-A, which lists minimum daily volumes such as 1,100 L (about 242 Imp gal / 291 US gal) for a 2-bedroom dwelling or per person in apartments/condos, 1,600 L (about 352 Imp gal / 423 US gal) for a 3-bedroom dwelling, 2,000 L (about 440 Imp gal / 528 US gal) for 4 bedrooms, 2,500 L (about 550 Imp gal / 660 US gal) for 5 bedrooms, and an additional 2,500 L (about 550 Imp gal / 660 US gal) per machine for hotel/motel self-service laundry (check the official OBC table for other residential rows). Other occupancies follow Table 8.2.1.3.-B (for example, 1,230 L—about 271 Imp gal / 325 US gal—per water closet in stores, plus categories like assembly halls, churches, theatres, and warehouses). Multi-establishment buildings must sum each use, and unlisted occupancies may use the highest metered flow from at least 3 similar establishments.",
+    "commonScenarios": [
+      "Sizing a septic system for a 3-bedroom home at 1,600 L/day (about 352 Imp gal / 423 US gal) or 4 bedrooms at 2,000 L/day (440 Imp gal / 528 US gal).",
+      "Calculating combined daily flow for a rural property containing both a retail store and an apartment."
+    ],
+    "tips": [
+      "Verify the full official Table 8.2.1.3.-A and -B values—including fixture unit or floor area add-ons—before finalizing tank sizing.",
+      "Count finished rooms that could serve as bedrooms, as inspectors often assess design flow by potential bedroom count."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.1.4": {
+    "summary": "Sewage components and buildings must maintain minimum clearances in Articles 8.2.1.5. or 8.2.1.6., with larger water-source setbacks when percolation time is under 10 minutes.",
+    "details": "Article 8.2.1.4. establishes the general clearance framework protecting wells, surface water, buildings, and property lines. Unless shown to be unnecessary, when soil percolation time is 10 minutes or greater, all sewage system components must meet the minimum distances in Article 8.2.1.5. or 8.2.1.6. When percolation time is less than 10 minutes—indicating very fast-draining sand or gravel where sewage travels quickly with less natural filtration—clearances to wells, lakes, ponds, reservoirs, rivers, springs, and streams must be increased to compensate. Conversely, no new building may be built closer to any existing sewage system component than those same clearances, and multiple sewage systems on one lot cannot overlap in any part. For example, an Ontario homeowner adding a deck or garage cannot build within the required setback from the septic tank or tile bed.",
+    "commonScenarios": [
+      "Checking whether a proposed home addition, detached garage, or deck encroaches on an existing septic system setback.",
+      "Increasing well and lake setbacks on a sandy cottage lot with a percolation time under 10 minutes."
+    ],
+    "tips": [
+      "Locate and stake all septic tank and leaching bed boundaries before designing any home addition or accessory building.",
+      "Expect extra separation to wells and shorelines on fast-draining sandy soils with percolation times below 10 minutes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.1.5": {
+    "summary": "Class 1, 2, and 3 sewage systems must meet the minimum horizontal clearance distances specified in Table 8.2.1.5. from wells, water bodies, and property lines.",
+    "details": "Article 8.2.1.5. requires Class 1 (privies and self-contained toilets), Class 2 (greywater systems), and Class 3 (cesspools) sewage systems to stay at least the minimum horizontal distances set out in Table 8.2.1.5., subject to the percolation-time rules in Sentences 8.2.1.4.(1) and (2). Table 8.2.1.5. separates clearances across four critical boundaries: a well with a watertight casing to a depth of at least 6 m (about 20 ft); a potable spring or any well without a 6 m (about 20 ft) watertight casing; surface waters (lake, river, pond, stream, reservoir, or non-potable spring); and the property line. For example, an Ontario cottage owner installing an earth pit privy, privy vault, or greywater pit must check the official Table 8.2.1.5. values—and verify their well's casing depth—before choosing a site.",
+    "commonScenarios": [
+      "Siting an earth pit privy or privy vault on a small waterfront cottage lot.",
+      "Locating a Class 2 greywater pit away from a shallow dug well and neighbouring property lines."
+    ],
+    "tips": [
+      "Confirm whether nearby wells have a watertight casing at least 6 m (about 20 ft) deep, as shallower wells require greater setbacks.",
+      "Consult the official published OBC Table 8.2.1.5. for exact numeric distances for each Class 1, 2, or 3 system type."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.1.6": {
+    "summary": "Class 4 treatment units, distribution pipes/leaching chambers, and Class 5 holding tanks must maintain the minimum horizontal clearances in Tables 8.2.1.6.-A, -B, and -C.",
+    "details": "Article 8.2.1.6. splits setback rules for Class 4 and Class 5 systems into three tables, all subject to Sentence 8.2.1.4.(1) and (2) percolation rules. Treatment units (Table 8.2.1.6.-A) and holding tanks (Table 8.2.1.6.-C) both require a minimum horizontal clearance of 1.5 m (about 5 ft) from any structure, along with minimum clearances to wells (distinguishing wells with a watertight casing at least 6 m—about 20 ft—deep from other wells), springs, and property lines (and lakes, ponds, reservoirs, rivers, and streams for treatment units). Distribution pipe centrelines and leaching chambers (Table 8.2.1.6.-B) also have required clearances to structures, wells, surface waters, and property lines, which must be increased where Sentence 8.7.4.2.(11) applies. Consult the official OBC tables for all remaining numeric distances.",
+    "commonScenarios": [
+      "Measuring the 1.5 m (about 5 ft) minimum clearance between a house foundation and a new septic or holding tank.",
+      "Laying out leaching bed distribution piping relative to a drilled well, shoreline, and side lot line."
+    ],
+    "tips": [
+      "Keep septic tanks and holding tanks at least 1.5 m (about 5 ft) from house foundations, garages, and decks.",
+      "Verify Table 8.2.1.6.-A, -B, and -C exact distances in the official Code, plus Sentence 8.7.4.2.(11) for sloped or raised beds."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.2.1": {
+    "summary": "Subsection 8.2.2. applies to every tank used in a Part 8 sewage system to collect, treat, hold, or store sanitary sewage.",
+    "details": "Article 8.2.2.1. defines the scope of Subsection 8.2.2., ensuring that structural, manufacturing, sizing, access, and installation standards apply across all sewage-retaining tanks—whether used for primary treatment, anaerobic digestion, dosing/pumping, or holding hauled sewage. By capturing every tank that collects, treats, holds, or stores sanitary sewage, the Code prevents leaks, structural collapse under soil loads, and groundwater infiltration. For example, an Ontario builder installing a prefabricated concrete septic tank for a rural house or a large holding tank for a small commercial lot must follow the applicable provisions of Subsection 8.2.2.",
+    "commonScenarios": [
+      "Selecting a prefabricated concrete or polyethylene septic tank for a new Class 4 system.",
+      "Installing a sewage holding tank (Class 5) or pump/dosing chamber as part of a Part 8 design."
+    ],
+    "tips": [
+      "Confirm that every tank in your design—treatment, holding, or pump tank—meets Subsection 8.2.2. requirements.",
+      "Request the manufacturer's certification paperwork before the tank is delivered to the job site."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.2.2": {
+    "summary": "Sewage tanks must conform to CSA B66, provide proper pumping and servicing access, respect maximum burial depths, and be anchored against groundwater uplift or flooding.",
+    "details": "Article 8.2.2.2. sets core construction and installation rules for sewage tanks. Every Class 4 treatment tank, Class 5 holding tank, and tank for other classes (except integral tanks in prefabricated Class 1 units) must conform to CSA B66 for design, materials, and manufacturing. Access openings must allow pumping of every compartment and servicing of inlets and outlets that cannot be reached by removing the tank top. Installers must never bury a tank deeper than its rated maximum soil or leaching bed fill cover, and must securely anchor tanks in flood-prone areas or high water tables where hydrostatic pressure could float or shift the tank. For example, a cottage tank installed near a high lake water table needs engineered anchoring straps or deadmen.",
+    "commonScenarios": [
+      "Installing a septic tank in a high water table near a lake or wetland where buoyancy is a risk.",
+      "Checking soil cover depth over a tank buried beneath a raised leaching bed or sloped driveway."
+    ],
+    "tips": [
+      "Verify CSA B66 certification markings on the tank and never exceed the manufacturer's maximum burial depth.",
+      "Anchor tanks securely in high-water-table or flood-zone sites, especially when pumped empty for servicing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.2.3": {
+    "summary": "Septic tanks require at least 3,600 L (792 Imp gal / 951 US gal) working capacity (2x residential or 3x non-residential flow), two compartments, minimum depths, and accessible openings.",
+    "details": "Article 8.2.2.3. sets detailed sizing and geometry rules for septic tanks. Minimum working capacity is the greater of 3,600 L (about 792 Imp gal / 951 US gal) and twice the daily design flow for residential occupancies (or three times for non-residential). Tanks must have at least two compartments: the first at least 1.3 times daily flow (minimum 2,400 L, about 528 Imp gal / 634 US gal) and each subsequent compartment at least 50% of the first. If multiple tanks are connected in series, the first tank must be at least 3,600 L (about 792 Imp gal / 951 US gal), connected via continuous piping at a minimum 2% slope (about 1/4 in per ft) with flexible watertight seals. Internal partitions must extend at least 150 mm (about 6 in) above outlet liquid level with air-flow openings totalling at least 3x the inlet pipe area, and liquid transfer via a CSA B66 device or partition openings at 40% liquid depth (3x to 5x inlet area). Liquid depth must be at least 1,000 mm (about 39.4 in / 3.3 ft), or 900 mm (about 35.4 in / 3 ft) in rock or high groundwater. Access openings must sit within 300 mm (about 12 in) of ground surface, using CSA B66 risers if buried deeper.",
+    "commonScenarios": [
+      "Sizing a septic tank for a 4-bedroom home (2,000 L/day requires at least a 4,000 L—about 880 Imp gal / 1,057 US gal—tank).",
+      "Adding CSA B66 watertight risers so deeply buried tank lids sit within 300 mm (about 12 in) of finished grade."
+    ],
+    "tips": [
+      "Calculate both the 3,600 L (about 792 Imp gal / 951 US gal) floor and the 2x residential / 3x commercial multiplier, then use the larger volume.",
+      "Install CSA B66 risers whenever the tank top is deeper than 300 mm (about 12 in) so future pump-outs don't require excavation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.2.2.4": {
+    "summary": "Class 5 holding tanks must have at least 9,000 L (1,980 Imp gal / 2,378 US gal) working capacity and allow complete removal of settled solids.",
+    "details": "Article 8.2.2.4. governs holding tanks used to store hauled sewage before pump-out. Every holding tank must be built so that settled solid matter can be completely removed using suitable pumping equipment, and must provide a minimum working capacity of 9,000 L (about 1,980 Imp gal / 2,378 US gal). Builders may connect two or more tanks together to reach the 9,000 L (about 1,980 Imp gal / 2,378 US gal) minimum, provided sewage can flow freely between them. However, Sentence (4) excludes any tank volume that cannot be completely drained because of how the connecting pipes are arranged. For example, connecting two 4,500 L (about 990 Imp gal / 1,189 US gal) tanks with a high crossover pipe leaves trapped dead volume below the pipe that does not count toward the required working capacity.",
+    "commonScenarios": [
+      "Installing a 9,000 L (about 1,980 Imp gal / 2,378 US gal) holding tank on a small rocky lot unsuitable for a leaching bed.",
+      "Connecting two smaller tanks in tandem when site access prevents delivering a single large tank."
+    ],
+    "tips": [
+      "Connect multi-tank holding systems at the bottom or provide separate pump-out access so every tank drains completely.",
+      "Verify that access hatches allow vacuum trucks to reach and remove heavy bottom sludge without dead zones."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

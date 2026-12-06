@@ -1,0 +1,191 @@
+{
+  "11.4.1.1": {
+    "summary": "A renovation or alteration cannot leave an existing building less safe or structurally weaker than before. If proposed work lowers its performance level, you must add compensating upgrades.",
+    "details": "In plain terms, Part 11 lets you renovate older Ontario buildings without bringing the entire structure up to brand-new code standards, provided you do not reduce the building's overall performance level. How performance reductions are identified is set out in Subsection 11.4.2, and any required compensating construction is governed by Subsection 11.4.3. Note that farm buildings with permit applications submitted before January 1, 2025 have a special transition rule allowing evaluation under prior applicable requirements. For example, an Ontario homeowner converting an older house into a duplex does not automatically have to rebuild every exterior wall, as long as any reduced safety or structural performance is offset with targeted compensating upgrades.",
+    "commonScenarios": [
+      "Renovating an older commercial storefront while keeping existing structural framing and exits.",
+      "Adding a second residential unit inside an existing single-family home.",
+      "Applying for a permit to alter a farm building prior to January 1, 2025."
+    ],
+    "tips": [
+      "Screen your renovation against Subsection 11.4.2 early to spot any performance level reductions.",
+      "Budget for Subsection 11.4.3 compensating upgrades before finalizing your permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.2.1": {
+    "summary": "A renovation reduces structural performance if it changes the building's major occupancy, increases occupant load by more than 15%, or raises floor live loads within the same occupancy.",
+    "details": "Existing floors, beams, and foundations are judged against the loads they originally carried. Under Article 11.4.2.1, structural performance is considered reduced in all or part of an existing building whenever proposed work changes the major occupancy to a different one, pushes the occupant load up by more than 15%, or increases live loads through a change in use even within the same major occupancy. For example, if an Ontario builder turns a lightly loaded retail shop into a densely packed fitness studio or storage warehouse within a commercial plaza, the heavier live load or >15% occupant jump triggers a structural performance review.",
+    "commonScenarios": [
+      "Converting a quiet office space into a crowded assembly room with over 15% more occupants.",
+      "Changing a retail unit's use to heavy storage, increasing floor live loads.",
+      "Reconfiguring an old house into a different major occupancy such as a small clinic."
+    ],
+    "tips": [
+      "Have a structural engineer verify existing floor joist and beam capacity before changing uses.",
+      "Calculate both old and proposed occupant loads to check whether you cross the 15% threshold."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.2.2": {
+    "summary": "Increasing a building's occupant load by more than 15% reduces its performance level. Even a 15% or smaller increase triggers a reduction if it exceeds fire alarm or exit capacity thresholds by more than 15%.",
+    "details": "Adding more people to an existing building strains exits, washrooms, and warning systems. Aside from the sewage rules in Sentences 11.4.2.5.(2) and (3), performance level drops whenever proposed work increases occupant load by more than 15%. Even if your increase is 15% or less, performance level is still reduced if the new total occupant load exceeds the Sentence 3.2.4.1.(2) fire alarm threshold by more than 15%, or exceeds existing exit capacity under Article 3.4.3.2 by more than 15%. For instance, expanding a busy Ontario restaurant patio or dining area by just 12% still reduces performance if total capacity ends up over 15% past what existing exit doors or fire alarm rules allow.",
+    "commonScenarios": [
+      "Expanding an existing restaurant or café seating area by more than 15%.",
+      "Adding extra workstations in an office near the fire alarm occupant load threshold.",
+      "Renovating a community hall where even a small crowd increase overloads existing exit width."
+    ],
+    "tips": [
+      "Check both the percentage increase and the building's existing exit and fire alarm thresholds.",
+      "Confirm whether Sentence 11.4.2.5.(2) or (3) sewage triggers also apply to your project."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.2.3": {
+    "summary": "Changing a building's major occupancy reduces its performance level when moving to a higher hazard index, splitting a residential suite into multiple suites, converting to a retirement home or gaming premises, or exceeding construction and height limits.",
+    "details": "Article 11.4.2.3 lists specific occupancy changes that lower an existing building's performance level unless covered by Sentence 11.4.2.5.(4). Triggers include moving to a major occupancy with a higher hazard index, dividing one Group C residential suite into multiple suites, converting Group A Division 2 or 4 space into gaming premises, changing a farm building to a non-Group G occupancy or Group G Division 1, converting to a post-disaster building or retirement home, or changing use when prior occupancy is unknown. Performance is also reduced if early warning requirements increase, required fire separations under Tables 2.2.1.4, 3.1.3.1, and 11.4.3.4.-B are missing, combustible construction is used where noncombustible construction (or Articles 3.2.2.51 or 3.2.2.60) would apply to a new building, or a building over 3 storeys changes to Group C without meeting Subclause 3.2.2.50.(1)(a)(ii) and Sentence 3.3.4.4.(8). For example, an Ontario homeowner splitting a single-family house into a legal duplex triggers a deemed change of major occupancy.",
+    "commonScenarios": [
+      "Converting a single-family house into a duplex or triplex (multiple Group C suites).",
+      "Turning a heritage commercial building into a retirement home or boutique hotel.",
+      "Converting an upper floor above 3 storeys from offices into residential apartments."
+    ],
+    "tips": [
+      "Verify the building's legally established prior occupancy before starting any change-of-use application.",
+      "Check fire separation ratings between mixed occupancies early, as missing separations trigger upgrades."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.2.4": {
+    "summary": "Extending, materially altering, or repairing an existing building reduces its performance level if the work adversely affects the existing plumbing system.",
+    "details": "When you renovate or add onto a building, existing supply piping, drains, stacks, and vents cannot simply be overloaded or compromised. Under Article 11.4.2.4, performance level is reduced whenever an extension, material alteration, or repair adversely affects plumbing in the existing building. For example, if an Ontario homeowner finishes a basement and ties a new bathroom and laundry room into an undersized old building drain, the extra fixture load harms existing drainage performance and triggers plumbing upgrades under Subsection 11.4.3.",
+    "commonScenarios": [
+      "Adding new basement or second-floor bathrooms tied into existing drain stacks.",
+      "Removing or relocating plumbing vents during an interior kitchen wall removal.",
+      "Building a rear addition that alters existing building drain slopes or cleanout access."
+    ],
+    "tips": [
+      "Have a licensed plumber assess existing drain and vent capacity before adding fixtures.",
+      "Document existing pipe sizes on permit drawings to show whether plumbing is adversely affected."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.2.5": {
+    "summary": "Renovations reduce performance level if they adversely affect a sewage system, exceed sewage component capacity, or—for dwelling units—add bedrooms, add plumbing fixtures, or exceed 15% of finished area.",
+    "details": "On rural and cottage properties served by private septic systems, sewage capacity is a major renovation gatekeeper. Performance level drops if an extension, alteration, or repair adversely affects a sewage system, if an occupant load increase pushes daily design sanitary sewage flow (per Article 8.2.1.3) past any system component's capacity, or if a major occupancy change exceeds component capacity or introduces sewage prohibited by Article 8.1.3.1. For an existing dwelling unit specifically, performance level is reduced whenever proposed work increases the number of bedrooms, exceeds 15% of the unit's finished area, or adds new plumbing fixtures. For example, an Ontario cottager adding one bedroom and a half-bath to a 3-bedroom septic-served cottage triggers a sewage performance review.",
+    "commonScenarios": [
+      "Adding a bedroom or finishing an attic suite on a rural septic-served home.",
+      "Building a home addition larger than 15% of the existing finished floor area.",
+      "Converting a residential building into a commercial café served by an older septic tank."
+    ],
+    "tips": [
+      "Locate your existing septic permit and tank/leaching bed sizing records before designing an addition.",
+      "Measure existing finished area carefully to see if your renovation stays within 15%."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.2.6": {
+    "summary": "Extending an existing wood-frame or other combustible building vertically so that the finished building exceeds four storeys in building height reduces its performance level.",
+    "details": "Adding storeys on top of an existing combustible building increases fire spread and firefighting challenges. Under Article 11.4.2.6, the performance level of an existing building of combustible construction is reduced whenever one or more new storeys are added such that the extended building will be more than 4 storeys in building height. For example, if an Ontario builder adds a fifth storey onto an existing 4-storey wood-framed apartment or mixed-use building, that vertical extension automatically reduces performance level and triggers mandatory sprinklering under Article 11.4.3.7.",
+    "commonScenarios": [
+      "Adding a fifth-floor penthouse onto an existing 4-storey wood-frame residential building.",
+      "Extending a 3-storey combustible commercial building by two new storeys."
+    ],
+    "tips": [
+      "Verify existing construction type and exact building height in storeys before planning rooftop additions.",
+      "Factor full building sprinklering costs into any combustible extension exceeding 4 storeys."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.1": {
+    "summary": "When a renovation reduces performance level under Subsection 11.4.2, you must build compensating upgrades covering affected building systems, exits, and fire separations around the altered area.",
+    "details": "Article 11.4.3.1 sets the ground rules for compensating construction whenever Subsection 11.4.2 identifies a performance reduction. Generally, the required compensating work applies to the specific part of the building being altered and must include properly rated fire separations isolating the altered zone from floor areas immediately above, below, and adjacent, as well as exit and access-to-exit upgrades wherever the alteration harms the exit system. In addition, compensating construction extends to any existing building systems—such as plumbing, HVAC, or fire alarms—that are adversely affected by the work. For example, an Ontario landlord renovating one floor of an older building must fire-separate that floor from the storeys above and below and fix any impacted exit routes.",
+    "commonScenarios": [
+      "Renovating a single commercial suite inside a multi-tenant older building.",
+      "Altering an upper-floor layout in a way that lengthens travel paths to an existing stairwell."
+    ],
+    "tips": [
+      "Draw clear fire separation boundaries around the altered area on your building permit plans.",
+      "Check whether existing exits and building systems outside the altered suite are affected."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.2": {
+    "summary": "If a renovation reduces structural performance under Sentence 11.4.2.1.(1), you must either reinforce the structure to carry the new loads or restrict floor loading and post warning signs.",
+    "details": "When an occupancy change, a greater than 15% occupant load jump, or a heavier live load reduces structural performance, Article 11.4.3.2 gives owners two clear compliance paths. You must either carry out remedial structural measures—such as sistering joists, adding steel beams, or strengthening footings—to support the proposed loads, or restrict the affected floor area to the loading it can safely support and post visible signs stating those load limits. For example, an Ontario warehouse owner changing part of a mezzanine to archive file storage can either reinforce the mezzanine framing or post engineered floor load limit signs restricting storage density.",
+    "commonScenarios": [
+      "Reinforcing timber floor joists to support a new gym or restaurant occupancy.",
+      "Posting engineered floor load restriction signs in an existing storage mezzanine."
+    ],
+    "tips": [
+      "Consult a structural engineer to compare the cost of reinforcement versus posted load limits.",
+      "Make sure posted load restriction signs remain permanent and clearly visible to occupants."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.3": {
+    "summary": "Increasing occupant load beyond Article 11.4.2.2 limits requires upgrading early warning and evacuation systems per Table 11.4.3.3, plus plumbing and ventilation compliance—with small Group C smoke alarm exceptions.",
+    "details": "When occupant load increases reduce performance level under Sentences 11.4.2.2.(1), (2), or (3), the building must be evaluated and its early warning and evacuation systems upgraded to meet Table 11.4.3.3. For Group C residential buildings, Sentence (2) provides a practical exemption from Table 11.4.3.3 where total occupant load stays at 14 persons or fewer in a boarding, lodging, or rooming house (requiring interconnected corridor smoke alarms near stairways if load is between 10 and 15 persons) or 16 persons or fewer in a building of residential dwelling units (requiring interconnected corridor smoke alarms near stairways if load is between 10 and 17 persons). Where Sentence 11.4.2.2.(1) applies (over 15% increase), additional work must satisfy Sentences 2.4.2.1.(1) and 6.3.1.1.(2), Subsection 3.7.4 (washroom facilities), and Article 9.31.1.1. For example, an Ontario rooming house expanding to 12 residents avoids a full commercial fire alarm panel if interconnected corridor smoke alarms are installed near stairs.",
+    "commonScenarios": [
+      "Adding occupants to a small Ontario rooming house, bringing total occupancy to 12 residents.",
+      "Expanding a restaurant by over 15%, requiring extra washrooms under Subsection 3.7.4 and alarm upgrades."
+    ],
+    "tips": [
+      "Count total Group C occupants carefully to see if interconnected smoke alarms satisfy the rule.",
+      "Review Table 11.4.3.3 and washroom fixture counts early when increasing commercial seating."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.4": {
+    "summary": "Changing major occupancy requires upgrading construction index to match the new hazard index, meeting listed code provisions, upgrading fire separations and alarms, and adding sprinklers for specific changes like retirement homes.",
+    "details": "Article 11.4.3.4 details the compensating construction triggered by Article 11.4.2.3 occupancy changes. Under Sentence (1), Clauses 11.4.2.3.(1)(a)–(e) and (g) require upgrades per Table 11.4.3.4.-A until the building's construction index at least equals the new occupancy's hazard index. All major occupancy changes must satisfy the listed code sections in Sentence (2) (including washrooms, high-rise, energy, electrical, and ventilation rules as applicable). Early warning systems follow Table 11.4.3.3, while missing fire separations must meet Article 3.1.3.1 and Table 11.4.3.4.-B. Sprinklering satisfies noncombustible construction triggers under 11.4.2.3.(5), and sprinklering the changed storey is required for Group C changes over 3 storeys under 11.4.2.3.(6). Converting to a retirement home requires sprinklers, a voice communication system per Article 3.2.4.22, and self-closing suite and sleeping room doors (except exterior doors), while Group B Division 2 or 3 changes trigger Sentence 6.2.1.1.(1) HVAC or filtration rules. For example, an Ontario church converted into a multi-unit apartment building must upgrade its construction index, fire separations, and suite services.",
+    "commonScenarios": [
+      "Converting a commercial building into a retirement home requiring sprinklers, voice communication, and door closers.",
+      "Changing an upper storey of a 4-storey building into apartments, requiring sprinklers on that storey.",
+      "Dividing a house into a duplex and upgrading fire separations under Table 11.4.3.4.-B."
+    ],
+    "tips": [
+      "Compare the existing construction index against the proposed occupancy's hazard index using Table 11.4.3.4.-A.",
+      "Check whether sprinklers can satisfy noncombustible construction triggers before ruling out a wood-frame building."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.5": {
+    "summary": "When a renovation, addition, or repair adversely affects existing plumbing under Sentence 11.4.2.4.(1), the affected plumbing must be upgraded to meet Part 7 of the Code.",
+    "details": "You do not always have to rip out intact, unaffected plumbing in other wings of an older building, but any existing plumbing harmed by your work must be brought up to standard. Under Article 11.4.3.5, wherever performance level is reduced under Sentence 11.4.2.4.(1), the adversely affected existing plumbing must be upgraded in conformance with Part 7 of the Ontario Building Code. For example, if an Ontario builder adds a second-floor bathroom in an older home and the existing cast-iron stack cannot handle the added drainage load or venting requirements, that affected stack and drain run must be upgraded to meet current Part 7 sizing and venting rules.",
+    "commonScenarios": [
+      "Upsizing an undersized existing building drain after adding new bathroom fixtures.",
+      "Replacing compromised or unvented existing trap arms uncovered during a kitchen remodel."
+    ],
+    "tips": [
+      "Have your plumber map fixture units on the affected stack to confirm Part 7 compliance.",
+      "Isolate unaltered plumbing branches if they are completely unaffected by the renovation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.6": {
+    "summary": "Where a renovation, occupant load jump, or occupancy change adversely affects or overloads a sewage system under Article 11.4.2.5, that sewage system must be upgraded to meet Part 8.",
+    "details": "Article 11.4.3.6 requires full Part 8 compliance for any sewage system compromised by proposed work. Whenever performance level is reduced under Article 11.4.2.5—whether through physical construction impacts, higher occupant load, increased daily design sanitary sewage flow, or a change in the amount or type of sanitary sewage—the adversely affected sewage system must be upgraded to conform with Part 8 of the Code. For example, an Ontario homeowner expanding a septic-served bungalow with a new master bedroom suite and extra bathroom will need a Part 8 septic assessment and likely a larger tank or leaching bed if existing capacity falls short.",
+    "commonScenarios": [
+      "Upgrading an undersized septic tank and leaching bed when adding bedrooms to a rural home.",
+      "Installing grease interceptors and upgrading septic capacity when converting an office to a restaurant."
+    ],
+    "tips": [
+      "Engage a licensed Part 8 sewage system designer early if adding bedrooms, fixtures, or >15% floor area.",
+      "Confirm local conservation authority or municipal health unit septic review timelines before starting construction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.4.3.7": {
+    "summary": "If an existing combustible building is extended vertically to more than four storeys under Article 11.4.2.6, the entire building must be sprinklered.",
+    "details": "The compensating measure for pushing an existing wood-frame or combustible building above four storeys is straightforward and strict. Under Article 11.4.3.7, wherever performance level is reduced under Article 11.4.2.6 by adding storeys so the building exceeds 4 storeys in building height, the building must be sprinklered. For example, if an Ontario developer adds a fifth storey onto an existing unsprinklered 4-storey wood-frame apartment building, installing a complete sprinkler system throughout the building is mandatory to offset the added height risk.",
+    "commonScenarios": [
+      "Retrofitting an entire 4-storey wood-frame apartment building with sprinklers when adding a fifth floor.",
+      "Including full sprinkler design in a rooftop vertical addition on a combustible commercial building."
+    ],
+    "tips": [
+      "Verify water main pressure and service capacity early—full sprinklering often requires a larger water service.",
+      "Compare the cost of retrofitting sprinklers across existing storeys against limiting the building to 4 storeys."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

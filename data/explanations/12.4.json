@@ -1,0 +1,15 @@
+{
+  "12.4.1.1": {
+    "summary": "All buildings must conform to the water efficiency requirements set out in Subsection 7.6.4 of the Ontario Building Code.",
+    "details": "Article 12.4.1.1 incorporates the plumbing water-efficiency standards from Part 7 (Subsection 7.6.4) into Part 12 and applies them to all buildings. Subsection 7.6.4 establishes maximum water flow rates and flush volumes for plumbing fixtures and fittings—such as water closets (toilets), urinals, faucets, and showerheads—to reduce potable water consumption and wastewater demand across Ontario. For example, whether an Ontario homeowner is building a new house or replacing fixtures during a bathroom renovation, or a contractor is fitting out washrooms in a commercial plaza, every installed toilet, faucet, and showerhead must meet Subsection 7.6.4 efficiency limits.",
+    "commonScenarios": [
+      "Selecting toilets, showerheads, and bathroom or kitchen faucets for a new Ontario home or bathroom renovation.",
+      "Specifying water-efficient fixtures and commercial washroom fittings for a retail or office tenant build-out."
+    ],
+    "tips": [
+      "Verify fixture flush volumes and flow rates against Subsection 7.6.4 limits before purchasing plumbing fixtures.",
+      "Keep plumbing fixture specification sheets on site so the inspector can confirm water-efficiency compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

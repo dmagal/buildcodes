@@ -1,0 +1,106 @@
+{
+  "11.3.1.1": {
+    "summary": "Requires that when an existing building system is materially altered or repaired, the building's performance level afterward must be at least equal to its performance level before.",
+    "details": "When you repair or materially alter an existing building system—such as framing, roofing, stairs, fire alarms, or HVAC—you do not always need to upgrade the whole system to current new-building standards, provided you do not reduce the building's existing safety or structural performance. This no-reduction-in-performance rule preserves existing structural strength, fire protection, health, and weather resistance. For example, if an Ontario homeowner repairs damaged floor joists or replaces worn exterior cladding on a 1960s house, the repaired assembly must deliver at least the same load capacity, fire resistance, and moisture protection as the original undamaged system.",
+    "commonScenarios": [
+      "Repairing water-damaged or fire-damaged framing, flooring, or roofing in an existing Ontario house.",
+      "Modifying part of an existing staircase, partition wall, or HVAC duct run without installing a whole new system."
+    ],
+    "tips": [
+      "Document the existing system's condition and fire or structural ratings before demolition to prove performance is maintained.",
+      "Never remove existing fireproofing, bracing, or vapour barriers during repairs unless replacing them with equal or better materials."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.1.2": {
+    "summary": "Requires any newly installed building system or extension of an existing building system to comply with all other Parts of the Code, unless Article 11.3.3.1. or Section 11.5. applies.",
+    "details": "Unlike repairs to an existing system that only need to maintain prior performance, adding a brand-new building system or extending an existing system into new space generally triggers full compliance with current Code Parts (such as Parts 3, 4, 6, or 9). Exceptions apply only to qualifying basic renovations under Article 11.3.3.1. or approved compliance alternatives under Section 11.5. For example, if an Ontario homeowner installs a new central air-conditioning or sprinkler system, or extends electrical and heating ducts into a newly finished basement or addition, those new or extended systems must meet today's Ontario Building Code standards.",
+    "commonScenarios": [
+      "Installing a new sprinkler, fire alarm, or mechanical ventilation system in an existing Ontario building.",
+      "Extending existing ductwork, electrical circuits, or structural framing into a new home addition."
+    ],
+    "tips": [
+      "Design all new or extended building systems to current OBC standards unless an exception is formally approved.",
+      "Check whether Article 11.3.3.1. heritage rules or Section 11.5. compliance alternatives apply when full compliance is impractical."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.2.1": {
+    "summary": "Splits rules for building additions: Part 11 governs the existing portion of the building, while the new extended portion must comply fully with all other Parts of the Code.",
+    "details": "When an existing building is expanded with an addition, the Ontario Building Code draws a clean line between old and new construction. The new extended portion must meet full current-Code requirements (such as Part 9 or Parts 3 to 6 for framing, insulation, energy efficiency, fire separations, and exits), while Part 11 governs the existing building and evaluates whether any compensating upgrades are needed where old and new meet. For example, an Ontario homeowner building a 40 m² (about 431 sq ft) rear family-room addition must construct the addition to current Part 9 and energy standards while reviewing the original house under Part 11.",
+    "commonScenarios": [
+      "Adding a rear living-room extension, attached garage, or second-storey addition onto an existing Ontario house.",
+      "Expanding an existing commercial storefront or warehouse with a new structural bay."
+    ],
+    "tips": [
+      "Clearly mark the boundary between the existing building and the new addition on your permit drawings.",
+      "Check how the addition affects existing exits, structural loads, and spatial separations under Part 11."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.3.1": {
+    "summary": "Permits basic renovations to reuse, relocate, or extend matching materials to preserve character, heritage value, or aesthetics—provided early warning, fire separations, structure, and indoor health are unaffected.",
+    "details": "Under a basic renovation—where work does not trigger the extensive-renovation thresholds of Article 11.3.3.2.—builders may maintain an existing building's performance level by reusing, relocating, or extending the same or similar materials to retain heritage value, structural uniqueness, character, or appearance. However, the work must never weaken early warning and evacuation systems, fire separations, or structural adequacy, nor create an unhealthy indoor environment. For Group B Division 3 care occupancies, hotels, and retirement homes, this option is permitted only if the work also conforms to the Fire Code under the Fire Protection and Prevention Act, 1997. For example, an Ontario homeowner restoring lath-and-plaster walls or relocating original wood trim and doors in an 1890s house can keep historic finishes intact when fire and structural safety stay uncompromised.",
+    "commonScenarios": [
+      "Restoring original plaster walls, wood trim, or heritage doors in a century home or designated heritage property.",
+      "Making targeted layout tweaks with matching materials without gutting entire floor, wall, or roof assemblies."
+    ],
+    "tips": [
+      "Confirm your project stays below Article 11.3.3.2. gut-renovation triggers before relying on basic-renovation allowances.",
+      "Verify Ontario Fire Code conformance upfront if renovating a hotel, retirement home, or Group B Division 3 facility."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.3.2": {
+    "summary": "Triggers full structural, fire-resistance, accessibility, and sprinkler upgrades when existing walls, ceilings, floors, or roofs are substantially removed and replaced in a building or suite.",
+    "details": "When existing interior walls, ceilings, floor assemblies, or roof assemblies are substantially gutted and replaced, all structural and fire-resistance elements must comply with other Parts of the Code. Installing new interior walls or floor assemblies also triggers barrier-free rules (unless Section 11.5. applies): suites larger than 300 m² (about 3,229 sq ft) located within 200 mm (about 7.9 in) of adjacent ground level—or on an upper floor served by a passenger elevator or platform lift from an entrance within 200 mm (about 7.9 in) of ground—must meet full Section 3.8. accessibility, while smaller suites (outside exempt houses/buildings in Clause 3.8.1.1.(1)(a)–(d)) must meet targeted Section 3.8. door, washroom, and counter provisions. Additionally, gutting a storey in a Group C residential building over 3 storeys high requires sprinklering that storey (unless exempt under Sentence (5) for Subclause 3.2.2.50.(1)(a)(ii) and Sentence 3.3.4.4.(8)), and gutting a retirement home requires sprinklers, a voice communication system where Article 3.2.6.8. applies, and self-closing suite/sleeping-room doors (except exterior doors). For example, an Ontario builder gutting a 350 m² (about 3,767 sq ft) ground-floor office or a 4-storey apartment floor must budget for full fire-resistance, accessibility, and sprinkler compliance.",
+    "commonScenarios": [
+      "Gutting an entire floor of a 4-storey Ontario apartment building or commercial office suite to rebuild walls and ceilings.",
+      "Renovating a ground-level commercial suite over 300 m² (about 3,229 sq ft) with new interior partitions."
+    ],
+    "tips": [
+      "Check the 300 m² (about 3,229 sq ft) suite-area and 200 mm (about 7.9 in) ground-level thresholds early to plan accessibility upgrades.",
+      "Budget for sprinklers and voice-communication upgrades when substantially gutting retirement homes or residential buildings over 3 storeys."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.4.1": {
+    "summary": "Overrides general Part 11 renovation rules to require full Part 7 plumbing compliance for new or altered plumbing and any existing plumbing adversely affected by the work.",
+    "details": "Despite the renovation allowances in Subsections 11.3.1. to 11.3.3., plumbing work during an extension, material alteration, or repair must meet current Part 7 standards. Part 7 applies directly to all plumbing designed and installed inside the addition or altered areas, as well as to any existing drains, vents, traps, or water supply lines whose capacity or performance is negatively affected by the renovation. For example, if an Ontario homeowner adds a new basement bathroom or relocates a kitchen sink during a main-floor remodel, all new piping and venting—plus any existing building drain strained by the added fixture load—must comply with Part 7.",
+    "commonScenarios": [
+      "Adding a new basement bathroom or laundry room during a home renovation or extension in Ontario.",
+      "Relocating kitchen plumbing or adding fixtures that increase load on existing drains and vents."
+    ],
+    "tips": [
+      "Calculate total hydraulic fixture units on existing drains and stacks before adding new bathrooms or kitchens.",
+      "Do not assume basic-renovation or heritage rules permit reusing non-compliant traps, venting, or piping."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.5.1": {
+    "summary": "Requires any existing septic tank undergoing material alteration, repair, or replacement to comply fully with Part 8 sewage-system construction standards, regardless of other Part 11 rules.",
+    "details": "The renovation flexibilities in Subsections 11.3.1. to 11.3.3. do not relax septic tank standards. Whenever an existing septic tank is materially altered, repaired, or replaced, its construction—including structural strength, watertightness, compartmentation, and capacity—must comply with Part 8 of the Ontario Building Code. For example, if a rural Ontario homeowner or cottage owner replaces a cracked concrete or corroded steel septic tank, or modifies an existing tank to support extra bedrooms from a house addition, the replacement or altered tank must meet current Part 8 requirements and pass municipal or health-unit septic inspection.",
+    "commonScenarios": [
+      "Replacing a deteriorating or collapsed septic tank on a rural Ontario home or cottage property.",
+      "Altering or upgrading an existing septic tank to accommodate additional bedrooms or plumbing fixtures."
+    ],
+    "tips": [
+      "Obtain a Part 8 sewage-system permit before repairing, altering, or replacing an existing septic tank.",
+      "Confirm required tank capacity and effluent-filter rules under Part 8 when expanding a home's bedroom count or floor area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.3.5.2": {
+    "summary": "Requires both new or altered parts and existing portions of an extended, altered, or repaired sewage system to meet Part 8 vertical separation distances above the water table.",
+    "details": "Despite the general renovation rules in Subsections 11.3.1. to 11.3.3., when an existing private sewage system (such as a leaching bed) is extended, materially altered, or repaired, Part 8's required vertical separation distance above the high groundwater table applies to both the newly extended, altered, or repaired sections and the remaining existing portions of the system. You cannot expand a leaching bed while leaving the original trenches sitting too close to groundwater. For example, if a rural Ontario homeowner enlarges an older septic bed for a home addition, the inspector will verify that both the new trenches and the existing bed maintain Part 8's required vertical separation above the seasonal high water table.",
+    "commonScenarios": [
+      "Expanding an existing rural Ontario leaching bed to handle increased flow from a home addition.",
+      "Repairing or re-levelling damaged distribution trenches in an older septic bed near a shoreline or high water table."
+    ],
+    "tips": [
+      "Check soil profiles and seasonal high water-table depths under both old and new bed areas before designing repairs.",
+      "Plan for a raised filter bed or tertiary treatment unit if the existing bed lacks Part 8 vertical separation."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

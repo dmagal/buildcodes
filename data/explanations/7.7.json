@@ -1,0 +1,119 @@
+{
+  "7.7.1.1": {
+    "summary": "Non-potable water systems are prohibited in healthcare facilities and generally limited to toilets, urinals, trap primers, and subsurface irrigation, with backflow protection and a 550 kPa (about 80 psi) pressure cap.",
+    "details": "Outside of rainwater harvesting under Subsection 7.7.2, non-potable water systems may only supply water closets, urinals, trap seal primers, and directly connected underground irrigation systems that release water strictly below ground—and they are completely banned in healthcare facilities. Any non-potable fixture where static pressure could exceed 550 kPa (about 80 psi) needs a pressure-reducing valve to cap pressure at 550 kPa (80 psi). Whenever a potable water supply feeds or backs up a non-potable system, Article 7.6.2.1 backflow protection is required; specifically, if an Ontario homeowner connects both rainwater and potable water to a clothes washer, CSA B64.6 dual check valve (DuC) backflow preventers must protect the potable system for both area isolation and premise isolation.",
+    "commonScenarios": [
+      "Installing a commercial non-potable water system to flush toilets and urinals in an Ontario office building.",
+      "Plumbing a residential washing machine supplied by both a rainwater harvesting tank and potable water."
+    ],
+    "tips": [
+      "Ensure non-potable irrigation systems discharge strictly below ground unless supplied by an approved rainwater system.",
+      "Install CSA B64.6 dual check valves for both area and premise isolation when backing up a rainwater clothes washer."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.1.2": {
+    "summary": "Non-potable water pipes and outlets must have permanent, distinct markings conforming to CAN/CSA-B128.1, and a warning sign with 25 mm (about 1 in.) letters must be posted above each non-potable fixture.",
+    "details": "To prevent accidental drinking or cross-connections during future renovations, all non-potable water piping must be permanently, distinctly, and easily identified, with both pipes and outlets marked according to CAN/CSA-B128.1. In addition, a sign reading \"NON-POTABLE WATER, DO NOT DRINK\" in letters at least 25 mm (about 1 in.) high with a 5 mm (about 3/16 in.) stroke must be posted immediately above every fixture permitted to receive non-potable water. For example, if an Ontario builder installs rainwater-fed toilets or a non-potable floor-mounted service sink, the exposed supply lines must carry continuous CAN/CSA-B128.1 labels and the 25 mm (1 in.) warning sign must be mounted directly above the fixture.",
+    "commonScenarios": [
+      "Marking and colour-coding non-potable supply piping before drywall is closed in an Ontario home or commercial building.",
+      "Posting required warning signage above non-potable toilets, urinals, or rainwater-supplied laundry tubs."
+    ],
+    "tips": [
+      "Order CAN/CSA-B128.1 pipe labels and compliant warning signs early so they are in place for rough-in and final inspections.",
+      "Verify sign lettering is at least 25 mm (1 in.) tall with a 5 mm (3/16 in.) stroke before mounting."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.1.3": {
+    "summary": "Non-potable water piping must never be installed directly above food or drink preparation and storage areas, food-handling equipment, or potable water storage tanks.",
+    "details": "Even a minor pipe leak or condensation drip from a non-potable water line could contaminate drinking water or food below it. This article prohibits running non-potable water piping directly above any area where food, drink, or products intended for human consumption are prepared, handled, dispensed, or stored, directly above food-handling equipment, or directly above any pressurized or non-pressurized potable water tank. For an Ontario restaurant builder or a homeowner adding rainwater toilet lines in a basement, this means routing non-potable pipes around—never directly overhead of—kitchens, pantries, commercial prep tables, or domestic well pressure tanks and potable cisterns.",
+    "commonScenarios": [
+      "Planning overhead plumbing routes in a restaurant, cafe, or food-processing facility that uses non-potable water.",
+      "Routing rainwater supply lines in a residential basement utility room containing a potable well tank."
+    ],
+    "tips": [
+      "Locate kitchens, food storage rooms, and potable water tanks on plans before laying out non-potable ceiling runs.",
+      "Route non-potable pipes horizontally clear of potable tanks and food equipment rather than relying on drip trays."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.1.4": {
+    "summary": "Non-potable water outlets generally cannot discharge into sinks, lavatories, fixtures that also receive potable water, or fixtures used to prepare, handle, or dispense food, drink, or consumable products.",
+    "details": "To eliminate cross-connection and contamination hazards at the tap, non-potable water outlets must not be placed where they can discharge into a sink or lavatory, into any fixture fed by a potable water outlet, or into any fixture related to preparing, handling, or dispensing food, drinks, or consumable items (except as permitted in Sentence 7.1.5.3.(3)). For example, an Ontario homeowner or commercial contractor cannot install a non-potable rainwater spigot over a kitchen sink, handwashing basin, or bar sink, nor can they pipe a non-potable line into the same utility sink served by a drinking-water faucet unless an exception under Sentence 7.1.5.3.(3) applies.",
+    "commonScenarios": [
+      "Designing utility rooms and washrooms in a building served by a rainwater or reclaimed non-potable water system.",
+      "Reviewing plans to ensure non-potable hose bibbs or valves are not mounted over handwashing or food-prep sinks."
+    ],
+    "tips": [
+      "Keep non-potable outlets completely separate from sinks, lavatories, and food-related fixtures.",
+      "Check Sentence 7.1.5.3.(3) before designing any specialized fixture intended to receive non-potable discharge."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.2.1": {
+    "summary": "Subsection 7.7.2 regulates plumbed non-potable rainwater harvesting systems that collect storm water from above-ground roofs using tanks, pumps, and piping, while excluding standalone rain barrels disconnected from plumbing.",
+    "details": "This article sets the scope for non-potable rainwater harvesting in Ontario. \"Rainwater\" strictly means storm water discharged from an above-ground roof surface—not surface runoff from driveways, yards, or foundation drains. A regulated harvesting system includes the storage tank, pump, pipes, fittings, and plumbing appurtenances used to collect and distribute that roof water. Crucially, a simple backyard rain barrel fed by an eaves trough downspout and not connected to a plumbing system is excluded from these rules. However, once an Ontario homeowner links a cistern and pump to indoor toilets, a washing machine, or a plumbed irrigation system, all of Subsection 7.7.2 applies.",
+    "commonScenarios": [
+      "Placing a standalone rain barrel under a downspout for hand-watering an Ontario backyard garden (exempt).",
+      "Building a new Ontario home with an underground cistern and pump piped to supply indoor toilets (regulated)."
+    ],
+    "tips": [
+      "Collect water only from above-ground roofs—never route ground-level or driveway runoff into a rainwater cistern.",
+      "Keep simple garden rain barrels physically disconnected from house plumbing so they remain exempt from Code rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.2.2": {
+    "summary": "Harvested non-potable rainwater may only supply toilets, urinals, clothes washers, floor-mounted service sinks and laundry trays, trap primers, irrigation, hydronic or heat-rejection systems, or uses without ingestion or inhalation risk.",
+    "details": "Dedicated roof-rainwater harvesting systems conforming to Subsection 7.7.2 are allowed a wider range of uses than general non-potable systems. They may supply water closets and urinals, clothes washers, floor-mounted service sinks and laundry trays, floor-drain trap primers, irrigation systems, hydronic heating loops, make-up water for heat-rejection equipment, and other applications where the water is not expected to be ingested or inhaled. For example, an Ontario homeowner building an off-grid or eco-friendly home can pipe treated rainwater to flush toilets, run laundry, fill a basement laundry tray, and water landscaping—but never to kitchen sinks, showers, or humidifiers.",
+    "commonScenarios": [
+      "Plumbing a residential rainwater system in Ontario to supply toilets, a clothes washer, a laundry tray, and lawn irrigation.",
+      "Using harvested roof rainwater as make-up water for a commercial building's cooling tower or hydronic loop."
+    ],
+    "tips": [
+      "Never connect rainwater to showers, drinking taps, bathroom sinks, or misting equipment where droplets could be inhaled or swallowed.",
+      "Remember that rainwater-fed laundry trays and service sinks still require non-potable pipe markings and warning signs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.2.3": {
+    "summary": "Roofs supplying a rainwater harvesting system must be inaccessible to foot and vehicle traffic, and all roofing and gutter materials must not introduce substances that harm the water's intended use.",
+    "details": "Protecting harvested rainwater starts on the catchment roof. First, any roof surface feeding a rainwater harvesting system must be inaccessible to both pedestrian and vehicular traffic—so walkable rooftop patios, balconies, and parking decks cannot be used as catchment areas where dirt, de-icing salts, or vehicle fluids pollute runoff. Second, all roofing materials, flashings, membranes, and gutters in contact with the rainwater must not leach contaminants that could adversely affect its intended end use, such as staining laundry or harming plants. For an Ontario builder, clean factory-painted metal roofs or approved membranes free of lead flashings are typical compliant choices.",
+    "commonScenarios": [
+      "Choosing roofing, flashing, and eaves trough materials for a new Ontario home with rainwater harvesting.",
+      "Designing a commercial roof where walkable terrace areas must be separated from the rainwater catchment zone."
+    ],
+    "tips": [
+      "Keep walkable rooftop decks, balconies, and green-roof patios isolated from rainwater collection drains.",
+      "Avoid lead flashing, copper gutters, or zinc moss-control strips on roofs that feed a rainwater cistern."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.2.4": {
+    "summary": "Rainwater harvesting systems require certified cisterns, approved treatment (screens, first-flush diverters, calming inlets, pump sediment protection, and 50 µm [0.002 in.] indoor filters or CSA B805/ICC 805 compliance), safe overflows, 550 kPa (80 psi) pressure limits, and backflow prevention.",
+    "details": "Unless provincial rules govern water quality, a rainwater harvesting system must meet CSA B805 / ICC 805 contaminant limits or include pre-tank treatment: a debris screen with 6 mm (about 1/4 in.) or smaller mesh, a first-flush diverter of at least 0.3 L/m² (about 0.74 US gal per 100 sq ft) of roof area, a calming inlet or settling chamber, pump sediment protection, and—for indoor uses—a filter of 50 µm (about 0.002 in.) or finer. Cisterns must follow CAN/CSA-B126.0 and B126.1, never collect evaporative heat-rejection discharge, cap fixture pressure at 550 kPa (about 80 psi), and overflow to an approved storm sewer, combined sewer, or disposal site (using an outdoor indirect connection or backwater valve if the tank outlet sits below street level). For an Ontario home with potable make-up water, an air gap or reduced pressure principle (RP) backflow preventer is mandatory.",
+    "commonScenarios": [
+      "Installing a residential rainwater cistern, first-flush diverter, and 50 µm (0.002 in.) filter package for indoor toilet flushing.",
+      "Adding a municipal potable top-up line to keep an underground rainwater cistern full during dry summer months."
+    ],
+    "tips": [
+      "Size the first-flush diverter to hold at least 0.3 L/m² (0.74 US gal per 100 sq ft) of catchment roof area.",
+      "Install an air gap or RP backflow preventer on any potable make-up water line feeding the cistern."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.7.3.1": {
+    "summary": "Except for rainwater harvesting systems covered by Article 7.7.2.4, non-potable water reuse systems must be designed, constructed, and installed in line with good engineering practice such as ASHRAE, ASPE, or CAN/CSA-B128.1.",
+    "details": "While roof-rainwater harvesting systems follow the prescriptive rules in Article 7.7.2.4, other non-potable water reuse systems—such as treated greywater from showers and laundry or reclaimed building wastewater—require tailored engineering design. This article requires those reuse systems to be designed, built, and installed in accordance with good engineering practice suited to the situation, specifically referencing the ASHRAE Handbooks, ASPE Data Books, or CAN/CSA-B128.1 (\"Design and Installation of Non-Potable Water Systems\"). For example, if an Ontario condo or institutional builder installs a greywater recycling plant to flush building toilets, a qualified designer or engineer will typically base the permit submission on CAN/CSA-B128.1.",
+    "commonScenarios": [
+      "Designing a greywater treatment and reuse system for a multi-unit residential or commercial building in Ontario.",
+      "Preparing engineered plumbing permit drawings for reclaimed non-potable water distribution."
+    ],
+    "tips": [
+      "Follow CAN/CSA-B128.1 early in design for any greywater or reclaimed-water reuse project outside roof rainwater harvesting.",
+      "Check local Ontario municipal requirements, as non-potable reuse systems typically need engineered drawings and maintenance plans."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

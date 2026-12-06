@@ -1,0 +1,67 @@
+{
+  "8.1.1.1": {
+    "summary": "This article establishes the scope of Part 8, pointing to Division A Subsection 1.3.3. to define which buildings and sewage systems must follow Ontario's on-site sewage rules.",
+    "details": "Part 8 of the Ontario Building Code governs on-site sewage systems rather than municipal sewer connections. Before applying any Part 8 design or installation rules, a builder or property owner must check Subsection 1.3.3. of Division A to confirm whether their building and sewage system fall within Part 8's scope (as opposed to other provincial environmental approvals). For example, an Ontario homeowner planning a rural house or cottage off municipal sewers checks Division A Subsection 1.3.3. first to confirm Part 8 applies before sizing a septic system.",
+    "commonScenarios": [
+      "Building a rural house or cottage on a lot without municipal sanitary sewers.",
+      "Replacing a failing septic system on a residential or small commercial Ontario property."
+    ],
+    "tips": [
+      "Check Division A Subsection 1.3.3. early to confirm whether Part 8 or Ministry environmental approvals govern your project.",
+      "Contact your local municipal building department or conservation authority to verify who administers Part 8 permits in your area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.1.1.2": {
+    "summary": "Part 8 uses standard Building Code definitions from Division A and the Building Code Act, 1992, plus a specific Part 8 definition for naturally occurring \"Soil.\"",
+    "details": "Most italicized terms in Part 8 carry the definitions set out in Article 1.4.1.2. of Division A and the Building Code Act, 1992. However, Sentence (2) defines \"Soil\" specifically for sewage systems: it must be in-situ, naturally occurring, unconsolidated mineral or organic material at the earth's surface that is at least 100 mm (about 4 in) thick and capable of supporting plant growth. Material compacted or cemented by natural soil-forming processes counts, while displaced materials such as gravel dumps, mine spoils, or similar fill deposits do not. For instance, an Ontario builder cannot treat a dumped gravel pad as native \"soil\" when evaluating a lot for a leaching bed.",
+    "commonScenarios": [
+      "Evaluating whether thin topsoil over shallow bedrock qualifies as native soil at least 100 mm (about 4 in) thick.",
+      "Assessing a rural lot that was previously filled with quarry spoils or construction gravel."
+    ],
+    "tips": [
+      "Dig test pits during site evaluation to confirm at least 100 mm (about 4 in) of undisturbed, naturally occurring soil.",
+      "Do not count imported fill, gravel dumps, or mine spoils as native soil under this definition."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.1.2.1": {
+    "summary": "All on-site sewage systems in Ontario must be classified into one of five classes—Class 1 through Class 5—based on how sewage is contained, treated, or disposed of.",
+    "details": "Article 8.1.2.1. groups every regulated sewage system into five official classes so the Code can apply targeted design and clearance rules to each. Class 1 covers waterless or self-contained toilets and privies (chemical, incinerating, recirculating, portable toilets, composting toilets, earth pit privies, pail privies, and privy vaults). Class 2 is a greywater system. Class 3 is a cesspool. Class 4 is a leaching bed system (such as a conventional septic tank and tile bed). Class 5 is a holding tank system that stores hauled sewage on site for pump-out and off-site disposal. For example, a seasonal cottage using a composting toilet for blackwater and a separate pit for sink/shower water combines a Class 1 and Class 2 system.",
+    "commonScenarios": [
+      "Installing a standard septic tank and leaching bed (Class 4) for a new rural single-family home.",
+      "Using a composting toilet (Class 1) paired with a greywater pit (Class 2) at a remote off-grid cabin."
+    ],
+    "tips": [
+      "Identify your system class early, since setbacks, tank standards, and permit requirements differ sharply by class.",
+      "Check local municipal rules before planning a Class 5 holding tank, as some municipalities restrict them."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.1.2.2": {
+    "summary": "Every sewage system regulated under Part 8 must be operated and maintained in accordance with the requirements of Section 8.9.",
+    "details": "Installing a compliant sewage system is only half of Code compliance; Article 8.1.2.2. legally ties ongoing operation and maintenance to Section 8.9. This ensures that septic tanks, treatment units, leaching beds, and holding tanks continue functioning safely without contaminating groundwater or nearby surface water over the life of the building. For example, an Ontario homeowner with a Class 4 septic system or an advanced treatment unit must follow Section 8.9 maintenance schedules, pumping requirements, and service agreements rather than neglecting the tank until backups or breakout occur.",
+    "commonScenarios": [
+      "Maintaining an existing residential septic system or tertiary treatment unit after occupancy.",
+      "Renewing an ongoing maintenance contract required for an advanced Class 4 treatment unit."
+    ],
+    "tips": [
+      "Review Section 8.9 maintenance duties before choosing a complex treatment unit with mandatory service contracts.",
+      "Keep pumping, inspection, and servicing records for future buyers or municipal sewage system inspections."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.1.3.1": {
+    "summary": "Unless an exception in Sentences (2) to (6) applies, Part 8 sewage systems may only be designed and built to receive domestic sanitary sewage.",
+    "details": "Article 8.1.3.1. restricts Part 8 sewage systems to domestic sanitary sewage—wastewater from typical household plumbing fixtures such as toilets, sinks, showers, and laundry—except where Sentences (2) to (6) specifically allow otherwise. Industrial wastes, stormwater, foundation weeping tile drainage, and hazardous chemicals can overload the leaching bed or kill beneficial treatment bacteria in the septic tank. For instance, an Ontario homeowner building a workshop with floor drains or a small commercial space must ensure roof leaders, sump pumps, and automotive oils or solvents never discharge into the septic system.",
+    "commonScenarios": [
+      "Connecting basement bathroom fixtures versus a foundation sump pump in a rural home.",
+      "Preventing garage floor drains, water softener backwash, or workshop chemicals from entering a septic tank."
+    ],
+    "tips": [
+      "Never route roof downspouts, foundation weeping tiles, or sump pumps into a septic or holding tank.",
+      "Check Sentences (2) to (6) if your project involves non-domestic or specialized wastewater streams."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

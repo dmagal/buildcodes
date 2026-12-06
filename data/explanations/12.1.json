@@ -1,0 +1,28 @@
+{
+  "12.1.1.1": {
+    "summary": "This rule states that the scope of Part 12 (Resource Conservation and Environmental Integrity) is defined by Division A, Subsection 1.3.3 of the Ontario Building Code.",
+    "details": "Rather than repeating which building types and projects are covered, Article 12.1.1.1 points designers and builders directly to Subsection 1.3.3 of Division A to determine where Part 12 applies. In practice, this tells you whether Part 12 rules govern new construction, additions, renovations, or specific building classifications before you select insulation, HVAC, or plumbing systems. For example, an Ontario designer starting drawings for a new custom home or a commercial renovation checks Division A, Subsection 1.3.3 first to confirm which Part 12 provisions apply to that project.",
+    "commonScenarios": [
+      "Checking whether Part 12 energy and water conservation rules apply to a new detached house or a commercial fit-out.",
+      "Reviewing Code applicability before designing a home addition, secondary suite, or change-of-use renovation."
+    ],
+    "tips": [
+      "Review Division A, Subsection 1.3.3 alongside Part 12 early in design before finalizing wall assemblies or mechanical equipment.",
+      "Confirm with your local Ontario building department how Part 12 applies if your project involves an existing building."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.1.1.2": {
+    "summary": "Part 12 applies to resource conservation and environmental integrity in the design and construction of Ontario buildings.",
+    "details": "Article 12.1.1.2 establishes the overall purpose of Part 12: buildings covered by the Code must be designed and built to conserve energy and water and limit environmental impact. In practice, Part 12 brings together Ontario's requirements for building energy efficiency, greenhouse gas (CO2e) emissions, peak electric demand, lighting motion controls, residential HVAC and hot-water pipe insulation, and water-efficient plumbing fixtures. For example, an Ontario builder preparing permit drawings for a new house uses Part 12 to coordinate SB-12 energy targets, furnace motor type, programmable thermostats, and low-flow plumbing across trades.",
+    "commonScenarios": [
+      "Preparing building permit drawings for a new Ontario home that must satisfy provincial energy and water rules.",
+      "Coordinating architectural, mechanical, and plumbing specifications on a new commercial or multi-unit residential project."
+    ],
+    "tips": [
+      "Use Part 12 as a cross-trade checklist covering energy performance, lighting controls, residential equipment, and plumbing fixtures.",
+      "Ensure energy forms, mechanical schedules, and plumbing specs match across all permit drawings to avoid city review delays."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

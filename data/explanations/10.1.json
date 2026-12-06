@@ -1,0 +1,29 @@
+{
+  "10.1.1.1": {
+    "summary": "This article states that Part 10 applies to the change-of-use situations described in Division A, Subsection 1.3.3 of the Ontario Building Code.",
+    "details": "Before applying any Part 10 upgrade or performance rules, an owner or designer must first check Division A, Subsection 1.3.3 to see whether the planned project falls within the regulated scope of a change of use. Part 10 can apply even when no major structural demolition is planned, because changing how an existing space is used can introduce new fire, structural, exit, or health risks. For example, an Ontario homeowner or small builder converting an older main-street retail storefront in Kingston into a café or converting a single-family house into a duplex must start at Subsection 1.3.3 to confirm whether Part 10 triggers a change-of-use permit.",
+    "commonScenarios": [
+      "Converting a vacant ground-floor retail shop into a restaurant or assembly space.",
+      "Checking whether turning a detached garage or house basement into a rental unit triggers Part 10."
+    ],
+    "tips": [
+      "Check Division A, Subsection 1.3.3 first before assuming a cosmetic renovation avoids a change-of-use permit.",
+      "Confirm your planned use with the local Ontario building department before signing a commercial lease."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "10.1.1.2": {
+    "summary": "Seven specific conversions are automatically treated as a change in major occupancy under Part 10, even when the general occupancy group appears unchanged.",
+    "details": "Normally, a change in major occupancy occurs when a building switches from one occupancy group to another, such as retail to residential. This rule expands that trigger to seven specific cases: splitting one Group C residential suite into multiple Group C suites, turning a Group A Division 2 or 4 assembly space into a gaming premises, converting a farm building to a non-Group G use or to Group G Division 1, changing any building into a post-disaster building or a retirement home, or changing a building's use when its previous major occupancy cannot be determined. For example, an Ontario homeowner adding a basement apartment to a single-family house triggers Part 10 under clause (a) even though both units remain Group C residential.",
+    "commonScenarios": [
+      "Adding a secondary suite or basement apartment inside an existing single-family Group C house.",
+      "Repurposing a farm barn into a commercial venue, retail shop, or Group G Division 1 occupancy.",
+      "Converting an existing residential or care building into a licensed retirement home."
+    ],
+    "tips": [
+      "Locate prior building permits or municipal records if past use is unclear, to avoid clause (f) triggers.",
+      "Plan for Part 10 compliance whenever splitting one residential dwelling into two or more suites."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

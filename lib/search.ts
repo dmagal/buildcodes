@@ -18,6 +18,7 @@ async function initFuse(): Promise<void> {
     keys: [
       { name: 'title',       weight: 1.0 },
       { name: 'tags',        weight: 0.8 },
+      { name: 'summary',     weight: 0.7 },
       { name: 'textSnippet', weight: 0.5 },
       { name: 'articleId',   weight: 0.3 },
     ],

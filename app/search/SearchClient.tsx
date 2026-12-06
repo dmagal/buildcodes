@@ -65,8 +65,8 @@ export default function SearchClient() {
                     </span>
                     <span className="font-semibold text-slate-800">{r.title}</span>
                   </div>
-                  {r.textSnippet && (
-                    <p className="text-sm text-slate-600 line-clamp-2 mb-2">{r.textSnippet}</p>
+                  {(r.summary || r.textSnippet) && (
+                    <p className="text-sm text-slate-600 line-clamp-2 mb-2">{r.summary || r.textSnippet}</p>
                   )}
                   <p className="text-xs text-slate-400">
                     Part {r.partNum}: {r.partTitle} › {r.sectionTitle}

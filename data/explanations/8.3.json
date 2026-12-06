@@ -1,0 +1,80 @@
+{
+  "8.3.1.1": {
+    "summary": "Section 8.3 establishes the Ontario Building Code construction rules for all Class 1 sewage systems, such as privies and non-waterborne composting systems.",
+    "details": "This scope article directs builders and property owners to Section 8.3 whenever installing a Class 1 sewage system on an Ontario property. Class 1 systems handle human body waste without waterborne flushing and include earth pit privies, privy vaults, pail privies, portable privies, and qualifying composting systems. For example, an Ontario cottage owner building an outhouse or installing a non-waterborne composting toilet at an off-grid bunkie must follow the waste, enclosure, and siting rules laid out in the rest of Section 8.3.",
+    "commonScenarios": [
+      "Building a permanent outhouse for a seasonal cottage or hunt camp in rural Ontario.",
+      "Installing a non-waterborne composting toilet system at an off-grid cabin without running water."
+    ],
+    "tips": [
+      "Confirm with your local municipality or conservation authority whether a Class 1 system needs a building permit.",
+      "Identify your exact Class 1 type (earth pit, vault, pail, portable, or composting) before applying construction rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.3.1.2": {
+    "summary": "Class 1 sewage systems may only receive human body waste, with limited exceptions for approved composting additives, and any liquid drain must connect to a Class 3, 4, or 5 system.",
+    "details": "By default, a Class 1 sewage system is strictly limited to human body waste and cannot accept household sink, shower, or laundry greywater. An exception allows a system specifically designed for biological decomposition of non-waterborne biodegradable kitchen wastes—or one needing small amounts of plant matter like peat moss or wood shavings to aid decomposition—to accept those materials. If the unit has a drain to remove excess liquid, that leachate drain must discharge into a Class 3 (cesspool), Class 4 (leaching bed), or Class 5 (holding tank) system. For instance, a cottage composting toilet with an excess-liquid drain tube cannot simply daylight onto the ground; it must pipe into an approved Class 3, 4, or 5 system.",
+    "commonScenarios": [
+      "Adding small amounts of sawdust or peat moss to a composting toilet to balance moisture.",
+      "Routing the excess liquid drain from a composting toilet unit at a rural Ontario home."
+    ],
+    "tips": [
+      "Never pipe sink or shower greywater into a Class 1 privy or composting toilet.",
+      "If your composting unit includes an overflow drain, budget for a connected Class 3, 4, or 5 system."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.3.2.1": {
+    "summary": "Every earth pit, vault, pail, or portable privy must have a durable, weatherproof, easily sanitized superstructure with screened ventilation, a self-closing door, and covered seats over lined risers.",
+    "details": "Any privy covered by Subsections 8.3.3 to 8.3.5 must be enclosed in a strong, weatherproof structure resting on a solid floor supported by a treated timber, masonry, or equally durable sill. All interior surfaces must be easy to sanitize, the entrance door must be self-closing, and all ventilation openings must be screened against insects. Unless equipped solely as a urinal, the privy needs one or more covered seats over an enclosed bench or riser lined on all interior vertical faces with an impervious material, plus a screened vent duct running from under the bench or riser up past the roof. No other waste openings are permitted. For example, a Muskoka cottage builder framing a cedar outhouse must use a pressure-treated sill, screen all gable vents, add a spring hinge to the door, and run a roof-top vent pipe from beneath the sealed, lined seat box.",
+    "commonScenarios": [
+      "Constructing a new wood-framed outhouse structure over an earth pit or holding vault.",
+      "Upgrading an older camp privy to meet Ontario sanitation, fly-screening, and ventilation standards."
+    ],
+    "tips": [
+      "Line the inside vertical walls of the seat riser with smooth plastic, sheet metal, or sealed FRP for easy cleaning.",
+      "Extend the screened riser vent pipe above the roof ridge to draw odours away from the seat opening."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.3.3.1": {
+    "summary": "An earth pit privy must sit at least 900 mm (3 ft) above high groundwater, have reinforced sides, 600 mm (2 ft) of surrounding soil or fill, and 150 mm (6 in) perimeter mounding.",
+    "details": "An earth pit privy relies on surrounding soil to filter waste, so strict separation and stability rules apply. The pit bottom must remain at least 900 mm (about 35.4 in, or nearly 3 ft) above the high ground water table, and its sidewalls must be reinforced (such as with cribbing) so they do not cave in. The pit must be surrounded on all sides and underneath by at least 600 mm (about 23.6 in, or 2 ft) of native soil or leaching bed fill. Around the outside base of the superstructure, soil or leaching bed fill must be mounded at least 150 mm (about 6 in) above surrounding grade to shed rainwater. For example, a homeowner building a hunting-camp outhouse on rocky Canadian Shield terrain may need to import leaching bed fill to achieve the required 600 mm (2 ft) buffer and 900 mm (3 ft) groundwater clearance.",
+    "commonScenarios": [
+      "Excavating an earth pit outhouse on a rural lot with a seasonal spring high water table.",
+      "Importing clean sand fill where native soil depth over bedrock is shallow."
+    ],
+    "tips": [
+      "Dig a test hole during spring thaw or check local records to verify the high groundwater level first.",
+      "Use rot-resistant lumber or concrete cribbing to stabilize pit walls without sealing off natural soil absorption."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.3.4.1": {
+    "summary": "A privy vault or pail privy must use a watertight, easy-to-clean storage container, with 150 mm (6 in) mounding around the structure and grading that diverts surface water away.",
+    "details": "Unlike an earth pit privy, a privy vault or pail privy contains all waste rather than letting it soak into the ground. The holding container or vault must be completely watertight and made of a smooth, durable material that can be easily cleaned and emptied. Around the base of the superstructure walls, soil or leaching bed fill must be mounded at least 150 mm (about 6 in) above ground level, and the surrounding lot must be graded so rainwater and snowmelt flow away from the privy. For example, on a waterfront cottage lot near Lake Simcoe with shallow bedrock or high groundwater where an earth pit is impractical, a builder can install a sealed concrete or polyethylene vault under the outhouse and slope the surrounding gravel pad away from the sill.",
+    "commonScenarios": [
+      "Installing a sealed privy vault on a waterfront lot where groundwater is too close to the surface for an earth pit.",
+      "Setting up a removable pail privy inside a compliant outhouse at a remote seasonal camp."
+    ],
+    "tips": [
+      "Choose a smooth-walled fibreglass, polyethylene, or coated concrete vault so waste does not cling during pump-outs.",
+      "Keep eaves and surrounding ground sloped away so stormwater never pools against the sill or enters the vault."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.3.5.1": {
+    "summary": "A portable privy must have a watertight, easily emptied and cleaned sewage receptacle and be built strong enough to withstand transport, loading, and unloading stresses.",
+    "details": "Portable privies—commonly used at Ontario construction sites, parks, and special events—must contain waste safely without leaking and survive repeated relocation. Each unit must include a watertight holding receptacle suited for sanitary sewage, shaped and fitted so vacuum trucks or maintenance crews can empty and sanitize it thoroughly. In addition, the entire cabinet, base, and tank assembly must be engineered to resist racking, impact, and lifting forces when loaded onto, hauled by, and unloaded from transport trucks or trailers. For example, a contractor placing a portable toilet on a residential infill lot in Ottawa must use a commercial unit with an intact, sealed tank and structural skid base rather than a makeshift site-built booth.",
+    "commonScenarios": [
+      "Supplying portable washrooms for workers during a custom home build or major renovation.",
+      "Relocating portable privies between seasonal trailheads, parks, or rural event sites."
+    ],
+    "tips": [
+      "Inspect rented portable units upon delivery for cracked holding tanks, broken door latches, or damaged skid frames.",
+      "Place portable privies on level, accessible ground so service trucks can pump and haul them without tipping."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

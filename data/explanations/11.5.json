@@ -1,0 +1,15 @@
+{
+  "11.5.1.1": {
+    "summary": "Compliance alternatives in Tables 11.5.1.1.-A through 11.5.1.1.-F may replace Part 9 or 12 rules directly, and may replace Part 3, 4, 6, or 8 rules if full compliance is impracticable due to construction difficulties or heritage preservation.",
+    "details": "Because older buildings rarely fit modern dimensions cleanly, Article 11.5.1.1 lets renovators substitute specific Compliance Alternatives from Tables 11.5.1.1.-A, 11.5.1.1.-B, 11.5.1.1.-C, 11.5.1.1.-D/E, or 11.5.1.1.-F instead of strict new-build rules. For requirements in Parts 9 or 12 (houses, small buildings, and resource conservation), you may use these alternatives automatically without proving hardship. However, to substitute an alternative for requirements in Parts 3, 4, 6, or 8 (large buildings, structural, HVAC, or sewage systems), you must satisfy the chief building official that standard compliance is impracticable due to structural or construction difficulties or because it would harm a heritage building. For example, an Ontario homeowner renovating a century brick home under Part 9 can use a Table 11.5.1.1 compliance alternative for slightly steeper existing stairs without seeking special hardship approval.",
+    "commonScenarios": [
+      "Using Part 11 compliance alternatives for existing stair geometry or ceiling heights in a Part 9 house renovation.",
+      "Seeking chief building official approval to use alternatives in a heritage Part 3 brick commercial building."
+    ],
+    "tips": [
+      "Check Tables 11.5.1.1.-A to 11.5.1.1.-F first before proposing costly structural demolition in a renovation.",
+      "For Part 3, 4, 6, or 8 items, prepare written structural or heritage justification for the chief building official."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

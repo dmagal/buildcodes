@@ -66,6 +66,7 @@ export interface ArticleSearchResult {
   subsectionId: string;
   subsectionTitle: string;
   tags: string[];
+  summary?: string;    // Plain-English explanation summary, if available
   textSnippet: string; // First sentence, for previews
   url: string;         // "/part-9/section-9-8#9-8-8-1"
 }

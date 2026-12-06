@@ -1,0 +1,262 @@
+{
+  "8.7.1.1": {
+    "summary": "This article sets the scope of Section 8.7, stating that its provisions apply to the construction of all leaching beds.",
+    "details": "A leaching bed is the soil-based absorption area—such as absorption trenches, shallow buried trenches, filter beds, or dispersal beds—that receives and treats effluent after it leaves the septic tank or treatment unit. Section 8.7 governs site suitability, trench sizing, pipe and chamber dimensions, clearances to groundwater and rock, and surface grading across Ontario. For example, whether a contractor is building a conventional gravel trench bed in sandy soil or a raised bed on clay, every aspect of the bed's layout and construction must follow Section 8.7.",
+    "commonScenarios": [
+      "Designing a new leaching bed in native sandy loam for a rural residential build.",
+      "Rebuilding a failing septic field while keeping an existing sound septic tank."
+    ],
+    "tips": [
+      "Always complete soil percolation testing before finalizing which Section 8.7 bed design to use.",
+      "Keep heavy vehicles off the proposed leaching bed area before and after construction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.1.2": {
+    "summary": "Shallow buried trenches, Type A dispersal beds, and Type B dispersal beds may only be designed and installed by a person competent in this work.",
+    "details": "Unlike conventional gravel absorption trenches, shallow buried trenches and Type A or Type B dispersal beds rely on strict dosing, shallow soil biology, and precise Level IV treatment pairing, leaving little room for error. Ontario's Building Code therefore requires that both the design and installation of these specialized beds be performed by a person competent in this field of work—typically a qualified septic designer and licensed installer experienced with the specific technology. For instance, a homeowner acting as their own general contractor cannot simply eyeball and excavate a Type A dispersal bed with a rented mini-excavator without qualified design and installation oversight.",
+    "commonScenarios": [
+      "Hiring a licensed Ontario septic installer trained in shallow buried trench construction.",
+      "Retaining a qualified sewage system designer to specify a Type A or Type B dispersal bed."
+    ],
+    "tips": [
+      "Verify your designer and installer's Ontario sewage system licensing and manufacturer training before signing a contract.",
+      "Ensure the competent installer supervises grading, fill placement, and pressure-testing on site."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.2.1": {
+    "summary": "Leaching beds must avoid steep slopes (>1:4), flooding zones, and unsuitable soil percolation times, while preventing compaction, erosion, and impermeable covers.",
+    "details": "Site conditions dictate whether effluent drains safely or breaks out on the surface. A leaching bed cannot be built in a flood-prone area, on an average slope steeper than 1 vertical to 4 horizontal (1:4 or 25% grade)—with no bed surface or side slope exceeding 1:4—or in soil with a percolation time under 1 minute or over 50 minutes (over 125 minutes for shallow buried trenches). The bed cannot be covered with material having a hydraulic conductivity under 0.01 m/day (about 0.4 in/day), must shed surface water without eroding, and must be protected from compaction or soil smearing; for example, driving a truck over a finished bed or paving part of it violates this rule.",
+    "commonScenarios": [
+      "Grading a raised leaching bed side slope no steeper than 1:4 and seeding grass to stop erosion.",
+      "Installing a shallow buried trench in heavy clay-loam with a 75-minute percolation time."
+    ],
+    "tips": [
+      "Never place driveways, patios, sheds, or plastic sheeting over a leaching bed.",
+      "Use shallow topsoil and grass—never impermeable clay—to finish and protect raised bed slopes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.2.2": {
+    "summary": "When a leaching bed uses distribution pipes, both the header line and distribution pipes must be detectable underground by magnetic means, tracer wire, or other subsurface detection.",
+    "details": "Because buried plastic distribution pipes cannot be seen or easily located with metal detectors, future homeowners and contractors risk accidentally crushing them when digging for decks, fences, or utilities. To prevent this, every header line and distribution pipe in a leaching bed must be detectable using magnetic means, a 14 gauge TW solid copper light-coloured plastic-coated tracer wire, or another subsurface detection method. For example, an Ontario septic installer laying perforated PVC pipes in a new absorption bed typically tapes or lays a continuous 14 gauge light-coloured TW solid copper tracer wire along the header and each run before backfilling.",
+    "commonScenarios": [
+      "Running a 14 gauge light-coloured TW solid copper tracer wire along PVC header and trench lines.",
+      "Locating buried distribution trenches before installing backyard landscaping or a swimming pool."
+    ],
+    "tips": [
+      "Bring the tracer wire terminal up into an accessible junction box or marker near the tank for easy locating.",
+      "Photograph the trench layout and tracer wire path with measurements from the house before backfilling."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.2.3": {
+    "summary": "Plastic leaching chambers must meet IAPMO PS 63 and Type I or Type II Table 8.7.2.3 dimensions, fit approved bed types, and include subsurface detection.",
+    "details": "Open-bottom plastic leaching chambers can replace traditional gravel-and-pipe trenches in absorption trenches, shallow buried trenches, filter beds, or Type A dispersal beds. Every chamber must conform to IAPMO PS 63 and fit Table 8.7.2.3 dimensions: Type I chambers are 380 to 410 mm (about 15 to 16.1 in) wide by 280 to 305 mm (about 11 to 12 in) high, while Type II chambers are 555 to 575 mm (about 21.9 to 22.6 in) wide by 300 to 320 mm (about 11.8 to 12.6 in) high. Like pipes, the header and chambers must be detectable via magnetic means, 14 gauge TW solid copper or 12 gauge copper-clad steel light-coloured plastic-coated tracer wire, or other subsurface detection—for example, an Ontario builder choosing Type II chambers for a tighter footprint must still lay tracer wire along each chamber row.",
+    "commonScenarios": [
+      "Using Type II plastic leaching chambers instead of washed stone to shorten trench runs on a small lot.",
+      "Installing 12 gauge copper-clad steel light-coloured plastic-coated tracer wire over leaching chambers."
+    ],
+    "tips": [
+      "Check the manufacturer's spec sheet to confirm IAPMO PS 63 certification and exact Type I or Type II sizing.",
+      "Confirm your bed type is eligible—chambers are permitted only in absorption, shallow buried, filter, or Type A beds."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.3.1": {
+    "summary": "Distribution pipe length must be at least 30 m (about 98 ft) for shallow buried trenches or 40 m (about 131 ft) for other absorption trenches, sized by flow and percolation time.",
+    "details": "Total distribution pipe length scales with daily sewage flow (Q in litres) and soil percolation time (T in minutes) so wastewater can soak away without surfacing. Standard absorption trenches require at least L = QT/200 metres (or L = QT/300 with a Level II, III, or IV treatment unit), with a 40 m (about 131 ft) minimum; shallow buried trenches use Table 8.7.3.1 (Q/75 m for 1 < T ≤ 20 min, Q/50 m for 20 < T ≤ 50 min, and Q/30 m for 50 < T < 125 min) with a 30 m (about 98 ft) minimum. For example, a three-bedroom Ontario home with Q = 1,600 L/day (about 423 US gal/day) and soil T = 10 min needs (1,600 × 10)/200 = 80 m (about 262 ft) of standard trench pipe, or at least the 30 m (98 ft) minimum if built as a shallow buried trench (since Q/75 = 21.3 m).",
+    "commonScenarios": [
+      "Sizing a standard septic bed using L = QT/200 for a new rural three-bedroom house.",
+      "Reducing total pipe length by upgrading to a Level II–IV treatment unit (L = QT/300) or shallow buried trench."
+    ],
+    "tips": [
+      "Always verify whether the calculated formula length exceeds the 30 m (98 ft) or 40 m (131 ft) absolute minimum.",
+      "Use accurate fixture-unit daily flow calculations (Q) in case future additions increase bedroom count."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.3.2": {
+    "summary": "Leaching chamber length must be at least 30 m (about 98 ft) for shallow buried trenches or 40 m (about 131 ft) for other absorption trenches, sized by chamber type, flow, and percolation time.",
+    "details": "Leaching chambers are sized using daily design sewage flow (Q in litres) and percolation time (T in minutes), with larger Type II chambers or advanced treatment units allowing shorter beds. Standard trenches require at least L = QT/200 metres for Type I chambers or L = QT/300 metres for Type II chambers (and L = QT/300 when paired with any Article 8.6.2.2 treatment unit), subject to a 40 m (about 131 ft) minimum; shallow buried trenches follow Table 8.7.3.2 (Q/75 m for 1 < T ≤ 20 min, Q/50 m for 20 < T ≤ 50 min, and Q/30 m for 50 < T < 125 min) with a 30 m (about 98 ft) minimum. For example, a home with Q = 2,000 L/day (about 528 US gal/day) and T = 15 min needs 150 m (about 492 ft) of Type I chamber, or 100 m (about 328 ft) of Type II chamber.",
+    "commonScenarios": [
+      "Choosing Type II chambers over Type I to cut required trench length by one-third (QT/300 vs. QT/200).",
+      "Calculating shallow buried trench chamber lengths in slower-draining soil using Table 8.7.3.2."
+    ],
+    "tips": [
+      "Remember that reaching 150 m (492 ft) or more of leaching chamber triggers mandatory dosing and a centre-line pipe under 8.6.1.3.",
+      "Do not round below the 30 m (98 ft) shallow or 40 m (131 ft) standard minimum total length."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.3.3": {
+    "summary": "Absorption trenches must meet strict maximum length, width, depth, spacing, backfill, and 900 mm (about 35 in) groundwater/rock clearance rules.",
+    "details": "Standard absorption trenches must be roughly equal in length and no longer than 30 m (about 98 ft), 500 to 1,000 mm (about 20 to 39 in) wide, 600 to 900 mm (about 24 to 35 in) deep, and spaced at least 1,600 mm (about 5 ft 3 in) on centre—or 2,400 mm (about 7 ft 10 in) on centre for Type II chambers in native soil. Shallow buried trenches are 300 to 600 mm (about 12 to 24 in) wide and deep, up to 30 m (about 98 ft) long, and spaced at least 2,000 mm (about 6 ft 7 in) on centre. Every trench bottom must sit at least 900 mm (about 35 in, or 3 ft) above the high groundwater table, rock, or >50-minute soil (rock or groundwater only for shallow buried trenches) and be backfilled with leaching bed fill so settling creates no depressions; for example, an Ontario lot with groundwater 1,200 mm (about 47 in) down can use a shallow trench or raised fill bed to maintain the 900 mm (35 in) separation.",
+    "commonScenarios": [
+      "Laying out four equal 20 m (66 ft) absorption trenches spaced 1,600 mm (5 ft 3 in) apart on centre.",
+      "Raising an absorption bed with imported leaching bed fill to keep 900 mm (35 in) above bedrock."
+    ],
+    "tips": [
+      "Keep all trench runs roughly equal in length and under 30 m (98 ft) so effluent distributes evenly.",
+      "Slightly crown backfill over trenches so natural settling does not leave water-pooling depressions."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.3.4": {
+    "summary": "Sets sizing, slope, orifice, and gravel-trench requirements for septic leaching bed distribution pipes (excluding shallow buried trenches and pipes inside leaching chambers). Gravity pipes require 3 in. trade size and gentle downward slope; pressurized pipes require self-draining 1 in. or larger piping.",
+    "details": "For a typical Ontario gravity-flow absorption trench, you must use at least 3 in. trade size pipe sloped evenly downward by 30 mm to 50 mm (about 1.2 in. to 2 in.) per 10 m (about 33 ft) of run. Pressurized pipes must be at least 1 in. trade size, self-draining to prevent winter freeze-ups, and drilled with equally spaced orifices at least 3 mm (about 1/8 in.) wide. Pipes sit in a washed septic stone layer at least 500 mm (about 20 in.) wide, extending at least 150 mm (about 6 in.) below and 50 mm (about 2 in.) above the pipe, meeting Table 8.7.3.4 gradation (53 mm / about 2.1 in. stone, 0–5% passing 19 mm / 3/4 in., and 0–1% passing 75 µm / 0.003 in.). Before backfilling, completely cover the stone with untreated building paper or permeable geotextile fabric to block soil migration. For example, a 15 m (49 ft) gravity trench needs a steady 45 mm to 75 mm (1.8 in. to 3 in.) total drop inside a 20 in.-wide gravel bed topped with geotextile.",
+    "commonScenarios": [
+      "Installing gravity-flow perforated pipes in gravel-filled absorption trenches for a new rural Ontario home.",
+      "Converting a gravity bed layout to a pumped, pressurized system requiring self-draining 1 in. lateral pipes."
+    ],
+    "tips": [
+      "Use a laser level on every 10 m (33 ft) trench run to hold the 30–50 mm (1.2–2 in.) slope.",
+      "Never use plastic sheeting over septic stone; only untreated building paper or permeable geotextile is allowed."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.3.5": {
+    "summary": "Covers installation rules for plastic leaching chambers used instead of stone-filled trenches, plus sizing and cleanout requirements for dosed or pressurized pipes inside them. Chambers must be level, undamaged, uncut, capped at both ends, and sealed against soil entry.",
+    "details": "When an Ontario installer uses gravel-less leaching chambers in an absorption trench, every chamber line must sit dead level along its length, lock securely section-to-section, remain uncut and undamaged at full factory length, and have end caps on both ends plus an integrated inlet splash plate to stop soil scouring. You must also protect the chambers from soil or fill entering before backfilling. For dosed (non-shallow-buried-trench) systems, distribution pipe inside a chamber must be at least 3 in. trade size. If the system uses a pressurized pipe inside the chamber, it must run the full chamber length, be at least 1-1/2 in. trade size, be supported and self-draining against freezing, have equally spaced orifices at least 6 mm (about 1/4 in.) in diameter, and include downstream cleanouts on every line—for instance, installing capped 1-1/2 in. PVC pressure laterals with 1/4 in. holes and cleanout risers at the far end of each chamber row.",
+    "commonScenarios": [
+      "Replacing conventional washed-stone trenches with interlocking plastic leaching chambers on a cottage lot with limited gravel access.",
+      "Adding a pumped pressurized lateral inside leaching chambers for a raised septic bed."
+    ],
+    "tips": [
+      "Check each chamber section for cracks before backfilling; damaged or cut sections are not permitted.",
+      "Always verify that downstream cleanouts and inlet splash plates are installed before the inspector arrives."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.4.1": {
+    "summary": "Caps the daily sewage loading rate on the native soil beneath a fill-based absorption trench or filter bed based on the soil's percolation time in Table 8.7.4.1. Slower-draining soils require a larger soil contact footprint.",
+    "details": "When building a raised or fill-based leaching bed on marginal Ontario soils, you cannot overload the natural soil underneath the imported fill. Article 8.7.4.1 requires sizing the receiving soil area described in Sentence 8.7.4.2.(1) so the daily loading rate in litres per square metre ((L/m²)/day) does not exceed the Column 2 limit in Table 8.7.4.1 for the soil's percolation time (T). Table 8.7.4.1 groups native soils into four percolation-time brackets: 1 < T ≤ 20 min, 20 < T ≤ 35 min, 35 < T ≤ 50 min, and T > 50 min. For example, if a Muskoka or Ottawa Valley lot has slow-draining clay-loam with T = 40 minutes, the designer must look up the exact (L/m²)/day maximum for the 35 < T ≤ 50 min bracket in the official OBC Table 8.7.4.1 and expand the fill footprint (in m² / sq ft) accordingly so daily wastewater flow stays within that soil's capacity.",
+    "commonScenarios": [
+      "Designing a raised fill-based absorption trench bed on a lot with slow-draining native clay or silt.",
+      "Checking whether an existing lot footprint is large enough to handle a new four-bedroom home's daily sewage flow."
+    ],
+    "tips": [
+      "Always perform a proper soil percolation test to determine which Table 8.7.4.1 T-bracket applies before sizing the bed.",
+      "Verify the exact Column 2 (L/m²)/day limit in the official Ontario Building Code Table 8.7.4.1 for your soil bracket."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.4.2": {
+    "summary": "Sets site-prep, fill-permeability, compaction, and side-slope rules for building absorption trenches inside imported leaching bed fill (excluding shallow buried trenches). Requires a 250 mm base layer, 15 m lateral mantle, compacted lifts, and gentle 1:4 maximum side slopes.",
+    "details": "To build raised absorption trenches in imported leaching bed fill, the underlying unsaturated soil (or qualifying fill) must be at least 250 mm (about 10 in.) deep beneath the fill footprint and extend at least 15 m (about 49 ft) beyond the outer pipe or chamber centrelines in any direction effluent flows horizontally. If that base has a percolation time over 15 minutes, added bed fill must have a percolation time at least 75% of the base's rate—unless you maintain at least 900 mm (about 3 ft) from trench bottom to underlying soil, or size trench length using the least permeable material within 900 mm (3 ft) (backfill above the stone layer is exempt). Before placing fill, clear vegetation; compact added fill in layers before installing distribution boxes, headers, trenches, pipes, or chambers; stabilize against erosion; and keep side slopes no steeper than 1 vertical to 4 horizontal. For example, a raised bed 1.2 m (4 ft) high needs side aprons sloping outward at least 4.8 m (about 16 ft) horizontally.",
+    "commonScenarios": [
+      "Building a raised mantle-style septic bed on a lot with shallow bedrock or high groundwater.",
+      "Staging earthwork so heavy equipment compacts sand lifts before digging trenches and laying pipes."
+    ],
+    "tips": [
+      "Clear brush and topsoil vegetation first, then compact fill in thin lifts before excavating trenches.",
+      "Budget enough lot width for the 15 m (49 ft) downgradient mantle and 1:4 side slopes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.5.1": {
+    "summary": "Caps the maximum daily sewage flow allowed for a filter bed leaching system based on upstream treatment. Standard septic tanks are limited to 5,000 L/day, while Level II, III, or IV treatment units allow up to 10,000 L/day.",
+    "details": "Filter beds use a compact bed of engineered filter sand rather than long absorption trenches, so Ontario limits how much wastewater they can handle each day. Under Article 8.7.5.1, the total daily design sanitary sewage flow cannot exceed 5,000 L (about 1,100 imp gal or 1,320 US gal) per day when paired with a conventional septic tank. If you install an advanced Level II, Level III, or Level IV treatment unit (as classified in Table 8.6.2.2), the daily flow limit doubles to 10,000 L (about 2,200 imp gal or 2,640 US gal) per day. For example, a large rural estate or small commercial B&B generating 6,500 L (about 1,430 imp gal or 1,717 US gal) per day cannot use a filter bed with only a standard septic tank—it must either upgrade to a Level II–IV treatment unit or switch to another leaching bed type.",
+    "commonScenarios": [
+      "Sizing a compact filter bed for a four- or five-bedroom Ontario house served by a standard septic tank.",
+      "Upgrading to a Level II–IV tertiary treatment unit for a small rural inn or multi-unit property exceeding 5,000 L/day."
+    ],
+    "tips": [
+      "Calculate total daily design sewage flow early; flows over 5,000 L (1,320 US gal) require advanced treatment for a filter bed.",
+      "Flows above 10,000 L (2,640 US gal) per day cannot use a Section 8.7.5 filter bed at all."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.5.2": {
+    "summary": "Sets minimum and maximum filter bed sizes (10 m² to 50 m²) and caps daily sewage loading on the filter sand at 50, 75, or 100 L/m²/day depending on daily flow and treatment level, plus underlying soil loading per Table 8.7.4.1.",
+    "details": "Each individual filter bed must have an effective filter-medium surface area between 10 m² (about 108 sq ft) and 50 m² (about 538 sq ft), and the underlying soil footprint (per Sentence 8.7.4.2.(1)) must still meet Table 8.7.4.1 soil loading limits. With a standard septic tank, if total daily flow is 3,000 L (about 660 imp gal or 793 US gal) or less, the filter surface loading cannot exceed 75 L/m²/day (about 1.53 imp gal or 1.84 US gal per sq ft/day). If daily flow exceeds 3,000 L, loading drops to 50 L/m²/day (about 1.02 imp gal or 1.23 US gal per sq ft/day) and you must split the flow across multiple adjacent, similarly sized filter beds. With a Table 8.6.2.2 Level II, III, or IV treatment unit, loading can reach 100 L/m²/day (about 2.05 imp gal or 2.45 US gal per sq ft/day). For example, a home at 2,000 L/day (528 US gal/day) with a septic tank needs at least 26.7 m² (about 287 sq ft) of filter bed surface.",
+    "commonScenarios": [
+      "Sizing a single compact filter bed for a three-bedroom cottage under 3,000 L/day on tight lot space.",
+      "Designing twin adjacent filter beds for a large residence whose daily design flow exceeds 3,000 L/day."
+    ],
+    "tips": [
+      "Divide daily flow by 75 (or 50 if over 3,000 L/day) to find minimum filter-sand surface area with a septic tank.",
+      "Remember that every single filter bed must still be at least 10 m² (108 sq ft) and at most 50 m² (538 sq ft)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.5.3": {
+    "summary": "Specifies sand depth, sand gradation, pipe/chamber spacing, vertical clearance, and basal contact area for constructing a filter bed. Requires at least 750 mm of clean unsaturated filter sand and 900 mm clearance above groundwater, rock, or slow soil.",
+    "details": "Filter bed construction follows Sentence 8.7.4.2.(1), (2), and (4)–(11) fill/site rules. Distribution lines must be evenly spaced—outermost lines within 600 mm (about 24 in.) of the filter perimeter—with centre-to-centre spacing per Table 8.7.5.3 capped at 1,200 mm (about 4 ft) for distribution pipes or 1,000 mm (about 3.3 ft) for Type I or Type II leaching chambers. Below the stone layer or chamber bottom, place at least 750 mm (about 30 in.) of clean, unsaturated filter sand meeting strict effective-size and uniformity limits (0.25 mm / 0.01 in. with UC ≥ 3.5; 2.5 mm / 0.1 in. with UC ≤ 1.5; overall UC ≤ 4.5), keeping at least 900 mm (about 3 ft) above high groundwater, rock, or soil with T > 50 min. Multiple filter beds require at least 5 m (about 16.4 ft) between their pipes or chambers. The filter sand base must extend at least 250 mm (about 10 in.) thick over a native-soil contact area A = QT/850 m² (where Q is daily flow in L and T is the lesser of 50 or soil percolation time)—for example, Q = 2,000 L and T = 20 requires 47.1 m² (about 507 sq ft).",
+    "commonScenarios": [
+      "Ordering certified sieve-tested filter sand and laying out pipes on a compact residential filter bed.",
+      "Spacing two adjacent filter beds at least 5 m (16.4 ft) apart on a large rural property."
+    ],
+    "tips": [
+      "Request a sieve-analysis report from your quarry verifying the sand meets the 0.25–2.5 mm effective size and uniformity coefficient limits.",
+      "Keep outer distribution pipes within 600 mm (24 in.) of the filter surface edge and no more than 1,200 mm (4 ft) apart."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.6.1": {
+    "summary": "Sets strict treatment, pressurized dosing, dry-soil excavation, and chamber-geometry rules for shallow buried trench leaching beds. Requires Level IV effluent quality, hourly timed dosing over 24 hours, at least 600 mm distal pressure head, and one pressure pipe per chamber.",
+    "details": "Shallow buried trenches place effluent close to the active topsoil zone, so they require an advanced treatment unit meeting Table 8.6.2.2 Level IV effluent quality (Columns 2 and 3) rather than a standard septic tank. A timed pump chamber must hold enough volume to dose effluent evenly every hour over a 24-hour period through a pressurized distribution system maintaining at least 600 mm (about 24 in. / 2 ft) of pressure head at the farthest point from the pump. Do not excavate when the native soil or leaching bed fill is wet enough to smear or compact trench walls. Every chamber or leaching chamber must match the full width of its trench, have a centre-point height at least half the trench width (for example, a 300 mm / 12 in. wide trench needs a chamber at least 150 mm / 6 in. high at the centre), and contain only a single pressurized distribution pipe.",
+    "commonScenarios": [
+      "Installing a shallow buried trench system on a tight waterfront cottage lot with shallow soil over bedrock.",
+      "Pausing trench excavation after heavy rain so damp clay soil does not smear along trench sidewalls."
+    ],
+    "tips": [
+      "Never pair a shallow buried trench with a basic septic tank; Level IV effluent quality is mandatory.",
+      "Set pump timers for equal hourly doses over 24 hours and verify 600 mm (2 ft) squirt height at the farthest lateral."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.7.1": {
+    "summary": "Governs Type A dispersal beds using Level IV effluent over a sand layer topped with stone or leaching chambers. Sets minimum layer thicknesses (500 mm combined), sand percolation (6–10 min), 600 mm clearance above rock/water, contour orientation, and sizing formulas.",
+    "details": "A Type A dispersal bed requires Table 8.6.2.2 Level IV effluent discharged into a rectangular stone layer or chamber bed oriented with its long side parallel to site contours, keeping Table 8.2.1.6.B setbacks and crowning backfill against settlement. Combined sand and stone thickness must be at least 500 mm (about 20 in.): a 300 mm (about 12 in.) minimum sand layer (T = 6–10 min, ≤5% passing a 0.074 mm / No. 200 sieve) plus either a 200 mm (about 8 in.) minimum protected stone layer or leaching chambers spaced at most 200 mm (about 8 in.) apart edge-to-edge. Distribute effluent evenly to within 600 mm (about 24 in.) of the stone or chamber perimeter. Size the stone or chamber area by A = Q/B m² (B = 75 for Q ≤ 3,000 L / 793 US gal, or B = 50 if Q > 3,000 L; e.g., 2,000 L/day needs 26.7 m² / about 287 sq ft). Maintain at least 600 mm (about 2 ft) from stone/chamber bottom to high groundwater, rock, or soil with T ≤ 1 min or T > 50 min—or use T ≤ 15 min fill meeting Sentence (5) (300 mm / 12 in. deep, extending 15 m / 49 ft downgradient over A = QT/400 m²), which is also required when underlying soil has T > 15 min (otherwise sand area is the lesser of stone/chamber area and A = QT/850).",
+    "commonScenarios": [
+      "Building a compact rectangular Level IV bed on a sloped rural lot parallel to natural contours.",
+      "Extending a 300 mm (12 in.) sandy fill mantle 15 m (49 ft) downgradient over slower clay soil (T > 15 min)."
+    ],
+    "tips": [
+      "Keep stone/chamber bottoms 600 mm (2 ft) above bedrock and groundwater, and verify sand meets the 6–10 min percolation window.",
+      "Orient the bed's longest side along contour lines, never straight down the slope."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.8.1": {
+    "summary": "Applies general leaching bed rules (Article 8.7.2.1) to Type B dispersal beds, with specific construction exceptions, and prohibits installing a Type B bed on ground averaging steeper than 1 vertical to 7 horizontal (about 14.3%).",
+    "details": "A Type B dispersal bed must follow all baseline leaching bed siting and soil rules in Article 8.7.2.1 unless specifically modified by Sentence (2) here or Sentence 8.7.8.2.(2). Most importantly for site selection, you cannot place a Type B dispersal bed on any slope whose average grade is steeper than 1 unit vertically to 7 units horizontally (about a 14.3% grade). For example, over a 14 m (about 46 ft) horizontal run across the proposed bed site, the ground elevation cannot rise or drop by more than 2 m (about 6.6 ft) on average.",
+    "commonScenarios": [
+      "Surveying a gently sloping Ontario backyard or cottage lot before selecting a Type B dispersal bed.",
+      "Ruling out a hillside location that exceeds the 1:7 (14.3%) average slope cap."
+    ],
+    "tips": [
+      "Shoot elevations across the entire bed footprint early to confirm average grade stays gentler than 1:7 (14.3%).",
+      "Cross-check Article 8.7.2.1 requirements alongside Section 8.7.8 before finalizing the bed layout."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.8.2": {
+    "summary": "Details construction rules for Type B dispersal beds: Level IV treatment, contour-parallel rectangular gravel bed, timed hourly pressurized dosing, 600 mm clearance over rock/groundwater, and a 1,000 mm maximum depth in slower soils (T > 15 min).",
+    "details": "A Type B dispersal bed pairs a Table 8.6.2.2 Level IV treatment unit with a pressurized, timed-dosing gravel bed oriented with its long side parallel to site contours and respecting Table 8.2.1.6.B setbacks. The pump chamber must dose effluent evenly every hour over 24 hours with at least 600 mm (about 24 in. / 2 ft) pressure head at the farthest point through self-draining pipes having equally spaced 3 mm (about 1/8 in.) or larger orifices. Pipes sit at most 1.2 m (about 4 ft) apart—and within 600 mm (about 24 in.) of the bed edge—inside Table 8.7.3.4 washed septic stone extending at least 250 mm (about 10 in.) below and 50 mm (about 2 in.) above the pipes. Keep the stone bottom at least 600 mm (about 2 ft) above groundwater, rock, or soil with T > 50 min, and keep multiple Type B beds at least 5 m (about 16.4 ft) apart stone-to-stone. In soils with T > 15 min, total depth from stone bottom to finished grade cannot exceed 1,000 mm (about 39.4 in. / 3.3 ft), and backfill must prevent post-settlement depressions.",
+    "commonScenarios": [
+      "Building a narrow, shallow pressurized Level IV stone bed in slow clay-loam without importing a large sand mantle.",
+      "Separating two parallel Type B stone beds by at least 5 m (16.4 ft) on a larger commercial or multi-home site."
+    ],
+    "tips": [
+      "Note the thicker stone base—250 mm (10 in.) below the pipe versus 150 mm (6 in.) in standard trenches.",
+      "In soils with T > 15 min, keep finished cover shallow enough that total depth to stone bottom stays under 1,000 mm (3.3 ft)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.7.8.3": {
+    "summary": "Sets footprint area, linear loading rate, and maximum 4 m (about 13.1 ft) width limits for Type B dispersal beds, allowing sizing either by the OBC A = QT/400 formula or BC Sewerage System Standard Practice Manual tables.",
+    "details": "A Type B dispersal bed must stay narrow—never wider than 4 m (about 13.1 ft)—so wastewater disperses effectively downslope without surfacing. To calculate the minimum stone-to-soil contact area, designers can use either the Type 2 effluent loading rates in Table 2-8 of the BC Ministry of Health (BCMOH) Sewerage System Standard Practice Manual (along with Table 2-11 linear loading rates) or the OBC formula A = QT/400 m², where Q is total daily flow in litres and T is the underlying soil's percolation time. When using A = QT/400, the linear loading rate (daily flow divided by bed length along the contour) cannot exceed 50 L/m (about 3.4 imp gal/ft or 4.0 US gal/ft) if soil percolation T < 24 min, or 40 L/m (about 2.7 imp gal/ft or 3.2 US gal/ft) if T ≥ 24 min. For example, at Q = 2,000 L/day (528 US gal/day) and T = 30 min, minimum area is 150 m² (about 1,615 sq ft) and minimum contour length is 50 m (about 164 ft) at 40 L/m, making the bed 3 m (about 9.8 ft) wide—safely under the 4 m (13.1 ft) cap.",
+    "commonScenarios": [
+      "Sizing a long, narrow Type B dispersal bed along a gentle contour to satisfy both area and linear loading limits.",
+      "Choosing between the A = QT/400 formula and BCMOH Standard Practice Manual Type 2 tables on tight soils."
+    ],
+    "tips": [
+      "Divide daily flow by 40 or 50 L/m first to set minimum bed length, then check that width stays at or below 4 m (13.1 ft).",
+      "Always match the linear loading method (OBC limits vs. BCMOH Table 2-11) to the area method you chose."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

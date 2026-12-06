@@ -1,0 +1,494 @@
+{
+  "7.5.1.1": {
+    "summary": "Every plumbing trap must be protected by a vent pipe unless it qualifies for a specific exemption, such as a properly sized floor drain, subsoil drain, storm drain, or indirect drain.",
+    "details": "Vent pipes stop water from being siphoned out of trap seals, keeping sewer gases out of the building. Under Article 7.5.1.1, all traps require vent protection—either individually or through system vents like branch vents, vent stacks, stack vents, vent headers, fresh air inlets, relief vents, circuit vents, yoke vents, offset relief vents, additional circuit vents, wet vents, dual vents, or continuous vents per Subsections 7.5.4 and 7.5.5. There are two exceptions where a separate vent is not required. First, a floor drain or hub drain needs no separate vent if its trap is at least NPS 3 (3 in, about 75 mm), its fixture drain is at least 450 mm (about 17.7 in) long, and the drain's total fall does not exceed its nominal pipe size (3 in / about 75 mm for an NPS 3 drain). Second, traps serving subsoil drainage pipes, storm drainage systems, or indirect drainage systems (see Clause 7.4.2.3.(2)(b)) do not need vent pipes. For example, an Ontario homeowner installing an NPS 3 (3 in) basement laundry-room floor drain can omit a dedicated vent if the drain runs at least 450 mm (17.7 in) at proper grade with under 75 mm (3 in) total drop.",
+    "commonScenarios": [
+      "Installing a basement floor drain or mechanical-room hub drain without running a separate vent pipe up the wall.",
+      "Venting bathroom sinks, showers, and laundry standpipes during an Ontario basement renovation.",
+      "Trapping storm or foundation weeping-tile connections where separate venting is not required."
+    ],
+    "tips": [
+      "For an unvented floor drain, verify all three conditions: NPS 3 (3 in) minimum trap, 450 mm (17.7 in) minimum run, and fall under one pipe diameter.",
+      "Keep the floor drain's slope controlled—excessive fall over a long run breaks the self-venting rule.",
+      "Never omit a vent on a shower, sink, or NPS 2 (2 in) trap; the floor-drain exception requires at least NPS 3."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.2.1": {
+    "summary": "A sanitary drainage pipe can double as a wet vent for multiple bathroom or same-storey fixtures if fixture limits, pipe sizes, water-closet order, and offset rules are strictly met.",
+    "details": "Wet venting lets a larger drain pipe carry both wastewater from upper fixtures (such as a lavatory) and air to vent lower fixtures (such as a toilet or shower). To use a sanitary drain as a wet vent under Sentence 7.5.2.1.(1), its hydraulic load must conform to Table 7.5.8.1, no more than 2 water closets may be wet-vented, and all water closets must connect downstream of all other fixtures. Two wet-vented toilets must connect at the same level using a double sanitary T on a vertical vent or a double Y on a horizontal vent. Trap arms and fixture drains entering the wet vent cannot exceed NPS 2 (2 in, about 50 mm), except emergency floor drains meeting Sentence 7.5.1.1.(3). Separately vented drains on the same storey up to 2 fixture units may join the wet vent or a toilet trap arm without breaching Table 7.5.8.1 limits and are excluded when sizing the continuous vent. Multi-storey wet vents cannot receive more than 4 fixture units from any storey above the first. Only one nominally horizontal offset is allowed, limited to 1.2 m (about 3 ft 11 in) for NPS 2 (2 in) or smaller pipes, or 2.5 m (about 8 ft 2 in) for larger pipes. The wet-vented pipe cannot decrease in size (except upstream of qualifying floor drains), and its total length is unlimited. For example, in an Ontario three-piece bathroom rough-in, the NPS 2 (2 in) lavatory drain commonly wet-vents both the shower and the downstream toilet.",
+    "commonScenarios": [
+      "Roughing in a standard three-piece basement bathroom using the vanity drain to wet-vent the shower and toilet.",
+      "Connecting back-to-back toilets to a shared wet vent using a double sanitary T or double Y fitting.",
+      "Navigating a ceiling joist by putting a short horizontal offset in a wet vent stack."
+    ],
+    "tips": [
+      "Always place toilets downstream of sinks and showers on a wet-vented group.",
+      "Keep any single horizontal offset within 1.2 m (3 ft 11 in) for NPS 2 (2 in) pipes or 2.5 m (8 ft 2 in) for larger pipes.",
+      "Use a double Y fitting—not a double sanitary T—when tying two toilets into a horizontal wet vent."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.3.1": {
+    "summary": "Horizontal branches serving multiple fixtures on the same storey may be circuit-vented using a single circuit vent and relief vent instead of venting every trap individually.",
+    "details": "Circuit venting is common in commercial washrooms or rows of fixtures on a single floor. Under Article 7.5.3.1, a horizontal branch can be circuit-vented if a circuit vent connects to it, all fixtures are on the same storey, and no stack drains into it upstream of a circuit-vented fixture. Fixtures with outlet pipes smaller than NPS 2 (2 in, about 50 mm) must be separately vented or separately circuit-vented. A relief vent is required downstream of the last circuit-vented fixture; a sanitary drain carrying up to 6 fixture units may act as the relief vent, or one symmetrically connected relief vent may serve up to 2 circuit-vented branches with up to 8 fixtures between the relief vent and each circuit vent. Additional circuit vents (sized per Table 7.5.7.1 and Sentence 7.5.7.3.(1), or using an NPS 2 / 2 in minimum wet-vented drain per Article 7.5.8.1) are required wherever cumulative horizontal direction changes exceed 45° or more than 8 fixtures sit between vent connections. The circuit-vented branch itself (checked against Articles 7.4.10.7 and 7.10.4.8) must be at least NPS 2 (2 in, about 50 mm) when venting traps smaller than NPS 2, or NPS 3 (3 in, about 75 mm) for traps of NPS 2 or larger. Connections to circuit and additional circuit vents must follow Sentence 7.5.4.5.(1). For example, an Ontario commercial tenant build-out with a bank of four floor-mounted toilets along one wall can use one NPS 3 (3 in) circuit-vented branch with an upstream circuit vent and a downstream relief vent.",
+    "commonScenarios": [
+      "Venting a battery of wall-hung or floor-mounted toilets in an Ontario office or restaurant washroom.",
+      "Splitting a long row of 10 fixtures with an additional circuit vent after the eighth fixture.",
+      "Adding an additional circuit vent where a circuit-vented branch bends more than 45° around a structural column."
+    ],
+    "tips": [
+      "Size the horizontal branch at NPS 3 (3 in) minimum whenever circuit-venting traps of NPS 2 (2 in) or larger.",
+      "Count fixtures carefully—never exceed 8 circuit-vented fixtures or 45° of cumulative horizontal bend between vents.",
+      "Separately vent small fixtures with outlet pipes under NPS 2 (2 in), such as standard lavatories."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.4.1": {
+    "summary": "Every vertical drainage stack must extend upward into a stack vent that terminates outdoors in open air, either directly or by tying into another vent that exits outdoors.",
+    "details": "Article 7.5.4.1 ensures every vertical soil or waste stack stays open to atmospheric pressure at the top so sewer gases escape harmlessly and positive or negative air pressures do not blow or siphon fixture traps. The upper end of every stack must continue as a stack vent and either pass through the roof or exterior wall directly to open air outside the building, or connect—directly or through a shared vent header—to another stack vent or vent stack that terminates outside in open air. It cannot terminate in an attic, crawlspace, or mechanical room, and mechanical air admittance valves are not a substitute for the stack vent's outdoor termination under this rule. For example, an Ontario homeowner adding a second-floor bathroom stack can tie the top of the new stack vent into an existing attic vent header serving the main roof flashing rather than cutting a second hole through the roof.",
+    "commonScenarios": [
+      "Extending a new second-storey bathroom plumbing stack up through the roof in an Ontario home.",
+      "Connecting a new stack vent into an existing main stack vent inside the attic via a vent header.",
+      "Verifying that a remodel's plumbing stack is not capped or terminated inside an unvented attic space."
+    ],
+    "tips": [
+      "Tie new stack vents into an existing roof-penetrating vent header in the attic to minimize roof penetrations.",
+      "Slope horizontal attic vent header runs slightly back toward the stack so condensation drains properly.",
+      "Confirm the final vent terminal reaches open air outside—never end a stack vent inside a soffit or attic."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.4.2": {
+    "summary": "Any plumbing stack draining fixtures from more than four storeys must have an accompanying vent stack connected at its base, unless the stack itself acts as a wet vent.",
+    "details": "In taller buildings, falling wastewater creates strong air pressure surges at the bottom of vertical stacks. Article 7.5.4.2 requires a dedicated vent stack—running parallel to the drainage stack—whenever a stack drains fixtures from more than 4 storeys containing plumbing fixtures, except when the stack serves as a wet vent. The vent stack must connect to a vertical portion of the drainage stack at or immediately below the lowest sanitary drainage pipe on that stack so trapped air has a clear relief path. Fixtures may drain into the vent stack itself only if all five conditions in Sentence (4) are met: their total load is 8 fixture units or less, at least one fixture connects to a vertical section upstream of the others, no fixture connects downstream of a water closet, all connected fixtures are on the lowest storey served by the vent stack, and the wet-vented section meets all wet-vent rules. For example, a five-storey Ontario apartment or mixed-use building with plumbing on all five levels requires a vent stack tied into the bottom of the main soil stack in the basement or ground-floor ceiling.",
+    "commonScenarios": [
+      "Designing plumbing risers for a five- or six-storey Ontario mid-rise condominium or apartment building.",
+      "Tying a ground-floor mop sink and lavatory (under 8 fixture units) into the base of a vent stack.",
+      "Checking whether a four-storey stacked townhouse with a basement bathroom triggers the five-storey vent stack rule."
+    ],
+    "tips": [
+      "Count every storey containing plumbing fixtures—a four-storey building plus a plumbed basement equals five storeys.",
+      "Connect the vent stack to a vertical part of the soil stack at or just below the lowest drain connection.",
+      "Keep any fixtures draining into the vent stack on its lowest storey and at or below 8 fixture units total."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.4.3": {
+    "summary": "Stacks serving fixtures on more than 11 storeys require yoke vents every five storeys from the top down and at offsets, unless every storey is individually interconnected to the vent stack.",
+    "details": "In high-rise Ontario buildings, extreme vertical drops create severe pressure fluctuations between the drainage stack and the vent stack. Under Article 7.5.4.3, any stack receiving discharge from fixtures on more than 11 storeys must have a yoke vent installed for every 5 storeys (or fraction thereof) counted from the top down, as well as at or immediately above every offset or double offset. Each yoke vent must tie into the drainage stack with a drainage fitting at or immediately below the lowest sanitary drain pipe in that 5-storey section, and slope up to connect to the vent stack at least 1 m (about 3 ft 3 in / 39.4 in) above the floor level of that section's lowest storey. As an alternative under Sentence (4), yoke vents may be omitted if the drainage stack and vent stack are interconnected on every storey in the section that has fixtures, using a vent pipe matching the branch/fixture drain size or NPS 2 (2 in, about 50 mm), whichever is smaller. For example, a 14-storey Ottawa or Toronto condo tower needs yoke vents linking the soil and vent stacks every 5 storeys down from the top.",
+    "commonScenarios": [
+      "Designing soil and vent risers for a 12-storey or taller Ontario high-rise residential or office building.",
+      "Adding a yoke vent immediately above a structural transfer-slab offset in a high-rise plumbing stack.",
+      "Using storey-by-storey interconnections up to NPS 2 (2 in) instead of periodic yoke vents."
+    ],
+    "tips": [
+      "Count the 5-storey intervals from the top storey downward, not from the bottom up.",
+      "Ensure the yoke vent joins the vent stack at least 1 m (3 ft 3 in) above the lowest floor of that 5-storey section.",
+      "Always use a drainage fitting when connecting the lower end of the yoke vent to the soil stack."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.4.4": {
+    "summary": "A stack with a horizontal offset longer than 1.5 m (about 4 ft 11 in) that serves more than two upper storeys and over 100 fixture units requires offset relief vents above and below.",
+    "details": "When a tall, heavily loaded vertical stack shifts sideways, wastewater slams into the horizontal elbow and creates foaming and severe air pressure blockages. Article 7.5.4.4 applies when three conditions occur together: the stack has a nominally horizontal offset longer than 1.5 m (about 4 ft 11 in), the upper vertical stack passes through more than 2 storeys above the offset, and that upper section carries more than 100 fixture units. When triggered, you must install an offset relief vent connected to the vertical stack immediately above the offset, plus a second offset relief vent that either connects to the lower vertical stack at or above its highest sanitary drain connection, or extends straight up as a vertical continuation of the lower vertical stack. For example, if a four-storey Ontario retirement home's main soil stack carries 120 fixture units and offsets 2.4 m (about 7 ft 10 in) across a ground-floor lobby ceiling, both upper and lower offset relief vents are mandatory.",
+    "commonScenarios": [
+      "Offsetting a heavily loaded mid-rise or high-rise plumbing stack over a ground-floor garage or lobby ceiling.",
+      "Rerouting a multi-storey stack around a structural steel beam by more than 1.5 m (4 ft 11 in).",
+      "Inspecting commercial plumbing risers carrying over 100 fixture units before drywall closes up shafts."
+    ],
+    "tips": [
+      "Check all three triggers: offset over 1.5 m (4 ft 11 in), more than 2 storeys above, and over 100 fixture units.",
+      "Keep horizontal stack offsets at 1.5 m (4 ft 11 in) or shorter where possible to avoid extra relief venting.",
+      "Verify the lower relief vent ties in at or above the highest drain on the lower stack—or extends straight up."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.4.5": {
+    "summary": "Up to two small fixtures of 1½ fixture units or less may drain into the vertical section of a circuit, additional circuit, offset relief, or yoke vent if the wet section is at least NPS 2.",
+    "details": "Certain system vents can do double duty as a drain for minor nearby fixtures, saving piping in tight shafts or commercial washrooms. Under Sentence 7.5.4.5.(1), you can connect the trap arm of a fixture rated at not more than 1½ fixture units into the vertical portion of a circuit vent, additional circuit vent, offset relief vent, or yoke vent, provided three rules are met: no more than 2 fixtures connect to that vent pipe, 2 fixtures must tie in together using a double sanitary T fitting, and the portion of the vent pipe acting as a wet vent is at least NPS 2 (2 in, about 50 mm). Fixtures larger than 1½ fixture units—such as toilets or bathtubs—cannot use this connection. For example, in an Ontario office washroom with a circuit-vented toilet row, a builder can drain two standard handwashing lavatories (typically 1½ fixture units or less each) through a double sanitary T into the vertical NPS 2 (2 in) circuit vent.",
+    "commonScenarios": [
+      "Draining one or two hand basins into the vertical circuit vent serving a commercial washroom.",
+      "Connecting a drinking fountain or small bar sink into an NPS 2 (2 in) vertical yoke or offset relief vent.",
+      "Checking whether a circuit vent is sized at NPS 2 (2 in) before tying a lavatory trap arm into it."
+    ],
+    "tips": [
+      "Use a double sanitary T fitting whenever connecting two fixtures to the vertical vent pipe.",
+      "Confirm each fixture's rating is 1½ fixture units or less—never connect a toilet or tub here.",
+      "Ensure the entire wet-vented vertical section from the fixture connection downward is at least NPS 2 (2 in)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.5.1": {
+    "summary": "Every sump pit or holding tank that receives sanitary sewage must have a vent pipe connected directly to the top of the sump or tank.",
+    "details": "Sealed sewage ejector basins and holding tanks fill and empty rapidly via sewage pumps, creating strong positive pressure as wastewater rushes in and vacuum suction when the pump runs. Article 7.5.5.1 requires every sump or tank receiving sanitary sewage to have a vent pipe attached to the top of the sump or tank—sized in accordance with Article 7.5.7.7—to equalize air pressure and safely exhaust sewer gases outdoors. (Stormwater sump pits for weeping tiles do not fall under sanitary sewage sump rules.) For example, an Ontario homeowner finishing a basement bathroom below the street sewer level must install a sealed sanitary sewage ejector pit with a dedicated vent pipe from the tank's top flange tied into the building's venting system, rather than trying to rely on an air admittance valve.",
+    "commonScenarios": [
+      "Installing a basement sewage ejector pump and sealed basin for a below-grade bathroom or laundry.",
+      "Venting an indoor sanitary holding tank or lift station in a rural Ontario cottage or commercial unit.",
+      "Replacing a leaking basement sewage pit cover and verifying the top-mounted vent port is properly piped."
+    ],
+    "tips": [
+      "Always use a sealed gasketed cover with a dedicated top vent port for sanitary sewage sumps.",
+      "Size the sump vent according to OBC Article 7.5.7.7—do not reduce it arbitrarily to fit tight framing.",
+      "Do not substitute an air admittance valve for a sanitary sump vent; sewage basins need two-way airflow."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.5.2": {
+    "summary": "Oil interceptors, grease interceptors, and acid waste dilution tanks require specific independent or cleanout-equipped vents to safely exhaust hazardous vapours and maintain flow.",
+    "details": "Interceptors trap volatile oils, kitchen grease, or corrosive waste and have strict venting rules under Article 7.5.5.2. Every oil interceptor needs 2 independent vent pipes connected at opposite ends that run separately to open air (never tying together or into other vents) and terminate at least 2 m (about 6 ft 7 in) above ground at heights differing by at least 300 mm (about 12 in) to create cross-ventilation; internal compartments must also have vent openings between them. Oil interceptor vents may be one NPS smaller than the largest connected drain but not under NPS 1¼ (1¼ in, about 32 mm) unless manufacturer-sized, and outdoor sections subject to frost closure must be at least NPS 3 (3 in, about 75 mm). Any secondary oil receiver needs an independent outdoor vent at least NPS 1½ (1½ in, about 38 mm) ending at least 2 m (6 ft 7 in) above ground per manufacturer instructions. For grease interceptors, the inlet pipe needs a vent within 1,500 mm (about 59 in / nearly 5 ft) of the inlet, sized at NPS 1½ to NPS 2 (1½ in to 2 in, about 38 mm to 50 mm) for inlets up to NPS 4 (4 in, about 100 mm), complete with a cleanout. Acid waste dilution tanks need a top-mounted vent sized per Article 7.5.7.7. For example, an Ontario automotive repair garage must run two separate oil interceptor vents outdoors at staggered heights with NPS 3 (3 in) frost-protected exterior terminations.",
+    "commonScenarios": [
+      "Piping an oil-water separator in an Ontario auto repair shop, car wash, or commercial parking garage.",
+      "Installing an under-sink or commercial grease interceptor for a restaurant or bakery kitchen.",
+      "Venting an acid waste neutralization or dilution tank in a school science lab or clinic."
+    ],
+    "tips": [
+      "Keep oil interceptor vents completely independent—never manifold the two opposite-end vents together.",
+      "Upsize exterior oil interceptor vent terminations to at least NPS 3 (3 in) in Ontario to prevent frost closure.",
+      "Include a cleanout on every grease interceptor inlet vent and place the vent within 1,500 mm (59 in) of the inlet."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.5.3": {
+    "summary": "Venting systems serving drain pipes, neutralizing tanks, or dilution tanks that carry corrosive waste must run completely independently and terminate outdoors.",
+    "details": "Corrosive chemical or acid wastes can emit toxic, reactive, or pipe-damaging fumes that must never enter the regular sanitary plumbing vents serving sinks, toilets, and floor drains. Under Article 7.5.5.3, all venting for drain piping, neutralizing tanks, or dilution tanks conveying corrosive waste must remain strictly isolated from the building's normal plumbing vent system and extend independently all the way to an outdoor termination, with pipe sizing governed by Article 7.5.7.7. Using compatible corrosion-resistant vent piping (such as polypropylene or specialized acid-resistant pipe) all the way through the roof or exterior wall prevents chemical attack on standard ABS, PVC, or cast-iron vents. For example, an Ontario dental lab, high school chemistry wing, or industrial facility using an acid neutralizing tank must route the tank's vent line separately out the roof rather than tying it into an adjacent washroom vent stack.",
+    "commonScenarios": [
+      "Running a dedicated vent from a high school chemistry lab's acid neutralizing tank through the roof.",
+      "Separating corrosive chemical drain vents from standard washroom vents in an Ontario hospital or clinic.",
+      "Installing venting for a commercial photo-processing or metal-finishing dilution tank."
+    ],
+    "tips": [
+      "Never connect corrosive waste vents into standard sanitary branch vents, vent stacks, or attic headers.",
+      "Size the independent corrosive waste vent system in accordance with OBC Article 7.5.7.7.",
+      "Use acid- and chemical-resistant vent pipe and fittings compatible with the specific waste stream."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.5.4": {
+    "summary": "Whenever a building trap is installed on a main building drain, a fresh air inlet at least NPS 4 (4 in) must be connected just upstream of the trap.",
+    "details": "Older plumbing installations or specialized drainage layouts sometimes include a main building trap near where the building drain exits toward the sewer. Because a building trap creates a water seal that blocks airflow from the street sewer, Article 7.5.5.4 requires a fresh air inlet of at least NPS 4 (4 in, about 100 mm) whenever a building trap is installed. This fresh air inlet must connect to the building drain upstream of the building trap, within 1.2 m (about 3 ft 11 in) of the trap itself, and downstream of every other plumbing connection on the building drain. This lets fresh outdoor air enter the drainage system and circulate upward through the building's stacks and vents, preventing air locks and sluggish drainage. For example, if an Ontario heritage building renovation retains or installs an NPS 4 (4 in) main building trap near the front foundation wall, the plumber must ensure an NPS 4 (4 in) fresh air inlet enters within 1.2 m (3 ft 11 in) on the house side of the trap.",
+    "commonScenarios": [
+      "Maintaining or replacing a main house building trap during an older Ontario home's basement drain replacement.",
+      "Verifying fresh air inlet location and size when inspecting a heritage commercial building's main drain.",
+      "Checking that no basement floor drain or fixture ties into the main drain downstream of the fresh air inlet."
+    ],
+    "tips": [
+      "Keep the fresh air inlet at least NPS 4 (4 in) and within 1.2 m (3 ft 11 in) upstream of the building trap.",
+      "Ensure every branch and fixture drain connects upstream of the fresh air inlet—never between it and the trap.",
+      "Verify with your local Ontario municipality whether a building trap is required or prohibited on modern connections."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.5.5": {
+    "summary": "When planning for future plumbing fixtures, drains and vents must be sized ahead of time, and every storey with current or potential plumbing—including basements—needs at least an NPS 1½ (1½ in) vent pipe.",
+    "details": "If you rough in plumbing or leave space for a future bathroom, kitchen, or laundry room, the Ontario Building Code requires your drainage and venting pipes to be sized for those future loads right from the start, with proper connections provided. Except for specific sump venting rules in Sentence 7.5.7.7.(2), any building with a plumbing system must run at least one NPS 1½ (1½ in) vent pipe into or through every storey where plumbing exists or could be added later, including the basement. For an Ontario homeowner finishing a new build with an unfinished basement, the plumber will leave a capped NPS 1½ (1½ in) future vent stubbed into the basement ceiling so a future basement bathroom can tie in without opening finished upper-floor walls.",
+    "commonScenarios": [
+      "Leaving a roughed-in NPS 1½ (1½ in) vent pipe in an unfinished basement ceiling for a future bathroom.",
+      "Sizing a main stack and branch drains to handle a future second-floor ensuite during a home addition.",
+      "Installing future-use drain tees and vent connections in a garage or bonus room."
+    ],
+    "tips": [
+      "Always ask your plumber to label capped future vent pipes in unfinished basements before drywall goes up.",
+      "Verify that drain and stack sizes account for planned basement or attic fixtures during initial permit drawings.",
+      "Do not confuse a basement sump vent requirement with the standard NPS 1½ (1½ in) future storey vent."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.6.1": {
+    "summary": "Vent pipes must be installed without any low spots where moisture can pool, and waste pipes must be installed and back vented at the same time.",
+    "details": "Airflow through a vent pipe stops if condensation or rainwater collects in a sag or dip, effectively blocking the vent and causing traps to siphon or gurgle. Every vent pipe must slope continuously so any moisture drains back toward the drainage system with no dips or flat bellies. In addition, plumbers cannot install a waste pipe and leave its back vent to be connected at a later stage; both must be installed together. For an Ontario homeowner renovating a kitchen or bathroom, this means all horizontal vent lines hidden behind walls or joists must be properly supported to prevent sagging and inspected alongside the drain piping before closing up the wall.",
+    "commonScenarios": [
+      "Sloping an attic vent branch back toward the main stack so winter condensation cannot pool inside.",
+      "Installing a new bathroom vanity waste line and its back vent simultaneously during a rough-in inspection.",
+      "Adding extra pipe hangers on long horizontal vent runs through floor joists to prevent sags."
+    ],
+    "tips": [
+      "Support horizontal vent runs at regular intervals so pipes cannot sag between joists over time.",
+      "Slope horizontal vent pipes back toward the drain rather than toward the roof terminal.",
+      "Never schedule a rough-in drain inspection before all required back vents are installed and connected."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.6.2": {
+    "summary": "Vent pipes must run as directly as possible to a vent stack or outdoors, connect above a horizontal drain's centre line, and have unused future vents permanently capped.",
+    "details": "To keep vents working properly and prevent wastewater from backing up into them, vent pipes must take the most direct route to a vent stack or open air and avoid horizontal runs below the fixture's flood level rim wherever structurally possible. Except when using a wet vent, any vent connecting to a nominally horizontal sanitary drain must tie in above the drain pipe's horizontal centre line so waste flows past without entering the vent. Finally, any unused vent pipe installed for a future fixture must be permanently sealed with an end cleanout or an adapter and plug. For example, during an Ontario basement rough-in, a plumber uses a wye rolled upward above the horizontal drain's centre line for a dry vent and caps a future laundry vent with a threaded plug.",
+    "commonScenarios": [
+      "Rolling a fitting upward so a dry vent ties into the top half of a horizontal bathroom drain.",
+      "Routing a kitchen sink vent straight up inside a stud wall instead of running horizontally under the counter.",
+      "Permanently plugging an unused NPS 1½ (1½ in) future vent stub in a basement utility room."
+    ],
+    "tips": [
+      "Use a threaded adapter and plug or an end cleanout—not tape or loose caps—on unused future vents.",
+      "Check that dry vent take-offs on horizontal drains are rolled above the pipe's centre line.",
+      "Keep vent offsets above the fixture's flood level rim unless structural framing makes it impossible."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.6.3": {
+    "summary": "Trap arms must meet strict minimum and maximum lengths, stay within slope and bend limits, and keep vents close to toilets and other siphonic fixtures.",
+    "details": "A trap arm (the drain pipe between a fixture trap and its vent) needs enough straight length to protect the trap seal—at least twice the fixture drain's nominal pipe size (NPS)—while keeping total fall within one inside pipe diameter and cumulative bends to 135° or less. Under Table 7.5.6.3, maximum trap arm lengths and minimum slopes are: NPS 1¼ (1¼ in) up to 1.5 m (about 4 ft 11 in) at 1 in 50 slope; NPS 1½ (1½ in) up to 1.8 m (about 5 ft 11 in) at 1 in 50; NPS 2 (2 in) up to 2.4 m (about 7 ft 10 in) at 1 in 50; NPS 3 (3 in) up to 3.6 m (about 11 ft 10 in) at 1 in 50; NPS 4 (4 in) up to 4.9 m (about 16 ft 1 in) at 1 in 50; and NPS 6 (6 in) up to 9.8 m (about 32 ft 2 in) at 1 in 100. For toilets and other siphonic fixtures, cumulative bends may reach 225°, and the vent must be within 1 m (about 3 ft 3 in) vertically and 3 m (about 9 ft 10 in) horizontally of the fixture drain connection. For example, an Ontario builder relocating an NPS 2 (2 in) shower drain cannot place its trap more than 2.4 m (about 7 ft 10 in) from the vent.",
+    "commonScenarios": [
+      "Placing a shower's NPS 2 (2 in) P-trap within 2.4 m (about 7 ft 10 in) of its vent connection.",
+      "Positioning a basement toilet flange within 3 m (about 9 ft 10 in) horizontally and 1 m (about 3 ft 3 in) vertically of its vent.",
+      "Ensuring a bathroom sink's NPS 1¼ (1¼ in) trap arm is at least 64 mm (about 2½ in) long and under 1.5 m (about 4 ft 11 in)."
+    ],
+    "tips": [
+      "Measure the developed trap arm path along the pipe—including bends—before drilling floor joists.",
+      "Keep trap arm slope steady at 1 in 50 for NPS 1¼ to 4 pipes so total drop never exceeds pipe diameter.",
+      "Count elbow angles carefully so standard fixture trap arms do not exceed 135° total change in direction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.6.4": {
+    "summary": "Every vent pipe (except a wet vent) must rise above the flood level rim of all fixtures it serves before joining another vent, preventing wastewater backups into vents.",
+    "details": "If two vent pipes connect below the rim of a sink, tub, or toilet, a clogged drain could push dirty wastewater sideways through the vent pipe and into another fixture or drain line undetected. Except for wet vents, every vent pipe must extend vertically above the flood level rim of every fixture it serves before tying into another vent pipe or header. Furthermore, no vent may be piped in a way that a blockage in a soil or waste pipe would allow waste to drain through the vent back into the drainage system. In an Ontario bathroom renovation, for instance, a plumber runs the vanity vent straight up above the sink's top flood level rim before turning horizontally to tie into the toilet or stack vent.",
+    "commonScenarios": [
+      "Running a kitchen sink vent above countertop rim height before tying horizontally into an adjacent stack.",
+      "Connecting back-to-back bathroom vanity vents in the attic or above sink rim height rather than under the floor.",
+      "Avoiding low cross-connections between dry vents under a slab during a basement bathroom rough-in."
+    ],
+    "tips": [
+      "Always tie dry vents together above the highest fixture's flood level rim.",
+      "Never run a dry vent horizontally under a floor to join another vent unless it qualifies as a proper wet vent.",
+      "Verify during rough-in that a clog downstream cannot force sewage through any vent branch."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.6.5": {
+    "summary": "Vent terminals must exhaust safely outdoors above the roof, maintain required clearances from windows, air intakes, and property lines, use proper flashing, and be protected against Ontario winter frost closure.",
+    "details": "Vent pipes must terminate outdoors through the roof (except oil interceptor vents, fresh air inlets, or compliant exterior vents). Exterior vents are allowed if bends stay at 45° or less, runs are nominally vertical, frost-prone pipes expand to at least NPS 3 (3 in) before wall/roof penetration, and buildings 4 storeys or shorter terminate above the roof. Outdoor terminals must stay at least 1 m (about 3 ft 3 in) above and 3.5 m (about 11 ft 6 in) in any other direction from air inlets, openable windows, or doors; 2 m (about 6 ft 7 in) above and 3.5 m (about 11 ft 6 in) from occupied roofs; 2 m (about 6 ft 7 in) above ground; and 1.8 m (about 5 ft 11 in) from property lines. Through-roof vents must extend at least 150 mm (about 6 in) above the roof or ponded water, stay unobstructed, be braced if 2 m (about 6 ft 7 in) or taller, and use compliant flashing—at least 500 mm by 500 mm (about 19.7 in by 19.7 in) on shingled roofs, or 150 mm (about 6 in) tall sleeve flashing. For frost protection in Ontario winters, roof vents increase by at least one NPS to minimum NPS 3 (3 in) before exiting, or are insulated.",
+    "commonScenarios": [
+      "Increasing a smaller vent stack by at least one NPS to minimum NPS 3 (3 in) in the attic before passing through the roof.",
+      "Locating a roof vent stack at least 3.5 m (about 11 ft 6 in) away from a dormer window or HRV fresh-air intake.",
+      "Installing 500 mm by 500 mm (about 19.7 in by 19.7 in) roof flashing around a new shingled-roof vent penetration."
+    ],
+    "tips": [
+      "Check roof vent placement against second-storey windows, soffit intakes, and rooftop decks before cutting roof sheathing.",
+      "Always upsize roof-penetrating vents to at least NPS 3 (3 in) in Ontario to prevent winter frost closure.",
+      "Make sure roof flashing sleeves never pinch or narrow the inside bore of the vent pipe."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.1": {
+    "summary": "Every vent pipe must meet the minimum nominal pipe size specified in Table 7.5.7.1 based on the size of the fixture trap it serves.",
+    "details": "To keep enough air flowing into a drain so traps do not lose their water seals, the Ontario Building Code ties minimum vent diameter directly to the size of the trap being protected. Under Table 7.5.7.1, an NPS 1¼ (1¼ in) trap requires at least an NPS 1¼ (1¼ in) vent pipe; an NPS 1½ (1½ in) trap also permits an NPS 1¼ (1¼ in) minimum vent pipe; an NPS 2 (2 in) trap requires at least an NPS 1½ (1½ in) vent pipe; and an NPS 3 (3 in) trap requires at least an NPS 1½ (1½ in) vent pipe. For example, when an Ontario homeowner installs a new walk-in shower with an NPS 2 (2 in) drain and trap, the plumber must run at least an NPS 1½ (1½ in) vent rather than tying it into a smaller NPS 1¼ (1¼ in) vent.",
+    "commonScenarios": [
+      "Using an NPS 1¼ (1¼ in) vent to protect a bathroom sink with an NPS 1¼ (1¼ in) or NPS 1½ (1½ in) trap.",
+      "Running a minimum NPS 1½ (1½ in) vent for a shower or floor drain with an NPS 2 (2 in) trap.",
+      "Venting an NPS 3 (3 in) water closet trap with at least an NPS 1½ (1½ in) vent pipe."
+    ],
+    "tips": [
+      "Remember that NPS 2 (2 in) and NPS 3 (3 in) traps cannot be vented with NPS 1¼ (1¼ in) pipe.",
+      "Verify trap sizes on fixtures like freestanding tubs and commercial sinks before roughing in vent drops.",
+      "Upsize vent pipes where other code rules—such as frost protection or building drain venting—require larger diameters."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.2": {
+    "summary": "Branch vents, stack vents, vent stacks, and headers cannot be smaller than the vents feeding into them, and every sanitary building drain needs at least one NPS 3 (3 in) vent.",
+    "details": "Vent sizing never shrinks as pipes move toward the roof: any branch vent, stack vent, vent stack, or vent header must be at least as large in nominal pipe size (NPS) as any vent pipe connected to it. In addition, every sanitary building drain must be served by at least one vent of NPS 3 (3 in) or larger. That NPS 3 (3 in) vent must be a soil stack if one is present, or it may be a vent stack or waste stack that provides at least an NPS 3 (3 in) stack vent extending to open air above the roof, either directly or through a vent header. For a typical Ontario detached home, this is why the main NPS 3 (3 in) soil stack runs full size from the basement building drain right up through the roof.",
+    "commonScenarios": [
+      "Extending a house's main NPS 3 (3 in) soil stack full size through the roof to vent the sanitary building drain.",
+      "Ensuring a vent header in an attic matches or exceeds the largest branch vent connecting into it.",
+      "Using an NPS 3 (3 in) waste stack to vent a building drain in a building with no soil stack."
+    ],
+    "tips": [
+      "Never reduce an NPS 3 (3 in) main stack vent before it exits the roof if it is the building drain's required main vent.",
+      "Check that attic vent headers are at least equal in size to the largest incoming vent pipe.",
+      "Confirm on permit drawings which stack provides the mandatory NPS 3 (3 in) vent to open air."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.3": {
+    "summary": "Additional circuit vents and relief vents may generally be one pipe size smaller than the circuit vent (and need not exceed NPS 2 / 2 in), while wet relief vents must handle their drain load.",
+    "details": "When a circuit-vented horizontal branch requires an additional circuit vent or a relief vent, Article 7.5.7.3 allows that vent to be one nominal pipe size (NPS) smaller than the required circuit vent size—and it never needs to be larger than NPS 2 (2 in)—provided it still meets minimum trap vent sizes in Article 7.5.7.1 and Sentence 7.5.3.1.(7). However, if a sanitary drainage pipe itself acts as a relief vent under Sentence 7.5.3.1.(4), it must be sized to whichever is largest among Table 7.4.10.6.-A, Table 7.4.10.6.-B, Table 7.5.8.1, and Article 7.5.7.1 based on its hydraulic load. For an Ontario contractor piping a row of commercial washroom sinks on an NPS 3 (3 in) circuit-vented branch, the relief vent can typically be NPS 2 (2 in) instead of matching the full circuit vent size.",
+    "commonScenarios": [
+      "Installing an NPS 2 (2 in) relief vent on a commercial washroom battery served by an NPS 3 (3 in) circuit vent.",
+      "Downsizing an additional circuit vent by one NPS where permitted, while respecting minimum trap vent sizes.",
+      "Sizing a drain pipe that doubles as a relief vent to carry the full hydraulic load of connected fixtures."
+    ],
+    "tips": [
+      "Do not size an additional circuit or relief vent smaller than the minimum trap vent size in Table 7.5.7.1.",
+      "Where a drainage pipe acts as a relief vent, check both hydraulic drain tables and wet vent tables first.",
+      "Cap circuit relief vent sizing at NPS 2 (2 in) where the circuit vent itself is larger."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.4": {
+    "summary": "An offset relief vent is permitted to be one nominal pipe size smaller than the stack vent, provided it still meets minimum trap-based vent sizing.",
+    "details": "In multi-storey buildings where a drainage stack offsets horizontally and requires an offset relief vent to equalize air pressure, you do not always have to match the full diameter of the stack vent. Subject to the minimum vent sizes in Article 7.5.7.1, Article 7.5.7.4 allows the offset relief vent to be one nominal pipe size (NPS) smaller than the NPS of the stack vent. For example, in a mid-rise Ontario apartment building or commercial renovation with an NPS 4 (4 in) stack vent, a required offset relief vent can be sized at NPS 3 (3 in), saving space inside crowded wall chases and ceiling bulkheads.",
+    "commonScenarios": [
+      "Running an NPS 3 (3 in) offset relief vent where a building's NPS 4 (4 in) drainage stack offsets above a ground-floor lobby.",
+      "Using an NPS 2 (2 in) offset relief vent on an NPS 3 (3 in) stack offset in a three-storey townhouse.",
+      "Confirming that a downsized offset relief vent still meets Table 7.5.7.1 minimums."
+    ],
+    "tips": [
+      "Double-check Article 7.5.7.1 minimums before stepping down an offset relief vent by one NPS.",
+      "Verify the exact NPS of the stack vent on riser diagrams before ordering relief vent fittings.",
+      "Keep offset relief vent paths clear of horizontal dips where condensation could collect."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.5": {
+    "summary": "Required yoke vents may be one nominal pipe size smaller than the smallest pipe to which they connect.",
+    "details": "In taller buildings where a yoke vent is required by Sentence 7.5.4.3.(1) to connect a drainage stack to a parallel vent stack and relieve pressure fluctuations, the yoke vent does not have to match the larger stack's diameter. Under Article 7.5.7.5, a required yoke vent is permitted to be one nominal pipe size (NPS) smaller than the NPS of the smallest pipe to which it connects. For example, on an Ontario multi-unit residential project where an NPS 4 (4 in) soil stack connects to an NPS 3 (3 in) vent stack, the smallest connected pipe is NPS 3 (3 in), so the yoke vent can be sized at NPS 2 (2 in) (one NPS smaller).",
+    "commonScenarios": [
+      "Sizing an NPS 2 (2 in) yoke vent connecting an NPS 4 (4 in) soil stack to an NPS 3 (3 in) vent stack.",
+      "Using an NPS 3 (3 in) yoke vent between an NPS 4 (4 in) soil stack and an NPS 4 (4 in) vent stack.",
+      "Confirming yoke vent branch sizing on plumbing riser plans for multi-storey Ontario buildings."
+    ],
+    "tips": [
+      "Base the one-NPS reduction on the smallest of the two connected pipes, not the larger drainage stack.",
+      "Ensure the yoke vent connects with proper wye fittings at the slope required by Sentence 7.5.4.3.(1).",
+      "Check mechanical riser schedules early to avoid oversized pipe sleeves in concrete slabs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.6": {
+    "summary": "Any vent pipe serving a manhole located inside a building must be at least NPS 2 (2 in).",
+    "details": "When an inspection or access manhole is installed inside a building's footprint—such as in a basement mechanical room, underground parking garage, or large commercial facility—trapped sewer gases and air pressure changes must be safely vented. Article 7.5.7.6 requires the vent pipe serving an indoor building manhole to have a minimum nominal pipe size of NPS 2 (2 in). For example, an Ontario commercial builder installing an interior sanitary manhole in a warehouse basement must run at least an NPS 2 (2 in) vent from the manhole to the building's venting system or through the roof, rather than using a smaller NPS 1½ (1½ in) branch vent.",
+    "commonScenarios": [
+      "Running a minimum NPS 2 (2 in) vent from an indoor sanitary manhole in a commercial basement.",
+      "Venting an interior building manhole in an underground parking garage up to the main vent header.",
+      "Reviewing commercial plumbing drawings to verify manhole vent sizing before slab pour."
+    ],
+    "tips": [
+      "Never connect an indoor manhole to an NPS 1½ (1½ in) vent; NPS 2 (2 in) is the strict minimum.",
+      "Ensure the manhole vent terminates above the roof or ties into a properly sized vent stack.",
+      "Coordinate indoor manhole vent routing early so it clears structural beams and garage ceiling clearances."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.7.7": {
+    "summary": "Sewage sump and neutralizing or dilution tank vents must be at least NPS 2 (2 in) and need not exceed NPS 4 (4 in), while macerating toilet sump vents need at least NPS 1½ (1½ in).",
+    "details": "Sealed sewage sumps and neutralizing or dilution tanks experience rapid air pressure swings whenever effluent pumps turn on or fixtures drain into the basin. Under Article 7.5.7.7, the vent for a sewage sump or neutralizing/dilution tank must be at least one NPS smaller than the largest branch or fixture drain draining into the sump, with an absolute minimum of NPS 2 (2 in) and no need to exceed NPS 4 (4 in). By contrast, a macerating toilet system with a sump only requires a minimum vent of NPS 1½ (1½ in). For an Ontario homeowner adding a basement bathroom below sewer level with an NPS 3 (3 in) or NPS 4 (4 in) drain into a sewage ejector pit, the pit vent must be at least NPS 2 (2 in) (or NPS 3 / 3 in if fed by an NPS 4 / 4 in drain), whereas a standalone macerating toilet only needs an NPS 1½ (1½ in) vent.",
+    "commonScenarios": [
+      "Venting a basement sewage ejector sump serving a toilet with at least an NPS 2 (2 in) vent pipe.",
+      "Running an NPS 3 (3 in) vent for a commercial sump fed by an NPS 4 (4 in) drainage branch.",
+      "Installing an NPS 1½ (1½ in) vent pipe for an upflush macerating toilet system in a basement powder room."
+    ],
+    "tips": [
+      "Do not vent a standard sewage ejector sump with an NPS 1½ (1½ in) pipe; NPS 2 (2 in) is the minimum.",
+      "Remember that even when a larger branch drain feeds a sump, the vent never needs to exceed NPS 4 (4 in).",
+      "Check manufacturer instructions on macerating toilets, which still require at least an NPS 1½ (1½ in) true vent."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.8.1": {
+    "summary": "The hydraulic load draining into a wet vent must follow Table 7.5.8.1, excluding the most downstream fixture or symmetrically connected fixtures when sizing.",
+    "details": "A wet vent acts as both a drain for upper fixtures and a vent for lower fixtures, so its hydraulic load must stay low enough to leave air space inside the pipe. Under Article 7.5.8.1, the hydraulic load draining to a wet vent must conform to Table 7.5.8.1, which separates loads into wet vents not serving water closets and wet vents serving fixtures other than water closets alongside not more than 2 water closets. When calculating the wet vent's nominal pipe size, you do not include the hydraulic load from the most downstream fixture or symmetrically connected fixtures. Note that in the official table provided for this article, the NPS 1½ (1½ in) row lists 'n/a' for maximum fixture units, and larger pipe sizes should be verified directly against the full published OBC Table 7.5.8.1. For an Ontario homeowner renovating a bathroom group, excluding the downstream toilet allows the plumber to size the wet vent accurately based on the upstream sink and tub loads.",
+    "commonScenarios": [
+      "Sizing a wet vent for a residential bathroom group where a lavatory drain vents a tub and water closet.",
+      "Excluding the most downstream toilet's fixture units when calculating the wet vent pipe size.",
+      "Checking whether a wet-vented branch serves two or fewer water closets when using Table 7.5.8.1."
+    ],
+    "tips": [
+      "Exclude the most downstream fixture—or symmetrically connected fixtures—before looking up wet vent size.",
+      "Check the complete published OBC Table 7.5.8.1 for larger wet vent sizes not populated in this dataset.",
+      "Remember that wet vents serving water closets are capped at not more than 2 water closets under Table 7.5.8.1."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.8.2": {
+    "summary": "Individual vents and dual vents are sized from Table 7.5.7.1 based only on the largest trap served, without considering pipe length.",
+    "details": "Sizing an individual vent (protecting a single fixture trap) or a dual vent (protecting two traps on a symmetrical double-wye connection) is straightforward under Article 7.5.8.2. You simply look up the largest trap served in Table 7.5.7.1—meaning an NPS 1¼ (1¼ in) vent for NPS 1¼ (1¼ in) or NPS 1½ (1½ in) traps, or an NPS 1½ (1½ in) vent for NPS 2 (2 in) or NPS 3 (3 in) traps—and ignore the length of the vent run. Unlike branch vents or headers that must account for developed length and total fixture units, an Ontario builder running a long NPS 1½ (1½ in) individual vent from a basement shower across the ceiling to a stack does not need to upsize that individual vent for length.",
+    "commonScenarios": [
+      "Sizing a long individual vent for an NPS 2 (2 in) shower trap at NPS 1½ (1½ in) regardless of run length.",
+      "Using a single NPS 1¼ (1¼ in) dual vent to serve two back-to-back bathroom sinks with NPS 1¼ (1¼ in) traps.",
+      "Sizing a dual vent serving an NPS 1½ (1½ in) sink and an NPS 2 (2 in) drain at NPS 1½ (1½ in) based on the larger trap."
+    ],
+    "tips": [
+      "Always size a dual vent using the larger of the two traps it protects in Table 7.5.7.1.",
+      "Do not waste material upsizing an individual vent just because it has a long run, unless frost protection applies.",
+      "Once two or more non-dual vents join together, switch to branch vent or header sizing rules instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.8.3": {
+    "summary": "Branch vents, vent headers, circuit vents, and continuous vents must be sized using OBC Table 7.5.8.3 based on their developed length and total fixture unit load.",
+    "details": "Unlike individual or dual vents, shared vent pipes serving multiple fixtures must follow the length and hydraulic load limits in Table 7.5.8.3. Developed length is measured to open air for a vent header, from the farthest sanitary drain connection to a vent stack, stack vent, header, or open air for a branch vent, from the horizontal drain connection for a circuit vent, and from the vertical drain connection for a continuous vent. For smaller residential pipe sizes, an NPS 1¼ (1¼ in) vent has no length limit up to 8 fixture units, drops to a 7.5 m (24.6 ft) maximum at 10 fixture units and 4.5 m (14.8 ft) at 12 fixture units, and is not permitted at 16 or more fixture units; an NPS 1½ (1½ in) vent has no length limit up to 16 fixture units, is capped at 4.5 m (14.8 ft) at 20 fixture units, and cannot be used at 25 or more fixture units. For example, an Ontario homeowner tying a basement bathroom group and laundry sink into a shared branch vent at 10 fixture units must keep an NPS 1¼ (1¼ in) run under 7.5 m (24.6 ft) or upsize to NPS 1½ (1½ in).",
+    "commonScenarios": [
+      "Venting a basement bathroom group and nearby laundry sink through a shared branch vent header.",
+      "Running a long horizontal circuit vent across a wide custom-home floor joist bay to the main stack.",
+      "Connecting an attic vent header serving two upstairs bathroom vents before penetrating the roof."
+    ],
+    "tips": [
+      "Measure the full developed length along bends and fittings, not just a straight-line distance.",
+      "Upsize a tight NPS 1¼ (1¼ in) branch vent to NPS 1½ (1½ in) to avoid short length limits.",
+      "Confirm fixture unit totals first, since loads of 25 or more exceed NPS 1½ (1½ in) capacity."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.8.4": {
+    "summary": "Vent stacks and stack vents must be sized using Table 7.5.8.4 based on their length and total connected hydraulic load, with minimum size rules for main building vents.",
+    "details": "To keep drainage pressures balanced throughout a building, every vent stack or stack vent is sized using Table 7.5.8.4 according to its developed length from its lower end to open air and the total hydraulic load draining to the lowest section of the stack plus any added vent loads. Regardless of the table result, the vent pipe must be at least half the nominal pipe size (NPS) of the stack at its base. In taller buildings, any stack vent serving a wet vent stack over 4 storeys high must continue to open air at the full size of the wet vent. Every sanitary building drain must also include at least one vent pipe of NPS 3 (3 in, nominal 75 mm) or larger. For instance, an Ontario builder framing a two-storey home with an NPS 3 (3 in) main soil stack must ensure at least one vent serving the building drain maintains a minimum NPS 3 (3 in) connection to open air.",
+    "commonScenarios": [
+      "Sizing the main stack vent extending through the roof of a two-storey Ontario house.",
+      "Designing a wet vent stack in a five-storey residential building where full-size roof continuation applies.",
+      "Verifying that a renovated home's sanitary building drain keeps at least one NPS 3 (3 in) vent."
+    ],
+    "tips": [
+      "Never reduce a building's only NPS 3 (3 in) main vent below 3 inches through the roof.",
+      "Always measure vent stack length all the way from its lower base connection to open air.",
+      "Check the stack base size so your vent never drops below half that nominal pipe diameter."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.8.5": {
+    "summary": "Length is disregarded when sizing additional circuit vents, offset relief vents, relief vents, yoke vents, and vents serving interceptors, tanks, sumps, or manholes.",
+    "details": "While most branch and stack vents face strict length limits in metres (feet) as runs get longer, Sentence 7.5.8.5.(1) exempts specialized pressure-equalizing and tank vents from length-based sizing reductions. Specifically, you do not factor in developed pipe length when sizing an additional circuit vent, an offset relief vent, a relief vent, a yoke vent, or the vent pipe serving an interceptor, dilution tank, sanitary sewage tank, sump, or manhole. Those vents are still sized by their required minimum nominal pipe size (NPS) under the applicable Code articles, but long horizontal or vertical runs to the roof or vent stack will not force you to upsize them for length. For example, an Ontario builder venting a basement sewage sump in the far corner of a mechanical room does not need to upsize the sump vent simply because the run to the main vent stack is long.",
+    "commonScenarios": [
+      "Routing a long vent pipe from a sealed basement sewage sump pit across the ceiling to a stack.",
+      "Installing a relief vent or yoke vent on a multi-storey drainage stack in a commercial building.",
+      "Venting an under-slab grease interceptor or dilution tank located far from an exterior wall."
+    ],
+    "tips": [
+      "Confirm the required minimum NPS diameter for the sump or relief vent, then route freely.",
+      "Remember this exemption applies only to the listed specialized vents, not standard branch or continuous vents."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.9.1": {
+    "summary": "Individual vents and dual vents may terminate at an air admittance valve instead of extending outdoors, provided all installation and location rules in 7.5.9.2 and 7.5.9.3 are met.",
+    "details": "An air admittance valve (AAV) is a one-way mechanical vent that opens under negative drainage pressure to let room air in and seals shut to block sewer gas. Under Sentence 7.5.9.1.(1), only individual vents (serving one fixture) and dual vents (serving two fixtures on the same level) are permitted to end at an AAV; you cannot use an AAV to terminate a branch vent, circuit vent, or main stack vent. Any AAV installation must strictly satisfy the use, clearance, and accessibility rules in Articles 7.5.9.2 and 7.5.9.3. For example, an Ontario homeowner relocating a kitchen island sink during a renovation can use an individual or dual vent with an approved AAV inside the sink cabinet instead of tearing open finished walls to reach a roof vent.",
+    "commonScenarios": [
+      "Venting a new kitchen island sink where running a pipe up to the roof is impractical.",
+      "Adding a basement bar sink using an individual vent capped with an air admittance valve."
+    ],
+    "tips": [
+      "Use AAVs only on individual or dual vents—never on a branch vent or main building stack.",
+      "Confirm with your local Ontario building inspector that your planned vent qualifies as individual or dual."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.9.2": {
+    "summary": "Air admittance valves are limited to renovations or impractical vent runs, must serve same-storey fixtures off a horizontal drain, and require clearances above drains and insulation.",
+    "details": "Because outdoor roof vents are more reliable long-term, Article 7.5.9.2 limits air admittance valves (AAVs) to fixtures in buildings undergoing renovation or installations where connecting to a conventional vent may not be practical. An AAV may only vent fixtures on the same storey and must connect to the horizontal fixture drain while staying within the vent's maximum permitted developed length. For proper airflow and protection, the valve must be positioned at least 100 mm (about 4 in) above the fixture drain being vented and at least 150 mm (about 6 in) above any insulation materials. For instance, when an Ontario contractor installs an AAV under a renovated kitchen island counter, they raise the vertical vent riser inside the cabinet so the AAV sits at least 100 mm (4 in) above the horizontal trap arm drain.",
+    "commonScenarios": [
+      "Installing an AAV inside a kitchen island vanity during a home kitchen remodel.",
+      "Venting a basement bathroom vanity in a finished room where opening walls is impractical.",
+      "Setting attic or joist clearances so a vent AAV stays 150 mm (6 in) above surrounding insulation."
+    ],
+    "tips": [
+      "Mount the AAV at least 100 mm (about 4 in) above the horizontal fixture drain.",
+      "Keep the valve at least 150 mm (about 6 in) clear above any batt or blown insulation.",
+      "Never connect fixtures from an upper or lower floor to the same AAV."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.5.9.3": {
+    "summary": "Air admittance valves must be accessible, properly sized, kept out of air plenums and freezing spaces, and installed in a building that still has at least one outdoor vent.",
+    "details": "Article 7.5.9.3 sets strict installation conditions so air admittance valves (AAVs) operate safely without freezing or spreading sewer odours into HVAC ducts. An AAV cannot be placed inside supply or return air plenums or anywhere exposed to freezing temperatures, such as an unheated attic or exterior wall cavity. It must be rated for the nominal pipe size (NPS) of the vent pipe, installed per the manufacturer's instructions, kept accessible for inspection or replacement, and located in a space where air can freely enter the valve. Finally, every drainage system must still have at least one open-air vent terminating outdoors under Sentence 7.5.6.5.(1). For example, an Ontario homeowner installing an AAV for an island sink must keep it inside the heated cabinet with an accessible door, never buried behind sealed drywall.",
+    "commonScenarios": [
+      "Placing an AAV under a removable sink cabinet panel so a homeowner can replace it later.",
+      "Avoiding unheated Ontario garage ceilings or cold attic spaces where an AAV could freeze shut.",
+      "Ensuring a home using an AAV for a renovation still keeps its main roof vent terminal."
+    ],
+    "tips": [
+      "Leave an access panel if an AAV sits inside a wall—never drywall over it.",
+      "Avoid cold exterior walls, unheated crawlspaces, and HVAC return plenums.",
+      "Match the AAV's rated NPS pipe size to your vent pipe and follow manufacturer instructions."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

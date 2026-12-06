@@ -229,6 +229,7 @@ export function getSearchList(): ArticleSearchResult[] {
             subsectionId: sub.id,
             subsectionTitle: sub.title,
             tags: article.tags ?? [],
+            ...(article.explanation?.summary ? { summary: article.explanation.summary } : {}),
             textSnippet: firstSentence.slice(0, 200),
             url: article.explanation
               ? articleUrl(part.part, sec, article)

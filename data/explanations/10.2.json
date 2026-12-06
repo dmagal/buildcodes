@@ -1,0 +1,41 @@
+{
+  "10.2.1.1": {
+    "summary": "Every existing building or portion of a building undergoing a change of use must be classified by its major occupancy under Part 2 or Subsection 3.1.2.",
+    "details": "Before evaluating whether a change of use requires fire-separation, exit, or structural upgrades, the existing building—or the specific section being repurposed—must be classified according to its major occupancy under Part 2 (for farm buildings) or Subsection 3.1.2 (for standard occupancies such as Group C residential, Group D offices, or Group E retail). Establishing the exact current and proposed classifications gives the building official a clear baseline for Part 10 checks. For example, an Ontario builder converting the second-floor storage loft above a rural hardware store into an accounting office must classify both the ground-floor mercantile area and the upper-floor space under Subsection 3.1.2 before applying Part 10 rules.",
+    "commonScenarios": [
+      "Classifying a mixed-use main-street building before converting upper-floor storage into apartments.",
+      "Classifying an existing agricultural building under Part 2 prior to changing its occupancy."
+    ],
+    "tips": [
+      "Verify both the existing and proposed major occupancy groups under Subsection 3.1.2 or Part 2 before designing upgrades.",
+      "Label every floor and suite's occupancy classification clearly on permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "10.2.1.2": {
+    "summary": "Existing buildings under Part 10 must be classified for construction and occupancy using Sentence 11.2.1.1.(1), with a Group F, Division 2 allowance for Group G farm buildings.",
+    "details": "Evaluating a change of use under Part 10 depends on comparing an existing building's Construction Index against the Hazard Index of its proposed occupancy, using the classification method in Sentence 11.2.1.1.(1). Because farm buildings fall under Group G major occupancy, Sentence (2) allows designers to calculate the construction index and hazard index for Group G spaces using the rules for Group F, Division 2 (medium-hazard industrial) occupancies. For instance, an Ontario designer assessing the conversion of an existing timber-framed farm building can apply Group F, Division 2 index values from Part 11 to establish the baseline construction index and hazard rating.",
+    "commonScenarios": [
+      "Determining an older commercial building's construction index and hazard index using Part 11 tables.",
+      "Evaluating a Group G farm building change of use using Group F, Division 2 index rules."
+    ],
+    "tips": [
+      "Look up Sentence 11.2.1.1.(1) and Part 11 tables to establish your building's construction and hazard indices.",
+      "Use the Group F, Division 2 allowance in Sentence (2) when assessing Group G farm occupancies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "10.2.1.3": {
+    "summary": "Part 10 exempts change-of-use projects from the new-construction building size and construction-type requirements in Articles 2.2.2.3 to 2.2.2.8 and 3.2.2.20 to 3.2.2.93.",
+    "details": "When changing the use of an existing building, owners do not have to rebuild its basic structural shell to satisfy the new-build height, floor-area, and noncombustible or fire-resistance construction matrices in Articles 2.2.2.3 to 2.2.2.8 (farm buildings) and 3.2.2.20 to 3.2.2.93 (Part 3 buildings). Instead, Part 10 manages safety through performance-level evaluations, hazard-index checks, and Part 11 compliance alternatives. For example, an Ontario owner turning an older three-storey brick-and-wood-joist main-street building into offices does not have to reconstruct the entire structure as noncombustible construction under the Part 3 building-size tables, provided the project meets the rest of Part 10.",
+    "commonScenarios": [
+      "Repurposing an older wood-frame main-street building without rebuilding it to new Part 3 construction matrices.",
+      "Converting an existing agricultural structure without meeting new-build Part 2 size-and-construction rules."
+    ],
+    "tips": [
+      "Do not assume an older combustible building cannot change occupancy just because a new build requires noncombustible framing.",
+      "Still check Sentences 10.3.2.2.(7) and (8), which restrict combustible-to-residential conversions."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

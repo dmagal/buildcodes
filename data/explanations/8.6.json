@@ -1,0 +1,67 @@
+{
+  "8.6.1.1": {
+    "summary": "This article defines the scope of Section 8.6, establishing that its rules govern the construction of all Class 4 sewage systems in Ontario.",
+    "details": "A Class 4 sewage system is the standard on-site system—typically a septic tank or advanced treatment unit paired with a leaching bed—used for rural homes and cottages without municipal sewers. Section 8.6 sets the core construction requirements for the tank, treatment unit, pumps, and filters before wastewater enters the soil absorption area. For example, an Ontario homeowner building a new three-bedroom house on a rural lot outside municipal servicing must ensure their contractor builds the septic system in full compliance with Section 8.6 alongside the leaching bed rules in Section 8.7.",
+    "commonScenarios": [
+      "Building a new rural home or four-season cottage requiring a full septic tank and leaching bed.",
+      "Replacing a failed Class 4 septic system on an unserviced Ontario residential property."
+    ],
+    "tips": [
+      "Confirm your building permit application specifies a Class 4 system before purchasing tanks or components.",
+      "Always pair Section 8.6 treatment rules with Section 8.7 leaching bed requirements during design."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.6.1.2": {
+    "summary": "Every Class 4 treatment unit must be connected to a leaching bed designed and constructed in accordance with Section 8.7.",
+    "details": "Whether a property uses a conventional septic tank or an advanced mechanical treatment unit, the unit cannot discharge directly to the ground surface or a ditch—it must connect to a compliant Section 8.7 leaching bed. This ensures partially treated effluent receives final biological treatment and safe dispersal into native soil or imported leaching bed fill. For instance, an Ontario homeowner installing a compact aerobic treatment unit on a small lakefront lot must still connect its outlet to a properly sized absorption trench, filter bed, or dispersal bed built under Section 8.7.",
+    "commonScenarios": [
+      "Connecting a newly installed concrete septic tank to an absorption trench leaching bed.",
+      "Upgrading to an advanced treatment unit while constructing a compatible Section 8.7 dispersal bed."
+    ],
+    "tips": [
+      "Verify that your chosen leaching bed type is compatible with your treatment unit classification.",
+      "Submit both the treatment unit specifications and Section 8.7 bed layout together for permit review."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.6.1.3": {
+    "summary": "Systems with 150 m (about 492 ft) or more of distribution pipe or leaching chamber require a pump or siphon in a dosing tank with a high-water alarm.",
+    "details": "Large leaching beds need pressurized or timed dosing so effluent spreads evenly instead of overloading the start of the trenches. Whenever total distribution pipe or leaching chamber length reaches 150 m (about 492 ft) or more, a pump or siphon in a dosing tank (which may be a separate tank compartment) is mandatory, and any leaching chamber of that length must also have a full-length centre-line distribution pipe. The pump or siphon must discharge at least 75% of the distribution pipe's internal volume within 15 minutes and include an audible and visual high-water alarm; alternating siphons are prohibited, and dual pumps must alternate and provide backup if one fails. For example, a large five-bedroom Ontario farmhouse needing 180 m (about 591 ft) of trench pipe must include a dosing chamber, high-water alarm, and properly sized effluent pump.",
+    "commonScenarios": [
+      "Installing a large septic bed with 150 m (492 ft) or more of pipe for a multi-bedroom home.",
+      "Using a dosing pump to lift effluent uphill to a raised leaching bed with a centre-line pipe."
+    ],
+    "tips": [
+      "Place the audible and visual high-water alarm panel somewhere occupants will notice immediately, such as a mudroom.",
+      "If using two pumps, confirm the control panel automatically alternates them and switches on failure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.6.2.1": {
+    "summary": "Every septic tank discharging to a leaching bed must have an NSF/ANSI 46 effluent filter at its outlet with a ground-level maintenance access opening.",
+    "details": "An outlet effluent filter traps suspended solids, grease, and lint inside the septic tank so they do not clog the distribution pipes and soil pores in the leaching bed. The filter must conform to NSF/ANSI 46, filter particles down to 1.6 mm (about 1/16 in), have a minimum surface area of 550 cm² (about 85 sq in), and be installed per the manufacturer's instructions with a secured ground-surface access opening for regular cleaning. For example, an Ontario homeowner replacing an older septic tank must have a riser and lockable lid installed directly over the outlet tee so the 1.6 mm (1/16 in) filter can be pulled and hosed off annually.",
+    "commonScenarios": [
+      "Installing a new septic tank with a factory-fitted outlet baffle filter and ground-level riser lid.",
+      "Inspecting an existing septic system where missing risers block access to the outlet effluent filter."
+    ],
+    "tips": [
+      "Check that the filter carries an NSF/ANSI 46 listing and meets the 550 cm² (85 sq in) minimum area.",
+      "Clean the effluent filter every 6 to 12 months to prevent sewage backups into the home."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.6.2.2": {
+    "summary": "Non-septic treatment units must meet Table 8.6.2.2 effluent limits (Level IV for shallow or dispersal beds), allow sampling, include malfunction alarms, and provide maintenance manuals.",
+    "details": "Advanced treatment units—classified as Level II, III, or IV in Table 8.6.2.2 based on maximum Suspended Solids and CBOD5 concentrations—provide cleaner effluent than a standard septic tank. Units paired with a shallow buried trench, Type A dispersal bed, or Type B dispersal bed must achieve Level IV effluent quality, and any unit with mechanical parts needs an audible and visual malfunction alarm plus effluent sampling access; units certified to CAN/BNQ 3680-600 under Clause 8.2.2 option (a) or (b) are deemed compliant. For example, an Ontario cottage owner on shallow bedrock using a Type A dispersal bed must install a certified Level IV mechanical treatment unit, keep its alarm powered, and retain the manufacturer's servicing manual.",
+    "commonScenarios": [
+      "Selecting a Level IV treatment unit to pair with a shallow buried trench on a tight lot.",
+      "Maintaining an aerobic treatment system equipped with a blower malfunction alarm and sampling port."
+    ],
+    "tips": [
+      "Confirm the unit has CAN/BNQ 3680-600 certification under the required cold-weather temperature option.",
+      "Keep the manufacturer's operation and maintenance manual on file, as ongoing servicing is mandatory."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

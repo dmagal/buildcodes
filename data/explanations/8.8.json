@@ -1,0 +1,57 @@
+{
+  "8.8.1.1": {
+    "summary": "Class 5 sewage systems (holding tanks) are generally prohibited in Ontario and cannot be installed unless your property meets one of the specific exceptions in Article 8.8.1.2.",
+    "details": "In practice, Ontario prohibits installing a holding tank as a standard permanent sewage solution for new construction. You cannot choose a holding tank simply to avoid building a septic tank and leaching bed (a Class 4 system). A Class 5 holding tank is only permitted if your project qualifies under one of the narrow exceptions in Article 8.8.1.2, such as a temporary operation under 12 months or remedying an unsafe system where a Class 4 system is impracticable. For example, an Ontario homeowner building a new year-round house on a rural lot cannot install a Class 5 holding tank just to save space or money—they must install an approved treatment and leaching system unless an exception applies.",
+    "commonScenarios": [
+      "Planning a new rural home and hoping to use a sealed holding tank instead of a full septic bed.",
+      "Building a seasonal cottage on a small lot where installing a conventional leaching bed feels inconvenient."
+    ],
+    "tips": [
+      "Assume a holding tank is not permitted for new construction unless you meet an Article 8.8.1.2 exception.",
+      "Consult your local building department early before designing a project around a Class 5 holding tank."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.8.1.2": {
+    "summary": "A Class 5 holding tank is only permitted in four specific situations—such as temporary sites up to 12 months, fixing an unsafe or constrained existing system, or waiting for municipal sewers—and requires a written hauling agreement.",
+    "details": "When a Class 5 holding tank is allowed, it must fit one of four exact situations: (a) a temporary operation (excluding seasonal recreational use) lasting no more than 12 months; (b) remedying an unsafe sewage system where installing a Class 4 system is impracticable; (c) upgrading a sewage system serving an existing building where a Class 4 system is not possible due to lot size, site slope, or clearance limits; or (d) an interim measure while waiting for municipal sewers, provided the municipality undertakes to ensure an approved hauled sewage system continues operating until sewers are available. In every case, you must enter into a written disposal agreement with a hauled sewage system operator. For example, an Ontario homeowner replacing a failing septic system on a tiny, steep existing waterfront lot where a leaching bed cannot meet clearances may be approved for a holding tank with a pump-out contract.",
+    "commonScenarios": [
+      "Setting up a construction site trailer or temporary commercial facility for 12 months or less.",
+      "Replacing a failing septic system on a small, steep existing lot that cannot fit a leaching bed.",
+      "Servicing a lot awaiting scheduled municipal sewer hookup under a municipal hauled-sewage commitment."
+    ],
+    "tips": [
+      "Sign a written disposal agreement with a hauled sewage operator before applying for your permit.",
+      "Document lot size, slopes, and clearance limits if requesting a Class 5 tank to upgrade an existing building.",
+      "Remember that seasonal recreational properties cannot use the 12-month temporary operation exception."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.8.2.1": {
+    "summary": "Class 5 holding tanks must have an audible and visual high-level alarm plus a minimum 3 in. (about 75 mm) trade size vent properly terminated outdoors or tied into the building's plumbing vents.",
+    "details": "Every Class 5 holding tank requires a device that produces both an audible and visual alarm located where occupants will be warned before the tank reaches capacity, designed for suitable advance warning based on total daily design sanitary sewage flow, tank location, and your hauler's response time. Unless the tank vent connects into the building's Part 7 plumbing venting system (at least 3 in. or about 75 mm trade size), the tank must have a dedicated vent at least 3 in. (about 75 mm) trade size fitted with a vent cap, terminating at least 300 mm (about 12 in.) above finished grade—or at least 600 mm (about 24 in.) above finished grade in areas subject to flooding—and at least 3.5 m (about 11 ft 6 in.) away from any air inlet, window, or door. For example, an Ontario homeowner installing a holding tank in a flood-prone area must raise the capped vent to at least 600 mm (about 24 in.) and place the alarm buzzer and light inside the home.",
+    "commonScenarios": [
+      "Installing an indoor alarm panel with a light and buzzer to warn occupants before pump-out is needed.",
+      "Locating an exterior holding tank vent pipe safely away from house windows, doors, and air intakes."
+    ],
+    "tips": [
+      "Mount the alarm indicator in a frequently used interior space so visual and audible alerts are never missed.",
+      "Check local floodplain status to see whether your vent cap needs the 600 mm (about 24 in.) height.",
+      "Set the alarm trigger level early enough to accommodate your hauler's weekend or holiday response time."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.8.2.2": {
+    "summary": "Residential Class 5 holding tanks must hold at least 7 days of sanitary sewage based on the dwelling's total daily design sanitary sewage flow.",
+    "details": "To prevent frequent overflows and emergency pump-outs, any holding tank used in a residential dwelling must have a minimum 7-day holding capacity calculated from the home's total daily design sanitary sewage flow. For example, if a dwelling's total daily design sanitary sewage flow is 1,000 L (about 220 imperial gal or 264 US gal) per day, the holding tank must provide at least 7,000 L (about 1,540 imperial gal or 1,850 US gal) of working capacity. Ontario builders and homeowners upgrading an existing house must ensure the selected tank—or pair of tanks connected together—meets or exceeds that 7-day volume before permit approval.",
+    "commonScenarios": [
+      "Sizing a replacement holding tank for an existing home where a leaching bed cannot fit.",
+      "Adding a bedroom or fixtures to a house on a holding tank and recalculating 7-day capacity."
+    ],
+    "tips": [
+      "Confirm your total daily design sanitary sewage flow before ordering a tank, especially during renovations.",
+      "Consider sizing slightly above the 7-day minimum to allow a buffer for winter or holiday hauling delays."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

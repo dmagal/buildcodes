@@ -1,0 +1,67 @@
+{
+  "8.4.1.1": {
+    "summary": "Section 8.4 sets the Ontario Building Code construction and design rules for Class 2 sewage systems, which are greywater leaching pits.",
+    "details": "This scope article establishes that Section 8.4 governs every Class 2 sewage system built in Ontario. A Class 2 system is a specialized leaching pit intended for low-volume greywater disposal—typically paired with a Class 1 privy on properties without full flush plumbing. For example, an off-grid cottage owner adding a simple handwashing sink or camp shower piped to a buried leaching pit must follow the flow limits, soil clearances, and sizing rules in Section 8.4.",
+    "commonScenarios": [
+      "Installing a greywater pit for a rustic cabin kitchen sink paired with an outdoor privy.",
+      "Designing a small greywater disposal pit for a bunkie shower with limited daily water use."
+    ],
+    "tips": [
+      "Check whether your planned fixtures keep daily flow within Class 2 limits before choosing this system over a Class 4 septic bed.",
+      "Pair a Class 2 greywater system with an approved Class 1 privy if the building has no flush toilets."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.4.1.2": {
+    "summary": "A Class 2 sewage system may only accept greywater, with daily design flow calculated at 200 L (about 53 US gal) per fixture unit with pressurized water, or 125 L (about 33 US gal) without.",
+    "details": "Class 2 systems are strictly limited to treating and disposing of greywater—wastewater from sinks, tubs, showers, or similar non-toilet fixtures—and must never receive toilet waste. To size the system, builders calculate total daily design flow from the connected fixture units: 200 L (about 52.8 US gal or 44 imp gal) per fixture unit when pressurized water is supplied, or 125 L (about 33 US gal or 27.5 imp gal) per fixture unit when there is no pressurized water supply (such as a gravity barrel or hand pump). For example, a cabin with one kitchen sink rated at 1.5 fixture units on a pressurized well pump has a daily design flow of 300 L/day (about 79.3 US gal/day or 66 imp gal/day).",
+    "commonScenarios": [
+      "Calculating greywater flow for a cabin sink supplied by a pressurized lake-water pump.",
+      "Sizing a leaching pit for a hand-pumped washbasin in an off-grid hunt camp."
+    ],
+    "tips": [
+      "Verify fixture unit counts under Part 7 plumbing tables before multiplying by 200 L or 125 L.",
+      "Never connect a flush toilet or urinal to a Class 2 greywater pit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.4.2.1": {
+    "summary": "A Class 2 greywater pit must sit 900 mm (3 ft) above high groundwater, have open-jointed supported sidewalls, a strong tight cover, 150 mm (6 in) mounding, and 600 mm (2 ft) of permeable soil.",
+    "details": "Every Class 2 leaching pit must keep the pit bottom at least 900 mm (about 35.4 in, or nearly 3 ft) above the high ground water table and be surrounded on all sides and beneath by at least 600 mm (about 23.6 in, or 2 ft) of soil having a percolation time of less than 50 min. Sidewalls must be braced to prevent collapse using open-jointed material (such as dry-laid concrete blocks or perforated precast rings) that lets greywater leach outward. The pit needs a tight, strong cover kept closed except during maintenance or servicing. Outside, earth must be mounded at least 150 mm (about 6 in) above grade around the perimeter, and the ground must be graded to divert surface runoff away. For example, a builder installing a greywater pit in heavy clay with a percolation time over 50 min cannot rely on native soil alone and must ensure compliant surrounding soil conditions.",
+    "commonScenarios": [
+      "Building an open-jointed masonry or precast-ring greywater pit on a sandy cottage property.",
+      "Testing soil percolation time and groundwater depth before digging a Class 2 leaching pit."
+    ],
+    "tips": [
+      "Confirm the surrounding soil percolation time is under 50 min before committing to a Class 2 pit.",
+      "Avoid mortaring horizontal or vertical sidewall joints solid, or greywater will not leach into the surrounding soil."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.4.2.2": {
+    "summary": "A Class 2 sewage system cannot be built if the total daily design greywater flow exceeds 1,000 L/day (about 264 US gal/day or 220 imp gal/day).",
+    "details": "Article 8.4.2.2 caps the maximum capacity of a Class 2 greywater system at 1,000 L/day (about 264.2 US gal/day or 220 imp gal/day). Because Article 8.4.1.2 assigns 200 L (about 52.8 US gal or 44 imp gal) per fixture unit with pressurized water, a pressurized cottage can only connect up to 5 fixture units before hitting the 1,000 L/day ceiling; without pressurized water at 125 L (about 33 US gal or 27.5 imp gal) per fixture unit, up to 8 fixture units fit under the cap. For example, an Ontario homeowner renovating a bunkie with a pressurized shower, bathroom sink, kitchen sink, and laundry washer will quickly exceed 1,000 L/day and must install a Class 4 or Class 5 system instead.",
+    "commonScenarios": [
+      "Checking whether a seasonal cottage with multiple pressurized sinks and a shower exceeds the 1,000 L/day Class 2 limit.",
+      "Deciding between a Class 2 greywater pit and a Class 4 septic system during a cabin addition."
+    ],
+    "tips": [
+      "Total all fixture units early in design; more than 5 pressurized fixture units pushes flow past 1,000 L/day.",
+      "If greywater flow exceeds 1,000 L/day, switch your design to a Class 4 leaching bed or Class 5 holding tank."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.4.2.3": {
+    "summary": "A Class 2 greywater pit must be sized so the sidewall loading rate does not exceed LR = 400 / T, where LR is in L/day/m² and T is soil percolation time.",
+    "details": "The required sidewall area of a Class 2 leaching pit depends on how quickly the surrounding soil drains, measured by its percolation time (T). The maximum allowable loading rate to the pit sidewalls is LR = 400 / T, expressed in litres per day per square metre (L/day/m²; note that 1 m² is about 10.76 sq ft). To find the minimum sidewall leaching area, divide your daily design flow (from Article 8.4.1.2) by LR. For example, if a cottage has a daily greywater flow of 400 L/day (about 105.7 US gal/day or 88 imp gal/day) in sandy soil with T = 10, the maximum sidewall loading rate is 400 / 10 = 40 L/day/m² (about 0.98 US gal/day/sq ft or 0.82 imp gal/day/sq ft), requiring at least 10 m² (about 107.6 sq ft) of open-jointed sidewall area.",
+    "commonScenarios": [
+      "Calculating pit depth and diameter or rectangular wall dimensions from a site percolation test.",
+      "Expanding pit wall area when native soil has a slower percolation time, such as T = 30 or T = 40."
+    ],
+    "tips": [
+      "Only count the permeable, open-jointed sidewall area below the inlet pipe—do not count the pit bottom.",
+      "Always round up pit dimensions slightly so minor excavation variations do not leave you short on sidewall area."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

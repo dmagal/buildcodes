@@ -1,0 +1,55 @@
+{
+  "12.2.1.2": {
+    "summary": "Most buildings must meet updated energy efficiency targets—referencing SB-10 for general buildings or SB-12 for year-round Part 9 homes—with farm, unpowered, and seasonal exemptions.",
+    "details": "Except for Part 9 year-round homes and exempt structures, buildings must either exceed the energy efficiency levels of Sentence 12.2.1.1.(2) of O. Reg. 332/12 (as it read on December 31, 2024) by at least 13%, or conform to Division 1 and Division 3 or 5 of MMA Supplementary Standard SB-10. Part 9 residential buildings intended for continuous winter occupancy must either exceed the December 31, 2024 Sentence 12.2.1.1.(3) level by at least 15%, or conform to Chapters 1 and 3 of MMA Supplementary Standard SB-12. Farm buildings, buildings using no electrical power or fossil fuel, and seasonal recreational buildings under Section 9.37 or 9.39 are exempt. For example, an Ontario homebuilder constructing a new year-round detached house submits an SB-12 compliance package with the permit application.",
+    "commonScenarios": [
+      "Submitting an SB-12 Energy Efficiency Design Summary for a new year-round Part 9 house or townhouse in Ontario.",
+      "Designing a commercial building or Part 3 apartment using Supplementary Standard SB-10 energy compliance paths.",
+      "Building an off-grid unpowered shed, farm building, or three-season cottage under Section 9.37 or 9.39 that is exempt."
+    ],
+    "tips": [
+      "Confirm whether your project falls under SB-12 (year-round Part 9 housing) or SB-10 (other buildings) before running energy calculations.",
+      "Include the signed Energy Efficiency Design Summary with your permit submission to prevent municipal plan-review holds."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.2.2.1": {
+    "summary": "Covered buildings must meet the carbon dioxide equivalent (CO2e) emission limits in Supplementary Standard SB-10, while year-round Part 9 homes, farms, unpowered buildings, and seasonal cottages are exempt.",
+    "details": "Article 12.2.2.1 requires buildings to be designed to conform to the CO2e greenhouse gas emission requirements in MMA Supplementary Standard SB-10, \"Energy Efficiency Requirements.\" However, this rule explicitly exempts Part 9 residential buildings intended for continuous winter occupancy, farm buildings, buildings that use neither electrical power nor fossil fuel, and seasonal recreational buildings described in Section 9.37 or 9.39. In practice, a homeowner or small builder constructing a standard Part 9 house in Ontario does not need to meet SB-10 CO2e caps, whereas an architect and mechanical engineer designing a new Part 3 office building or mid-rise condo must verify that their HVAC and fuel systems stay within SB-10 emission limits.",
+    "commonScenarios": [
+      "Modelling HVAC and fuel choices for a new Part 3 commercial building or mid-rise apartment under SB-10.",
+      "Building a standard Part 9 year-round detached house in Ontario, which is exempt from this CO2e requirement."
+    ],
+    "tips": [
+      "Check early on SB-10 projects how heating fuel selection affects building CO2e emissions compliance.",
+      "Note your Part 9 year-round residential, farm, or seasonal recreational exemption on permit documents if questioned."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.2.3.1": {
+    "summary": "Covered buildings must conform to the peak electric demand limits in Supplementary Standard SB-10, with exemptions for year-round Part 9 homes, farms, unpowered buildings, and seasonal cottages.",
+    "details": "To help limit strain on the electrical grid, Article 12.2.3.1 requires buildings to be designed to meet the peak electric demand requirements in MMA Supplementary Standard SB-10, \"Energy Efficiency Requirements.\" Just like the CO2e rule in Article 12.2.2.1, this requirement does not apply to Part 9 residential buildings intended for continuous winter occupancy, farm buildings, buildings that do not use electrical power or fossil fuel, or seasonal recreational buildings under Section 9.37 or 9.39. For example, an engineering team designing a new Ontario commercial retail building must account for SB-10 peak electrical demand limits when selecting electric heating and cooling equipment, while a Part 9 custom homebuilder is exempt.",
+    "commonScenarios": [
+      "Sizing electrical and HVAC systems for a new Part 3 commercial or institutional building subject to SB-10.",
+      "Building a Part 9 year-round house or a seasonal recreational cabin, both of which are exempt from peak demand limits."
+    ],
+    "tips": [
+      "Coordinate mechanical and electrical engineers early on SB-10 projects to keep equipment within peak electric demand limits.",
+      "Verify whether your building qualifies for the Part 9 winter-occupancy residential exemption before paying for SB-10 demand modelling."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "12.2.4.1": {
+    "summary": "Motion sensors may control Code-required minimum lighting except in exits, certain care-facility corridors, emergency lighting, or Sentence 3.2.7.1.(10) spaces, and public corridors require fail-safe 15-minute timers.",
+    "details": "Article 12.2.4.1 permits motion sensors on lighting installed for minimum Code illumination, except in exits, corridors serving patients or residents in Group B Division 2 or Division 3 occupancies, spaces governed by Sentence 3.2.7.1.(10), or on emergency lighting (which can never be controlled by motion sensors). Where motion sensors control minimum lighting in a public corridor or a corridor providing public access to an exit, the sensors must use switch controllers equipped for fail-safe operation and illumination timers set to at least 15 minutes. For example, an Ontario builder fitting out an apartment building's public hallway can install occupancy sensors to save electricity only if they stay on for at least 15 minutes per trigger, fail safely to \"on,\" and leave exit and emergency lights continuously powered.",
+    "commonScenarios": [
+      "Adding occupancy sensors to save lighting energy in a multi-unit apartment public corridor or lobby.",
+      "Wiring exit stairwells and emergency battery-pack lights in a commercial space so sensors cannot shut them off."
+    ],
+    "tips": [
+      "Never connect emergency lighting or exit lighting circuits to motion or occupancy sensors.",
+      "Specify fail-safe switch controllers and set timers to at least 15 minutes on electrical drawings for public corridors."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

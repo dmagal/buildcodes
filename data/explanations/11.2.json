@@ -1,0 +1,41 @@
+{
+  "11.2.1.1": {
+    "summary": "Establishes the Construction Index (1 to 8 in Table 11.2.1.1.-A) and Hazard Index system used to classify existing buildings when changing their major occupancy.",
+    "details": "When changing all or part of an existing building to a new major occupancy, Part 11 replaces standard new-building classifications (Articles 2.2.2.3. to 2.2.2.8. and 3.2.2.20. to 3.2.2.93. do not apply) with a Construction Index (C.I.) and Hazard Index (H.I.) comparison. Table 11.2.1.1.-A assigns a C.I. from 1 to 8 based on construction type and fire-resistance ratings for floors over basement, other floors, and roof—ranging from C.I. 8 (noncombustible, 3-hour floors, 1.5-hour roof) through C.I. 4 (heavy timber, 45-minute ratings), C.I. 3 (combustible, 45-minute ratings), down to C.I. 1 (30-minute or 0-hour ratings). Small or medium buildings facing multiple streets with Code-compliant firefighting access get a 1-point H.I. credit subtracted from the proposed occupancy (excluding Group B Div 1, Group C, or Group F Div 1), and Group G occupancies may use Group F, Division 2 values. For example, an Ontario owner converting a 45-minute combustible office (C.I. 3) into retail uses these indices to find required Table 11.4.3.4.-A upgrades.",
+    "commonScenarios": [
+      "Converting an existing Ontario office or warehouse into a restaurant, retail shop, or residential apartments.",
+      "Claiming a 1-point Hazard Index credit on a small corner-lot commercial building with compliant multi-street firefighting access."
+    ],
+    "tips": [
+      "Document existing floor, basement-ceiling, and roof fire-resistance ratings accurately to establish the highest valid Construction Index.",
+      "Check if your corner or through-lot building qualifies for the 1-point Hazard Index credit before pricing upgrades."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.2.1.2": {
+    "summary": "Requires existing buildings containing more than one major occupancy to be classified under Article 11.2.1.1. using the multiple-occupancy rules in Articles 3.2.2.5. to 3.2.2.8.",
+    "details": "Many older Ontario buildings hold mixed uses—such as ground-floor retail with apartments or offices above—and Article 11.2.1.2. ties their Construction Index and Hazard Index classification to Part 3's multiple-occupancy rules in Articles 3.2.2.5. to 3.2.2.8. Depending on floor areas, building height, and fire separations, those rules determine whether the building is governed by its most restrictive occupancy, evaluated by superimposed storeys, or treated as separate buildings via firewalls. For example, an Ontario main-street owner converting upper-floor storage above a bakery into rental apartments applies Articles 3.2.2.5. to 3.2.2.8. to determine how each occupancy affects the building's Part 11 classification.",
+    "commonScenarios": [
+      "Renovating a mixed-use Ontario main-street building with street-level retail and upper-floor residential suites.",
+      "Adding a second distinct occupancy, such as a clinic or studio, inside an existing industrial or office building."
+    ],
+    "tips": [
+      "Map every existing and proposed major occupancy by floor area before calculating Construction and Hazard Indices.",
+      "Check whether Articles 3.2.2.5. to 3.2.2.8. allow minor accessory uses without triggering the strictest occupancy rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "11.2.1.3": {
+    "summary": "Clarifies that Part 11 renovation rules never override Code prohibitions on combining incompatible occupancies found in Articles 2.2.1.2., 3.1.3.2., and 9.10.9.14.",
+    "details": "While Part 11 provides flexible compliance paths for existing buildings, it never permits dangerous occupancy combinations that the Ontario Building Code explicitly forbids. Applicants must still comply with Articles 2.2.1.2., 3.1.3.2., and 9.10.9.14., which restrict placing certain incompatible uses together—such as combining Group C residential suites with high-hazard Group F, Division 1 occupancies or certain Group F, Division 2 automotive repair uses. For instance, an Ontario property owner cannot use a Part 11 change-of-use permit to build a residential apartment above an active auto-body spray booth or high-hazard chemical storage facility.",
+    "commonScenarios": [
+      "Proposing a residential apartment above an existing auto repair garage or industrial workshop in Ontario.",
+      "Converting part of a building containing high-hazard materials into an office or dwelling unit."
+    ],
+    "tips": [
+      "Check Articles 2.2.1.2., 3.1.3.2., and 9.10.9.14. before purchasing or leasing a mixed-use building for conversion.",
+      "Do not assume Part 11 compensating upgrades can legalize an occupancy combination prohibited elsewhere in the Code."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

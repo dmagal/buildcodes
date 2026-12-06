@@ -1,0 +1,44 @@
+{
+  "10.3.1.1": {
+    "summary": "A building undergoing a change of major occupancy must meet specific listed Code rules for its new use, including HVAC upgrades for Group B care occupancies.",
+    "details": "Subject to Section 10.4 compliance alternatives, changing a building's major occupancy triggers targeted upgrades so the space meets modern health, habitability, and safety rules for the new use. Sentence (1) requires compliance with listed provisions covering high buildings (Subsection 3.2.6), health and plumbing (Sections 3.7 and 9.31), pools and spas (Sections 3.11 and 3.12), HVAC/exhaust and carbon monoxide safety (Sentences 6.3.1.1.(2), 6.3.2.7.(1), Section 9.32, and Sentence 9.33.6.13.(7.1)), Part 9 room dimensions, ceiling heights, and doors (Subsections 9.5.1, 9.5.3, 9.5.3A to 9.5.3F, 9.5.4), glazing and windows (Sentences 9.6.1.4.(3), (4), Article 9.7.2.3), guards and exit stair features (Sentences 9.8.8.1.(4)–(8), 9.9.10.1.(1)–(7)), flame-spread ratings (Subsection 9.10.17), and electrical systems (Subsections 9.34.1 to 9.34.3). Sentences (2) and (3) require HVAC or ventilation, air circulation, and filtration systems to meet Sentence 6.2.1.1.(1) when changing to Group B, Division 2 or Division 3. For instance, an Ontario homeowner creating a basement apartment must meet Part 9 ceiling heights, egress windows, ventilation, plumbing, and electrical requirements.",
+    "commonScenarios": [
+      "Upgrading ceiling heights, bedroom windows, ventilation, plumbing, and wiring when adding a legal basement suite.",
+      "Upgrading washrooms, guards, and interior finish flame-spread ratings when converting an office to a restaurant.",
+      "Upgrading HVAC filtration and air circulation when converting a building into a Group B, Division 2 or 3 care facility."
+    ],
+    "tips": [
+      "Audit every Part 3, 6, and 9 reference in Sentence (1) early, especially ceiling heights, windows, and washrooms.",
+      "Check Section 10.4 before major demolition—Part 11 compliance alternatives may solve Part 9 dimensional limits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "10.3.2.1": {
+    "summary": "A change of major occupancy cannot reduce a building's performance level below what existed before the change, as evaluated under Article 10.3.2.2.",
+    "details": "This article establishes the baseline safety rule for Part 10: converting a building to a new major occupancy cannot leave it less safe structurally, in fire protection, in evacuation, or in sanitary capacity than before. Whether a reduction in performance level occurs is measured strictly using the criteria in Article 10.3.2.2 rather than guesswork. Sentence (3) also provides a transitional evaluation rule where a permit to construct a farm building was applied for before January 1, 2025. For example, an Ontario contractor converting an existing office floor into a heavier-use fitness studio must verify under Article 10.3.2.2 that floor loads, exits, fire separations, and hazard ratings preserve the building's performance level.",
+    "commonScenarios": [
+      "Confirming that turning a retail store into a restaurant does not lower overall building safety.",
+      "Evaluating a pre-January 1, 2025 permitted farm building when changing its occupancy."
+    ],
+    "tips": [
+      "Walk through every test in Article 10.3.2.2 to spot any reduction in performance level before applying for a permit.",
+      "Keep copies of original construction permit dates and past occupancy records to prove the baseline."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "10.3.2.2": {
+    "summary": "Sets the specific structural, exit, hazard-index, fire-separation, sewage, and retirement-home tests that determine whether a change of use reduces performance level.",
+    "details": "A change of major occupancy reduces performance level if any of several checks fail: existing floors or roofs cannot carry the new dead and live loads (unless restricted and posted with load signs); early warning and evacuation features fail Table 10.3.2.2.-A (exit widths, exit signs, emergency lighting, fire or smoke alarms, travel distance, door hardware, or firefighter elevators in hotels over 18 m (about 59 ft) above grade); the new hazard index exceeds the building's construction index (even after a 1-point credit for small or medium multi-street buildings with compliant firefighting access and no Group B1, C, or F1 use); a combustible building converting to residential would otherwise need noncombustible or encapsulated mass timber rules (unless sprinklered and at most 6 storeys); sewage flows exceed system capacity under Part 8; or a new retirement home lacks full sprinklers, required voice communication, or self-closing suite/sleeping-room doors. For multi-occupancy fire separations, Table 10.3.2.2.-B lowers required 1-hour ratings to 45 minutes (30 minutes if sprinklered), 2-hour ratings to 1.5 hours (1 hour if sprinklered), and 3-hour ratings to 2 hours (1.5 hours if sprinklered). For example, an Ontario owner converting upper storage above a store into an apartment can use a 45-minute fire separation—or 30 minutes if sprinklered—where Table 10.3.2.2.-B reduces a 1-hour requirement.",
+    "commonScenarios": [
+      "Separating a new upper-floor apartment from a ground-floor shop using reduced ratings under Table 10.3.2.2.-B.",
+      "Converting a rural building to a restaurant and testing whether the septic system handles higher daily sewage flow.",
+      "Converting a 4-storey sprinklered wood-frame office building into residential apartments."
+    ],
+    "tips": [
+      "Check Part 8 septic capacity early—higher daily sewage flow is a frequent hidden cost in rural conversions.",
+      "Use Table 10.3.2.2.-B reduced fire-separation ratings when separating a new occupancy in an existing multi-use building.",
+      "If existing floors cannot carry heavier loads, check whether load-restriction signage under Sentence (2) is practical."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

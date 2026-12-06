@@ -1,0 +1,16 @@
+{
+  "10.4.1.1": {
+    "summary": "Allows Part 11 compliance alternatives to replace standard Code rules during a change of use, with stricter limits for Part 3, 4, 6, or 8 items and buildings under five years old.",
+    "details": "When strict compliance with modern Building Code rules is impractical in an existing structure, this article lets owners substitute compliance alternatives from Part 11 (Tables 11.5.1.1.-A through 11.5.1.1.-F). Under Sentence (2), compliance alternatives for Part 9 (housing and small buildings) or Part 12 (energy efficiency) rules in Tables 11.5.1.1.-C, -D/E, or -F may be used automatically without proving impracticability to the chief building official. By contrast, Sentence (1) requires convincing the chief building official that Part 3, 4, 6, or 8 compliance is impracticable due to structural/construction difficulties or heritage preservation. Under Sentence (3), buildings in existence for less than five years can only use compliance alternatives for early warning/evacuation (Sentence 10.3.2.2.(3)), hazard-index compliance (Sentence 10.3.2.2.(5)), and Table 10.3.2.2.-B fire separations. For example, an Ontario homeowner converting a 40-year-old house into a duplex can use Part 9 alternatives automatically, whereas a 3-year-old commercial unit faces strict Sentence (3) limits.",
+    "commonScenarios": [
+      "Using Part 11 compliance alternatives as of right for Part 9 ceiling height or stair rules in an older home.",
+      "Requesting chief building official approval for heritage-building alternatives on a historic masonry storefront.",
+      "Discovering that a three-year-old plaza unit is restricted by the five-year rule in Sentence (3)."
+    ],
+    "tips": [
+      "Confirm the building is at least five years old before relying on general Part 11 compliance alternatives.",
+      "Prepare engineering or heritage documentation when requesting Part 3, 4, 6, or 8 substitutions under Sentence (1)."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

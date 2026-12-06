@@ -1,0 +1,1229 @@
+{
+  "7.2.1.1": {
+    "summary": "Only corrosion-resistant materials suited for the conditions may be used where soil, water, or drainage wastes are unusually corrosive.",
+    "details": "Standard piping materials cannot be used blindly when site conditions would rapidly degrade them. If a property has excessively corrosive soil or aggressive well water—or if a commercial or lab drainage system carries unusually corrosive chemical wastes—only piping, fittings, and equipment specifically suited to resist that corrosion are allowed. For example, an Ontario rural builder dealing with acidic groundwater or high-sulfate clay soil selects approved plastic or coated materials rated for that environment.",
+    "commonScenarios": [
+      "Burying water service or sewer piping in aggressive, acidic, or contaminated soil.",
+      "Installing laboratory, photographic, or commercial process drains carrying corrosive waste."
+    ],
+    "tips": [
+      "Test local well water and soil corrosivity if unusual ground or water conditions are suspected.",
+      "Specify chemical- or corrosion-resistant piping systems wherever commercial wastes are acidic or caustic."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.1.2": {
+    "summary": "Materials previously used for anything other than drinking water cannot be used in potable water systems, and used plumbing items may only be reused if they meet new-material Code standards.",
+    "details": "Any pipe, valve, tank, or pump that ever carried non-potable water, heating fluid, chemicals, or drainage is permanently banned from a potable drinking-water system. Other salvaged materials and fixtures—such as an antique clawfoot tub, porcelain pedestal sink, or reclaimed cast-iron radiator/fixture—may only be reused if they still satisfy every Part 7 requirement for new products and remain in satisfactory condition for their intended job.",
+    "commonScenarios": [
+      "Reinstalling a vintage restored clawfoot bathtub or pedestal sink in an older Ontario home renovation.",
+      "Checking whether leftover piping or valves from a hydronic heating loop can be reused on domestic water."
+    ],
+    "tips": [
+      "Never reuse piping, tanks, or valves from hydronic heating or non-potable lines in drinking-water plumbing.",
+      "Inspect salvaged fixtures for cracks, missing standard compliance, and compatible drain/overflow fittings before installing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.1.3": {
+    "summary": "Every pipe length and fitting must bear permanent maker and standard/grade markings visible after installation, and required certifications must come from an SCC-accredited agency.",
+    "details": "Plumbing inspectors need to verify product approvals on site, so every pipe and fitting must be cast, stamped, or indelibly marked with the manufacturer's name/mark and product class/weight/quality—or marked to the applicable standard—with those markings left visible after installation. If a product lacks certification markings, the Code treats it as uncertified unless proven otherwise, and any required standard certification must be issued by an agency accredited by the Standards Council of Canada (SCC) (such as CSA, cUPC, or NSF).",
+    "commonScenarios": [
+      "Orienting ABS, PVC, PEX, or copper pipe lettering outward before rough-in inspection.",
+      "Purchasing online or imported faucets, valves, or fittings that lack Canadian SCC-accredited certification marks."
+    ],
+    "tips": [
+      "Turn printed pipe markings toward the inspector before fastening straps or insulating lines.",
+      "Buy only plumbing products carrying recognized SCC-accredited certification marks like CSA or cUPC."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.1.4": {
+    "summary": "Throughout Part 7, any rule referring to 'pipe' or 'piping and fittings' applies equally to 'tube' or 'tubing and fittings' unless stated otherwise.",
+    "details": "Plumbing trades often distinguish between rigid pipe (measured by nominal pipe size, like Schedule 40 PVC or steel pipe) and tubing (such as Type L copper tubing or PEX cross-linked polyethylene tubing). Article 7.2.1.4 clarifies that whenever Part 7 states a requirement for 'pipe' or 'piping and fittings'—such as support spacing, protection, identification, or pressure rules—it automatically covers 'tube' and 'tubing and fittings' too, unless a specific article states an exception.",
+    "commonScenarios": [
+      "Applying Part 7 piping support, protection, and marking rules to Type L copper or PEX water tubing.",
+      "Interpreting whether drainage or water supply clauses written for 'pipe' cover flexible tubing."
+    ],
+    "tips": [
+      "Follow all general Part 7 piping requirements when installing copper or PEX tubing.",
+      "Check specific sizing tables to verify whether nominal pipe size or tube sizing applies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.1.5": {
+    "summary": "Piping, fittings, and joints in pressure sewers, forcemains, or sump pump discharge lines must withstand at least 1.5 times (one and one-half times) the maximum potential pressure.",
+    "details": "Unlike gravity drains that flow open to atmospheric pressure, pumped sewage and sump lines operate under internal hydraulic pressure and surge loads. Therefore, every pipe, fitting, and joint used in a pressure sewer, sewage forcemain, or basement sump pump discharge must be rated to withstand at least 1.5 times the highest pressure the pump and static head can generate. For example, an Ontario homeowner installing a basement sewage ejector or sump pump must use pressure-rated pipe and solvent-welded pressure fittings rather than thin-wall DWV fittings.",
+    "commonScenarios": [
+      "Piping the discharge line from a basement sump pump or sewage ejector pump up to a drain or exterior outlet.",
+      "Installing a pressurized sewage forcemain from a low-lying cottage to a higher septic tank."
+    ],
+    "tips": [
+      "Calculate static lift plus pump shut-off head and verify piping and joints are rated for at least 1.5 times that pressure.",
+      "Use pressure-rated fittings and clamps—not loose gravity DWV slip joints—on pumped discharge lines."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.1.6": {
+    "summary": "Your underground water service pipe must have a working pressure rating equal to or greater than the maximum municipal water main pressure where it connects.",
+    "details": "Before choosing a water service pipe to bring potable water from the street into a building, you must confirm the maximum pressure of the municipal main with the local water supply authority. The selected pipe's working pressure rating cannot be lower than that maximum main pressure at the connection point. For example, an Ontario homeowner replacing an aging service line must verify the municipality's peak main pressure (often provided in kPa or psi) and select pipe—such as Type K copper or pressure-rated PEX or polyethylene—whose rated working pressure equals or exceeds that maximum.",
+    "commonScenarios": [
+      "Replacing a leaking underground water service line between the municipal curb stop and a residential basement.",
+      "Sizing water service piping for a new custom home or infill build connecting to a high-pressure municipal zone."
+    ],
+    "tips": [
+      "Call the local municipality or water utility to confirm maximum main pressure before purchasing service pipe.",
+      "Verify the pipe's printed pressure rating matches or exceeds the authority's peak pressure figure, not just average pressure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.1": {
+    "summary": "Every plumbing fixture must have a smooth, hard, corrosion-resistant surface without flaws or blemishes that make proper cleaning difficult.",
+    "details": "Plumbing fixtures such as sinks, bathtubs, showers, and toilets must be manufactured from durable, non-porous, corrosion-resistant materials with smooth finishes that resist staining and bacterial buildup. Surface defects like chips, cracks, rough pitting, or porous spots that prevent thorough sanitizing are not allowed. For instance, an Ontario homeowner renovating a heritage bathroom cannot install a salvaged cast-iron tub with chipped or worn-through porcelain enamel unless it is properly restored to a smooth, intact surface.",
+    "commonScenarios": [
+      "Installing a salvaged or second-hand sink or bathtub during a home bathroom renovation.",
+      "Inspecting newly delivered sinks, showers, or commercial washbasins for surface defects before installation."
+    ],
+    "tips": [
+      "Inspect fixtures for hairline cracks, crazing, or chipped enamel before roughing them in.",
+      "Avoid porous unsealed materials like raw concrete or unfinished wood for plumbing fixture basins."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.2": {
+    "summary": "Plumbing fixtures must meet specific CSA, ASME, or IAPMO standards based on their material or type, and toilets and urinals must also comply with Article 7.6.1.6.",
+    "details": "Except for shower requirements covered under Article 7.2.2.3, fixtures must be certified to the recognized North American standard for their material or category: vitreous china (ASME A112.19.2 / CSA B45.1), enamelled cast-iron or porcelain-enamelled steel (ASME A112.19.1 / CSA B45.2), stainless steel (ASME A112.19.3 / CSA B45.4), plastic (CSA B45.5 / IAPMO Z124), hydromassage bathtubs (ASME A112.19.7 / CSA B45.10), macerating toilets (ASME A112.3.4 / CSA B45.9), and bidet/personal hygiene attachments for toilets (ASME A112.4.2 / CSA B45.16), while water closets and urinals must also meet Article 7.6.1.6. For example, an Ontario homeowner buying an imported bidet seat or a basement macerating toilet online must confirm it carries the proper CSA or ASME certification mark for municipal inspection.",
+    "commonScenarios": [
+      "Installing a basement upflush macerating toilet system where gravity drainage is unavailable.",
+      "Purchasing fixtures or electronic bidet toilet seats online for a bathroom remodel."
+    ],
+    "tips": [
+      "Check packaging and spec sheets for CSA, ASME, or IAPMO certification marks before buying fixtures.",
+      "Ensure any toilet or urinal also satisfies the water-efficiency and performance rules in Article 7.6.1.6."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.3": {
+    "summary": "Shower enclosures must be watertight, serve no more than 6 heads per drain, slope properly for multiple heads, and space battery heads at least 750 mm (about 29.5 in) apart.",
+    "details": "Shower receptors must be built and sealed so water cannot leak through walls or floors. A single shower drain cannot serve more than 6 shower heads, and whenever 2 or more heads share one drain, the floor must be sloped and the drain positioned so water from one head does not wash across another bather's area. Except for column showers, adjacent heads in a battery of showers must be spaced at least 750 mm (about 29.5 in) apart horizontally. For example, an Ontario homeowner building a custom tiled walk-in double shower must waterproof the entire pan and wall assembly, keep non-column heads at least 750 mm (29.5 in) apart, and slope each shower zone so runoff goes straight to the drain.",
+    "commonScenarios": [
+      "Building a custom tiled walk-in shower with two opposing or side-by-side shower heads.",
+      "Designing a multi-head locker room or gym shower area served by floor drains."
+    ],
+    "tips": [
+      "Use a continuous waterproof membrane up the shower walls and flood-test the pan before tiling.",
+      "Space individual wall heads at least 750 mm (29.5 in) apart unless using a column shower."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.4": {
+    "summary": "Dishwashing sinks and food preparation sinks are prohibited from having concealed overflow channels.",
+    "details": "Unlike many bathroom vanity sinks that use an internal hidden channel to drain excess water, sinks used for washing dishes or preparing food cannot have concealed overflows. Hidden overflow passages trap grease, food debris, and soap scum where they cannot be scrubbed, creating sanitation and odour hazards. For example, a homeowner designing a kitchen island prep sink or a small restaurant owner installing a dishwashing sink in Ontario must select a basin with no built-in concealed overflow slot.",
+    "commonScenarios": [
+      "Selecting a kitchen sink, bar prep sink, or commercial scullery sink for food handling.",
+      "Converting a vanity-style basin with a concealed overflow into a wet bar or kitchenette food prep sink."
+    ],
+    "tips": [
+      "Choose solid stainless steel or apron-front sinks without hidden overflow channels for kitchen and prep areas.",
+      "Never repurpose a bathroom lavatory with an internal overflow as a food preparation sink."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.5": {
+    "summary": "Toilets in public washrooms (other than Eastern-Style toilets) must have elongated bowls and open-front seats.",
+    "details": "Wherever a water closet is installed in a washroom intended for public use, it cannot be a standard round-bowl residential toilet with a closed-ring seat. Except for Eastern-Style toilets, the fixture must be an elongated bowl paired with an open-front (split) seat for sanitation and user hygiene. For instance, a small business owner fitting out a café, retail store, or office washroom in Ontario must order commercial elongated toilets with open-front seats to pass plumbing inspection.",
+    "commonScenarios": [
+      "Fitting out a washroom in a new restaurant, retail shop, or commercial office tenant space.",
+      "Replacing broken residential-style toilets in an existing public washroom during a commercial renovation."
+    ],
+    "tips": [
+      "Specify commercial elongated bowls and open-front seats on fixture schedules for any public washroom.",
+      "Confirm whether a multi-stall or single-occupant washroom serves the public before ordering residential seats."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.6": {
+    "summary": "Any bathroom sink (lavatory) manufactured without an overflow must be fitted with a centre outlet waste fitting.",
+    "details": "Modern vessel sinks and minimalist lavatories frequently omit the standard overflow hole near the rim. When a lavatory has no overflow, the Ontario Building Code requires it to use a centre outlet waste fitting—commonly an unslotted grid strainer or compatible centre-drain assembly suited to overflow-free basins. For example, an Ontario homeowner installing a glass or stone vessel sink on a powder room vanity must buy a waste fitting specifically made for non-overflow sinks rather than a standard slotted pop-up assembly that can leak around the missing overflow port.",
+    "commonScenarios": [
+      "Installing a countertop vessel sink or minimalist basin that lacks an overflow opening.",
+      "Replacing a drain assembly in an older pedestal or wall-hung sink with no overflow channel."
+    ],
+    "tips": [
+      "Match your drain kit to your sink: buy an unslotted centre outlet fitting if the basin has no overflow.",
+      "Check the sink's spec sheet before ordering faucets, as many faucet-included pop-ups require an overflow."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.2.7": {
+    "summary": "Trough urinals are completely prohibited in any Ontario plumbing system.",
+    "details": "Long shared trough-style urinals cannot be installed or incorporated into any new or altered plumbing system under the Ontario Building Code. Because they are unhygienic and lack individual trap and flushing controls, they have been banned from modern installations. For example, if a contractor renovates an older Ontario arena, tavern, or industrial washroom that still has a legacy trough urinal, it must be removed and replaced with individual code-compliant urinals.",
+    "commonScenarios": [
+      "Renovating washrooms in an older arena, pub, school, or factory that still has a trough urinal.",
+      "Designing washroom layouts for high-traffic sports venues or event spaces."
+    ],
+    "tips": [
+      "Budget to remove existing trough urinals and install individual wall-hung urinals during commercial washroom remodels.",
+      "Remember that individual replacement urinals must also meet the water-efficiency limits in Article 7.6.1.6."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.3.1": {
+    "summary": "Traps need at least a 38 mm (1.5 in) water seal (50 mm / 2 in for acid waste), proper cleanouts, and cannot be bell, drum, running, or most bottle traps.",
+    "details": "Standard plumbing traps must maintain a minimum water seal depth of 38 mm (1.5 in)—or 50 mm (2 in) for fixtures draining to an acid waste system—without relying on moving parts, and any wall failure must leak visibly to the exterior. Traps on lavatories, sinks, and laundry trays (except floor-mounted service sinks) must either have a same-material cleanout plug at the bottom (brass on cast iron) or have a removable section for cleaning. Bell traps and drum traps are banned, bottle traps are only allowed on lab sinks or corrosion-resistant fixtures, and running traps are banned unless they include an accessible cleaning handhole or cleanout. For example, an Ontario homeowner replacing a basement laundry sink drain must install a removable P-trap with at least a 38 mm (1.5 in) seal rather than a decorative bottle trap or old drum trap.",
+    "commonScenarios": [
+      "Replacing an old lead drum trap under a vintage bathtub during an Ontario bathroom renovation.",
+      "Installing a stylish exposed chrome trap under a floating vanity where a homeowner considers a bottle trap."
+    ],
+    "tips": [
+      "Use standard union-joint P-traps with at least a 38 mm (1.5 in) seal on residential sinks and tubs.",
+      "Avoid decorative bottle traps in homes—they are restricted to laboratory or corrosion-resistant fixture setups."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.3.2": {
+    "summary": "Interceptors must be easy to clean, and grease interceptors must prevent air-binding and comply with CSA B481 standards.",
+    "details": "All interceptors must be designed for straightforward cleaning, and grease interceptors specifically must be built so they cannot become air bound and block flow. Grease interceptors must be selected and installed according to CSA B481.0 and CSA B481.3, and when required under Sentence 7.4.4.3.(1), they must be tested and rated to CSA B481.1 (lard) or CSA B481.2 (oil). For example, an Ontario café or restaurant owner installing an under-sink hydromechanical grease interceptor must choose a CSA B481-certified unit placed where staff can regularly open the lid and skim trapped fats, oils, and grease.",
+    "commonScenarios": [
+      "Installing a grease trap beneath a three-compartment sink in a new restaurant, bakery, or café.",
+      "Upgrading commercial kitchen drainage during a change-of-use permit in an Ontario storefront."
+    ],
+    "tips": [
+      "Confirm the grease interceptor carries CSA B481 certification and install it in an accessible spot for routine pumping.",
+      "Follow manufacturer venting and flow-control instructions so the interceptor does not become air bound."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.3.3": {
+    "summary": "Thin-walled tubular metal or plastic traps (ASME A112.18.2 / CSA B125.2) may only be installed in accessible locations.",
+    "details": "Tubular metal or plastic slip-joint traps certified to ASME A112.18.2 / CSA B125.2 are thinner and rely on compression nuts and washers that can loosen over time, so they are strictly limited to locations you can easily reach for inspection and tightening. Under a kitchen sink or open bathroom vanity cabinet is compliant, whereas sealing a tubular trap inside a drywalled ceiling, tiled tub skirt without an access panel, or concrete slab is not. For example, an Ontario builder roughing in an upper-floor bathtub above a finished living room ceiling must use solvent-welded ABS or PVC Schedule 40 P-traps rather than a slip-joint tubular trap.",
+    "commonScenarios": [
+      "Connecting a kitchen sink or bathroom vanity drain inside an open base cabinet.",
+      "Roughing in a concealed bathtub or shower trap above a finished drywalled ceiling."
+    ],
+    "tips": [
+      "Use solvent-welded Schedule 40 ABS or PVC traps whenever the trap will be concealed behind drywall or tile.",
+      "Reserve tubular slip-joint traps strictly for exposed or cabinet-accessible under-sink locations."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.4.1": {
+    "summary": "Straight T fittings are prohibited in drainage piping except to connect a vent pipe, and cross fittings are banned from drainage systems entirely.",
+    "details": "Because sharp 90-degree straight tees and four-way crosses create turbulence, solids buildup, and backflow between opposing branches, cross fittings cannot be used anywhere in a drainage system, and straight T fittings can only be used to connect vent pipes. Drain connections must instead use directional fittings such as sanitary tees (in permitted orientations) or wyes. For instance, an Ontario homeowner or plumber roughing in basement washroom drains cannot use a straight PVC or ABS tee to join two sink drains or a cross fitting to tie in two toilets.",
+    "commonScenarios": [
+      "Roughing in drain and vent lines for a basement bathroom or laundry room addition.",
+      "Splitting a vertical vent stack to vent two adjacent fixtures in a wall cavity."
+    ],
+    "tips": [
+      "Keep straight T fittings strictly for dry vent connections above the flood-level rim.",
+      "Use wyes or approved sanitary fittings—never cross fittings—to join drain pipes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.4.2": {
+    "summary": "Double sanitary T fittings cannot connect two urinals without a cleanout above, and no fitting or joint may trap solids or cut flow by over 10 percent.",
+    "details": "You cannot use a double sanitary T fitting to join the fixture drains of two back-to-back urinals unless a cleanout fitting is installed directly above that connection so a drain snake can clear blockages cleanly downward. In addition, no fitting, joint, or pipe connection anywhere in a plumbing system may catch solids or reduce the pipe's cross-sectional flow area by more than 10 percent. For example, when roughing in two wall-mounted urinals in an Ontario commercial washroom, the plumber must install a cleanout tee above a double sanitary T (or use separate wye connections) and deburr cut pipe ends cleanly so flow isn't restricted by over 10 percent.",
+    "commonScenarios": [
+      "Installing back-to-back urinals on a shared wall in a commercial or office washroom.",
+      "Connecting pipe sections of different wall thicknesses or cutting pipes without reaming internal burrs."
+    ],
+    "tips": [
+      "Install an accessible cleanout directly above any double sanitary T serving two urinals.",
+      "Ream and deburr all cut pipes and avoid makeshift bushings that choke flow by more than 10 percent."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.4.3": {
+    "summary": "Short-radius 90° elbows on NPS 4 (4 in / 100 mm nominal) or smaller sanitary drains are restricted to vertical drops, trap arms entering walls, or approved heat recovery units.",
+    "details": "For sanitary drainage pipes sized NPS 4 (4 in / about 100 mm nominal) or smaller, a 90° elbow whose centre-line radius is smaller than the pipe's nominal size (a short-sweep elbow) cannot generally join two drainage pipes. It is permitted only when changing direction from horizontal to vertical in the flow direction, where a trap arm enters a wall, when connecting trap arms under Sentence 7.5.6.3.(2), or as part of a pre-engineered wastewater heat recovery system. For example, turning a 3-inch (NPS 3 / about 75 mm) horizontal basement drain corner in Ontario requires a long-sweep 90° elbow or two 45° elbows, though a short 90° elbow is fine where that horizontal pipe drops straight down.",
+    "commonScenarios": [
+      "Turning a horizontal 3-inch (75 mm) or 4-inch (100 mm) sanitary drain line around a foundation corner in a basement.",
+      "Installing a pre-engineered vertical drain water heat recovery coil in a basement mechanical room."
+    ],
+    "tips": [
+      "Use long-sweep 90° elbows or pairs of 45° elbows for horizontal-to-horizontal or vertical-to-horizontal sanitary turns.",
+      "Save short-radius 90° elbows for horizontal-to-vertical drops, wall trap-arm entries, or approved heat-recovery assemblies."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.4.4": {
+    "summary": "Double Y, double TY, double T, and double waste fittings cannot be installed in a nominally horizontal soil or waste pipe.",
+    "details": "When running nominally horizontal soil or waste piping—such as under a concrete slab or within a floor joist bay—you are prohibited from laying a double Y (double wye), double TY, double T, or double waste fitting flat to merge opposing drain lines. Horizontal flow through symmetrical double fittings encourages waste from one branch to wash across into the opposite branch and deposit solids. For instance, an Ontario builder roughing in two bathroom sinks or floor drains beneath a basement slab must stagger separate single Y fittings along the horizontal branch rather than tying them in with one double Y fitting.",
+    "commonScenarios": [
+      "Roughing in symmetrical back-to-back shower or sink drains beneath a basement concrete slab.",
+      "Combining two horizontal branch drains inside a second-floor joist space."
+    ],
+    "tips": [
+      "Stagger two individual single Y fittings on horizontal drain runs instead of using a double Y or double TY.",
+      "Reserve permitted double fittings for vertical stack orientations where allowed by Table 7.2.4.5."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.4.5": {
+    "summary": "Assembled drain, waste, and vent (DWV) pipes or tubing must be joined using approved DWV fittings that match the pipe arrangements in Table 7.2.4.5.",
+    "details": "When assembling pipe or tubing to build a standard drain, waste, and vent (DWV) system, you cannot mix arbitrary fittings or use pressure-only water fittings on drainage lines; every connection must use proper DWV fittings conforming to Table 7.2.4.5 (Pipe Arrangement for DWV Fittings), which specifies acceptable fitting types for each pipe arrangement. For example, an Ontario homeowner or plumber building an ABS or PVC DWV system for a home addition must select the specific DWV fittings permitted for each horizontal or vertical pipe arrangement in Table 7.2.4.5 so inspectors can verify smooth drainage flow and proper venting.",
+    "commonScenarios": [
+      "Assembling ABS, PVC, or copper DWV rough-in piping for a new home or basement apartment.",
+      "Swapping out damaged cast-iron or plastic drainage sections during a plumbing repair."
+    ],
+    "tips": [
+      "Purchase fittings clearly stamped 'DWV' rather than pressure-rated schedule fittings for drain and vent piping.",
+      "Check Table 7.2.4.5 before gluing to confirm each fitting matches the specific pipe orientation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.1": {
+    "summary": "Fibrocement pipe and fittings used in a drain, waste, or vent system must conform to standard CAN/CSA-B127.3.",
+    "details": "If fibrocement (fibre-cement) pipe and fittings are chosen for a drain, waste, or vent (DWV) installation, every pipe length and fitting must be manufactured and certified to CAN/CSA-B127.3, 'Fibrocement drain, waste, and vent pipe and pipe fittings.' This ensures adequate wall strength, joint tightness, and corrosion resistance for drainage service. For example, a contractor specifying fibrocement DWV piping for a multi-unit residential or commercial project in Ontario must submit CAN/CSA-B127.3 product documentation and ensure certified markings appear on the pipe before installation.",
+    "commonScenarios": [
+      "Specifying non-combustible fibrocement DWV piping for a commercial or multi-unit building shaft.",
+      "Repairing or extending an existing fibrocement drainage line during a building retrofit."
+    ],
+    "tips": [
+      "Verify the CAN/CSA-B127.3 certification stamp on all fibrocement pipes and fittings upon delivery.",
+      "Keep manufacturer spec sheets on site for the municipal plumbing inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.2": {
+    "summary": "Concrete pipe, gasketed joints, and precast manholes or catch basins must meet CSA A257 standards, cannot use site-made fittings, and are banned above ground inside buildings.",
+    "details": "Concrete sewer and drain pipe must meet CSA A257.1 (non-reinforced) or CSA A257.2 (reinforced), joints with internal rubber gaskets must meet CSA A257.3, and precast reinforced circular concrete manhole sections, catch basins, and fittings must meet CSA A257.4. Builders are strictly prohibited from fabricating concrete fittings on-site out of cut pipe lengths, and concrete pipe cannot be installed above ground inside a building. For example, an Ontario developer installing an underground parking lot storm sewer and catch basin must order factory-made CSA A257.4 catch basins and CSA A257.1/A257.2 pipe rather than mortaring cut pipe pieces into homemade tees.",
+    "commonScenarios": [
+      "Installing underground site storm drains, building sewers, or precast catch basins on a commercial lot.",
+      "Considering concrete pipe for exposed basement ceiling drainage in a large building (prohibited)."
+    ],
+    "tips": [
+      "Order factory-manufactured CSA A257 fittings—never fabricate elbows or tees on-site from concrete pipe.",
+      "Use approved metal or plastic DWV pipe above ground inside buildings; keep concrete pipe underground or outside."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.3": {
+    "summary": "Vitrified clay pipe and joints must be certified to CSA A60.1-M and CSA A60.3-M and may only be used underground in a drainage system.",
+    "details": "Vitrified clay pipe and fittings must be certified to CSA A60.1-M, and their couplings and joints must be certified to CSA A60.3-M. Because vitrified clay is rigid and brittle if left exposed to impact or unsupported spans, it is strictly limited to underground parts of a drainage system and cannot be installed above ground. For instance, an Ontario plumber repairing or extending an older underground clay building sewer lateral must use CSA A60.1-M pipe with CSA A60.3-M joints below grade and transition to approved metal or plastic piping before rising above the basement slab.",
+    "commonScenarios": [
+      "Repairing or replacing a section of an older home's underground clay sewer lateral.",
+      "Installing chemically resistant underground drainage piping for specialized drainage applications."
+    ],
+    "tips": [
+      "Transition from vitrified clay pipe to approved above-ground piping before the drain exits the ground.",
+      "Use certified CSA A60.3-M couplings and ensure continuous, well-compacted bedding under clay pipe."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.4": {
+    "summary": "Polyethylene (PE) water pipe must meet CSA B137.1 Series 160 or higher and may only be used for underground water service pipes, not interior plumbing.",
+    "details": "Under Article 7.2.5.4, polyethylene water pipe, tubing, and fittings must meet CSA B137.1 with a pressure rating of Series 160 or higher, and any butt-fusion fittings must conform to ASTM D3261. Crucially, standard PE water pipe is restricted solely to water service lines bringing cold water into the building—it cannot be used for interior water distribution (unlike crosslinked polyethylene/PEX permitted under Sentence 7.2.5.6.(1)). For example, an Ontario builder or homeowner bringing a cold water line from a municipal curb stop or drilled well to the basement shutoff valve can use Series 160 or Series 200 PE pipe underground, then transition to PEX or copper inside the house.",
+    "commonScenarios": [
+      "Running a new cold water service line from a municipal curb stop to a house.",
+      "Connecting an outdoor drilled well pump to a basement pressure tank.",
+      "Joining heavy-wall PE water service pipe outdoors with heat butt-fusion fittings."
+    ],
+    "tips": [
+      "Check the pipe print line for CSA B137.1 and Series 160 or higher before burying.",
+      "Transition to an interior-approved pipe like PEX or copper once inside the building.",
+      "Never install standard PE water pipe on hot water or interior branch lines."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.5": {
+    "summary": "Polyethylene pipe used for trenchless underground drain rehabilitation must conform to ASTM F714 and be HDPE 3408 with a wall thickness of SDR 17 or heavier.",
+    "details": "Article 7.2.5.5 governs trenchless rehabilitation of existing underground drainage pipes, such as pipe bursting or slip-lining, without excavating an open trench. The replacement polyethylene pipe must meet ASTM F714, be made of HDPE 3408 material, and have a Standard Dimension Ratio of SDR 17 or heavier (note that lower SDR numbers indicate thicker, stronger walls). In practice, an Ontario homeowner replacing a root-damaged clay building sewer under a mature tree, porch, or paved driveway using pipe bursting must ensure the contractor installs ASTM F714 HDPE 3408 SDR 17 (or thicker-walled) pipe.",
+    "commonScenarios": [
+      "Pipe-bursting a cracked clay building sewer beneath a finished Ontario driveway.",
+      "Slip-lining an older underground drain under a landscaped yard without trenching.",
+      "Rehabilitating a commercial underground drain line beneath a concrete floor slab."
+    ],
+    "tips": [
+      "Confirm the pipe markings show ASTM F714, HDPE 3408, and SDR 17 or lower.",
+      "Remember that lower SDR numbers (like SDR 11 or 17) mean thicker pipe walls.",
+      "This rule applies specifically to trenchless rehabilitation, not standard open-trench DWV."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.6": {
+    "summary": "Crosslinked polyethylene (PEX) pipe and manufacturer-approved fittings used in hot and cold potable water systems must conform to CSA B137.5.",
+    "details": "Article 7.2.5.6 permits crosslinked polyethylene (PEX) tubing for both hot and cold drinking water distribution inside buildings, provided the pipe and its fittings meet CSA B137.5. The rule explicitly requires \"manufacturer-approved fittings,\" meaning you cannot mix and match arbitrary crimp rings, expansion sleeves, or push-fit connectors without verifying system compatibility. For an Ontario homeowner or plumber roughing in a basement bathroom or whole-house repipe, every PEX run, manifold, and crimp or expansion fitting must carry CSA B137.5 certification and be approved by the tubing manufacturer.",
+    "commonScenarios": [
+      "Roughing in hot and cold PEX supply lines for a basement bathroom addition.",
+      "Repiping older galvanized or polybutylene water lines in an Ontario home.",
+      "Connecting a PEX manifold system to kitchen, bath, and laundry fixtures."
+    ],
+    "tips": [
+      "Use only crimp, clamp, or expansion fittings specifically approved by your PEX brand.",
+      "Verify the CSA B137.5 stamp is clearly printed along the tubing.",
+      "Keep manufacturer compatibility charts on-site for the plumbing inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.7": {
+    "summary": "PVC water pipe, fittings, and cement must meet CSA B137.3 or B137.2 with at least a 1,100 kPa (about 160 psi) rating, and cannot be used for hot water.",
+    "details": "Under Article 7.2.5.7, rigid PVC pressure water piping, fittings, and solvent cement must comply with CSA B137.3 or CSA B137.2 and carry a minimum pressure rating of 1,100 kPa (about 160 psi). Threaded or solvent-welded PVC water fittings must also meet ASTM D2466 (Schedule 40) or ASTM D2467 (Schedule 80). Most importantly, Sentence (3) strictly prohibits PVC water pipe and fittings from being used in any hot water system because heat softens PVC and causes premature failure. For example, an Ontario contractor installing a cold water main or booster line in a utility room may use Schedule 40 or 80 CSA B137.3 PVC rated to at least 1,100 kPa (about 160 psi), but must switch to CPVC, PEX, or copper after the water heater.",
+    "commonScenarios": [
+      "Installing a cold water service or cold main header in a utility room.",
+      "Piping cold water supply to an irrigation backflow preventer or exterior hose bibb.",
+      "Replacing a cold water supply branch using Schedule 40 or Schedule 80 PVC fittings."
+    ],
+    "tips": [
+      "Never connect standard white PVC pressure pipe to any hot water line.",
+      "Check both the CSA B137.2/B137.3 mark and the 1,100 kPa (160 psi) rating.",
+      "Use ASTM D2466 (Schedule 40) or D2467 (Schedule 80) pressure fittings, not DWV fittings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.8": {
+    "summary": "CPVC pipe, fittings, and solvent cements for hot and cold water must conform to CSA B137.6 and operate within Table 7.2.5.8 pressure and temperature limits.",
+    "details": "Article 7.2.5.8 allows chlorinated polyvinylchloride (CPVC) piping for both hot and cold potable water distribution, provided the pipe, fittings, and solvent cement meet CSA B137.6. Because plastic pipe strength drops as water temperature rises, Sentence (2) requires the system's design temperature and design pressure to stay within Table 7.2.5.8 (Maximum Permitted Pressure for CPVC Piping at Various Temperatures, listed in °C and kPa). Note that the parsed Table 7.2.5.8 in this dataset lists the column headers without populated data rows, so Ontario builders and plumbers must check the official OBC Table 7.2.5.8 values directly before finalizing water heater setpoints and static pressures—for instance, when piping domestic hot water in a multi-unit residential or commercial building.",
+    "commonScenarios": [
+      "Installing CPVC hot and cold water risers in an Ontario multi-unit building.",
+      "Extending hot and cold domestic water lines during a commercial tenant fit-out.",
+      "Checking water heater temperature and supply pressure against CPVC design limits."
+    ],
+    "tips": [
+      "Always pair CSA B137.6 CPVC pipe with CPVC-rated fittings and CPVC solvent cement.",
+      "Verify exact temperature (°C/°F) and pressure (kPa/psi) limits in official Table 7.2.5.8.",
+      "Install a pressure-reducing valve if municipal supply pressure exceeds rated limits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.9": {
+    "summary": "Plastic pipe and fittings used underground for drainage must conform to listed ASTM or CSA standards and have a minimum pipe stiffness of 320 kPa (about 46 psi).",
+    "details": "Article 7.2.5.9 lists the approved plastic piping standards for underground drainage systems both beneath a building and outside it. Acceptable standards include ASTM F628, CSA B181.1 (ABS), CSA B181.2 (PVC/CPVC), CSA B182.1, B182.2, B182.4, B182.6, and B182.8 (with Type 1 joints and non-perforated pipe only), as well as CSA B137.2 and B137.3 pressure pipe and fittings. Except for CSA B137.2 and B137.3 products, all underground drainage pipe must have a pipe stiffness of at least 320 kPa (about 46 psi) so it will not crush under backfill or concrete slabs. For example, an Ontario builder laying a building drain under a basement slab or a building sewer to the street must use pipe stamped with one of those standards and rated 320 kPa (about 46 psi) or higher.",
+    "commonScenarios": [
+      "Laying a new ABS or PVC building drain beneath a basement concrete floor slab.",
+      "Installing an underground building sewer from a house foundation to a septic tank.",
+      "Running non-perforated storm sewer piping across a residential yard."
+    ],
+    "tips": [
+      "Confirm the pipe stiffness rating is at least 320 kPa (about 46 psi) before backfilling.",
+      "Use only non-perforated pipe with Type 1 joints if selecting CSA B182.8 PE pipe.",
+      "Keep printed standard stamps facing up so the inspector can read them in the trench."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.10": {
+    "summary": "Transition solvent cement must meet CSA B181.1 or B181.2 and may only be used to join an ABS drainage system to a PVC drainage system.",
+    "details": "Article 7.2.5.10 tightly restricts where transition solvent cement is permitted. The cement must conform to CSA B181.1 or CSA B181.2, and Sentence (2) states it may only be used for connecting an ABS drainage system to a PVC drainage system—never for pressurized water lines or routine same-material joints. In practice, when an Ontario homeowner finishes a basement using white PVC DWV pipe and needs to tie into the home's existing black ABS main stack or under-slab drain, the plumber may use an approved transition solvent cement at that single ABS-to-PVC joint (or use a listed mechanical transition coupling where appropriate).",
+    "commonScenarios": [
+      "Connecting new PVC basement bathroom drains to an existing black ABS main stack.",
+      "Repairing a cracked ABS drain section with a PVC replacement piece.",
+      "Tying a PVC building drain inside a home into an underground PVC or ABS sewer."
+    ],
+    "tips": [
+      "Use transition cement only where ABS drainage meets PVC drainage.",
+      "Never use transition cement on pressurized potable water pipes.",
+      "Use standard ABS cement for ABS-to-ABS joints and PVC cement for PVC-to-PVC joints."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.11": {
+    "summary": "Indoor plastic DWV and storm pipes must meet listed ASTM or CSA standards, maintain 320 kPa (about 46 psi) stiffness where required, and comply with fire-safety and firestopping rules.",
+    "details": "Article 7.2.5.11 sets material and fire-safety rules for plastic drainage and venting inside buildings. Sanitary DWV systems inside or under a building must use ASTM F628, CSA B181.1, or CSA B181.2 pipe, fittings, and cement, while indoor storm drainage may also use CSA B182.1 or B182.2. Where applicable under Sentence (1.2), plastic pipe must have a minimum stiffness of 320 kPa (about 46 psi). Because plastic piping is combustible, Sentence (2) enforces OBC Part 3 and Part 9 fire-safety limits (Articles 3.1.9.4, 9.10.9.7, 9.10.9.9 and Sentences 3.1.5.19.(1) and 9.10.9.8.(3), (5), (6)), while Sentence (3) requires code-compliant firestopping when noncombustible pipes pierce fire separations or fire blocks. For example, an Ontario builder running ABS drains between two semi-detached units must install tested firestop collars at the party wall.",
+    "commonScenarios": [
+      "Roughing in ABS or PVC sanitary drains and vents inside a new Ontario home.",
+      "Installing interior roof drain storm piping using CSA B181.2 or B182.2 pipe.",
+      "Penetrating a fire-rated garage ceiling or duplex party wall with plumbing pipes."
+    ],
+    "tips": [
+      "Verify whether combustible DWV pipe is allowed in your building's fire-rated assemblies.",
+      "Install listed firestop collars or wraps whenever pipes pierce a fire separation.",
+      "Check that any required storm or sewer pipe meets the 320 kPa (46 psi) stiffness minimum."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.12": {
+    "summary": "PE/AL/PE composite potable water pipe must meet CSA B137.9 and cannot be used for hot water unless rated at least 690 kPa (about 100 psi) at 82 °C (about 180 °F).",
+    "details": "Article 7.2.5.12 governs polyethylene/aluminum/polyethylene (PE/AL/PE) composite pressure pipe and fittings for drinking water systems, requiring compliance with CSA B137.9. Because standard polyethylene softens at high temperatures, Sentence (2) prohibits PE/AL/PE pipe and fittings in hot water systems unless an exception applies—specifically Sentence (3), which permits PE/AL/PE pipe in hot water systems only if it is rated for 690 kPa (about 100 psi) or greater at 82 °C (about 180 °F). For instance, an Ontario homeowner using PE/AL/PE tubing for cold water service or cold branches must double-check the pipe's 82 °C (180 °F) pressure rating before running it from the hot water tank.",
+    "commonScenarios": [
+      "Running cold potable water lines in an Ontario home using CSA B137.9 PE/AL/PE pipe.",
+      "Checking whether leftover PE/AL/PE composite tubing can supply a hot water branch.",
+      "Connecting an underground cold water service line with bendable PE/AL/PE pipe."
+    ],
+    "tips": [
+      "Do not assume PE/AL/PE pipe is hot-water rated—verify the 690 kPa at 82 °C (100 psi at 180 °F) mark.",
+      "Use CSA B137.9 compliant fittings matched to the composite pipe.",
+      "For hot water lines, PEX or PEX/AL/PEX is often simpler to source and inspect."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.13": {
+    "summary": "PEX/AL/PEX composite pipe and fittings used in hot and cold potable water systems must conform to CSA B137.10.",
+    "details": "Article 7.2.5.13 approves crosslinked polyethylene/aluminum/crosslinked polyethylene (PEX/AL/PEX) composite pressure pipe and fittings for both hot and cold drinking water systems when certified to CSA B137.10. Unlike standard PE/AL/PE (which has temperature limits unless specially rated), the crosslinked polyethylene layers in PEX/AL/PEX withstand domestic hot water temperatures while the aluminum core holds its shape when bent. For example, an Ontario builder installing exposed water lines along basement joists or into a mechanical room might choose CSA B137.10 PEX/AL/PEX tubing so long horizontal runs stay straight and neat with fewer hangers.",
+    "commonScenarios": [
+      "Installing neat, straight exposed hot and cold water lines in an Ontario mechanical room.",
+      "Repiping domestic hot and cold water risers in a custom residential renovation.",
+      "Routing semi-rigid potable water tubing through tight framing cavities."
+    ],
+    "tips": [
+      "Confirm the tubing and compression or crimp fittings both conform to CSA B137.10.",
+      "Use a proper beveling/reaming tool before inserting fittings so O-rings are not nicked.",
+      "Do not confuse PEX/AL/PEX (CSA B137.10) with PE/AL/PE (CSA B137.9)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.14": {
+    "summary": "Polypropylene (PP-R) pipe and fittings used for hot and cold potable water systems must conform to CSA B137.11.",
+    "details": "Article 7.2.5.14 permits polypropylene (PP-R) pipe and fittings for both hot and cold potable water systems, provided they conform to CSA B137.11. PP-R piping is typically joined by socket or butt heat fusion rather than solvent cement, creating rigid, corrosion-free joints commonly used in larger residential or commercial distribution mains and risers. In Ontario, a plumber installing domestic hot and cold water headers in a multi-unit apartment building or small commercial plaza can use CSA B137.11 PP-R pipe and fittings as an alternative to copper or PEX.",
+    "commonScenarios": [
+      "Installing heat-fused PP-R domestic water mains in an Ontario multi-unit building.",
+      "Piping hot and cold potable water headers in a small commercial mechanical room.",
+      "Replacing corroded steel domestic water risers with CSA B137.11 PP-R piping."
+    ],
+    "tips": [
+      "Check that both PP-R pipe and fittings carry CSA B137.11 certification.",
+      "Follow manufacturer heat-fusion temperatures and cooling times precisely.",
+      "Account for thermal expansion on long hot-water PP-R runs with proper loops or anchors."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.15": {
+    "summary": "PE-RT tube and manufacturer-approved fittings for hot and cold potable water must conform to CSA B137.18 and follow the permitted uses in Table 7.2.5.15.",
+    "details": "Article 7.2.5.15 covers polyethylene of raised temperature (PE-RT) tubing and manufacturer-approved fittings for hot and cold potable water systems, requiring compliance with CSA B137.18. Sentence (2) further requires all PE-RT installations to comply with Table 7.2.5.15, which designates permitted (\"P\") and not-permitted (\"N\") uses across drainage, venting, potable cold and hot water systems, and above-ground or underground locations inside and outside buildings. (Because Table 7.2.5.15's columns in this parsed dataset have a header/column alignment mismatch, builders should verify specific P/N cells directly in the official OBC table.) For an Ontario homeowner or contractor installing CSA B137.18 PE-RT supply piping, always confirm both the manufacturer-approved fitting system and the exact permitted location in Table 7.2.5.15.",
+    "commonScenarios": [
+      "Roughing in hot and cold potable water lines using CSA B137.18 PE-RT tubing.",
+      "Verifying whether PE-RT is permitted underground or outside a building in Table 7.2.5.15.",
+      "Selecting manufacturer-approved fittings for a PE-RT residential water distribution system."
+    ],
+    "tips": [
+      "Use only fittings explicitly approved by the PE-RT tube manufacturer.",
+      "Verify the tubing is stamped CSA B137.18 before rough-in inspection.",
+      "Check official Table 7.2.5.15 before using PE-RT underground or outside a building."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.5.16": {
+    "summary": "Light-grey cellular core PVC pipe meeting ASTM F3128 and CSA B181.2 may only be used in 1- or 2-unit homes and row houses up to 3 storeys high.",
+    "details": "Article 7.2.5.16 permits Schedule 40 cellular core PVC drain, waste, and vent pipe, but with strict product and building-type limits. The pipe must conform to ASTM F3128 and be light grey in colour as specified in CSA B181.2, and all fittings and solvent cements must conform to CSA B181.2. Under Sentence (3), cellular core PVC pipe is restricted exclusively to residential buildings containing 1 or 2 dwelling units and row houses that do not exceed 3 storeys in building height. For example, an Ontario builder framing a detached house, a semi-detached duplex, or a 3-storey townhouse block can use light-grey cellular core PVC for DWV piping, whereas a 4-storey apartment or commercial building must use solid-wall pipe.",
+    "commonScenarios": [
+      "Roughing in light-grey cellular core PVC DWV piping in a new detached Ontario home.",
+      "Plumbing a 3-storey freehold townhouse row with ASTM F3128 cellular core PVC.",
+      "Checking pipe eligibility before ordering DWV materials for a 4-storey condo."
+    ],
+    "tips": [
+      "Confirm the building is a 1- or 2-unit home or row house of 3 storeys or less.",
+      "Verify the pipe is light grey, stamped ASTM F3128, and paired with CSA B181.2 fittings.",
+      "Never use cellular core PVC in commercial buildings or residential buildings over 3 storeys."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.1": {
+    "summary": "Cast-iron drainage piping, vent piping, and fittings must conform to CSA B70 and must never be used in a potable water system.",
+    "details": "Article 7.2.6.1 requires all cast-iron soil pipe, drainage piping, vent piping, and fittings (along with their joining methods) to conform to CSA B70. Cast-iron soil pipe is widely valued for durability, fire resistance, and superior sound dampening compared to plastic DWV pipe, making it popular for vertical stacks passing through living spaces. However, Sentence (2) strictly prohibits cast-iron soil pipe and fittings from being used in any water supply system. For example, an Ontario builder constructing a custom home or stacked duplex might run a CSA B70 cast-iron main drain stack through a bedroom wall to keep flush noise quiet, while using copper or PEX for all potable water lines.",
+    "commonScenarios": [
+      "Installing a quiet CSA B70 cast-iron vertical stack beside a bedroom or living room.",
+      "Replacing a cracked section of cast-iron basement drain or stack in an older home.",
+      "Plumbing noncombustible DWV stacks in an Ontario multi-unit residential building."
+    ],
+    "tips": [
+      "Verify CSA B70 markings on all cast-iron soil pipe, fittings, and mechanical couplings.",
+      "Never install cast-iron soil pipe or DWV couplings on pressurized water lines.",
+      "Support heavy cast-iron stacks properly with approved hangers and riser clamps."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.2": {
+    "summary": "Cast-iron frames and covers for maintenance holes and catch basins must conform to CSA B70.1.",
+    "details": "Article 7.2.6.2 sets the material and structural standard for cast-iron frames and covers installed on site maintenance holes (manholes) and storm catch basins. They must conform to CSA B70.1 (\"Frames and Covers for Maintenance Holes and Catchbasins\"), ensuring castings can safely handle expected pedestrian or vehicle loads without cracking or shifting. For example, when an Ontario contractor installs a new concrete storm catch basin in a residential driveway or commercial parking lot—or replaces a broken cast-iron lid over an on-site sewer maintenance hole—the replacement frame and grate or cover must be CSA B70.1 certified.",
+    "commonScenarios": [
+      "Installing a storm catch basin frame and grate in a paved residential driveway.",
+      "Replacing a cracked cast-iron maintenance hole lid on a commercial property.",
+      "Specifying site drainage castings for a new Ontario townhouse development."
+    ],
+    "tips": [
+      "Confirm CSA B70.1 certification on cast-iron frames, lids, and catch-basin grates.",
+      "Match the casting load duty to its location, especially in vehicle driveways.",
+      "Seat frames cleanly on mortar or adjustment rings to prevent rocking or frost heave."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.3": {
+    "summary": "Threaded cast-iron drainage fittings must conform to ASME B16.12 and must not be used in a water supply system.",
+    "details": "Article 7.2.6.3 regulates threaded cast-iron drainage fittings, requiring compliance with ASME B16.12 (\"Cast Iron Threaded Drainage Fittings\"). Unlike standard water fittings, ASME B16.12 drainage fittings are recessed inside so that the pipe wall aligns smoothly with the fitting bore, preventing solids from catching and clogging the drain line. Sentence (2) prohibits using these threaded drainage fittings in any water system. In Ontario, a plumber repairing or tying into existing threaded metal DWV piping in a heritage home or older commercial building must use ASME B16.12 recessed drainage fittings on the drain and vent lines—never standard water fittings, and never drainage fittings on potable water.",
+    "commonScenarios": [
+      "Repairing threaded metal drain or vent lines in an older Ontario heritage home.",
+      "Connecting a new trap arm to an existing threaded cast-iron or galvanized DWV tee.",
+      "Ensuring drainage fittings are kept separate from potable water piping on a remodel."
+    ],
+    "tips": [
+      "Look for ASME B16.12 recessed-shoulder drainage patterns, not water fitting patterns.",
+      "Never install threaded cast-iron drainage fittings on potable water lines.",
+      "Avoid mixing up drainage tees with pressure water tees, which lack smooth sweep contours."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.4": {
+    "summary": "Cast-iron and ductile-iron water pipes, cement-mortar linings, fittings, and rubber-gasket joints must conform to listed ANSI/AWWA standards.",
+    "details": "Article 7.2.6.4 sets the heavy-duty ANSI/AWWA standards required when cast-iron or ductile-iron pipe is used for water supply mains and services. The pipes must meet ANSI/AWWA C151 / A21.51 (centrifugally cast ductile-iron pipe), internal cement-mortar linings must meet ANSI/AWWA C104 / A21.4 to prevent internal corrosion, fittings must meet ANSI/AWWA C110 / A21.10, and rubber-gasket joints must meet ANSI/AWWA C111 / A21.11. For example, an Ontario contractor installing a large underground water main for a multi-unit residential complex or commercial plaza must verify that the ductile-iron pipe, mortar lining, iron fittings, and mechanical or push-on gasketed joints meet these four AWWA standards.",
+    "commonScenarios": [
+      "Installing an underground ductile-iron water service main for a commercial building.",
+      "Connecting fire and domestic water service piping for an Ontario multi-unit project.",
+      "Inspecting pipe linings and rubber gaskets before lowering water mains into a trench."
+    ],
+    "tips": [
+      "Verify all four AWWA standards across pipe, lining, fittings, and gaskets on delivery.",
+      "Inspect cement-mortar linings and rubber gaskets for damage before assembly.",
+      "Use proper thrust blocking or restrained joints at bends and tees per site design."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.5": {
+    "summary": "Screwed cast-iron water fittings must meet ASME B16.4 (Classes 125 and 250), be cement-mortar lined or galvanized for water use, and never be used in drainage.",
+    "details": "Article 7.2.6.5 regulates threaded (screwed) cast-iron water fittings. They must conform to ASME B16.4 (\"Gray Iron Threaded Fittings: Classes 125 and 250\"), and when installed in a potable water system, Sentence (2) requires them to be either cement-mortar lined or galvanized to resist corrosion and protect water quality. Sentence (3) strictly prohibits using screwed cast-iron water fittings in any drainage system because their sharp interior shoulders trap waste and cause blockages. For instance, an Ontario homeowner or plumber servicing an older threaded galvanized water header must install galvanized (or cement-mortar lined) ASME B16.4 Class 125 or 250 fittings—never unlined black iron and never on a drain line.",
+    "commonScenarios": [
+      "Replacing a threaded fitting on a galvanized steel water main in an older home.",
+      "Servicing threaded potable water piping in an Ontario commercial boiler room.",
+      "Preventing unlined black cast-iron fittings from being installed on drinking water lines."
+    ],
+    "tips": [
+      "Use only galvanized or cement-mortar lined ASME B16.4 fittings on potable water.",
+      "Never install screwed cast-iron water fittings on any drain, waste, or vent pipe.",
+      "Match Class 125 or Class 250 pressure ratings to the system's operating pressure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.6": {
+    "summary": "Screwed malleable-iron water fittings must meet ASME B16.3 (Classes 150 and 300), be cement-mortar lined or galvanized for water use, and never be used in drainage.",
+    "details": "Article 7.2.6.6 governs threaded malleable-iron water fittings, which offer greater ductility and impact resistance than gray cast iron. Fittings must conform to ASME B16.3 (\"Malleable Iron Threaded Fittings: Classes 150 and 300\"), and any fitting used in a water system must be cement-mortar lined or galvanized to prevent rust and water contamination. Under Sentence (3), screwed malleable-iron water fittings cannot be used in a drainage system. For example, an Ontario homeowner or plumber replacing a threaded elbow or union near a galvanized well tank or water meter must pick a galvanized ASME B16.3 Class 150 or 300 fitting rather than a black-iron gas fitting or a DWV fitting.",
+    "commonScenarios": [
+      "Installing a galvanized threaded union near a basement pressure tank or water meter.",
+      "Repairing threaded galvanized potable water lines in an Ontario farmhouse.",
+      "Ensuring black malleable-iron gas fittings are never used on drinking water lines."
+    ],
+    "tips": [
+      "Choose galvanized or cement-mortar lined ASME B16.3 fittings—never black iron—for water.",
+      "Keep malleable-iron water fittings completely off drainage and venting systems.",
+      "Verify Class 150 or Class 300 markings match the plumbing system's pressure rating."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.7": {
+    "summary": "Restricts steel pipe in plumbing to ASTM A53/A53M galvanized steel in specific drainage, venting, industrial water, or repair uses, requiring Schedule 40 or heavier for NPS 4 and smaller.",
+    "details": "Standard black or ungalvanized welded and seamless steel pipe is prohibited in Ontario plumbing systems. Galvanized steel pipe and fittings conforming to ASTM A53/A53M may be used above ground inside a building for drainage (with proper drainage fittings) or venting, and may only be used for water distribution in industrial occupancy buildings or to repair existing galvanized water lines. All steel pipe of NPS 4 (100 mm / 4 in.) and smaller must be Schedule 40 or heavier, and fittings smaller than NPS 2 (50 mm / 2 in.) must be galvanized screw fittings. For example, an Ontario homeowner repairing a leaking section of old galvanized potable water piping in a 1950s house may replace that section with ASTM A53 Schedule 40 galvanized pipe and galvanized screw fittings, rather than running new galvanized supply lines throughout a residential renovation.",
+    "commonScenarios": [
+      "Repairing a corroded section of existing galvanized steel water piping in an older Ontario home.",
+      "Installing above-ground galvanized steel vent or drainage risers inside a commercial or residential building.",
+      "Piping water distribution lines inside an industrial warehouse or manufacturing facility."
+    ],
+    "tips": [
+      "Verify pipe markings show ASTM A53/A53M and Schedule 40 or heavier for NPS 4 (100 mm / 4 in.) and smaller.",
+      "Use true drainage fittings—not pressure water fittings—when installing galvanized steel pipe in a drainage system.",
+      "Never use galvanized steel pipe for brand-new residential water distribution systems; choose copper, PEX, or CPVC instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.8": {
+    "summary": "Requires corrugated steel pipe and couplings to meet CAN/CSA-G401, limits their use to underground exterior storm drainage, and mandates root-tight, soil-tight, alignment-holding couplings.",
+    "details": "Corrugated steel pipe and its couplings must conform to CAN/CSA-G401 and are strictly limited to underground storm drainage systems outside a building—they cannot be used indoors or for sanitary sewage. Installed couplings must hold adjoining pipes in alignment, resist separation, block tree root penetration, and prevent surrounding soil or gravel from infiltrating the line. In Ontario, a rural builder installing a buried culvert-style storm drain line across a driveway to carry roof and site runoff to a roadside ditch must use CAN/CSA-G401 pipe with engineered soil- and root-tight coupling bands rather than wrapping joints with geotextile alone.",
+    "commonScenarios": [
+      "Installing an underground exterior storm drain line from catch basins to a municipal storm ditch.",
+      "Connecting corrugated steel pipe sections beneath a commercial parking lot or rural driveway."
+    ],
+    "tips": [
+      "Never route corrugated steel pipe inside or under a building footprint or connect it to a sanitary sewer.",
+      "Specify gasketed or positive-locking CAN/CSA-G401 coupling bands that resist separation and block roots and backfill.",
+      "Confirm with your local Ontario municipality whether corrugated steel pipe is accepted for storm connections on their right-of-way."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.9": {
+    "summary": "Prohibits sheet metal leaders (downspouts) anywhere except above ground on the exterior of a building.",
+    "details": "Sheet metal leaders—typically light-gauge metal rainwater downspouts—may only be installed above ground outside a building. They cannot be buried underground or concealed inside interior walls, floors, or chases as interior rainwater leaders. For example, an Ontario homeowner directing roof eavestrough water down the exterior siding into a splash block or exterior storm boot can use standard sheet metal downspouts, whereas any rainwater pipe routed inside an enclosed wall or buried underground must use approved drainage piping such as PVC, ABS, or cast iron.",
+    "commonScenarios": [
+      "Attaching exterior metal downspouts from eavestroughs down the outside wall of a house.",
+      "Replacing a damaged exterior garage downspout that discharges onto a splash pad."
+    ],
+    "tips": [
+      "Transition from a sheet metal downspout to an approved underground drainage pipe above grade before entering the soil.",
+      "Do not run sheet metal leaders inside interior framed walls or unvented soffit chases for flat roofs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.10": {
+    "summary": "Requires stainless steel plumbing pipe to conform to ASME B36.19M and ASTM A312/A312M, and restricts allowable alloys to grade 304/304L or 316/316L.",
+    "details": "When stainless steel pipe is used in an Ontario plumbing system, it must meet both ASME B36.19M dimensional standards and ASTM A312/A312M specifications for seamless, welded, or heavily cold-worked stainless steel pipes, and only grade 304/304L or 316/316L alloys are permitted. Higher corrosion-resistant 316/316L is often chosen over 304/304L in aggressive water or coastal/de-icing salt environments. For instance, a custom home builder in Toronto installing heavy-duty stainless steel domestic water mains in a mechanical room must verify mill stamps showing ASTM A312 TP304/304L or TP316/316L rather than ungraded or 200-series stainless pipe.",
+    "commonScenarios": [
+      "Installing durable stainless steel domestic water headers in a multi-unit residential mechanical room.",
+      "Running grade 316L stainless steel drainage or supply piping in a food-processing or commercial kitchen."
+    ],
+    "tips": [
+      "Check the stenciled pipe markings for ASME B36.19M, ASTM A312/A312M, and grade 304/304L or 316/316L before installation.",
+      "Pair stainless steel pipe only with fittings and flanges made from the exact same stainless steel grade."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.11": {
+    "summary": "Mandates that stainless steel butt weld pipe fittings meet ASME B16.9 and ASTM A403/A403M and match the grade of the stainless steel pipe.",
+    "details": "Butt-welded fittings used with stainless steel pipe must conform to ASME B16.9 (factory-made wrought buttwelding fittings) and ASTM A403/A403M (wrought austenitic stainless steel piping fittings), and must be made of the exact same alloy grade as the pipe they join. Matching grades—such as pairing 316L elbows with 316L pipe—prevents galvanic corrosion and premature weld failure. For example, a mechanical contractor welding a commercial boiler-room water main in Ottawa using grade 316L stainless pipe must order ASTM A403 WP316L butt-weld tees and elbows rather than mixing in 304L fittings.",
+    "commonScenarios": [
+      "Welding stainless steel elbows and tees on large-diameter commercial domestic hot water risers.",
+      "Fabricating welded stainless steel header manifolds in a condominium mechanical penthouse."
+    ],
+    "tips": [
+      "Verify heat numbers and material test reports confirm ASTM A403/A403M and ASME B16.9 compliance.",
+      "Never mix 304/304L fittings onto 316/316L pipe; keep alloy grades identical across every weld joint."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.12": {
+    "summary": "Requires stainless steel pipe flanges to meet ASME B16.5 plus ASTM A182/A182M or ANSI/AWWA C228, and match the pipe's stainless grade.",
+    "details": "Stainless steel pipe flanges must conform to ASME B16.5 (covering NPS 1/2 through NPS 24, or 15 mm through 600 mm) along with either ASTM A182/A182M for forged stainless flanges or ANSI/AWWA C228 for water-service flanges in sizes 2 in. through 72 in. (50 mm through 1,800 mm), and the flange material must match the grade of the connected pipe. For example, a contractor connecting a 4 in. (100 mm) grade 304L stainless steel water booster manifold to a flanged backflow preventer in a Hamilton apartment building must use grade 304L flanges meeting ASME B16.5 and ASTM A182 or AWWA C228.",
+    "commonScenarios": [
+      "Bolting flanged isolation valves or backflow preventers onto stainless steel water mains.",
+      "Connecting large-diameter 50 mm to 1,800 mm (2 in. to 72 in.) stainless steel water service lines."
+    ],
+    "tips": [
+      "Match the flange alloy grade (304/304L or 316/316L) to the stainless pipe grade to avoid corrosion at the joint.",
+      "Check flange stampings for ASME B16.5 and ASTM A182/A182M or ANSI/AWWA C228 before bolting up."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.13": {
+    "summary": "Requires stainless steel threaded fittings to be Schedule 40 or heavier, meet ASTM A182/A182M or A351/A351M, and match the pipe grade.",
+    "details": "Threaded stainless steel fittings must have a wall thickness of Schedule 40 or greater, conform to ASTM A182/A182M (forged) or ASTM A351/A351M (austenitic castings), and match the alloy grade of the pipe being joined. Requiring Schedule 40 minimum wall thickness ensures enough metal remains after threads are cut to safely hold system pressure without cracking. For example, a plumber threading a 1 in. (25 mm) pressure gauge tee onto a grade 316L stainless steel water line in a commercial laundry must use a Schedule 40 or heavier 316L fitting rather than thinner Schedule 10 threaded parts.",
+    "commonScenarios": [
+      "Connecting threaded stainless steel tees, couplings, and elbows to threaded stainless water pipe.",
+      "Installing Schedule 40 stainless threaded adapters at pumps or water heaters."
+    ],
+    "tips": [
+      "Never use Schedule 5 or Schedule 10 stainless fittings for threaded connections; Schedule 40 is the minimum.",
+      "Use PTFE tape or thread sealant rated for stainless steel to prevent thread galling during assembly."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.14": {
+    "summary": "Requires stainless steel tube to conform to ASME B16.9 and ASTM A269, and restricts allowable material to grade 304/304L or 316/316L.",
+    "details": "Stainless steel tubing used in Ontario plumbing systems must conform to ASME B16.9 and ASTM A269 (seamless and welded austenitic stainless steel tubing for general service), and only grade 304/304L or 316/316L tubes may be installed. Unlike thicker-walled stainless steel pipe, tubing is sized by outside diameter and has different allowed applications under Table 7.2.6.15. For example, an Ontario builder using press-fit stainless steel water distribution tubing in a custom home must confirm the tubing is stamped ASTM A269 in grade 304/304L or 316/316L.",
+    "commonScenarios": [
+      "Installing thin-wall stainless steel tubing for hot and cold potable water distribution inside a home.",
+      "Replacing copper water distribution branches with grade 316L stainless steel tubing."
+    ],
+    "tips": [
+      "Verify tubing labels explicitly state ASTM A269 and grade 304/304L or 316/316L.",
+      "Remember that stainless steel tube is only allowed for water distribution—never use it for drains, vents, or sewers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.6.15": {
+    "summary": "Limits stainless steel tube strictly to underground and aboveground water distribution systems, while allowing stainless steel pipe in all water, drainage, sewer, and venting systems.",
+    "details": "Table 7.2.6.15 sets out exactly where stainless steel pipe and stainless steel tube may be used in a building. Stainless steel pipe is permitted across all seven listed categories: underground and aboveground water distribution, building sewers, underground and aboveground drainage systems, and underground and aboveground venting systems. By contrast, stainless steel tube is permitted only for underground and aboveground water distribution systems and is prohibited in building sewers, drainage systems, and venting systems. For example, an Ontario plumber can run ASTM A269 stainless steel tube for bathroom supply lines, but must switch to ASTM A312 stainless steel pipe (or another approved DWV material) for the drain and vent stack.",
+    "commonScenarios": [
+      "Choosing between stainless steel pipe and stainless steel tube for potable water versus DWV piping.",
+      "Inspecting a commercial kitchen where stainless steel piping is used for both water supply and grease drains."
+    ],
+    "tips": [
+      "Use Table 7.2.6.15 as a quick check: stainless steel tube is water-supply-only; stainless steel pipe works everywhere.",
+      "Do not substitute stainless steel tube for a building drain, sewer, or vent even if fittings are available."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.1": {
+    "summary": "Requires copper pipe to meet ASTM B42 and Table 7.2.7.4, and seamless red brass pipe to meet ASTM B43.",
+    "details": "Standard-size seamless copper pipe (threaded pipe dimensions, distinct from thinner copper water tube) must conform to ASTM B42 and follow the permitted-use rules in Table 7.2.7.4, while seamless red brass pipe must conform to ASTM B43. These heavy-wall threaded pipes are thicker than common Type K, L, or M copper tubing and are used in specialized commercial, industrial, or exposed high-durability applications. For example, an Ontario plumber replacing a threaded brass nipple or heavy-wall copper riser on an older commercial boiler or domestic water header must source ASTM B43 red brass pipe or ASTM B42 copper pipe rather than uncertified imported brass.",
+    "commonScenarios": [
+      "Installing threaded red brass pipe nipples or risers at a commercial water meter or boiler.",
+      "Replacing heavy-wall seamless copper pipe in an older institutional building."
+    ],
+    "tips": [
+      "Look for ASTM B42 (copper) or ASTM B43 (red brass) markings when ordering threaded standard-size pipe.",
+      "Do not confuse heavy-wall ASTM B42 copper pipe with standard ASTM B88 copper water tube."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.2": {
+    "summary": "Requires all brass or bronze pipe flanges and flanged fittings used in plumbing systems to conform to ASME B16.24.",
+    "details": "Brass or bronze pipe flanges and flanged fittings must conform to ASME B16.24, which covers cast copper alloy pipe flanges, flanged fittings, and valves in pressure Classes 150, 300, 600, 900, 1500, and 2500. Selecting the correct class ensures the flange face, bolt pattern, and pressure-temperature rating match the mating valve or equipment. For instance, when a plumber in Mississauga bolts a large bronze isolation valve or commercial water meter onto a flanged copper or brass water main, the mating cast bronze companion flange must carry ASME B16.24 certification in the appropriate pressure class.",
+    "commonScenarios": [
+      "Connecting a flanged bronze water meter or backflow preventer in a multi-unit residential building.",
+      "Installing cast copper alloy flanged adapters on large-diameter copper or brass water headers."
+    ],
+    "tips": [
+      "Verify the pressure class (such as Class 150 or 300) matches the mating equipment flange under ASME B16.24.",
+      "Check municipal and provincial potable water lead-content rules before installing brass flanges on drinking water lines."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.3": {
+    "summary": "Requires brass or bronze threaded water fittings to meet ASME B16.15 and prohibits their use in any drainage system.",
+    "details": "Brass or bronze threaded water fittings must conform to ASME B16.15 (Cast Copper Alloy Threaded Fittings: Classes 125 and 250) and are strictly prohibited from being used in a drainage system. Threaded water fittings have tight, abrupt internal shoulders that can catch solids and restrict waste flow, unlike smooth-sweep drainage fittings. For example, an Ontario homeowner building an outdoor hose bibb manifold or adding a threaded brass tee on a 19 mm (3/4 in.) copper water line uses ASME B16.15 fittings, but cannot reuse those same threaded brass elbows or tees on a sink drain.",
+    "commonScenarios": [
+      "Installing threaded brass elbows, tees, or unions on a potable water line or water heater.",
+      "Adding a threaded bronze valve connection to a residential or commercial water supply branch."
+    ],
+    "tips": [
+      "Never use ASME B16.15 threaded water fittings on drain or waste piping; use approved DWV drainage fittings instead.",
+      "Use Class 125 or Class 250 ASME B16.15 fittings matching the system's operating pressure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.4": {
+    "summary": "Specifies standards (ASTM B88, B306, B68/B68M) and permitted uses for Type K, L, M, and DWV copper tube, bans copper on urinal drains/lower vents, and mandates Type K or L for wastewater heat recovery.",
+    "details": "Copper water tube must meet ASTM B88 and copper drainage tube (DWV) must meet ASTM B306, while copper tube inside plumbing appliances must meet ASTM B88 or ASTM B68/B68M. Under Table 7.2.7.4: hard-temper Type K and L are permitted everywhere except underground water distribution; soft-temper Type K and L are permitted only for underground and aboveground water distribution; hard-temper Type M is permitted only for aboveground water distribution, drainage, and venting; soft-temper Type M is prohibited everywhere; and DWV tube is permitted only for aboveground drainage and venting. Copper tube is banned for the fixture drain and the vent section below a urinal's flood level rim due to uric-acid corrosion, and Type K or L is required on the potable water side of a pre-engineered wastewater heat recovery heat exchanger. For example, an Ontario homeowner burying a 25 mm (1 in.) underground copper water service from the curb stop to the basement must use soft-temper Type K or L copper—never hard-temper Type M.",
+    "commonScenarios": [
+      "Running soft-temper Type K or L copper underground for a residential main water service.",
+      "Installing hard-temper Type L or Type M copper above ground for interior hot and cold water branches.",
+      "Connecting a drain-water heat recovery (DWHR) unit on a 75 mm (3 in.) basement shower stack."
+    ],
+    "tips": [
+      "Never bury Type M copper or hard-temper K/L for underground water supply; only soft-temper Type K or L is permitted underground.",
+      "Use PVC, ABS, or cast iron—never copper—for a urinal drain and the vent portion below its flood level rim.",
+      "Check that pre-engineered wastewater heat recovery units use Type K or L copper on the potable water side."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.5": {
+    "summary": "Requires solder-joint drainage fittings to meet ASME B16.23 or B16.29 and prohibits using them in a potable or non-potable water system.",
+    "details": "Copper-alloy solder-joint drainage fittings must conform to ASME B16.23 (cast DWV fittings) or ASME B16.29 (wrought DWV fittings) and must never be used in a water distribution system. DWV solder fittings have shallow socket cups and long-sweep turns designed for gravity drainage rather than continuous internal water pressure. For instance, an Ontario plumber roughing in a 38 mm (1-1/2 in.) copper sink trap arm or 75 mm (3 in.) copper drain stack uses ASME B16.23 or B16.29 DWV fittings, and must keep them completely separate from pressure-rated water fittings on the job site.",
+    "commonScenarios": [
+      "Soldering copper DWV sanitary tees and long-sweep elbows on an above-ground commercial drain line.",
+      "Connecting a copper kitchen or bar sink drain in a renovation using copper DWV pipe."
+    ],
+    "tips": [
+      "Never solder a DWV drainage fitting onto a pressurized water line—shallow cups cannot safely hold water pressure.",
+      "Verify fittings are stamped DWV and conform to ASME B16.23 or ASME B16.29 before installation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.6": {
+    "summary": "Requires solder-joint water fittings to conform to ASME B16.18 (cast) or ASME B16.22 (wrought), with non-cast/non-wrought fittings meeting ASME B16.18.",
+    "details": "Solder-joint pressure fittings for water systems must conform to ASME B16.18 for cast copper-alloy fittings or ASME B16.22 for wrought copper and copper-alloy fittings, and any water solder fittings manufactured by another method must still satisfy the applicable requirements of ASME B16.18. These pressure-rated fittings have deeper solder cups than DWV fittings to withstand domestic water pressure. For example, an Ontario plumber sweating 13 mm (1/2 in.) and 19 mm (3/4 in.) copper elbows and tees for a basement bathroom supply rough-in must use ASME B16.18 or B16.22 pressure fittings—typically wrought copper elbows and cast brass drop-ear elbows for shower valves.",
+    "commonScenarios": [
+      "Sweating 13 mm (1/2 in.) and 19 mm (3/4 in.) copper water lines during a residential bathroom renovation.",
+      "Installing a cast brass drop-ear elbow behind a shower head using solder joints."
+    ],
+    "tips": [
+      "Confirm pressure fittings are marked ASME B16.18 or B16.22 rather than DWV.",
+      "Use lead-free solder and compatible flux when joining potable water supply fittings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.7": {
+    "summary": "Requires flared-joint fittings for copper tube water systems to meet ASME B16.26, regardless of whether they are cast or made by another process.",
+    "details": "Flared-joint fittings used on copper tube water systems must conform to ASME B16.26 (Cast Copper Alloy Fittings for Flared Copper Tubes), and if manufactured by a method other than casting, they must still meet the applicable requirements of ASME B16.26. Flared connections are common on soft-temper Type K or L underground copper water services where soldering underground is undesirable or impractical. For example, a homeowner or contractor in rural Ontario connecting a 25 mm (1 in.) soft Type K copper well line at a curb stop or basement foundation entry uses ASME B16.26 heavy-duty brass flare couplings.",
+    "commonScenarios": [
+      "Joining soft-temper Type K copper underground water service piping at a municipal curb stop.",
+      "Connecting a flared copper water line to an oil-free water pump or pressure tank."
+    ],
+    "tips": [
+      "Use a proper flaring tool on annealed soft-temper Type K or L copper so the flare seats cleanly without splitting.",
+      "Confirm flare nuts and bodies meet ASME B16.26 before burying an underground water service connection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.7.8": {
+    "summary": "Prohibits lead waste pipe and fittings in water systems or building sewers, and requires any size change in a lead toilet bend to prevent liquid trapping.",
+    "details": "Lead waste pipe and fittings must never be used in a water system or as an underground building sewer. Where a lead water closet (toilet) bend changes nominal pipe size (NPS), that size reduction or expansion must occur in the vertical section of the bend or be formed so that no liquid is retained inside the bend. While new installations rarely use lead, this rule remains critical when renovating or modifying existing legacy plumbing in pre-1960s Ontario homes, such as a century home in Toronto or Kingston where an existing 100 mm (4 in.) lead toilet bend connects to a cast iron stack.",
+    "commonScenarios": [
+      "Inspecting or modifying an existing lead toilet closet bend during a heritage home bathroom remodel.",
+      "Replacing old lead service or sewer piping discovered during a home excavation."
+    ],
+    "tips": [
+      "Never install lead pipe or fittings on any potable water supply line or exterior building sewer.",
+      "If tying into an existing lead closet bend with a size change, keep the transition vertical or sloped to drain completely."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.8.1": {
+    "summary": "Requires drainage and venting pipe and fittings for acid and corrosive wastes to conform to ASTM A518/A518M (high-silicon iron), ASTM C1053 (borosilicate glass), or CSA B181.3 (polyolefin/PVDF).",
+    "details": "Standard residential ABS, PVC, copper, or cast iron piping cannot withstand concentrated acids or corrosive chemical discharges; therefore, drainage and venting piping for acid and corrosive wastes must conform to ASTM A518/A518M (corrosion-resistant high-silicon iron castings), ASTM C1053 (borosilicate glass DWV pipe and fittings), or CSA B181.3 (polyolefin and PVDF laboratory drainage systems). For example, a builder constructing a high-school chemistry lab, dental clinic, or industrial battery-charging room in Ontario must install CSA B181.3 flame-retardant polypropylene/PVDF, borosilicate glass, or high-silicon iron piping ahead of the neutralization tank.",
+    "commonScenarios": [
+      "Piping laboratory sink drains and vents in an Ontario university, hospital, or high-school science wing.",
+      "Installing chemical-resistant drainage piping in a commercial photo-processing or plating facility."
+    ],
+    "tips": [
+      "Verify the chemical compatibility of high-silicon iron, borosilicate glass, or CSA B181.3 polyolefin/PVDF with the expected waste stream.",
+      "Never use standard residential ABS or PVC for concentrated acid or lab chemical wastes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.9.1": {
+    "summary": "Prohibits using cement mortar to joint any plumbing pipe or fittings.",
+    "details": "Cement mortar is strictly banned for making pipe joints in Ontario plumbing systems. Older vitrified clay or concrete sewer lines were historically packed with Portland cement mortar, which cracks under minor ground movement, frost heave, or root pressure, leading to sewage leaks and groundwater infiltration. For example, an Ontario homeowner uncovering an older clay building drain or storm connection during a basement waterproofing project must use modern elastomeric mechanical couplings or approved solvent/gasketed joints rather than repointing a cracked hub with cement mortar.",
+    "commonScenarios": [
+      "Repairing a hub-and-spigot clay sewer pipe discovered during an Ontario foundation excavation.",
+      "Connecting an existing concrete or vitrified clay drain pipe to new PVC building drain piping."
+    ],
+    "tips": [
+      "Never pack cement mortar or hydraulic cement around a pipe hub as a jointing method.",
+      "Use approved shielded elastomeric transition couplings when connecting modern PVC or ABS to legacy clay or concrete pipe."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.9.2": {
+    "summary": "Solders, fluxes, and brazing alloys used in plumbing must meet specific ASTM or ANSI/AWS standards, and potable water systems cannot use solder or flux containing more than 0.2% lead.",
+    "details": "In practice, plumbers and homeowners soldering copper water supply or drain lines must use materials certified to ASTM B32 for solder, ASTM B813 for liquid or paste flux, and ANSI/AWS A5.8M / A5.8 (BCuP range) for brazing alloys. For any potable (drinking) water piping, both the solder and the flux must contain no more than 0.2% lead to prevent lead contamination. For example, an Ontario homeowner replacing copper supply lines under a kitchen sink must check the spool and flux container to confirm they are lead-free (0.2% maximum lead) and ASTM-compliant rather than using old 50/50 lead solder.",
+    "commonScenarios": [
+      "Soldering new copper hot and cold water supply lines during a kitchen or bathroom renovation.",
+      "Brazing copper water lines where higher-strength joints are specified using BCuP filler metals.",
+      "Replacing a leaking shut-off valve on an older home's potable copper water main."
+    ],
+    "tips": [
+      "Verify the solder spool is marked lead-free (maximum 0.2% lead) and conforms to ASTM B32.",
+      "Ensure the flux label lists ASTM B813 and is also rated at 0.2% or less lead.",
+      "Keep older high-lead solder out of your plumbing toolbox so it cannot accidentally be used."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.1": {
+    "summary": "Floor flanges used to mount toilets and similar fixtures must meet CSA standards for brass, ABS, or PVC, while cast iron, copper, and aluminum flanges must be suitable for the job.",
+    "details": "Every toilet (water closet) floor flange must be made from an approved material meeting its specific standard: brass flanges must conform to CSA B158.1, ABS flanges to CSA B181.1, and PVC flanges to CSA B181.2. Cast iron, copper, and aluminum floor flanges do not reference a specific CSA number here, but must be suitable for their intended plumbing application. For example, when an Ontario contractor installs a new basement bathroom rough-in using ABS DWV piping, the toilet flange glued onto the drain riser must carry the CSA B181.1 certification mark.",
+    "commonScenarios": [
+      "Installing a new ABS or PVC closet flange during a basement bathroom rough-in.",
+      "Replacing a cracked plastic toilet flange on an existing main-floor bathroom subfloor.",
+      "Connecting a new toilet to an older cast iron or brass drain stack in a heritage Ontario home."
+    ],
+    "tips": [
+      "Match the flange material to your drain pipe and verify the CSA B181.1 (ABS) or CSA B181.2 (PVC) stamp.",
+      "Use a CSA B158.1 brass flange when soldering onto copper or adapting to older metal drains.",
+      "Confirm the flange sits flush and is properly supported before setting the toilet."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.2": {
+    "summary": "Screws, bolts, nuts, and washers used to secure toilets, floor flanges, cleanout covers, or floor drain grates must be made of corrosion-resistant materials.",
+    "details": "Fasteners around toilets, floor flanges, cleanouts, and floor drains are constantly exposed to moisture, cleaning chemicals, and condensation, so plain steel hardware will quickly rust and fail. The Code requires every screw, bolt, nut, and washer to be corrosion-resistant when anchoring a floor flange to the floor, anchoring a toilet to the floor, connecting a toilet to a floor flange, or holding cleanout covers and floor drain grates in place. For instance, an Ontario homeowner installing a new toilet on a tiled bathroom floor must use brass or stainless-steel closet bolts and flange screws instead of standard zinc-plated wood screws.",
+    "commonScenarios": [
+      "Anchoring an ABS or brass toilet flange to a concrete basement slab or wood subfloor.",
+      "Bolting a water closet to the floor flange during final bathroom trim-out.",
+      "Securing a basement floor drain strainer or wall cleanout access plate."
+    ],
+    "tips": [
+      "Choose solid brass or stainless-steel screws, bolts, nuts, and washers for all toilet and flange connections.",
+      "Never reuse rusted bolts or standard drywall/deck screws on a floor flange or drain grate.",
+      "Check that replacement cleanout cover screws are non-corroding so future drain snaking remains easy."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.3": {
+    "summary": "Removable cleanout parts in iron fittings must be non-ferrous, cleanout fittings must withstand maintenance while staying gas-tight, and screw caps or test caps cannot serve as cleanouts.",
+    "details": "To prevent cleanout plugs from seizing due to rust, any removable plug, cap, nut, or bolt used in a ferrous (iron) fitting must be made of a non-ferrous metal such as brass. In addition, any cleanout fitting installed must be sturdy enough to handle repeated removal and reinstallation during drain maintenance while maintaining a gas-tight seal to block sewer gases. Temporary screw caps or knockout test caps are strictly prohibited as permanent cleanout plugs or covers. For example, an Ontario plumber servicing an older cast iron building drain must use a threaded brass cleanout plug rather than a steel plug or a flimsy plastic test cap.",
+    "commonScenarios": [
+      "Installing a main building drain cleanout on a cast iron stack in a basement.",
+      "Replacing a seized or damaged cleanout plug after snaking a blocked sewer line.",
+      "Finishing a new basement plumbing rough-in after pressure testing is complete."
+    ],
+    "tips": [
+      "Always install brass or other non-ferrous plugs in cast iron or ferrous cleanout tees.",
+      "Remove all temporary test caps after testing and install proper gas-tight cleanout plugs.",
+      "Avoid plastic screw caps that warp or strip and cannot maintain a reliable gas-tight seal."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.4": {
+    "summary": "Mechanical pipe couplings must meet CSA B242 for groove- and shoulder-type systems or CSA B602 for drain, waste, and vent (DWV) and sewer pipe connections.",
+    "details": "When joining pipes mechanically instead of solvent-welding or soldering, the coupling itself must be certified for the specific piping system. Groove- and shoulder-type mechanical couplings—commonly used on grooved metal piping—must conform to CSA B242, while mechanical couplings used on drain, waste, and vent (DWV) and sewer piping must conform to CSA B602. For example, an Ontario contractor transitioning from an existing cast iron basement stack to new ABS drain piping during a renovation must use a shielded mechanical coupling marked CSA B602 rather than an uncertified rubber sleeve from a hardware bin.",
+    "commonScenarios": [
+      "Joining new ABS or PVC drain pipe to an existing cast iron or clay building drain.",
+      "Installing a replacement section of vertical DWV stack where solvent-welding is not possible.",
+      "Connecting grooved-end metal piping in a multi-unit residential or commercial mechanical room."
+    ],
+    "tips": [
+      "Check the rubber sleeve and stainless shield for the CSA B602 stamp on DWV/sewer couplings.",
+      "Use CSA B242-listed couplings exclusively for groove- and shoulder-type piping joints.",
+      "Verify the coupling matches the exact outside diameters of both pipes being joined."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.5": {
+    "summary": "Saddle hubs and saddle clamps are prohibited in plumbing systems except when tapping into an in-service building drain or sewer that is at least 8 inches in diameter.",
+    "details": "Saddle hubs and saddle clamps—fittings that bolt or strap over a hole cut into an existing pipe—are banned across all water supply, venting, and standard drainage piping because they restrict flow and are prone to leaking. The sole exception allows a saddle hub or saddle clamp on an active, in-service building drain or building sewer that is at least 8 in. (200 mm nominal) in diameter, provided the connecting branch pipe is at least two pipe sizes smaller than the main run. For example, an Ontario homeowner renovating a basement bathroom cannot cut a hole in a 3 in. or 4 in. (75 mm or 100 mm nominal) house drain and strap on a saddle tee; they must cut in a proper wye fitting.",
+    "commonScenarios": [
+      "Tying a new basement bathroom or laundry drain into an existing residential 3 in. or 4 in. house drain.",
+      "Adding a branch sewer connection to an existing 8 in. (200 mm nominal) or larger active building sewer.",
+      "Connecting a humidifier or water softener line to a water supply pipe."
+    ],
+    "tips": [
+      "Never use saddle tees or piercing saddle valves on residential water lines or 3 in./4 in. drains.",
+      "Cut out a section of existing residential DWV pipe and install a full-bodied wye or tee instead.",
+      "Only consider a saddle hub on active building drains or sewers 8 in. (200 mm nominal) or larger."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.6": {
+    "summary": "Supply fittings, waste fittings, and valves up to NPS 4 must meet CSA/ASME standards, and residential faucets and shower heads must meet strict maximum water flow rates.",
+    "details": "All plumbing supply fittings must conform to ASME A112.18.1 / CSA B125.1 or CSA B125.3, waste fittings to ASME A112.18.2 / CSA B125.2, and manually operated valves up to NPS 4 (100 mm / 4 in. nominal) to ASME A112.4.14 / CSA B125.14. Except in heritage buildings, healthcare lavatories, and emergency eyewashes/showers, supply fittings and individual shower heads must have built-in flow limiters meeting Table 7.2.10.6: private bathroom lavatory faucets max out at 5.7 LPM (1.5 US gpm), public lavatory faucets at 1.9 LPM (0.5 US gpm), non-commercial/non-industrial kitchen faucets at 8.3 LPM (2.2 US gpm), and shower heads at 7.6 LPM (2.0 US gpm). For example, an Ontario builder finishing a new house must choose bathroom faucets rated at or below 5.7 LPM (1.5 US gpm) and shower heads at or below 7.6 LPM (2.0 US gpm).",
+    "commonScenarios": [
+      "Selecting compliant kitchen faucets, bathroom vanity faucets, and shower heads for a new Ontario home.",
+      "Installing public washroom faucets in a small commercial storefront or office fit-out.",
+      "Replacing an original faucet inside a designated heritage building where flow limits are exempt."
+    ],
+    "tips": [
+      "Check packaging for CSA B125.1/B125.3 certification and verify flow rates: 5.7 LPM (1.5 US gpm) private bath, 8.3 LPM (2.2 US gpm) kitchen, 7.6 LPM (2.0 US gpm) shower.",
+      "Remember public lavatories require a much stricter 1.9 LPM (0.5 US gpm) maximum flow rate.",
+      "Ensure shut-off valves up to NPS 4 (100 mm / 4 in.) conform to CSA B125.14."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.7": {
+    "summary": "Showers and bathtubs require automatic temperature-compensating valves or approved limiting devices, and discharge water temperatures cannot exceed 49°C (120°F) in homes or 43°C (109°F) in healthcare and retirement facilities.",
+    "details": "To prevent scalding, water supplied to showers and bathtubs must be controlled by an automatic compensating valve conforming to ASME A112.18.1 / CSA B125.1 or ASSE 1016 / ASME A112.1016 / CSA B125.16. For bathtub-only installations, a CSA B125.3 compensating valve or an ASSE 1070 / CSA B125.70 temperature-limiting device may be used, or a single tempered water line controlled by a CSA B125.3 valve can serve fixtures. Discharge water from a shower head or into a bathtub must not exceed 49°C (120°F)—except in healthcare facilities and retirement homes, where it is capped at 43°C (109°F) and adjusted at the controls. Dishwashers and clothes washers are exempt from the 49°C (120°F) limit. For instance, an Ontario homeowner installing a new soaker tub must add a CSA B125.70 mixing valve under the vanity or deck if the tub faucet itself has separate hot and cold handles without built-in scald protection.",
+    "commonScenarios": [
+      "Installing a freestanding or drop-in bathtub with two-handle deck-mounted faucets.",
+      "Setting maximum hot water discharge limits on a new shower or tub/shower combination valve.",
+      "Specifying plumbing controls for a retirement residence or healthcare clinic washroom."
+    ],
+    "tips": [
+      "Add an ASSE 1070 / CSA B125.70 temperature-limiting valve when installing two-handle Roman tub fillers.",
+      "Adjust shower and tub valve high-limit stops so outlet water never exceeds 49°C (120°F) in dwellings.",
+      "Lower the limit to 43°C (109°F) for any healthcare facility or retirement home project."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.8": {
+    "summary": "Direct flush valves (flushometers) must meet ASSE 1037 / CSA B125.37, operate automatically with adjustable volume, open and close cleanly, and include back-siphonage protection.",
+    "details": "Direct flush valves—tankless pressurized flushometers typically seen on commercial toilets and urinals—must conform to ASSE 1037 / ASME A112.1037 / CSA B125.37. Each valve must open fully and close positively under normal water pressure, complete its flush cycle automatically, allow its discharge volume to be regulated, and include a vacuum breaker unless the fixture itself makes back-siphonage impossible. For example, an Ontario contractor fitting out a commercial restaurant washroom cannot install an uncertified flushometer or omit the vacuum breaker tailpiece between the flush valve and the toilet spud.",
+    "commonScenarios": [
+      "Installing tankless flushometer toilets and urinals in a commercial office or retail washroom.",
+      "Replacing a malfunctioning flush valve diaphragm and vacuum breaker assembly during maintenance.",
+      "Adjusting the flush volume screw on a new urinal flush valve during commissioning."
+    ],
+    "tips": [
+      "Verify the flushometer assembly carries the ASSE 1037 / CSA B125.37 certification mark.",
+      "Always install the required vacuum breaker on the outlet side unless the fixture prevents back-siphonage.",
+      "Test under actual building water pressure to confirm positive shutoff and proper flush volume."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.9": {
+    "summary": "Drinking fountain bubblers must have a shielded orifice, direct water upward at roughly a 45° angle, and include a built-in flow regulator.",
+    "details": "To keep drinking fountains hygienic and easy to use without contaminating the nozzle, the bubbler orifice must be shielded so a user's mouth cannot directly contact the water outlet. It must also project the water stream upward at approximately a 45° angle and include a way to regulate the water flow to the nozzle so the stream neither trickles nor overshoots the basin. For example, an Ontario school or community centre contractor installing corridor drinking fountains must select models with a hooded, 45°-angled bubbler and adjust the internal stream regulator during startup.",
+    "commonScenarios": [
+      "Installing wall-mounted drinking fountains or bottle-filling stations with bubblers in a school or gym.",
+      "Replacing a damaged nozzle on an existing commercial park or workplace drinking fountain.",
+      "Adjusting a splashing or weak drinking fountain stream during final plumbing commissioning."
+    ],
+    "tips": [
+      "Ensure replacement bubbler heads are the shielded/guarded type angled at roughly 45°.",
+      "Use the built-in flow-regulating screw or cartridge so the arc lands cleanly inside the receptor.",
+      "Avoid unshielded vertical nozzles that allow mouth contact or splash outside the basin."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.10": {
+    "summary": "Back-siphonage preventers and backflow preventers must conform to the applicable CSA B64 series standard for the specific device type and hazard application.",
+    "details": "Devices that protect drinking water from contamination caused by reverse flow or back-siphonage must be certified to the exact CSA B64 standard matching their design—ranging from hose connection vacuum breakers (CSA B64.2 / B64.2.1 / B64.2.2) and atmospheric or pressure vacuum breakers (CSA B64.1.1 / B64.1.2 / B64.1.3 / B64.1.4) to dual check valves (CSA B64.3 / B64.6 / B64.8), double check valve assemblies (CSA B64.5 / B64.5.1), reduced pressure principle (RP) backflow preventers (CSA B64.4), and selection/installation rules (CSA B64.10). For example, an Ontario homeowner installing a frost-free outdoor hose bibb must use one with an integral CSA B64.2 vacuum breaker, while a commercial building hooking up a boiler or fire sprinkler line needs the specific CSA B64.4 or B64.5.1 device matched to the hazard.",
+    "commonScenarios": [
+      "Installing an exterior hose bibb equipped with a hose connection vacuum breaker on a house.",
+      "Adding a reduced pressure principle (RP) backflow preventer on a commercial boiler makeup or irrigation line.",
+      "Installing a double check valve assembly on a building fire protection water supply."
+    ],
+    "tips": [
+      "Match the exact device to the hazard level using CSA B64.10 selection guidelines.",
+      "Check the brass body or nameplate for the specific CSA B64 standard (such as B64.2 for hose bibbs or B64.4 for RP devices).",
+      "Ensure testable assemblies like RP and DCVA devices are installed in accessible locations for annual testing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.11": {
+    "summary": "Temperature-relief, pressure-relief, combined T&P relief, and vacuum-relief valves for hot water systems must conform to ANSI Z21.22 / CSA 4.4.",
+    "details": "Safety relief valves protect water heaters and hot water storage tanks from dangerous over-temperature, over-pressure, or tank-collapsing vacuum conditions. Every temperature-relief, pressure-relief, combined temperature- and pressure-relief (T&P), or vacuum-relief valve installed in a hot water supply system must be certified to ANSI Z21.22 / CSA 4.4. For instance, an Ontario homeowner or plumber replacing a dripping T&P relief valve on a residential gas or electric hot water tank must install a replacement tagged with ANSI Z21.22 / CSA 4.4 and matched to the tank's pressure and temperature ratings.",
+    "commonScenarios": [
+      "Installing a new residential or commercial hot water tank or indirect storage tank.",
+      "Replacing a weeping or corroded T&P relief valve on an existing water heater.",
+      "Adding a vacuum-relief valve on a top-fed water heater to prevent tank collapse during draining."
+    ],
+    "tips": [
+      "Look for the ANSI Z21.22 / CSA 4.4 certification tag on every T&P or vacuum-relief valve.",
+      "Never plug or cap a dripping relief valve; replace it with a certified valve of the proper rating.",
+      "Verify the valve's pressure and BTU/temperature ratings match the water heater manufacturer's nameplate."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.12": {
+    "summary": "Direct-acting water-pressure-reducing valves (PRVs) installed on domestic water supply systems must conform to CAN/CSA-B356.",
+    "details": "When municipal or pump water pressure is too high for household piping, fixtures, and appliances, a pressure-reducing valve (PRV) steps down incoming pressure to a safe operating level. Any direct-acting PRV used on a domestic water supply system must conform to CAN/CSA-B356. For example, an Ontario homeowner experiencing banging pipes or high municipal street pressure near a pumping station who has a PRV installed on the main water service after the water meter must ensure the valve carries the CAN/CSA-B356 certification.",
+    "commonScenarios": [
+      "Installing a pressure-reducing valve on a new home's main water service in a high-pressure municipal zone.",
+      "Replacing a failed PRV that is allowing street pressure to creep upward inside a house.",
+      "Adding a PRV downstream of a booster pump serving a domestic water distribution system."
+    ],
+    "tips": [
+      "Check the valve body or box for CAN/CSA-B356 certification before installing a domestic PRV.",
+      "Install a pressure gauge downstream so you can verify and adjust the reduced water pressure accurately.",
+      "Remember that adding a PRV creates a closed system, so check whether thermal expansion protection is needed."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.13": {
+    "summary": "Equipment used for solar heating of potable domestic water must conform to the CAN/CSA-F379 SERIES standard.",
+    "details": "Solar domestic hot water systems use roof-mounted collectors and heat exchangers to preheat or heat drinking water, so equipment safety and heat-transfer fluid separation are critical. Any packaged solar heating equipment for potable water must conform to the CAN/CSA-F379 SERIES (Packaged solar domestic hot water systems, liquid-to-liquid heat transfer). For example, an Ontario homeowner adding a roof-mounted solar thermal collector loop connected via a heat exchanger to a basement hot water preheat tank must select a system certified to the CAN/CSA-F379 SERIES rather than assembling uncertified components.",
+    "commonScenarios": [
+      "Installing a packaged solar thermal preheat system on a residential roof in Ontario.",
+      "Connecting a liquid-to-liquid solar heat exchanger to a domestic hot water storage tank.",
+      "Submitting permit drawings for a solar domestic hot water retrofit or new-build installation."
+    ],
+    "tips": [
+      "Choose a packaged solar hot water system explicitly certified to CAN/CSA-F379 SERIES.",
+      "Provide the CSA F379 listing documentation with your building permit application.",
+      "Avoid DIY solar water heating assemblies that lack certified liquid-to-liquid heat-transfer protection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.14": {
+    "summary": "Roof flashing for plumbing vent pipes must either be prefabricated to CSA B272 or built on-site from approved metals or neoprene meeting minimum thickness rules.",
+    "details": "Where a plumbing vent stack penetrates a roof, it must be sealed watertight with either a prefabricated flashing conforming to CSA B272 or a site-fabricated flashing made from one of six approved materials at or above minimum thicknesses: copper sheet at least 0.33 mm (0.013 in.) thick, galvanized steel sheet at least 0.33 mm (0.013 in.) thick, alloyed zinc sheet at least 0.35 mm (0.014 in.) thick, aluminum sheet at least 0.48 mm (0.019 in.) thick, lead sheet at least 1.73 mm (0.068 in.) thick, or polychloroprene (neoprene) at least 2.89 mm (0.114 in., about 1/8 in.) thick. For example, an Ontario roofer replacing shingles around a 3 in. (75 mm nominal) ABS plumbing stack must use a CSA B272 self-sealing roof flashing or fabricate one meeting these minimum gauge thicknesses.",
+    "commonScenarios": [
+      "Installing a new roof vent flashing around a plumbing stack during new home construction.",
+      "Replacing a cracked rubber boot flashing during an Ontario residential re-roofing project.",
+      "Fabricating custom copper or lead vent pipe flashing on a steep-slope or slate heritage roof."
+    ],
+    "tips": [
+      "Use prefabricated roof vent flashings marked CSA B272 for standard residential asphalt shingle roofs.",
+      "Verify site-made flashings meet exact minimum thicknesses: 0.33 mm (0.013 in.) copper/galvanized steel, 0.48 mm (0.019 in.) aluminum, or 1.73 mm (0.068 in.) lead.",
+      "Inspect neoprene collars at least 2.89 mm (0.114 in.) thick and replace weathered sleeves promptly."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.15": {
+    "summary": "Factory-built water hammer arresters installed to absorb plumbing pressure surges must conform to ANSI/ASSE 1010.",
+    "details": "Fast-closing valves on washing machines, dishwashers, and solenoid fixtures can cause loud pipe banging (water hammer) and damaging pressure spikes. Whenever a factory-built water hammer arrester is installed to cushion those shock waves, it must conform to ANSI/ASSE 1010. For example, an Ontario builder roughing in a second-floor laundry box or dishwasher supply line installs compact piston-style arresters bearing the ANSI/ASSE 1010 stamp instead of relying on uncertified makeshift air chambers.",
+    "commonScenarios": [
+      "Installing water hammer arresters at laundry washing machine and dishwasher shut-off valves.",
+      "Adding arresters near quick-closing solenoid valves on ice makers or commercial fixtures.",
+      "Retrofitting arresters under a sink or vanity to stop pipes banging when a faucet shuts off."
+    ],
+    "tips": [
+      "Confirm every factory-built water hammer arrester carries the ANSI/ASSE 1010 certification mark.",
+      "Install arresters as close as practical to quick-closing valves like laundry boxes and dishwashers.",
+      "Follow manufacturer orientation and sizing guidance so the piston arrester functions properly."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.16": {
+    "summary": "Air admittance valves used in sanitary drainage systems must be certified to the ASSE 1051 standard for individual and branch-type air admittance valves.",
+    "details": "An air admittance valve (AAV) is a one-way mechanical vent that lets air enter a drainage pipe to protect trap seals without running a traditional vent stack through the roof. Under Article 7.2.10.16, any AAV installed in Ontario must conform to ASSE 1051 (\"Individual and Branch Type Air Admittance Valves for Sanitary Drainage Systems\"). Because this article strictly governs product certification, builders must still follow Ontario Building Code venting rules and manufacturer installation instructions for placement and access. For example, an Ontario homeowner renovating a kitchen island sink who wants an AAV instead of an island loop vent must install a valve stamped ASSE 1051 rather than an uncertified hardware-store cheater vent, and confirm with the local building inspector that an AAV is permitted for that fixture.",
+    "commonScenarios": [
+      "Installing an air admittance valve under a kitchen island sink during a renovation.",
+      "Adding a basement bar sink where running a new vent pipe to the roof is impractical."
+    ],
+    "tips": [
+      "Look for the ASSE 1051 certification mark directly on the valve body before purchasing or installing.",
+      "Verify local venting rules and keep the valve accessible for inspection and future replacement."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.17": {
+    "summary": "Any drinking water treatment system or device connected to a building's plumbing must be certified to the CAN/CSA-B483.1 standard.",
+    "details": "Whether you are installing a whole-home water softener, an under-sink reverse osmosis filter, or an ultraviolet (UV) disinfection unit, Article 7.2.10.17 requires the system or device to conform to CAN/CSA-B483.1 (\"Drinking Water Treatment Systems\"). This certification ensures that wetted materials are safe for potable water, structurally sound under household operating pressures, and tested to perform as claimed. For example, an Ontario homeowner on a rural drilled well installing an iron filter and UV sterilizer in the basement utility room must choose equipment bearing CAN/CSA-B483.1 certification rather than uncertified imported filter housings that could leach contaminants or burst under pressure.",
+    "commonScenarios": [
+      "Installing a whole-house water softener or carbon filtration tank in a new custom home.",
+      "Connecting an under-sink reverse osmosis drinking water unit in a kitchen renovation.",
+      "Adding a UV disinfection unit to treat private well water in a rural Ontario home."
+    ],
+    "tips": [
+      "Check product spec sheets and labels for CAN/CSA-B483.1 certification before connecting to potable piping.",
+      "Keep manufacturer installation manuals on-site for the plumbing inspector to verify compliance."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.18": {
+    "summary": "Flexible water supply connectors exposed to continuous water pressure must conform to the ASME A112.18.6 / CSA B125.6 standard.",
+    "details": "Braided stainless steel or polymer flexible supply lines are widely used to link shut-off stops to faucets, toilets, and water-using appliances. When installed upstream of a fixture valve or between a pressurized supply stop and an appliance solenoid, these connectors remain under continuous water pressure around the clock. Article 7.2.10.18 requires any flexible water connector under continuous pressure to meet ASME A112.18.6 / CSA B125.6 (\"Flexible water connectors\") to reduce the risk of burst hoses and water damage. For example, an Ontario plumber hooking up a bathroom vanity faucet, toilet tank, or basement laundry washer must verify that every braided supply line carries the ASME A112.18.6 / CSA B125.6 mark before turning on the main water supply.",
+    "commonScenarios": [
+      "Connecting kitchen or bathroom faucets and toilet fill valves to wall shut-off stops.",
+      "Installing braided water supply hoses for a washing machine, dishwasher, or refrigerator ice maker."
+    ],
+    "tips": [
+      "Inspect the tag or crimped ferrule on flexible supply hoses for ASME A112.18.6 / CSA B125.6 markings.",
+      "Replace old flexible connectors during renovations rather than reusing aged hoses."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.7A": {
+    "summary": "Facilities serving vulnerable occupants—such as hospitals, care homes, and child care centres—must use staff-only temperature gauges and controls limiting hot water at tubs, showers, and basins to 43°C (109°F).",
+    "details": "Where hot water serves bathtubs, showers, or hand basins accessible to patients or residents in Group B, Division 2 or 3 occupancies, group homes, homes for special care, residences for adults with developmental disabilities, or children in child care facilities, extra scalding protection is required. The hot water distribution system must include one or more temperature gauges and control devices that are accessible only to supervisory staff and adjustable so water supplied to those fixtures never exceeds 43°C (109°F). For example, a contractor building out a licensed daycare in an Ontario plaza must install a lockable master mixing valve with a temperature gauge in a staff-only janitor closet so children's hand-washing sinks never exceed 43°C (109°F).",
+    "commonScenarios": [
+      "Building or renovating a licensed child care facility with child-accessible hand basins.",
+      "Installing resident washrooms in a group home or long-term care (Group B, Division 2 or 3) building.",
+      "Upgrading hot water distribution controls in a home for special care."
+    ],
+    "tips": [
+      "Locate master thermostatic mixing valves and temperature gauges inside locked mechanical rooms or staff-only cabinets.",
+      "Verify and log the tempered water temperature at 43°C (109°F) or lower before occupancy inspection.",
+      "Remember this rule covers hand basins as well as tubs and showers in listed care and child care settings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.7B": {
+    "summary": "Fixed shower heads must have individual pressure-balanced or thermostatic-mixing valves (unless fed by a single CSA B125.3 tempered line) capable of limiting thermal shock and capped at 49°C (120°F).",
+    "details": "Every fixed-location shower head must be served by an individual pressure-balanced, thermostatic-mixing, or combination valve conforming to ASME A112.18.1 / CSA B125.1—unless the shower is supplied by a single tempered water line controlled by a CSA B125.3 automatic compensating valve. Deck-mounted, hand-held flexible-hose spray attachments are exempt from these thermal shock rules. Qualifying shower valves must protect bathers from sudden temperature spikes (thermal shock) and either be designed not to exceed 49°C (120°F) or include a high-limit stop adjusted to a maximum of 49°C (120°F). For example, an Ontario builder installing a tiled walk-in shower with a wall-mounted rain head must install a CSA B125.1 pressure-balanced or thermostatic valve and calibrate its internal limit stop to 49°C (120°F) or less.",
+    "commonScenarios": [
+      "Roughing in a new fixed overhead or wall-mounted shower in a custom bathroom renovation.",
+      "Installing a tub-mounted hand-held flexible-hose sprayer on a freestanding soaking tub.",
+      "Calibrating the rotational limit stop on a single-handle shower cartridge before final inspection."
+    ],
+    "tips": [
+      "Confirm every fixed shower valve is pressure-balanced or thermostatic and certified to CSA B125.1.",
+      "Always set the valve's red or plastic high-limit stop ring so outlet water cannot exceed 49°C (120°F).",
+      "Note that deck-mounted flexible-hose hand sprayers are exempt, whereas wall-mounted fixed heads are not."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.10.7C": {
+    "summary": "Linings and coatings inside potable water storage tanks must meet NSF/ANSI 61 health effects standards unless the tank is inside a single dwelling unit or secondary suite.",
+    "details": "Any interior lining or coating that touches drinking water inside a water storage tank must conform to NSF/ANSI 61 (Drinking Water System Components - Health Effects) to ensure harmful chemicals do not leach into the water supply. This requirement does not apply to tanks located within an individual dwelling unit or a secondary suite. For example, an Ontario contractor relining a shared domestic cold-water cistern or booster storage tank serving a multi-unit apartment building or commercial property must use an NSF/ANSI 61 certified coating, whereas a standard residential tank inside a single-family house or basement apartment is exempt from this specific lining rule.",
+    "commonScenarios": [
+      "Applying an epoxy interior coating to a shared potable water storage cistern in a multi-unit building.",
+      "Installing a lined domestic water storage tank for a rural commercial or institutional building.",
+      "Replacing a standard residential water tank located inside a single-family home or secondary suite."
+    ],
+    "tips": [
+      "Specify and keep product data sheets showing NSF/ANSI 61 certification for any shared potable tank coating.",
+      "Check whether the tank serves a multi-unit or commercial building versus an individual unit or secondary suite.",
+      "Allow full manufacturer cure and flush times before putting coated tanks into service."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.11.1": {
+    "summary": "Private fire service mains and combined water-and-fire service pipes must be designed, built, installed, and tested in accordance with NFPA 24, subject to specific Ontario exceptions.",
+    "details": "When a building relies on an underground private fire service main—or a single buried water service pipe feeding both domestic plumbing and fire protection—Article 7.2.11.1 requires the underground system to follow NFPA 24 (\"Installation of Private Fire Service Mains and Their Appurtenances\"). The Ontario Building Code modifies NFPA 24 through specific local rules in Articles 7.2.11.2 (approved materials), 7.2.11.3 (tracer wire for non-metallic pipe), 7.2.11.4 (check valves for multiple sources), and 7.3.7.2 (testing). For example, a small Ontario commercial plaza or multi-unit residential builder trenching a combined domestic-and-sprinkler water line from the municipal curb stop must follow NFPA 24 rules for thrust blocking, burial depth, and hydrostatic testing alongside Ontario's material and tracer-wire requirements.",
+    "commonScenarios": [
+      "Installing a combined underground water and sprinkler supply line for a small multi-unit residential building.",
+      "Trenching a private fire service main to feed hydrants or sprinklers on a commercial property."
+    ],
+    "tips": [
+      "Coordinate NFPA 24 thrust-block, trenching, and testing rules with Articles 7.2.11.2 to 7.2.11.4 and 7.3.7.2.",
+      "Arrange municipal or fire-official witnessing before backfilling underground fire service mains."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.11.2": {
+    "summary": "Underground water service pipes and fire service mains must use only the certified materials listed in Table 7.2.11.2, within each material's stated limitations.",
+    "details": "Article 7.2.11.2 and Table 7.2.11.2 list all approved materials for buried water service pipes and fire service mains in Ontario. Approved plastics include polyethylene (CSA B137.1 Series 160 or higher), crosslinked polyethylene PEX (CSA B137.5), PE/AL/PE (CSA B137.9), PEX/AL/PEX (CSA B137.10), CPVC (CSA B137.6 within its design temperature and pressure), and PVC pipe or gasketed fittings (CSA B137.3 or CSA B137.2) rated for at least 1 100 kPa (about 160 psi) working pressure. Approved metals include Type K soft copper tube (ASTM B88) with cast/wrought solder fittings (ASME B16.18 or B16.22) or flared fittings (ASME B16.26), plus ductile/cast-iron pipe (ANSI/AWWA C151/A21.51) and iron fittings (ANSI/AWWA C110/A21.10) with cement-mortar lining (ANSI/AWWA C104/A21.4), rubber gasket joints (ANSI/AWWA C111/A21.11), and cement-mortar-lined or galvanized screwed cast-iron fittings (ASME B16.4). For example, an Ontario homeowner replacing a lead water service can install Type K soft copper or Series 160 polyethylene, but cannot bury thinner Type M copper or PVC rated under 1 100 kPa (about 160 psi).",
+    "commonScenarios": [
+      "Replacing an aging galvanized or lead water service line from the curb stop to a house foundation.",
+      "Selecting underground PEX, polyethylene, or Type K soft copper for a new home's water service trench.",
+      "Specifying cement-mortar-lined ductile-iron pipe or high-pressure PVC for a commercial fire service main."
+    ],
+    "tips": [
+      "Verify pipe markings before backfilling—such as Series 160+ on PE or 1 100 kPa (about 160 psi) minimum on PVC.",
+      "Use only Type K soft copper for underground water service; Types L and M are not listed in Table 7.2.11.2."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.11.3": {
+    "summary": "Buried non-metallic water service pipes and fire service mains must include a light-coloured plastic-coated tracer wire unless the pipe itself is independently detectable.",
+    "details": "Plastic underground water pipes such as polyethylene, PEX, and PVC cannot be picked up by standard electromagnetic pipe locators once buried. To prevent accidental excavation strikes, Article 7.2.11.3 requires attaching either a 14-gauge TW solid copper tracer wire or a 12-gauge copper-clad steel tracer wire—both finished with a light-coloured plastic coating—along every non-metallic water service pipe or fire service main. Under Sentence (2), tracer wire may be omitted only when the buried pipe is detectable on its own, such as composite PE/AL/PE or PEX/AL/PEX piping containing an aluminum layer. For example, an Ontario contractor burying a Series 160 polyethylene water line from a drilled well or municipal curb stop to a cottage must secure the light-coloured tracer wire along the pipe before backfilling the trench.",
+    "commonScenarios": [
+      "Installing an underground polyethylene or PEX water service line from a well or municipal curb stop.",
+      "Running composite PE/AL/PE or PEX/AL/PEX piping that can be located without adding separate tracer wire."
+    ],
+    "tips": [
+      "Use light-coloured plastic-coated 14-gauge TW solid copper or 12-gauge copper-clad steel tracer wire.",
+      "Terminate the tracer wire in an accessible curb box or basement entry point for future utility locates."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.2.11.4": {
+    "summary": "Where a water service pipe or fire service main is supplied by more than one source, a check valve must be installed at every supply connection.",
+    "details": "If a building's water service pipe connects to more than one drinking water system—or a fire service main draws from multiple sources, such as two municipal street mains or a street main plus an on-site tank—pressure differences can push water backward from one supply into another. Article 7.2.11.4 prevents cross-system backflow and pressure loss by requiring a one-way check valve at every individual connection to a drinking water system or fire-water source. For example, an Ontario multi-unit or small commercial building tied into two municipal mains for redundancy, or a rural facility linking a municipal feed with a fire storage source, must install a dedicated check valve at each incoming supply connection.",
+    "commonScenarios": [
+      "Connecting a commercial or multi-unit residential building to two separate municipal water mains.",
+      "Linking a fire service main to both a municipal supply and an on-site fire storage tank."
+    ],
+    "tips": [
+      "Install a check valve at each incoming supply connection rather than a single valve where lines merge.",
+      "Confirm whether your Ontario municipality also requires testable backflow preventers at dual connections."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

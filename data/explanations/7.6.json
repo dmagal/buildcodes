@@ -1,0 +1,418 @@
+{
+  "7.6.1.1": {
+    "summary": "Hot water controls must be on the left, cold on the right, and hot water systems over 30 m (98 ft) or 4 storeys need recirculation or heat tracing.",
+    "details": "Sentence 7.6.1.1.(1) standardizes faucet layout so users are not scalded: on fixtures with separate controls, hot water must be on the left and cold on the right. On unmarked single-handle manual mixing controls, moving the control to the left must increase temperature and moving it to the right must decrease temperature. In larger or sprawling buildings, if a hot water distribution system has a developed length exceeding 30 m (about 98 ft 5 in) or supplies more than 4 storeys, water temperature must be maintained using either recirculation or a self-regulating heat tracing system. For example, in a large custom Ontario home where a primary ensuite sits 35 m (about 115 ft) of pipe length from the basement water heater, the plumber must install a hot water recirculation line or self-regulating heat tracing.",
+    "commonScenarios": [
+      "Installing a single-lever shower valve or kitchen faucet during a bathroom renovation.",
+      "Running hot water supply lines from a basement mechanical room to a distant garage apartment.",
+      "Designing domestic hot water piping for a five-storey residential building."
+    ],
+    "tips": [
+      "Double-check PEX or copper rough-ins at showers so hot is always piped to the left port.",
+      "Measure total pipe run length early—runs over 30 m (98.4 ft) require recirculation or heat tracing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.2": {
+    "summary": "Every water distribution system must be installed with outlets so the piping can be drained or blown out with air.",
+    "details": "Water pipes eventually need repairs, alterations, or winterizing, so Sentence 7.6.1.2.(1) requires the water distribution system to be installed in a way that lets it be drained or blown out with air, with dedicated outlets provided for that purpose. In practice, plumbers slope horizontal lines slightly toward low points and include boiler drains or drain ports at the lowest sections of the system and at isolated low loops. For example, an Ontario cottage owner closing a seasonal Muskoka property for winter relies on low-point drain valves and air-blowout outlets so trapped water does not freeze and burst copper or PEX lines.",
+    "commonScenarios": [
+      "Winterizing a seasonal Ontario cottage water system with compressed air before freezing weather.",
+      "Draining household water lines down to the basement mechanical room to replace a main valve."
+    ],
+    "tips": [
+      "Install drain valves at all low points where piping dips below the main shut-off drain.",
+      "Include a threaded hose-bib drain outlet to make connecting an air compressor easy."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.3": {
+    "summary": "Buildings need a main control valve and drain port at entry, shut-off valves on toilets, tanks, risers, and suites, plus 300–450 mm (12–18 in) exposed plastic service pipe.",
+    "details": "Article 7.6.1.3 sets shut-off and drain valve locations across a building. A building control valve is required where the water service enters the building (or immediately downstream of an indoor point-of-entry treatment unit), with a drain port directly downstream of the valve or downstream of any meter—or an integral stop-and-waste valve on NPS 1 (1 in) or smaller mains. Gravity tanks and private water supplies need a shut-off at the source, and hot water tanks need one close to the tank. Every toilet (water closet) must have a supply shut-off valve. Multi-unit residential buildings require a shut-off where water enters each suite and on risers serving multiple units, while non-residential buildings need shut-offs for every fixture or room group. Metered piping must follow the water purveyor's rules, and underground plastic water service pipe must rise 300 mm to 450 mm (about 12 in to 18 in) above ground inside the building so inspectors can identify the pipe material. For instance, in an Ontario basement, an incoming plastic service pipe must extend 300–450 mm (12–18 in) above the slab before the main shut-off, meter, and drain port.",
+    "commonScenarios": [
+      "Setting up the main water shut-off, municipal water meter, and drain port in a new basement.",
+      "Adding suite isolation valves in a duplex or triplex so one tenant's repair won't cut off neighbours.",
+      "Installing individual shut-off stops behind every toilet and close to the domestic hot water tank."
+    ],
+    "tips": [
+      "Leave 300–450 mm (12–18 in) of underground plastic service pipe visible above the basement floor.",
+      "Place the drain port downstream of both the main control valve and the water meter.",
+      "Install dedicated suite shut-offs when converting a single-family Ontario home into a legal duplex."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.4": {
+    "summary": "Water pipes passing through an exterior wall to supply outdoor faucets must have either a frost-proof hydrant or an indoor stop-and-waste cock located close to the wall.",
+    "details": "Because Ontario winters easily freeze water trapped inside exterior wall cavities, Article 7.6.1.4 requires freeze protection whenever a water line passes through an exterior wall to serve the outside of the building. You must install either a frost-proof hydrant—whose valve seat sits inside the heated building envelope so the exterior spout drains empty when closed—or a stop-and-waste cock located inside the building close to the wall so the outdoor section can be shut off and drained each fall. For example, an Ontario homeowner adding a backyard hose bib through a foundation wall uses a 300 mm (12 in) frost-free sillcock or pairs a standard hose bib with an accessible indoor shut-off and drain valve near the wall.",
+    "commonScenarios": [
+      "Installing a backyard or garage hose bib through an insulated exterior house wall.",
+      "Replacing a burst outdoor faucet after winter water froze in the exterior wall cavity."
+    ],
+    "tips": [
+      "Always disconnect garden hoses before frost—even frost-proof hydrants freeze if a hose traps water.",
+      "Keep an indoor stop-and-waste valve accessible near the wall rather than buried behind drywall."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.5": {
+    "summary": "A check valve must be installed at the building end of any water service pipe made of cold-water-only plastic.",
+    "details": "Certain underground plastic water service pipes (such as cold-water polyethylene) are rated strictly for cold water and can soften or fail if hot water backs up into them from a water heater or cross-connection. Sentence 7.6.1.5.(1) requires a check valve right at the building end of any water service pipe made of plastic suitable for cold water use only to stop reverse flow out of the building. Because a check valve creates a closed plumbing system, thermal expansion from the water heater must also be managed, typically with an expansion tank. For example, an Ontario rural home fed by a cold-water polyethylene well line must have a check valve installed where the pipe enters the basement.",
+    "commonScenarios": [
+      "Connecting an underground cold-water polyethylene well or municipal service pipe inside a basement.",
+      "Preventing hot water backflow into cold-water-only service piping during pressure drops."
+    ],
+    "tips": [
+      "Install a thermal expansion tank on the water heater whenever a check valve closes the system.",
+      "Verify your underground plastic service pipe's temperature rating before selecting fittings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.6": {
+    "summary": "Toilets and urinals must flush thoroughly while meeting water limits: up to 6.0 L (1.6 US gal) for standard toilets, 4.8 L (1.28 US gal) for residential Group C toilets, and 1.9 L (0.5 US gal) for urinals.",
+    "details": "Article 7.6.1.6 sets water-efficiency and performance rules for toilets (water closets) and urinals. Flushing devices must deliver enough water to thoroughly flush the fixture, and manual flushing devices can serve only one fixture. Under Table 7.6.1.6.-A, maximum water usage per flush cycle is 6.0 LPF (litres per flush, about 1.6 US gal) for tank-type or direct-flush water closets and 1.9 LPF (about 0.5 US gal) for tank-type or direct-flush urinals. In Group C residential occupancies (such as houses and apartments), Table 7.6.1.6.-B limits water closets to 4.8 LPF (about 1.28 US gal) while keeping urinals at 1.9 LPF (about 0.5 US gal). Flush-tank urinals must also prevent flush cycles when not in use, though existing buildings may be exempted by the chief building official if compliance is impracticable due to maintenance or operational difficulties. For example, an Ontario builder buying fixtures for a new home must select 4.8 LPF (1.28 US gal) toilets rather than 6.0 LPF (1.6 US gal) models.",
+    "commonScenarios": [
+      "Selecting compliant 4.8 LPF (1.28 US gal) toilets for a new Ontario home or basement apartment.",
+      "Specifying 1.9 LPF (0.5 US gal) urinals for a commercial office or restaurant washroom.",
+      "Requesting a chief building official exemption when replacing a specialty toilet in an older building."
+    ],
+    "tips": [
+      "Check the fixture box for 4.8 LPF (1.28 US gal) before installing toilets in Ontario homes.",
+      "Equip flush-tank urinals with a control device that stops automatic flushes when unused."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.7": {
+    "summary": "Pressure vessels and hot water tanks require pressure- and temperature-relief valves (max 1 100 kPa / 160 psi and 99°C / 210°F) with rigid, unthreaded, downward-sloped discharge pipes and no intervening shut-offs.",
+    "details": "To prevent tank explosions from excessive pressure or superheated water, Article 7.6.1.7 requires safety relief valves on pressure vessels and water heaters. Every pressure vessel needs a pressure-relief valve set to open at the tank's rated working pressure, keeping pressure at or below 1 100 kPa (about 160 psi) or half the tank's maximum test pressure, whichever is less. Storage-type hot water heaters—and every storage tank of an indirect water heater—also need a temperature-relief valve (or combined T&P valve) with its sensing element in the top 150 mm (about 6 in) of the tank, opening so water never exceeds 99°C (about 210°F). Relief discharge pipes must be at least the valve outlet NPS, rigid and rated for at least 99°C (210°F), sloped downward without outlet threads, and end indirectly above a floor drain, sump, or safe location with an air break of at most 300 mm (about 12 in). No shut-off valve is allowed between a tank and its relief valve or on the discharge line. For example, an Ontario homeowner replacing a hot water tank must run a rigid copper or CPVC discharge pipe down to within 300 mm (12 in) of the basement floor drain, never capped or threaded.",
+    "commonScenarios": [
+      "Piping the temperature-and-pressure (T&P) relief valve discharge on a new basement hot water tank.",
+      "Equipping an indirect storage tank connected to a hydronic boiler with separate relief valves.",
+      "Ensuring a well pressure tank has a properly rated pressure-relief valve installed."
+    ],
+    "tips": [
+      "Never put a cap, plug, threaded adapter, or shut-off valve on a relief discharge pipe.",
+      "Use rigid pipe rated for 99°C (210°F)—never flexible vinyl tubing—sloped down to the floor drain.",
+      "Stop the discharge pipe within 300 mm (12 in) above the floor drain or safe splash area."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.8": {
+    "summary": "Systems that use solar energy to heat drinking water must be installed according to the CSA standard CAN/CSA-F383 for packaged solar domestic hot water systems.",
+    "details": "Any solar domestic hot water system connected to a potable water supply must follow CAN/CSA-F383, \"Installation of packaged solar domestic hot water systems.\" This standard governs how collectors, piping, heat exchangers, controls, and safety components are put together so the system heats household water reliably without contaminating the drinking supply. For example, an Ontario homeowner adding rooftop solar thermal panels to preheat a basement hot water tank must ensure the contractor installs the complete packaged system in conformance with CAN/CSA-F383 rather than assembling uncertified components.",
+    "commonScenarios": [
+      "Installing rooftop solar thermal collectors to preheat domestic hot water in a single-family Ontario home.",
+      "Replacing an existing gas or electric water heater with a solar-assisted domestic hot water package.",
+      "Adding a solar preheat storage tank ahead of a primary tankless water heater during a retrofit."
+    ],
+    "tips": [
+      "Confirm with your installer that the complete system is listed and installed to CAN/CSA-F383.",
+      "Keep manufacturer installation manuals and CSA compliance documentation on site for the plumbing inspector.",
+      "Check related backflow rules in Article 7.6.2.5A if your solar loop uses heat-transfer fluid."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.9": {
+    "summary": "Plumbing systems must include measures to protect water distribution piping from the damaging pressure surges caused by water hammer.",
+    "details": "Article 7.6.1.9 requires provision to be made to protect the water distribution system from the adverse effects of water hammer, which is the sharp pressure spike and banging noise that occurs when fast-closing valves stop moving water suddenly. Left unchecked, repeated shock waves can loosen pipe hangers, stress fittings, or damage valves and appliances. In practice, an Ontario builder roughing in a new laundry room and kitchen installs water hammer arrestors near quick-closing solenoid valves—such as those serving washing machines, dishwashers, and ice makers—so pressure surges are absorbed safely.",
+    "commonScenarios": [
+      "Roughing in supply lines for fast-closing appliances like washing machines, dishwashers, and refrigerator ice makers.",
+      "Investigating loud banging pipes in an older home whenever a single-lever faucet shuts off quickly.",
+      "Upgrading a multi-bathroom plumbing system with quarter-turn ball valves or flush valves."
+    ],
+    "tips": [
+      "Install mechanical water hammer arrestors close to solenoid-operated appliances like washers and dishwashers.",
+      "Secure all water supply piping properly to framing so pipes cannot rattle during pressure changes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.10": {
+    "summary": "A water service pipe supplying a mobile home must be at least NPS 3/4 (3/4 in. or 19 mm nominal size), end above ground, and include freeze and physical protection.",
+    "details": "A water service pipe intended to serve a mobile home must be at least NPS 3/4 (3/4 in. or about 19 mm nominal pipe size) and terminate above ground. At that termination, Sentence (1) requires four safeguards: a tamperproof terminal connection that can be repeatedly connected, disconnected, and sealed; a protective concrete pad; protection against frost heave; and a curb stop paired with a way to drain the section of pipe above the frost line when not in use. For example, an Ontario seasonal mobile home park owner installing a new serviced lot must set a concrete pad around a frost-protected riser fitted with a drainable curb stop and a sealed, tamperproof NPS 3/4 (3/4 in. / 19 mm) connection.",
+    "commonScenarios": [
+      "Installing a new underground water service riser for a mobile home lot in an Ontario park.",
+      "Winterizing a seasonal mobile home water hookup that sits unused through freezing temperatures.",
+      "Upgrading an undersized or deteriorating mobile home water connection during lot renovations."
+    ],
+    "tips": [
+      "Verify the water service pipe is at least NPS 3/4 (3/4 in. / 19 mm nominal).",
+      "Include a dedicated curb stop and drain valve so above-frost-line piping empties cleanly for winter.",
+      "Pour a protective concrete pad and protect the riser against frost heave before final inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.11": {
+    "summary": "Where heating water can cause thermal expansion, protection must be provided for required check valves, backflow preventers, and pressure-reducing valves.",
+    "details": "When water is heated in a plumbing system that has been closed off from the street main, the expanding water has nowhere to go and system pressure rises rapidly. Article 7.6.1.11 requires thermal expansion protection wherever this can occur in systems containing check valves required by Article 7.6.1.5, backflow preventers required by Sentence 7.6.2.1.(3), or pressure-reducing valves required by Article 2.6.3.3. For example, if an Ontario homeowner installs a pressure-reducing valve on a high-pressure municipal supply feeding a storage water heater, the builder or plumber must include thermal expansion protection—commonly a properly sized thermal expansion tank—to protect the valve and prevent relief valves from weeping.",
+    "commonScenarios": [
+      "Installing a pressure-reducing valve on a home's main water line connected to a hot water tank.",
+      "Adding a required backflow preventer or check valve that turns a residential system into a closed loop.",
+      "Troubleshooting a water heater temperature-and-pressure relief valve that drips after heating cycles."
+    ],
+    "tips": [
+      "Any time a check valve, backflow preventer, or PRV closes the system, plan for thermal expansion.",
+      "Confirm with your plumber that thermal expansion protection matches your water heater and system pressure."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.3A": {
+    "summary": "Each plumbing fixture in a public washroom must have its own individual, accessible water shut-off valve.",
+    "details": "Unlike private residences where only water closets require dedicated fixture stops under Article 7.6.1.3, Article 7.6.1.3A requires every water-supplied fixture in a washroom for public use—including every lavatory sink, urinal, and water closet—to have its own individual shut-off valve. Each valve must also remain accessible so maintenance staff can isolate a leaking faucet or flush valve without shutting down the entire washroom or building. For example, an Ontario restaurant or office renovating a multi-stall washroom must install accessible shut-off stops under every sink and isolation valves on each toilet and urinal supply.",
+    "commonScenarios": [
+      "Roughing in a commercial retail or restaurant washroom with multiple sinks, toilets, and urinals.",
+      "Replacing a failing urinal flushometer in a busy office without closing the whole washroom."
+    ],
+    "tips": [
+      "Install individual isolation valves for each sink, toilet, and urinal—not one valve for the room.",
+      "Keep public washroom shut-off valves accessible inside unlocked vanity spaces or behind access panels."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.1.3B": {
+    "summary": "Every water pipe supplying a hot water tank, pressure vessel, plumbing appliance, or water-using device must have a shut-off valve located close to the equipment.",
+    "details": "Article 7.6.1.3B extends close-proximity shut-off valve protection beyond standard hot water heaters. Any water supply pipe feeding a hot water tank, pressure vessel, plumbing appliance (such as a dishwasher or water softener), or other water-using device must have a shut-off valve installed close to that equipment. That way, a homeowner or technician can isolate a leaking appliance or service a tank without cutting water to the entire building. For example, an Ontario homeowner adding an under-counter dishwasher, basement water softener, or furnace humidifier must include a nearby shut-off valve on the supply line serving each unit.",
+    "commonScenarios": [
+      "Installing a new basement water softener, iron filter, or well pressure tank.",
+      "Connecting a furnace humidifier, refrigerator ice maker, or kitchen dishwasher supply line."
+    ],
+    "tips": [
+      "Use quarter-turn ball valves close to tanks and appliances for reliable, quick shut-off.",
+      "Never rely solely on the main house valve when hooking up appliances or pressure tanks."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.1": {
+    "summary": "Potable water connections must prevent contamination, use backflow preventers meeting CSA B64.10, and never link a drinking water system to another supply without water purveyor consent.",
+    "details": "Article 7.6.2.1 sets the foundational rule for keeping drinking water safe: connections to potable water systems must be designed and installed so non-potable water or contaminating substances cannot enter. Backflow preventers must be selected and installed in conformance with CSA B64.10, \"Selection and installation of backflow preventers.\" In addition, Sentence (3.1) prohibits connecting a potable water system supplied by a drinking water system to any other potable water system without the water purveyor's consent. For instance, an Ontario homeowner switching from a private well to municipal water cannot leave both supplies cross-connected—even with shutoff valves—without explicit permission from the municipality.",
+    "commonScenarios": [
+      "Connecting a home previously served by a private well to a newly installed municipal water main.",
+      "Plumbing an auxiliary cistern or rainwater-fed system in a house that also has municipal water.",
+      "Selecting and installing backflow devices for mechanical or irrigation tie-ins on a residential property."
+    ],
+    "tips": [
+      "Physically disconnect old private wells or get written consent from your local water purveyor before connecting.",
+      "Have a licensed plumber select and install backflow preventers strictly according to CSA B64.10."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.2": {
+    "summary": "Potable water supplies serving open fixtures, tanks at atmospheric pressure, or pressurized/submerged equipment like boilers and lawn sprinklers must have backflow protection.",
+    "details": "This article protects drinking water from both back-siphonage (negative supply pressure sucking dirty water backward) and pressurized backflow. Sentence (1) requires a backflow preventer whenever a potable system feeds a fixture or tank not subject to pressures above atmospheric. Sentence (2) requires a backflow preventer where potable water connects to a boiler, tank, cooling jacket, lawn sprinkler system, or similar device where non-potable fluid may be under pressure above atmospheric or where the outlet could become submerged. For example, an Ontario homeowner installing an underground lawn irrigation system or a hydronic heating boiler auto-fill line must install an appropriate backflow preventer at the potable supply connection.",
+    "commonScenarios": [
+      "Connecting a new underground lawn sprinkler system to a house's cold water supply.",
+      "Installing an automatic water makeup line on a residential hydronic boiler or radiant floor system.",
+      "Piping potable water to a utility tub, chemical dispenser, or tank where the outlet could submerge."
+    ],
+    "tips": [
+      "Never hard-pipe a boiler fill line or irrigation zone without an approved backflow preventer.",
+      "Keep submerged fill hoses out of laundry tubs, buckets, and pools unless protected against back-siphonage."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.3": {
+    "summary": "Required backflow preventers must generally be selected, installed, and tested under CSA B64.10 and Sentence 7.2.10.10.(1), except for toilet valves and specific fire, solar, and premise isolation rules.",
+    "details": "Except as provided in Sentence (3) and Articles 7.6.2.4 to 7.6.2.6 (covering fire protection, solar domestic hot water, and premise isolation), any backflow preventer required by this Subsection must be selected, installed, and tested in conformance with CSA B64.10, \"Selection and installation of backflow preventers.\" Sentence (2) also requires backflow preventers to conform to Sentence 7.2.10.10.(1), while Sentence (3) states that tank-type water closet valves must have a back-siphonage preventer conforming to Sentence 7.2.10.10.(2). In practice, an Ontario commercial or multi-unit builder installing a testable backflow preventer must have a certified tester test and commission the device per CSA B64.10 before occupancy.",
+    "commonScenarios": [
+      "Commissioning a testable backflow preventer on a commercial, multi-unit, or irrigation water connection.",
+      "Replacing fill valves in tank-style toilets during a bathroom renovation.",
+      "Determining which standard governs a backflow device versus specialized fire or solar rules."
+    ],
+    "tips": [
+      "Arrange for CSA B64.10 field testing of testable backflow preventers immediately after installation.",
+      "Check Articles 7.6.2.4 to 7.6.2.6 when dealing with fire sprinklers, solar systems, or premise isolation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.4": {
+    "summary": "Fire sprinkler and standpipe connections to drinking water require specific backflow preventers based on system class and additives, though full flow-through residential systems using potable materials need none.",
+    "details": "Sentence (1) exempts residential full flow-through fire sprinkler/standpipe systems built with potable water materials from needing a backflow preventer. All other fire sprinkler and standpipe connections must follow Clauses (2)(a) to (g), installed upstream of any fire department pumper connection per Sentence (3): residential partial flow-through systems with potable materials require a dual check valve (CSA B64.6 DuC or B64.6.1 DuCF); Class 1 systems without additives and with potable materials require a single or dual check valve (CSA B64.6 DuC or B64.9 SCVAF); other Class 1, Class 2, and Class 3 systems without additives, plus standard Class 6 systems, require a double check valve (CSA B64.5 DCVA or B64.5.1 DCVAF); and Class 1 to 3 systems with antifreeze or additives, Class 4 and 5 systems, and severe-hazard Class 6 systems require a reduced pressure principle preventer (CSA B64.4 RP or B64.4.1 RPF). Per Sentence (4), where an RP preventer is required on a water service pipe at an on-site fire service connection in Class 3 to 6 systems, a CSA B64.4.1 RPF preventer is also required on the fire service connection. For example, an Ontario custom home builder installing a full flow-through residential sprinkler system using potable PEX or copper piping avoids an extra backflow preventer, whereas adding antifreeze to a garage loop triggers an RP device.",
+    "commonScenarios": [
+      "Designing a residential fire sprinkler system tied into a home's potable plumbing.",
+      "Adding antifreeze to fire sprinkler lines serving an unheated garage or attic space.",
+      "Installing a standpipe or sprinkler connection on a multi-unit residential or commercial building."
+    ],
+    "tips": [
+      "Use a full flow-through residential design with potable-rated pipe to avoid needing a backflow preventer.",
+      "Install required backflow devices upstream of the fire department pumper connection.",
+      "Never add antifreeze to a sprinkler loop without upgrading to an RP backflow preventer."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.6": {
+    "summary": "Buildings with moderate or severe backflow hazards require whole-building premise isolation under CSA B64.10, while Part 9 homes are exempt unless they have access to an auxiliary water supply.",
+    "details": "Sentence (1) requires premise isolation—a backflow preventer on the building's main water service—for any building or facility where backflow could pose a moderate or severe hazard, using a device selected under Clauses 5.3.4.2.(b) and (c) of CSA B64.10. Sentence (2) exempts residential buildings within Part 9 of the Code from premise isolation unless they have access to an auxiliary water supply, such as a well, lake intake, or cistern. Under Sentence (3), where a Part 9 home has an auxiliary water supply with no direct connection to the potable system (and Sentence (1) does not otherwise apply), premise isolation must be provided by a dual check valve backflow preventer conforming to CSA B64.6 (DuC). For example, an Ontario cottage connected to municipal water that also keeps a separate lake-water pump for lawn watering must install a CSA B64.6 dual check valve at the water service.",
+    "commonScenarios": [
+      "Connecting a municipal water service to a home that also has an irrigation well or cistern.",
+      "Installing main-line backflow isolation for a commercial unit, dental clinic, or workshop.",
+      "Confirming whether a standard Part 9 single-family house needs a whole-house backflow preventer."
+    ],
+    "tips": [
+      "Standard Part 9 homes on municipal water only do not need premise isolation.",
+      "If the property has a well, cistern, or lake pump, install a CSA B64.6 dual check valve.",
+      "Check local municipal water bylaws too, as some Ontario cities enforce stricter premise isolation rules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.7": {
+    "summary": "Any hose bibb installed outdoors, inside a garage, or in an area with an identifiable contamination risk must include backflow protection on the potable water supply.",
+    "details": "Article 7.6.2.7 requires the potable water system to be protected against backflow through any hose bibb located outside a building, inside a garage, or anywhere else there is an identifiable risk of contamination. Garden hoses are frequently left lying in puddles, fertilizer, driveway runoff, or soap buckets; if supply pressure drops while a hose is open, contaminated water can be siphoned straight back into drinking water pipes. For example, an Ontario builder installing a frost-free exterior sillcock on a backyard wall and a hot-and-cold hose bibb inside an attached garage must use hose bibbs equipped with integral vacuum breakers or separate backflow protection.",
+    "commonScenarios": [
+      "Installing frost-free exterior hose bibbs on the front and back walls of a house.",
+      "Adding a utility hose bibb inside an attached garage for washing cars or floors.",
+      "Plumbing a hose connection in a workshop, mechanical room, or kennel area."
+    ],
+    "tips": [
+      "Choose frost-free exterior sillcocks with factory-built integral vacuum breakers to simplify compliance.",
+      "Thread a non-removable hose connection vacuum breaker onto existing outdoor or garage taps."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.8": {
+    "summary": "Any newly installed section of a potable water system must be cleaned and flushed with potable water before being put into operation.",
+    "details": "Before any newly installed part of a drinking water plumbing system is placed into service, Article 7.6.2.8 requires it to be cleaned and then flushed with potable water. Soldering flux, pipe sealant, plastic shavings, metal filings, and construction dust routinely accumulate inside new pipes during rough-in and can affect water taste, clog aerators, or create health concerns if left behind. For example, after an Ontario plumber completes a basement bathroom rough-in and pressure test, all new hot and cold branches should be thoroughly flushed with clean drinking water through the outlets (with faucet aerators removed) before the family uses the fixtures.",
+    "commonScenarios": [
+      "Commissioning new copper or PEX water lines in a custom home or addition.",
+      "Putting a renovated kitchen or basement bathroom back into service after repiping.",
+      "Replacing an aging lead or galvanized water service pipe from the street."
+    ],
+    "tips": [
+      "Remove faucet aerators and showerheads before flushing so construction debris clears completely.",
+      "Flush both hot and cold lines until water runs clear before handing over the home."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.9": {
+    "summary": "An air gap must never be placed in a noxious environment and must measure at least 25 mm (about 1 in.) high and at least twice the water outlet's diameter.",
+    "details": "An air gap is an unobstructed vertical physical separation between a water supply outlet and the flood level rim of a fixture or receptor, making backflow impossible. Under Sentence (1), an air gap must not be located in a noxious environment where fumes or airborne contaminants could enter the water stream. Under Sentence (2), the air gap must be at least 25 mm (about 1 in.) high and at least twice the diameter of the water supply outlet opening. For example, if an Ontario builder installs a 19 mm (3/4 in.) water supply pipe feeding a laundry sink or mechanical drain receptor, twice the outlet diameter is 38 mm (1-1/2 in.), so the spout must sit at least 38 mm (1-1/2 in.) above the flood rim rather than just 25 mm (1 in.).",
+    "commonScenarios": [
+      "Setting the spout height of a bathroom faucet or tub filler above the flood rim.",
+      "Installing an air-gap fitting for a dishwasher drain or water softener discharge line.",
+      "Piping an indirect makeup water line above an open storage tank or floor drain."
+    ],
+    "tips": [
+      "Always calculate both limits—25 mm (1 in.) minimum and 2x outlet diameter—and use the larger height.",
+      "Keep air-gap installations out of chemical rooms, garages, or spaces with noxious fumes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.10": {
+    "summary": "Vacuum breakers must place their critical level at least 25 mm (1 in.) high for atmospheric types—pressurized 12 hours max—or 300 mm (12 in.) high for pressure types.",
+    "details": "Article 7.6.2.10 governs how vacuum breakers are positioned relative to the flood level rim of a fixture or tank, or the highest open point of an irrigation system. Under Sentence (1), if the critical level is not marked on the device, it is taken as the lowest point on the vacuum breaker. Under Sentences (2) and (3), an atmospheric vacuum breaker (AVB) must be installed downstream of the control valve or faucet so it is only under pressure when open and for continuous periods not exceeding 12 hours, with its critical level at least the manufacturer's specified distance and not less than 25 mm (about 1 in.) above the flood rim or highest open irrigation point. Under Sentence (4), a pressure vacuum breaker (PVB) or spill-resistant pressure vacuum breaker (SVB) must have its critical level at least 300 mm (about 12 in. or 1 ft) above that rim or highest open irrigation point. For example, an Ontario landscaper installing a PVB for an in-ground lawn sprinkler system must mount the PVB at least 300 mm (12 in.) higher than the highest sprinkler head on the property.",
+    "commonScenarios": [
+      "Mounting a pressure vacuum breaker outdoors to protect an in-ground lawn irrigation system.",
+      "Installing an atmospheric vacuum breaker on a commercial mop sink or hose-connected utility faucet.",
+      "Checking elevation clearances on sloped yards where downhill sprinkler heads sit below the house."
+    ],
+    "tips": [
+      "Never install a shutoff valve downstream of an atmospheric vacuum breaker, and limit continuous pressure to 12 hours.",
+      "Locate pressure vacuum breakers at least 300 mm (12 in.) above the highest sprinkler head.",
+      "If the device lacks a critical-level mark, measure from its lowest point."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.11": {
+    "summary": "All tank-type toilets (water closets) must be equipped with a back-siphonage preventer that conforms to Sentence 7.2.10.10.(2).",
+    "details": "Article 7.6.2.11 requires every tank-type water closet (standard residential toilet with a tank) to be provided with a back-siphonage preventer conforming to Sentence 7.2.10.10.(2). Inside a toilet tank, the fill valve sits close to water that may contain bowl cleaners or standing contaminants; if water supply pressure suddenly drops, a compliant anti-siphon fill valve prevents tank water from being drawn back into the home's drinking water pipes. For example, when an Ontario homeowner or plumber replaces an aging toilet or swaps out a noisy fill valve during a bathroom refresh, the replacement fill valve must be a certified anti-siphon model meeting Sentence 7.2.10.10.(2) and installed with its critical level properly set.",
+    "commonScenarios": [
+      "Installing a new tank-style toilet during a basement bathroom build or main-floor renovation.",
+      "Replacing a worn-out or leaking toilet fill valve in an existing Ontario home.",
+      "Inspecting older plumbing fixtures during a pre-sale home inspection or code upgrade."
+    ],
+    "tips": [
+      "Buy only certified anti-siphon toilet fill valves when repairing or replacing toilet tank internals.",
+      "Set the fill valve height per manufacturer instructions so its critical level stays above the overflow."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.2.5A": {
+    "summary": "Solar hot water heat transfer loops connected directly to potable water require backflow protection unless only potable water flows directly through, with residential Part 9 systems following CAN/CSA-F379.1.",
+    "details": "Under Sentence (1), a potable water system must be protected against backflow whenever a solar domestic hot water system's heat transfer loop connects directly to it, unless Sentence (2) applies—meaning the loop consists purely of direct flow-through of potable water, in which case no backflow preventer is needed. For Part 9 residential occupancies, Sentence (3) requires selecting the backflow preventer in accordance with CAN/CSA-F379.1, \"Packaged solar domestic hot water systems (liquid-to-liquid heat transfer) for all-season use.\" Sentence (4) permits a dual check valve backflow preventer with atmospheric port conforming to CSA B64.3 (DCAP) when the system uses a single-wall heat exchanger with only a relatively harmless heat transfer fluid as described in CAN/CSA-F379.1. For example, an Ontario homeowner installing an all-season glycol solar loop with a single-wall exchanger and a relatively harmless fluid described in CAN/CSA-F379.1 can meet the rule using a CSA B64.3 DCAP device.",
+    "commonScenarios": [
+      "Installing a closed-loop glycol solar hot water system in an Ontario detached house.",
+      "Evaluating backflow needs for a seasonal drainback or direct potable-water solar preheat loop.",
+      "Verifying whether a single-wall heat exchanger qualifies for a CSA B64.3 DCAP preventer."
+    ],
+    "tips": [
+      "Confirm your heat transfer fluid qualifies as relatively harmless under CAN/CSA-F379.1 before using a DCAP.",
+      "Direct potable flow-through solar loops require no backflow preventer under Sentence 7.6.2.5A.(2)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.3.1": {
+    "summary": "Potable water distribution systems must be designed and installed using recognized engineering practices so pipes deliver peak demand flow at manufacturer-specified pressures and adequately flush every fixture to keep it sanitary.",
+    "details": "In practice, builders and plumbers cannot rely on guesswork when laying out supply piping—your system must deliver enough water during peak simultaneous use while maintaining the flow pressures specified by faucet, shower, and toilet manufacturers. For larger or custom Ontario builds, this means following recognized industry methods such as the ASHRAE Handbooks or ASPE Plumbing Engineering Design Handbooks, and ensuring every fixture branch provides sufficient flow to properly flush and keep fixtures sanitary. For example, when an Ontario homeowner finishes a basement bathroom and adds a laundry room on a long pipe run, the plumber must verify that running the shower and washer together will not starve the toilet of enough flow to flush cleanly.",
+    "commonScenarios": [
+      "Designing supply piping for a custom Ontario home or multi-unit building with simultaneous peak water use.",
+      "Adding a basement bathroom and verifying existing supply lines still deliver manufacturer-required flow pressures."
+    ],
+    "tips": [
+      "Check faucet, shower valve, and toilet specification sheets for minimum flow pressures before finalizing pipe sizes.",
+      "Keep copies of ASHRAE or ASPE sizing calculations for complex projects in case the municipal inspector asks."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.3.2": {
+    "summary": "To size water pipes, you calculate total demand by assigning standardized fixture unit values from OBC Tables 7.6.3.2.-A through 7.6.3.2.-D to every plumbing fixture and device in the building.",
+    "details": "Hydraulic load is measured in fixture units, which reflect how much water each fixture draws and how often it runs. Standard fixtures use Table 7.6.3.2.-A (for example, a private 6 LPF [about 1.6 US gal per flush] tank toilet is 2.2 fixture units, and a domestic kitchen sink rated at 8.3 LPM [about 2.2 US gpm] or less is 1.4 total fixture units). Unlisted fixtures use Table 7.6.3.2.-D by supply pipe size (1 to 5 fixture units), and direct flush-valve urinals and toilets use Tables 7.6.3.2.-B and 7.6.3.2.-C. When using a detailed engineering design method for fixtures with both hot and cold water, maximum separate demands are 75% of the listed values. For an Ontario homeowner adding a basement bath, counting each fixture's units ensures the main trunk is properly sized.",
+    "commonScenarios": [
+      "Tallying total fixture units for a building permit application on a new home or secondary suite.",
+      "Assigning hydraulic loads to commercial washrooms equipped with direct flush-valve toilets or urinals."
+    ],
+    "tips": [
+      "Apply the 75% hot-and-cold reduction only when using a detailed engineering design method, not simplified residential sizing.",
+      "Check whether private or public columns apply in Table 7.6.3.2.-A so commercial fixtures are not undersized."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.3.3": {
+    "summary": "If static water pressure at any plumbing fixture can exceed 550 kPa (about 80 psi), a pressure-reducing valve must be installed to limit static pressure to 550 kPa (80 psi) or less.",
+    "details": "Excessively high municipal or well-pump pressure can damage supply piping, burst appliance hoses, and cause water hammer or premature valve failure. Under this rule, whenever static pressure at any fixture could exceed 550 kPa (about 80 psi)—including overnight when neighbourhood demand drops and street pressure spikes—you must install a pressure-reducing valve (PRV) to cap static pressure at or below 550 kPa (80 psi). For example, in an Ontario subdivision located at the bottom of a municipal pressure zone where street pressure hits 650 kPa (about 94 psi), the builder must install a PRV right after the main water meter before distributing water to household fixtures.",
+    "commonScenarios": [
+      "Building a home in a low-lying Ontario neighbourhood where municipal street water pressure exceeds 550 kPa (80 psi).",
+      "Upgrading fixtures or a water heater in an older house experiencing high incoming street pressure."
+    ],
+    "tips": [
+      "Test static water pressure overnight with a gauge on an exterior hose bibb when street demand is lowest.",
+      "When adding a PRV, check whether a thermal expansion tank is also required on the water heater."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.3.4": {
+    "summary": "Water service pipes and main lines feeding a multi-fixture water heater must be at least NPS 3/4 (3/4 in. nominal), with fixture supply pipes sized per Table 7.6.3.2.-A or residential Table 7.6.3.4.",
+    "details": "Every water service pipe and the piping between the service/meter and the first branch feeding a multi-fixture water heater must be at least NPS 3/4 (3/4 in. nominal). Individual fixture branches follow Table 7.6.3.2.-A (such as NPS 1/2 [1/2 in.] for tubs/showers and NPS 3/8 [3/8 in.] for sinks and 6 LPF [1.6 US gal] tank toilets, with NPS 1/4 [1/4 in.] connectors allowed up to 750 mm [about 29.5 in.] long). One- or two-unit houses and row houses may use Table 7.6.3.4 (NPS 1/2 to 1-1/4, up to 32 fixture units at 3.0 m/s [9.8 ft/s] or 16 at 1.5 m/s [4.9 ft/s]) if entry pressure is at least 200 kPa (about 29 psi), total length is 90 m (about 295 ft) or less, and full private loads are used. Single-dwelling Ontario houses can also use an NPS 3/4 service up to 26 fixture units with NPS 3/4 basement mains feeding each single-bathroom riser and last basement branch.",
+    "commonScenarios": [
+      "Sizing the water service and distribution trunks in a new Ontario detached home or semi-detached duplex.",
+      "Connecting a bathroom faucet or toilet using a short NPS 1/4 (1/4 in.) flexible supply line."
+    ],
+    "tips": [
+      "Never downsize the main line between the water meter and the first multi-fixture water heater branch below NPS 3/4 (3/4 in.).",
+      "Confirm total system pipe length stays within 90 m (295 ft) and entry pressure meets 200 kPa (29 psi) before using Table 7.6.3.4."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.3.5": {
+    "summary": "Water flowing through supply pipes must not exceed the maximum flow velocity limits recommended by the pipe and fitting manufacturer.",
+    "details": "Pushing water too quickly through undersized piping causes loud whistling or water-hammer noise, erodes copper elbows and brass fittings over time, and can void product warranties. Rather than mandating one fixed velocity for every material, the Code requires staying within the maximum speed recommended by the manufacturer of the pipes and fittings installed (note that residential Table 7.6.3.4 also gives sizing columns for 1.5 m/s [about 4.9 ft/s], 2.4 m/s [about 7.9 ft/s], and 3.0 m/s [about 9.8 ft/s]). For example, when an Ontario builder installs copper or PEX hot-water recirculation loops in a large custom home, they must check the pipe maker's technical literature and upsize lines where velocity would exceed the rated maximum.",
+    "commonScenarios": [
+      "Selecting pipe diameters for copper or PEX hot-water recirculation loops in a custom Ontario home.",
+      "Choosing the appropriate velocity column when sizing residential branches with Table 7.6.3.4."
+    ],
+    "tips": [
+      "Keep pipe and fitting manufacturer velocity limits on hand, as copper, PEX, and CPVC have different ratings.",
+      "Upsize high-demand hot-water lines if flow speeds approach the manufacturer's upper limit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.6.4.1": {
+    "summary": "Public washroom sinks and shared-control public showers need automatic shut-off devices, and an individual shower's compensating valve must have a minimum-rated flow rate no higher than the shower head it serves.",
+    "details": "These rules combine water conservation in public washrooms with scald prevention in showers. Every lavatory in a public-use washroom must have a sensor or self-closing faucet that automatically shuts off when not in use, and where multiple shower heads in a public showering facility share one temperature control, each shower head needs an automatic shut-off device as well. For individual showers—including in private Ontario homes—the automatic compensating mixing valve must have a manufacturer's minimum-rated flow rate equal to or less than the shower head it serves. For example, if an Ontario homeowner installs a water-saving 5.7 LPM (1.5 US gpm) shower head, the rough-in mixing valve must be rated to regulate temperature safely at or below 5.7 LPM (1.5 US gpm).",
+    "commonScenarios": [
+      "Pairing a low-flow shower head with an existing or new rough-in mixing valve during an Ontario bathroom remodel.",
+      "Installing touchless sensor or metering faucets in a commercial office, store, or restaurant public washroom."
+    ],
+    "tips": [
+      "Check the minimum-rated flow rate on the shower valve's spec sheet before installing an ultra-low-flow shower head.",
+      "Specify self-closing or sensor faucets for all public washroom lavatories on commercial permit drawings."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

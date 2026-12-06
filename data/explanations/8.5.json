@@ -1,0 +1,41 @@
+{
+  "8.5.1.1": {
+    "summary": "Section 8.5 establishes the Ontario Building Code construction and application rules for Class 3 sewage systems (cesspools).",
+    "details": "This scope article specifies that Section 8.5 applies whenever a Class 3 sewage system is constructed in Ontario. Under the Code, a Class 3 system is a cesspool built specifically to dispose of waste or liquid effluent originating from a Class 1 sewage system, rather than full household plumbing. For example, a property owner installing a buried cesspool next to a composting toilet or privy to receive its excess liquid or dumped contents must comply with the flow limits and construction rules in Section 8.5.",
+    "commonScenarios": [
+      "Building a cesspool to accept excess leachate from an off-grid composting toilet.",
+      "Constructing an approved disposal pit for the contents of a Class 1 pail privy."
+    ],
+    "tips": [
+      "Verify that a cesspool is permitted by your local municipality or health unit before starting excavation.",
+      "Use Section 8.5 only for Class 1 system waste or effluent, never for sink greywater or flush-toilet blackwater."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.5.1.2": {
+    "summary": "A Class 3 cesspool is capped at 1,000 L/day (about 264 US gal/day) and may only receive the contents or effluent of a Class 1 sewage system.",
+    "details": "A Class 3 sewage system has two strict application limits. First, it cannot be constructed if the daily design sanitary sewage flow exceeds 1,000 L/day (about 264.2 US gal/day or 220 imp gal/day). Second, it may only receive the contents of a Class 1 sewage system (such as a pail privy or composting toilet) or liquid effluent drained from a Class 1 system—never greywater from sinks and showers or blackwater from standard flush toilets. For example, a remote Ontario eco-camp using composting toilets with liquid-diversion drains can route that limited effluent into a Class 3 cesspool, provided total flow stays at or below 1,000 L/day (264 US gal/day), while kitchen greywater must go to a separate Class 2 or Class 4 system.",
+    "commonScenarios": [
+      "Routing the leachate drain from one or more Class 1 composting toilets into a dedicated cesspool.",
+      "Confirming that shower or kitchen sink drains are kept separate from a Class 3 cesspool."
+    ],
+    "tips": [
+      "Keep all greywater and flush-toilet lines completely separate from a Class 3 cesspool.",
+      "Document expected daily effluent volume from the Class 1 manufacturer specs to prove it stays under 1,000 L/day."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.5.2.1": {
+    "summary": "A cesspool must sit 900 mm (3 ft) above high groundwater, use open-jointed sidewalls, a tight strong cover (lockable if at grade), 150 mm (6 in) mounding, and 600 mm (2 ft) of fill.",
+    "details": "Article 8.5.2.1 mirrors many leaching-pit safeguards while adding security for exposed covers. The cesspool bottom must be at least 900 mm (about 35.4 in, or nearly 3 ft) above the high ground water table, with collapse-resistant, open-jointed sidewalls that permit leaching. It must be surrounded on all sides and the bottom by at least 600 mm (about 23.6 in, or 2 ft) of soil or leaching bed fill—except at the top if the cesspool extends to the ground surface. A tight, strong cover must stay closed except during waste addition, removal, or maintenance, and if the cesspool reaches the ground surface, that cover must be lockable. Soil or fill around the perimeter must be mounded at least 150 mm (about 6 in) above grade with surface drainage graded away. For example, a camp owner bringing a cesspool access riser flush to grade for pail-privy dumping must fit a heavy-duty, padlocked lid.",
+    "commonScenarios": [
+      "Constructing a buried cesspool with a grade-level access hatch for emptying pail privy containers.",
+      "Installing an underground cesspool connected by pipe to a composting toilet's excess-liquid drain."
+    ],
+    "tips": [
+      "If the cesspool cover sits at ground level, install a corrosion-resistant lockable hatch to prevent accidental entry.",
+      "Maintain at least 600 mm (2 ft) of soil or leaching bed fill around the walls and base and 900 mm (3 ft) above groundwater."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

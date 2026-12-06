@@ -1,0 +1,638 @@
+{
+  "7.4.1.1": {
+    "summary": "This introductory rule establishes that all requirements in Ontario Building Code Section 7.4 apply to both sanitary drainage systems and storm drainage systems.",
+    "details": "In practice, Section 7.4 sets the core plumbing rules for how fixtures, floor drains, appliances, interceptors, and traps connect into a building's sanitary (wastewater) and storm (rainwater/clear-water) piping. For example, an Ontario homeowner or small builder finishing a basement bathroom and adding a weeping-tile sump or foundation floor drain must follow Section 7.4 for both the sanitary waste lines and the storm drainage connections.",
+    "commonScenarios": [
+      "Planning rough-in plumbing for a new Ontario custom home with separate sanitary and storm sewers.",
+      "Renovating a basement to add new sanitary fixtures alongside existing storm floor drains.",
+      "Reviewing commercial tenant fit-out drawings for compliance with sanitary and storm connection rules."
+    ],
+    "tips": [
+      "Always separate sanitary sewage piping from storm drainage piping unless a specific Code exception applies.",
+      "Check both municipal sewer bylaws and Section 7.4 before tying clear-water drains into storm lines."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.2.1": {
+    "summary": "Fixtures must connect directly to a sanitary drainage system, with specific exceptions for clear-water waste, indirect connections for food or heating equipment, stack-base offsets, and clothes-washer suds pressure zones.",
+    "details": "Most plumbing fixtures tie directly into the sanitary drain, but drinking fountains, HVAC condensate pans, and clear-water floor drains may go to a storm system (with a backwater valve if backflow is possible), while food-prep devices, sterilizers, water-treatment units, and water/heating drains must connect indirectly. Horizontal branch connections near the base of a soil/waste stack serving 30 or more fixture units or 2 or more storeys must stay at least 1.5 m (about 4 ft 11 in.) horizontally from the bottom of the stack or upper vertical offset. Also, nothing else may tie into a toilet's lead bend/stub, and where a pipe serving multiple clothes washers turns more than 45°, no other soil, waste, or vent pipes may tie into the suds pressure zone within 40 pipe diameters or 2.44 m (8 ft) vertically before the turn (whichever is less) or 10 pipe diameters horizontally after it. For example, a multi-unit Ontario laundry room stacking two washers above a 90° bend must keep nearby drains and vents outside that suds zone.",
+    "commonScenarios": [
+      "Connecting a basement furnace humidifier, water softener, and condensate pan via an indirect drain or storm line.",
+      "Roughing in a ground-floor powder room drain near the bottom of a 2-storey main soil stack.",
+      "Piping a duplex or townhouse laundry stack serving two clothes washers on separate floors."
+    ],
+    "tips": [
+      "Measure at least 1.5 m (about 4 ft 11 in.) horizontally from major stack bases before tying in branch drains.",
+      "Never drain commercial food-prep sinks, sterilizers, or water softeners directly into a sanitary pipe without an indirect connection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.2.2": {
+    "summary": "When a rainwater tank overflow connects to a storm drainage system, it must be protected by either an air break or a backwater valve.",
+    "details": "If you install a rainwater harvesting cistern or storage tank and pipe its overflow into your building's storm drainage system, you must prevent storm sewer backups from contaminating the stored rainwater. You can satisfy this either by terminating the overflow with a physical air break above a storm drain receptor, or by installing a backwater valve on the storm drainage pipe before it connects to the storm building drain. For example, an Ontario homeowner installing an indoor basement cistern for garden irrigation must add either an air-gapped drain hub or an inline backwater valve before tying into the storm line.",
+    "commonScenarios": [
+      "Installing an indoor or buried rainwater harvesting cistern with an overflow tied into the house storm drain.",
+      "Adding storm-sewer backflow protection during a green-home retrofit in an urban Ontario municipality."
+    ],
+    "tips": [
+      "Use an air break where space allows—it is simple, visual, and requires no moving parts.",
+      "If using a backwater valve, install it upstream of the storm building drain connection and keep it accessible."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.2.3": {
+    "summary": "Certain clear-water and indirectly connected fixture drains may tie together into a shared pipe that terminates with an air break above a directly connected fixture and meets minimum sizing and venting rules.",
+    "details": "Multiple outlets from a single clear-water waste fixture may connect directly to a branch that is at least NPS 1¼ (about 32 mm) and terminates above the flood level rim of a directly connected fixture having a minimum 1½ in. (about 38 mm) waste to create an air break. Fixture drains from food/drink equipment or sterilizers may tie into a shared pipe ending in an air break above a sanitary-connected fixture—and extending through the roof if serving fixtures on 3 or more storeys—while designated cooling, water-operated, water-treatment, or heating-system drains may similarly terminate in an air break above a storm-connected fixture (also extending through the roof when serving 3 or more storeys). Every waste pipe from food or drink equipment must be trapped and at least as large as the appliance drain outlet. For example, an Ontario café with a 3-storey vertical indirect waste stack serving espresso and ice machines must run that pipe through the roof and discharge over a trapped floor sink.",
+    "commonScenarios": [
+      "Piping a multi-outlet commercial ice maker or beverage station to an air-gapped floor sink.",
+      "Running a shared indirect drain riser through a 3-storey commercial building for water-cooled equipment.",
+      "Installing a trapped drain pipe for a commercial deli prep sink or display case."
+    ],
+    "tips": [
+      "Size the receiving fixture drain to at least 1½ in. (about 38 mm) when accepting an NPS 1¼ (about 32 mm) clear-water branch.",
+      "Extend indirect waste stacks through the roof whenever fixtures on 3 or more storeys connect to them."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.3.1": {
+    "summary": "Sanitary units, bathtubs, and shower baths must not be installed next to walls or floors that allow water to soak through.",
+    "details": "Waterproof surrounding finishes are mandatory around bathing and sanitary fixtures so splashed or standing water cannot penetrate wall framing or subfloors and cause rot or mould. You cannot install a bathtub, shower, or sanitary unit directly against water-pervious materials such as bare drywall, untreated wood, or unsealed porous surfaces. For example, an Ontario homeowner building a custom basement shower must install proper tile backer, waterproof membranes, or impervious tub-surround panels on adjacent walls and floors rather than painting standard drywall next to the tub.",
+    "commonScenarios": [
+      "Finishing walls around a new alcove bathtub or tiled walk-in shower during a bathroom remodel.",
+      "Installing a prefabricated shower stall in an unfinished basement without proper waterproof wall backing."
+    ],
+    "tips": [
+      "Use cement board with a continuous waterproof membrane or an approved acrylic/fibreglass surround beside tubs and showers.",
+      "Seal all joints between the fixture flange, wall panels, and bathroom flooring to keep water out."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.3.2": {
+    "summary": "Indirect drainage connections and any trap capable of overflowing must never be installed in a crawl space or other rarely visited area.",
+    "details": "Because indirect connections rely on an open air break or receptor and traps can back up if a line clogs, placing them out of sight creates a serious risk of hidden flooding and structural damage. The Code prohibits locating any indirect connection or overflow-prone trap inside a crawl space, attic, or unfrequented mechanical cavity. For example, an Ontario cottage owner with a shallow crawl space cannot put the furnace condensate air-break hub or water-treatment indirect drain down in the crawl space—it must be placed in an accessible utility room or inhabited space where an overflow is immediately noticed.",
+    "commonScenarios": [
+      "Routing condensate and relief-valve indirect drains in a bungalow or cottage built over a crawl space.",
+      "Locating a floor sink or hub drain for a commercial refrigeration line in a back-of-house area."
+    ],
+    "tips": [
+      "Locate all air-break receptors and indirect drain hubs in frequented rooms such as mechanical rooms or kitchens.",
+      "Avoid hiding hub drains or floor sinks behind locked panels or inside low crawl spaces."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.3.3": {
+    "summary": "Equipment that discharges waste containing organic solids cannot be placed upstream of a grease interceptor unless a food scrap interceptor is installed first.",
+    "details": "Grease interceptors are designed to separate fats, oils, and grease—not grind up or store solid food scraps, which quickly clog baffles and turn septic. Under Sentence (1), equipment discharging organic solids (such as food waste disposers or heavy prep sinks) is prohibited upstream of an interceptor, except under Sentence (2) where a dedicated food scrap interceptor is installed upstream of the grease interceptor. For example, a small Ontario restaurant installing a commercial pot-washing sink or vegetable prep station before its under-sink grease interceptor must fit an approved food scrap solids interceptor ahead of the grease unit.",
+    "commonScenarios": [
+      "Designing kitchen sink and dishwasher piping upstream of a commercial restaurant grease interceptor.",
+      "Adding a food-waste strainer or solids interceptor to protect an existing undersized grease trap."
+    ],
+    "tips": [
+      "Install a food scrap interceptor before the grease interceptor whenever organic solids may enter the drain.",
+      "Check municipal sewer-use bylaws as well—many Ontario municipalities ban garburators ahead of grease traps entirely."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.3.4": {
+    "summary": "Floor drains and other plumbing fixtures in oil transformer vaults, high-voltage rooms, or rooms storing flammable, dangerous, or toxic chemicals must not connect to any drainage system.",
+    "details": "Connecting floor drains in hazardous chemical or electrical-oil rooms to a building's sanitary or storm sewer risks explosive vapours, toxic spills entering municipal treatment plants, or environmental contamination of waterways. Therefore, any floor drain or fixture inside an oil transformer vault, high-voltage electrical room, or chemical storage/handling room cannot tie into a drainage system at all. For example, an Ontario commercial garage or industrial unit building a dedicated room for solvent drums or electrical transformers must use sealed spill-containment curbs or a self-contained blind sump rather than piping a floor drain to the sewer.",
+    "commonScenarios": [
+      "Constructing an electrical transformer vault or high-voltage room in a multi-unit commercial building.",
+      "Setting up a hazardous chemical, paint, or solvent storage room in a small Ontario workshop."
+    ],
+    "tips": [
+      "Use sealed concrete containment curbs or a non-connected blind sump in chemical and transformer rooms.",
+      "Verify room occupancy and chemical storage plans early so slab rough-ins exclude prohibited floor drains."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.3.5": {
+    "summary": "A macerating toilet system may only be installed where a gravity sanitary drainage connection is unavailable, and it must follow the manufacturer's instructions.",
+    "details": "Macerating (upflush) toilets grind waste and pump it through small-diameter discharge piping, so they are permitted only as an alternative when connecting to a standard gravity sanitary drain is not available—not merely for convenience where gravity drainage is accessible. Every installation must strictly follow the manufacturer's specifications for venting, discharge pipe diameter, vertical lift, check valves, and electrical supply. For example, an Ontario homeowner adding a half-bath in an older basement whose slab sits below the street sewer lateral may use a CSA-certified macerating toilet system installed exactly per the manual.",
+    "commonScenarios": [
+      "Adding a basement bathroom below the elevation of an existing building sanitary drain.",
+      "Converting an isolated garage or outbuilding space where trenching a gravity sewer line is not possible."
+    ],
+    "tips": [
+      "Document why a gravity sanitary connection is unavailable before submitting your building permit.",
+      "Follow the manufacturer's manual closely for dedicated venting—air admittance valves are often restricted."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.3.6": {
+    "summary": "Any floor drain installed in an elevator pit must comply with Section 2.2 of the ASME A17.1 / CSA B44 Safety Code for Elevators and Escalators.",
+    "details": "Elevator pits require specialized drainage design to prevent hydraulic oil spills, sewer gas, or backed-up water from damaging elevator machinery or creating safety hazards. Whenever a floor drain is provided in an elevator pit, the Code requires it to be installed in accordance with Section 2.2 of ASME A17.1 / CSA B44 rather than standard floor-drain practice alone. For example, a builder constructing a low-rise Ontario apartment or accessible commercial building with a passenger elevator must coordinate the plumber and elevator contractor so pit drains, sumps, and backflow protection meet CSA B44 Section 2.2.",
+    "commonScenarios": [
+      "Roughing in plumbing for a new low-rise condo, medical office, or barrier-free commercial elevator shaft.",
+      "Upgrading an existing elevator pit sump or floor drain during a building modernization."
+    ],
+    "tips": [
+      "Coordinate early with the elevator supplier so pit drain location, grate type, and sump capacity meet CSA B44.",
+      "Confirm whether hydraulic oil separation or a dedicated sump pump is required for the elevator model."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.4.1": {
+    "summary": "If a fixture or piece of equipment discharges sewage or waste that could damage the plumbing system or impair municipal or private sewage works, it must be treated before entering the sanitary drain.",
+    "details": "Harsh industrial, commercial, or specialty wastes—such as strong chemicals, excessive sediment, oil, or biological hazards—can corrode building pipes, kill septic tank bacteria, or disrupt municipal sewage treatment plants. Wherever a fixture discharges waste capable of damaging or impairing the sanitary drainage system or sewage works, you must provide pre-treatment before it enters the sanitary drain. For example, an Ontario dental clinic, photo-processing shop, or small manufacturing unit must install the required separator, amalgam trap, or neutralization unit upstream of the building sanitary drain.",
+    "commonScenarios": [
+      "Fitting out a dental office, veterinary clinic, or commercial laboratory in a retail plaza.",
+      "Connecting commercial process equipment whose discharge could harm a rural septic system or municipal sewer."
+    ],
+    "tips": [
+      "Identify any non-domestic chemicals, grit, or process wastes during permit design to specify pre-treatment.",
+      "Check local Ontario municipal sewer-use bylaws for discharge limits that require point-of-use treatment."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.4.2": {
+    "summary": "Where fixtures discharge heated sewage or heated clear-water waste, the drainage piping system must be rated and suitable for the discharge temperature.",
+    "details": "Hot discharges from commercial dishwashers, steam equipment, boilers, or process tanks can soften, warp, or crack standard plastic drain pipes and melt joints. Under this rule, any drainage system receiving heated sewage or heated clear-water waste must be capable of safely handling that temperature—either by cooling/tempering the discharge first or by using appropriately rated high-temperature pipe materials. For example, an Ontario commercial kitchen or mechanical room with high-temperature boiler blowdown must route the hot waste through a tempering/cooling setup or temperature-rated metal/plastic piping rather than standard PVC or ABS.",
+    "commonScenarios": [
+      "Connecting a high-temperature commercial sanitizer, autoclave, or boiler blowdown drain.",
+      "Selecting drain pipe materials for commercial laundry or food-processing equipment with hot discharges."
+    ],
+    "tips": [
+      "Verify the maximum discharge temperature of appliances against the temperature rating of your drain pipe.",
+      "Install a cold-water tempering valve or cooling tank when hot discharges exceed plastic pipe limits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.4.3": {
+    "summary": "Non-residential food-prep fixtures discharging grease, vehicle service garages, and grit-producing fixtures must drain through properly sized interceptors equipped with required flow controls.",
+    "details": "Except inside residential suites, any fixture in a food-cooking or prep area discharging fats, oils, or grease must go through a grease interceptor located as close as possible to the fixture, sized so flow Q = V / (DDT + 0.0) + PD / N (where Q is flow in L/s [1 L/s ≈ 15.85 US gpm], V is fixture volume in L [1 L ≈ 0.264 US gal], DDT is 60 or 120 seconds, PD is pump discharge in L/s, and N is the number of fixtures) does not exceed its rated capacity. Service stations, repair shops, and industrial oily-waste facilities require oil interceptors (except drains in hydraulic elevator pits, parking lots, car washes, or parking-only garages), and grit/sand discharges require dedicated sand interceptors. Site-built units must match manufactured standards, all grease and oil interceptors need an internal flow control plus a secondary flow control if head exceeds 5 ft (about 1.52 m), and qualifying floor drains under 7.4.5.1.(3) may be gang trapped through an oil interceptor. For example, an Ontario café with a 3-compartment sink or an auto repair bay must size and locate its interceptor accurately before rough-in.",
+    "commonScenarios": [
+      "Sizing a grease interceptor for a restaurant, bakery, or café kitchen outside of a residential suite.",
+      "Installing an oil interceptor for floor drains in an automotive repair garage or service bay.",
+      "Piping floor drains in a parking-only condo garage or car wash where oil interceptor exemptions apply."
+    ],
+    "tips": [
+      "Place grease interceptors as close to the served sinks as possible and calculate Q using 60 s or 120 s drain-down time.",
+      "Add a secondary flow control whenever vertical head above a grease or oil interceptor exceeds 5 ft (about 1.52 m)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.4.4": {
+    "summary": "Fixtures or equipment discharging corrosive or acid waste must drain through a neutralizing or dilution tank with a neutralization method before entering the sanitary drainage system.",
+    "details": "Acidic or corrosive wastewater rapidly eats away cast-iron, copper, and concrete drains and damages downstream sewage infrastructure. Any fixture or equipment discharging corrosive or acid waste must connect to a neutralizing or dilution tank—equipped with an active method to neutralize the liquid, such as limestone media or chemical dosing—and that tank must tie into the sanitary drainage system via either a trap or an indirect connection. For example, an Ontario high-school science lab, dental lab, or commercial condensing boiler bank discharging acidic waste must pipe through an accessible limestone neutralization tank before hitting the main building drain.",
+    "commonScenarios": [
+      "Installing acid-resistant piping and a limestone neutralization tank for a school or commercial lab.",
+      "Treating acidic condensate from large commercial condensing boilers or water-heating banks."
+    ],
+    "tips": [
+      "Include an accessible cover on the neutralizing tank so limestone chips or neutralizing media can be replenished.",
+      "Connect the tank outlet to the sanitary drain through a proper trap or approved indirect connection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.5.1": {
+    "summary": "Every sanitary fixture normally requires its own trap, though shared traps are allowed for specific multi-compartment sinks, grouped room drains without food waste, interceptors with a 38 mm (1½ in.) seal, and high-looped dishwashers.",
+    "details": "By default, each fixture needs a separate trap to block sewer gases (note Sentence (4) is reserved). One trap may serve all compartments of a 2- or 3-compartment sink or laundry tray, or 2 similar single-compartment fixtures in the same room. One trap may also serve a group of floor drains/hub drains, shower drains, washing machines, or lab sinks in the same room provided they cannot receive food or organic matter. An interceptor with at least a 38 mm (1½ in.) effective water seal can act as a trap. When a domestic dishwasher with a drainage pump connects directly to an adjacent kitchen sink drain or garburator, its hose must loop as high as possible just under the countertop and tie into the inlet side of the sink trap via a Y fitting or to the disposal unit. For example, an Ontario homeowner installing a double kitchen sink and dishwasher uses one trap for both sink basins and secures the dishwasher hose high under the counter.",
+    "commonScenarios": [
+      "Piping a double or triple kitchen sink or laundry tub using a single P-trap.",
+      "Connecting a domestic dishwasher drain hose to a kitchen sink tailpiece Y-fitting.",
+      "Gang-trapping multiple shower drains or floor drains inside a commercial locker room."
+    ],
+    "tips": [
+      "Always strap a dishwasher drain hose right up against the underside of the countertop to prevent sink backup.",
+      "Verify that any interceptor used in place of a trap maintains at least a 38 mm (1½ in.) water seal."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.5.2": {
+    "summary": "Storm drains connected to a combined sewer need traps at openings unless a roof leader ends far enough from windows, doors, air intakes, and property lines. Storm floor drains also need a trap.",
+    "details": "If your storm system connects to a combined building or public sewer, sewer gases can escape through roof drains or yard inlets unless trapped. A trap is skipped only when a leader ends at a weather-only roof at least 1 m (about 3 ft 3 in) above or 3.5 m (about 11 ft 6 in) in any other direction from an air inlet, openable window, or door, and at least 1.8 m (about 5 ft 11 in) from a property line. Any floor drain going to a storm system needs a trap before the leader, storm building drain, or storm sewer; one trap may serve all floor drains in the same room without a vent pipe. For example, in an older Toronto home on a combined sewer, a garage floor drain tied to the storm drain needs a trap, while a flat-roof leader can omit one if clearances are met.",
+    "commonScenarios": [
+      "Replacing flat-roof drains on an older Ontario home connected to a municipal combined sewer.",
+      "Installing multiple floor drains in an underground parking garage discharging to a storm drain."
+    ],
+    "tips": [
+      "Measure roof leader clearances to nearby operable windows, doors, and property lines before omitting a trap.",
+      "Group storm floor drains in the same mechanical room onto one unvented trap when permitted."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.5.3": {
+    "summary": "Foundation and subsoil drains generally cannot connect to a sanitary sewer unless no storm drain exists and soil prevents draining to a culvert or dry well. When allowed, connect upstream of a trapped sump or cleanout trap.",
+    "details": "Ontario prohibits routing weeping tiles or subsoil drainage pipes into sanitary sewers so groundwater does not overload sewage treatment systems. You may connect a subsoil drain to a sanitary drainage system only if a storm drainage system is unavailable and local soil conditions rule out a culvert or dry well. Even where that exception applies, the subsoil pipe must enter on the upstream side of a trap equipped with a cleanout or a trapped sump so sewer odors cannot escape into the foundation gravel. For instance, a rural Ontario builder on heavy clay with no municipal storm sewer may tie weeping tile into the sanitary drain only via a trapped sump.",
+    "commonScenarios": [
+      "Designing foundation weeping tile drainage for a rural home with clay soil and no storm sewer.",
+      "Disconnecting illegal weeping tile sanitary connections during a basement flood-prevention retrofit."
+    ],
+    "tips": [
+      "Confirm local municipal sewer bylaws before connecting any weeping tile to a sanitary line.",
+      "Always place the subsoil connection upstream of a cleanout-equipped trap or trapped sump."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.5.4": {
+    "summary": "When a building trap is installed, it must sit inside near the exit wall or outside in a manhole, upstream of the building cleanout, with a cleanout directly over its upstream side.",
+    "details": "Although uncommon in modern builds, whenever a building trap is installed on a main drain, strict placement rules keep it serviceable. The trap must sit upstream of the main building cleanout and be located either inside the building as close as practical to where the building drain exits, or outside inside an accessible manhole. You must also install a cleanout fitting on the upstream side directly above the trap so plumbers can clear blockages from either direction. For example, when restoring an older Ottawa brick home with an existing house trap near the front foundation wall, any replacement trap must keep the direct overhead cleanout and proper order ahead of the building cleanout.",
+    "commonScenarios": [
+      "Replacing a corroded cast-iron house trap in a heritage Ontario home renovation.",
+      "Installing an exterior manhole-housed building trap on a commercial drain retrofit."
+    ],
+    "tips": [
+      "Verify the cleanout sits directly above the upstream inlet of the building trap for straight rodding.",
+      "Ensure the building trap stays upstream of the main building cleanout."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.5.5": {
+    "summary": "Floor drains and hub drains must have a method to keep their water seal from drying out, such as a trap seal primer or indirect drinking fountain drain, using at least 3/8 in. tubing for mechanical primers.",
+    "details": "Infrequently used floor drains and hub drains dry out by evaporation, allowing sewer gases into the building. The Code requires an active way to maintain the trap seal: a trap seal primer, an indirectly connected drinking fountain discharging into the drain, or another equally effective method. If you install a mechanical device to feed water to the trap, the supply pipe or tube from that device to the trap must have an inside diameter of at least 3/8 in. (about 9.5 mm). For example, an Ontario homeowner finishing a basement laundry room must connect a trap primer line of at least 3/8 in. (9.5 mm) inside diameter—or use an approved barrier/primer alternative—to keep the basement floor drain sealed.",
+    "commonScenarios": [
+      "Adding a floor drain in a basement utility room near a water heater or furnace.",
+      "Roughing in a hub drain in a commercial hallway beneath a wall-mounted drinking fountain."
+    ],
+    "tips": [
+      "Run at least 3/8 in. (about 9.5 mm) inside-diameter tubing from mechanical trap primers to the floor drain.",
+      "Keep mechanical trap primers accessible behind a panel for future servicing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.6.1": {
+    "summary": "Vertical sanitary pipes cannot carry both sanitary and storm sewage, and drainage systems cannot have unused open ends; any dead ends must slope so water will not pool.",
+    "details": "To prevent stormwater surges from backing raw sewage into plumbing fixtures, no vertical sanitary stack or drainage pipe may carry both sanitary sewage and storm sewage. In addition, a drainage system cannot leave unused open pipe ends, and any permitted dead-end piping must be graded so standing water cannot collect and stagnate inside. Sentence (2) of this article is reserved. For example, when renovating a two-storey Ontario home and removing an abandoned second-floor bathroom stack, the builder cannot leave uncapped stubs or flat horizontal dead ends behind drywall; unused lines must be properly capped and sloped to drain.",
+    "commonScenarios": [
+      "Capping off abandoned bathroom drain branches during a main-floor kitchen or bath remodel.",
+      "Routing roof leader piping separately from vertical sanitary stacks in a multi-unit retrofit."
+    ],
+    "tips": [
+      "Never tie a roof leader or balcony drain into a vertical sanitary stack.",
+      "Remove unused stubs back to the wye or slope dead ends so no water remains trapped."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.6.2": {
+    "summary": "Sanitary drainage pipes must never run directly above non-pressure drinking water tanks, manholes on pressure drinking water tanks, or food-handling and food-processing equipment.",
+    "details": "Because sanitary drain joints can leak or sweat condensation, routing them overhead creates a direct contamination risk. The Code strictly forbids placing a sanitary drainage pipe directly above non-pressure potable water storage tanks, above manholes on pressure potable water storage tanks, or above food-handling or food-processing equipment. For instance, an Ontario contractor fitting out a restaurant basement kitchen or a rural home's cistern room must offset horizontal sanitary drain lines from upper-floor bathrooms around prep tables, commercial dish stations, and the cistern hatch rather than running pipes directly overhead.",
+    "commonScenarios": [
+      "Running second-floor bathroom drains through the ceiling of a commercial restaurant kitchen.",
+      "Installing basement plumbing above a rural home's potable water storage cistern."
+    ],
+    "tips": [
+      "Coordinate plumbing drain layouts with kitchen equipment and water tank plans before rough-in.",
+      "Offset sanitary pipes horizontally outside the footprint of food prep areas and tank hatches."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.6.3": {
+    "summary": "Only drains too low for gravity flow may enter a sump or tank, which must have tight covers, venting for sewage, properly valved pump discharge piping, and 24-hour storage if non-automatic.",
+    "details": "Piping that can drain by gravity must do so; only lower piping may drain into a sump or receiving tank. Sanitary sewage sumps must be water- and air-tight and vented, while subsoil water sumps require a water- and air-tight cover. A pump or ejector sized for optimum flow velocity must lift sewage into the sanitary drain or sewer—downstream of any building trap—and non-automatic sumps must hold at least 24 hours of liquid. Pumped sanitary sumps need a union, backwater valve, and shut-off valve in that sequence along the flow; pumped storm sumps need either a union and check valve pumped above grade, or a union, check valve, and shut-off valve in sequence. For example, an Ontario basement bathroom below the street sewer uses a sealed, vented sewage ejector pit with a union, backwater valve, and shut-off valve on its vertical discharge.",
+    "commonScenarios": [
+      "Installing a basement bathroom sewage ejector pit below the municipal sanitary sewer elevation.",
+      "Setting up a sealed basement foundation sump pump discharging storm water above exterior grade."
+    ],
+    "tips": [
+      "Install valves in the exact flow sequence: union, then backwater (or check) valve, then shut-off valve.",
+      "Seal and vent sanitary sewage pits, and seal subsoil sump lids airtight against soil gases."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.6.4": {
+    "summary": "Backflow-prone basement fixtures below street or upstream manhole level need backwater valves, and a mainline normally-open valve is allowed only when serving a single dwelling unit.",
+    "details": "To keep sewer vents breathing freely, backwater valves that block air circulation are barred from building drains and sewers—except a 'normally open' backwater valve meeting CAN/CSA-B70, CAN/CSA-B181.1, CAN/CSA-B181.2, or CAN/CSA-B182.1 may serve a building drain for no more than one dwelling unit. Where backflow can occur, every fixture drain below the adjoining street—or below the upstream sanitary manhole cover on a public sanitary sewer in a residential building—must have a backwater valve, though one valve may protect a branch serving multiple fixtures on the same storey. Subsoil drains tied to a surcharge-prone sanitary system must also prevent sewage backup. For example, a single-family Ontario home with a basement shower below the street manhole can install one CSA-certified normally-open mainline backwater valve or protect the basement branch.",
+    "commonScenarios": [
+      "Adding a backwater valve to protect a finished basement bathroom in a single-family house.",
+      "Protecting low-level fixtures in a duplex where a single mainline valve on a shared drain is prohibited."
+    ],
+    "tips": [
+      "Verify the valve is a 'normally open' CSA-listed model if placing it on a single-home building drain.",
+      "In multi-unit buildings, protect individual low branches or fixtures rather than the shared main drain."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.6.5": {
+    "summary": "A building sewer serving a mobile home must be at least NPS 4, end above ground with a tamperproof resealable connection, sit on a concrete pad, and resist frost heave.",
+    "details": "Mobile homes connect and disconnect differently from permanent houses, so their sewer risers need extra durability. Any building sewer serving a mobile home must be at least NPS 4 (about 100 mm or 4 in), terminate above ground, and include three protections: a tamperproof terminal connection designed for repeated connecting, disconnecting, and sealing; a protective concrete pad around the riser; and protection against frost heave, all built to good engineering practice. For instance, an Ontario seasonal park or mobile home pad owner upgrading a lot riser must pour a concrete collar pad, extend the NPS 4 (100 mm / 4 in) pipe above grade with frost protection below the frost line, and cap it with a lockable, resealable adapter.",
+    "commonScenarios": [
+      "Installing a new underground sewer hookup pad in an Ontario mobile home community.",
+      "Replacing a cracked above-ground trailer park sewer riser damaged by winter frost heave."
+    ],
+    "tips": [
+      "Use at least NPS 4 (about 100 mm or 4 in) pipe and protect the riser against frost heave.",
+      "Pour a protective concrete pad and fit a tamperproof, resealable terminal cap."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.6.6": {
+    "summary": "When a building drain enters a building above the bottom of the wall, it may be considered to end at the first point where the pipe turns from horizontal to vertical.",
+    "details": "In most homes the building drain runs under the basement slab, but on sloped lots or elevated foundations it may enter partway up a foundation wall. Where a building drain enters a building above the elevation of the bottom of the building wall, the Code permits treating that building drain as ending at the first elbow or fitting where the drainage pipe changes direction from horizontal to vertical. For example, in an Ontario hillside walkout home where the sewer enters 1.2 m (about 4 ft) above the basement footing and immediately turns upward into a vertical stack, the horizontal building drain officially ends at that first horizontal-to-vertical turn.",
+    "commonScenarios": [
+      "Designing plumbing on a walkout lot where the building sewer penetrates mid-height through a foundation wall.",
+      "Determining where building drain sizing and cleanout rules transition to a vertical stack."
+    ],
+    "tips": [
+      "Identify the first horizontal-to-vertical turn as the building drain end when entry is above wall bottom.",
+      "Coordinate wall penetration height early so vertical stack and cleanout clearances still fit."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.7.1": {
+    "summary": "Sanitary and storm drainage systems need cleanouts to clean the entire system, including cleanouts over running traps, at the base of interior leaders, and manholes on NPS 8 or larger sewers.",
+    "details": "Every sanitary and storm drainage system must include enough cleanouts so plumbers can snake and clear the entire pipe network. Specifically, you must install a cleanout fitting directly above the upstream side of every running trap, and place a cleanout at the bottom of every interior rainwater leader—or no more than 1 m (about 3 ft 3 in) upstream from the bottom of the leader. On larger building sewers of NPS 8 (about 200 mm or 8 in) or larger, any required cleanout must be built as a full manhole rather than a standard pipe plug. For example, an Ontario commercial building with interior roof leaders needs a cleanout within 1 m (3 ft 3 in) of each leader base, plus manholes on an NPS 8 (200 mm / 8 in) site sewer.",
+    "commonScenarios": [
+      "Roughing in interior rainwater leaders in a flat-roofed Ontario townhouse or commercial unit.",
+      "Planning cleanout access along an NPS 8 (about 200 mm or 8 in) site building sewer."
+    ],
+    "tips": [
+      "Place interior leader cleanouts right at the base or within 1 m (about 3 ft 3 in) upstream.",
+      "Budget for full manholes whenever a required cleanout sits on an NPS 8 (8 in) or larger building sewer."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.7.2": {
+    "summary": "Horizontal cleanouts follow Table 7.4.7.2 sizing and spacing, one-way cleanouts must rod with flow, and larger building sewers face strict manhole spacing and developed-length limits.",
+    "details": "Horizontal drainage cleanouts must match Table 7.4.7.2—for example, pipes smaller than NPS 3 (about 75 mm or 3 in) need a cleanout of the same pipe size spaced no more than 7.5 m (about 24 ft 7 in) apart for one-way rodding (note that cells for NPS 3 and 4, over NPS 4, and two-way rodding are blank in the provided table, so consult the official Code table). One-way cleanouts must be oriented to rod in the direction of flow. Between manholes on a building sewer, maximum spacing is 90 m (about 295 ft) for NPS 24 (about 600 mm or 24 in) or smaller and 150 m (about 492 ft) over NPS 24; the sewer cannot exceed 75 m (about 246 ft) from the building to the first manhole, or 30 m (about 98 ft) if joining another building sewer without a manhole. On NPS 8 (about 200 mm or 8 in) or larger sewers, manholes are required at changes in grade, size, or alignment (except curves)—and at all junctions on sanitary lines. For instance, an Ontario builder connecting a detached garage sewer to the main house sewer without a manhole must keep that run within 30 m (98 ft).",
+    "commonScenarios": [
+      "Spacing cleanouts along a long 2 in (NPS 2) basement kitchen drain run under a concrete slab.",
+      "Connecting a backyard garden suite sewer directly into an existing house building sewer."
+    ],
+    "tips": [
+      "Orient one-way cleanout tees so a drain snake feeds downstream in the direction of flow.",
+      "Keep direct building-sewer-to-sewer connections without a manhole to 30 m (about 98 ft) or less."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.7.3": {
+    "summary": "Drainage manholes must support all imposed loads, measure at least 1.2 m wide (tapering to 600 mm at the top), include a ladder if deeper than 1 m, and be airtight and vented indoors.",
+    "details": "Where a manhole serves a drainage system, both the structure and its cover must be engineered to carry all traffic or soil loads above it. A manhole needs a minimum horizontal dimension of 1.2 m (about 3 ft 11 in), though its top 1.5 m (about 4 ft 11 in) may taper down to at least 600 mm (about 24 in) at the opening. If the manhole depth exceeds 1 m (about 3 ft 3 in), it must have a rigid, corrosion-resistant ladder. Inside a building, the manhole must have an airtight cover and a vent to the exterior, and any manhole on a sanitary system must be channeled at the bottom to guide effluent flow smoothly. For example, an Ontario plaza installing an indoor sanitary inspection manhole deeper than 1 m (3 ft 3 in) needs a bolted airtight lid, exterior vent pipe, corrosion-resistant ladder, and channeled invert.",
+    "commonScenarios": [
+      "Installing an exterior site manhole on a large commercial or multi-unit residential sewer line.",
+      "Locating a drainage inspection manhole inside an underground parking garage or mechanical room."
+    ],
+    "tips": [
+      "Specify an airtight gasketed cover and exterior vent whenever a manhole is located indoors.",
+      "Include a rigid corrosion-resistant ladder whenever manhole depth exceeds 1 m (about 3 ft 3 in)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.7.4": {
+    "summary": "Cleanouts must be readily accessible, use 45° bends for offsets, never serve as floor drains or create floor hazards, and rise above flood rims on wall-hung urinals or hazardous-waste drains.",
+    "details": "Cleanouts are useless if buried behind finishes or hard to reach, so they and access covers must stay readily accessible for drain cleaning. Cleanouts cannot be placed in a floor assembly where they create a tripping or structural hazard, nor used as floor drains. Any direction change between a cleanout fitting and the drain or vent pipe it serves must use 45° bends rather than sharp 90° turns. Vertical drain piping from a wall-hung urinal requires a cleanout extending above the fixture's flood level rim, while fixture-drain cleanouts in healthcare facilities, mortuaries, laboratories, and similar hazardous-waste occupancies must sit at least 150 mm (about 6 in) above the fixture's flood level rim. Sentence (3) is reserved. For example, an Ontario homeowner finishing a basement must install a removable access door over wall cleanouts and avoid 90° elbows on cleanout extensions.",
+    "commonScenarios": [
+      "Framing drywall or installing flooring over a basement stack cleanout during a renovation.",
+      "Roughing in wall-hung urinals or laboratory sinks in an Ontario commercial or medical clinic fit-up."
+    ],
+    "tips": [
+      "Always use 45° bends when extending a cleanout fitting to a wall or floor surface.",
+      "Keep lab and healthcare cleanouts at least 150 mm (about 6 in) above the fixture flood level rim."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.8.1": {
+    "summary": "Drainage pipes of NPS 3 or smaller must slope downward at least 1 in 50 (2%), except force mains or where a flatter slope still achieves 0.6 m/s gravity flow velocity.",
+    "details": "Proper pipe slope keeps solids moving instead of settling and clogging residential drains. Except for force mains, specific trap/fixture exceptions (Articles 7.4.10.8. and 7.4.10.9.), or engineered alternatives, drainage pipes of NPS 3 (about 75 mm or 3 in) or smaller must slope downward in the direction of flow by at least 1 in 50—a 2% grade, or roughly 1/4 in per foot (20 mm per metre). Where site elevation makes a 1 in 50 slope impossible, a flatter grade is allowed only if it still achieves a gravity flow velocity of at least 0.6 m per second (about 2 ft per second). For example, an Ontario homeowner trenching a new NPS 3 (75 mm / 3 in) basement bathroom drain across a 6 m (about 20 ft) concrete floor needs at least 120 mm (about 4 3/4 in) of total drop.",
+    "commonScenarios": [
+      "Trenching a basement slab for a new 3 in (NPS 3) bathroom group drain.",
+      "Setting horizontal kitchen or laundry drain branch grades inside floor joists."
+    ],
+    "tips": [
+      "Set a 1 in 50 slope—about 1/4 in per foot (20 mm per metre)—for all NPS 3 (3 in) or smaller drains.",
+      "Avoid over-steep slopes that outrun solids; check slab depth before trenching long basement runs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.8.2": {
+    "summary": "Limits the developed length of a fixture outlet pipe (between the fixture drain and its trap) to a maximum of 1,200 mm (about 4 ft), except as allowed under Sentence 7.4.5.1.(3).",
+    "details": "In practice, the pipe running from a sink, tub, or other fixture drain opening to its trap cannot be overly long or winding, because food waste, soap, and hair can collect in the un-trapped section and cause odours. Under Sentence 7.4.8.2.(1), the developed length (measured along the pipe centreline, including all bends) is capped at 1,200 mm (about 47.2 in or 4 ft), unless the installation meets the specific exception in Sentence 7.4.5.1.(3). For example, an Ontario homeowner installing an offset double kitchen sink or shifting a bathroom vanity slightly away from the wall trap must keep the total pipe path from the tailpiece to the trap at or under 1,200 mm (about 4 ft).",
+    "commonScenarios": [
+      "Offsetting a bathroom vanity sink so the P-trap is tucked further back in the cabinet.",
+      "Connecting two kitchen sink bowls to a single shared trap with horizontal tailpiece piping."
+    ],
+    "tips": [
+      "Measure along the full centreline path of all elbows and horizontal runs to the trap.",
+      "Keep the trap directly beneath or close to the sink drain to stay within 1,200 mm (4 ft)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.9.1": {
+    "summary": "Prohibits connecting a required minimum-size drainage pipe into a smaller downstream pipe, with a narrow exception for pre-engineered greywater heat recovery systems carrying no solids or toilet waste.",
+    "details": "Drainage pipes can stay the same diameter or increase as they travel downstream, but they must never step down into a smaller pipe where solids and wastewater could jam. Where a building drain passes through a wall or floor to connect to a stack, Sentence (2) requires it to retain its full size through that wall or floor. The only exception in Sentence (3) is a pre-engineered waste water heat recovery system using smaller piping, provided it carries no solids and no sewage from a sanitary unit (such as a toilet). For example, an Ontario homeowner adding a basement shower with a required NPS 2 (2 in / about 50 mm) drain cannot reduce it to NPS 1½ (1½ in / about 38 mm) to tie into an older branch, though they can route shower greywater through an approved drain-water heat recovery unit.",
+    "commonScenarios": [
+      "Connecting a new NPS 2 (50 mm) shower drain into an existing NPS 1½ (38 mm) branch pipe.",
+      "Installing a vertical drain-water heat recovery unit on a residential shower drain stack."
+    ],
+    "tips": [
+      "Never use a reducing fitting to shrink a required minimum-size drain in the direction of flow.",
+      "Confirm any drain-water heat recovery system only handles clear greywater with no toilets or solids upstream."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.9.2": {
+    "summary": "Sets minimum drain sizes for toilets—at least NPS 3 (3 in / about 75 mm), increasing to NPS 4 (4 in / about 100 mm) downstream of the third toilet—and caps vertical drops at 1,000 mm (about 39.4 in).",
+    "details": "Drainage pipes serving a water closet (toilet) must be at least NPS 3 (3 in / about 75 mm), except discharge pipes from a macerating toilet system, which must be at least NPS ¾ (¾ in / about 19 mm). Once a branch or building drain picks up more than three toilets—specifically downstream of the third water-closet fixture drain connection—the pipe must increase to at least NPS 4 (4 in / about 100 mm), and any vertical stack serving more than 6 water closets must also be at least NPS 4 (4 in / about 100 mm). In addition, no vertical leg of the drainage pipe directly below a water closet or other siphonic-flushing fixture may exceed 1,000 mm (about 39.4 in or 3 ft 3 in). For example, an Ontario builder constructing a home with four bathrooms must upsize the main basement branch to NPS 4 (4 in / about 100 mm) once the fourth toilet connects.",
+    "commonScenarios": [
+      "Adding a fourth bathroom in a basement renovation, requiring NPS 4 (100 mm) downstream piping.",
+      "Installing a basement macerating toilet system using an NPS ¾ (19 mm) discharge pipe."
+    ],
+    "tips": [
+      "Count every toilet on a branch or building drain and upsize to NPS 4 (100 mm) after the third.",
+      "Keep the vertical drop directly under a toilet flange at 1,000 mm (39.4 in) or less."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.9.3": {
+    "summary": "Sets minimum nominal pipe sizes for fixture outlet pipes in Table 7.4.9.3, plus specific rules for 3-compartment sinks, washing machine standpipes, and multi-head showers.",
+    "details": "Under Table 7.4.9.3, standard residential outlet sizes include at least NPS 1¼ (1¼ in / about 32 mm) for a domestic lavatory, bidet, cup sink, or drinking fountain, and NPS 1½ (1½ in / about 38 mm) for a bathtub, laundry tray, domestic sink, domestic dishwasher, or single-head shower, while floor drains require NPS 2 or NPS 3 (50 mm or 75 mm) matching their trap. Where a clothes washer does not drain into a laundry tray, it needs at least an NPS 2 (2 in / about 50 mm) trap inlet with a vertical standpipe at least 600 mm (about 23.6 in or 2 ft) long from the trap weir, ending above the washer's flood level rim. In an individual dwelling unit, a shower pan serving multiple shower heads must have at least an NPS 2 (2 in / about 50 mm) fixture outlet pipe, and the shared outlet serving 3 compartments of a sink must be one NPS larger than the largest compartment outlet pipe. For example, an Ontario homeowner building a custom shower with a rain head and handheld sprayer must install an NPS 2 (50 mm) drain.",
+    "commonScenarios": [
+      "Roughing in a laundry room standpipe for a washing machine without a laundry tub.",
+      "Building a walk-in home shower with two shower heads draining to one floor pan.",
+      "Installing a 3-compartment sink requiring an upsized common fixture outlet pipe."
+    ],
+    "tips": [
+      "Make sure a washer standpipe is at least 600 mm (24 in) tall above the trap weir.",
+      "Use NPS 2 (50 mm) drain piping whenever a home shower pan has two or more heads."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.9.4": {
+    "summary": "Requires sanitary building drains and sewers downstream of the main cleanout, as well as all storm building drains and sewers, to be at least NPS 4 (4 in / about 100 mm).",
+    "details": "Even if a dwelling has only one or two toilets and small fixture loads, the main sanitary building drain and building sewer connected to the public sewer system downstream of the main cleanout (referenced in Sentence 7.4.7.1.(6)) cannot be smaller than NPS 4 (4 in / about 100 mm). Likewise, all storm building drains and storm building sewers must be at least NPS 4 (4 in / about 100 mm). For example, an Ontario builder constructing a small detached home or laneway suite with an NPS 3 (3 in / about 75 mm) interior main drain must increase to at least NPS 4 (4 in / about 100 mm) at or downstream of the main building cleanout before exiting to the municipal sewer.",
+    "commonScenarios": [
+      "Sizing the main sanitary sewer lateral running from the foundation wall to the municipal street connection.",
+      "Installing an underground storm building drain for roof leaders and foundation weeping tile."
+    ],
+    "tips": [
+      "Increase an NPS 3 (75 mm) building drain to NPS 4 (100 mm) at the main cleanout.",
+      "Never install pipe smaller than NPS 4 (100 mm) for underground storm building drains or sewers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.9.5": {
+    "summary": "Allows a vertical rainwater leader to keep the same pipe size through a horizontal offset directly under the roof if it is 6 m (about 19.7 ft) or shorter and sloped at least 1 in 50.",
+    "details": "Vertical rainwater leaders can handle higher flows than flat horizontal storm pipes, so offsetting a leader horizontally normally requires upsizing. However, Sentence (1) allows a nominally horizontal offset to keep the leader's nominal pipe size unchanged if three conditions are met: it sits immediately under the roof, is no longer than 6 m (about 19.7 ft), and slopes at least 1 in 50 (2%, or about ¼ in per foot). If the horizontal offset exceeds 6 m (about 19.7 ft), Sentence (2) requires sizing the leader under Table 7.4.10.9 for horizontal storm drains. For example, an Ontario builder jogging an interior flat-roof leader 4 m (about 13 ft) horizontally beneath the roof joists to clear a steel beam can maintain the original leader size if it holds a 1 in 50 slope.",
+    "commonScenarios": [
+      "Offsetting an interior flat-roof drain leader around structural framing right beneath the roof deck.",
+      "Running a roof drain pipe more than 6 m (19.7 ft) horizontally across a ceiling."
+    ],
+    "tips": [
+      "Keep horizontal leader offsets under the roof at 6 m (19.7 ft) or shorter to avoid upsizing.",
+      "Check with a level that the offset maintains at least a 1 in 50 (¼ in per foot) slope."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.1": {
+    "summary": "Defines the total hydraulic load on any pipe as the combined load from all connected upstream fixtures, planned future rough-ins, and any roofs or paved areas draining upstream.",
+    "details": "When sizing any section of drainage piping, you must account for every source of wastewater or stormwater that can enter the system upstream of that pipe, not just the fixtures installed on day one. Under Article 7.4.10.1, the total load includes every fixture currently connected upstream, every fixture for which provision is made for future connection upstream (such as capped basement rough-ins), and all roofs and paved surfaces draining into the system upstream. For example, an Ontario homeowner building a new house with a capped 3-piece basement bathroom rough-in under the slab must include those future fixture units when sizing the building drain and sewer.",
+    "commonScenarios": [
+      "Sizing a main basement drain when a future bathroom rough-in is capped beneath the concrete slab.",
+      "Calculating total load on a combined sewer serving both interior plumbing and roof rainwater."
+    ],
+    "tips": [
+      "Always include capped future bathroom or kitchen rough-ins when tallying upstream fixture units.",
+      "Verify whether any roof drains or paved-area drains tie into the same sewer upstream."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.2": {
+    "summary": "Requires fixture hydraulic loads to be taken from Table 7.4.9.3 for listed fixtures, or from Table 7.4.10.2 based on trap size for unlisted fixtures.",
+    "details": "Every plumbing fixture has a hydraulic load expressed in fixture units used to size branches, stacks, and drains. First, check Table 7.4.9.3 for listed fixtures—such as 1½ fixture units for a bathtub, laundry tray, or domestic sink, 1 fixture unit for a domestic dishwasher (or no load when connected to a garbage grinder or domestic sink), and ½ fixture unit for a drinking fountain or cup sink. If a fixture is not listed in Table 7.4.9.3, Sentence (2) requires using Table 7.4.10.2 based on the nominal pipe size of the trap serving it (covering NPS 1¼ and NPS 1½—about 32 mm and 38 mm—along with a 2½ fixture-unit tier). For example, an Ontario contractor installing an unlisted specialty workshop basin checks Table 7.4.9.3 first and then uses Table 7.4.10.2 according to the trap size.",
+    "commonScenarios": [
+      "Tallying fixture units for a bathroom renovation with a tub, vanity, and water closet.",
+      "Determining the hydraulic load of an unlisted specialty sink or equipment basin from its trap size."
+    ],
+    "tips": [
+      "Do not add 1 fixture unit for a domestic dishwasher if it drains into a domestic kitchen sink.",
+      "Consult the full official OBC Table 7.4.10.2 when assigning fixture units to unlisted fixtures by trap size."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.3": {
+    "summary": "Converts continuous-flow equipment discharge into 31.7 fixture units per L/s for sanitary drainage, or 900 L per L/s when draining to a storm or combined sewer.",
+    "details": "Unlike fixtures that flush intermittently, pumps, cooling condensate, or air-conditioning equipment can discharge continuously and occupy steady capacity in drainage pipes. Under Sentence (1), any continuous-flow fixture draining to a sanitary system adds 31.7 fixture units for each 1 L/s (about 13.2 imp gal/min or 15.85 US gal/min) of flow. Where continuous or semi-continuous equipment drains to a storm sewer or combined sewer, Sentence (2) instead assigns a load of 900 L (about 198 imp gal or 238 US gal) for each 1 L/s of flow (equal to 15 minutes of continuous pumping). For example, an Ontario builder connecting a sewage ejector pump rated at 1 L/s (about 15.85 US gal/min) into a sanitary building drain must add 31.7 fixture units to the drain's total load.",
+    "commonScenarios": [
+      "Connecting a basement sewage ejector pump or commercial condensate drain to a sanitary building drain.",
+      "Discharging a sump pump or mechanical cooling unit into a storm or combined sewer."
+    ],
+    "tips": [
+      "Confirm the pump or equipment flow rate in L/s (converting from gal/min if needed) before sizing.",
+      "Multiply L/s by 31.7 for sanitary fixture units, or by 900 L for storm/combined sewers."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.4": {
+    "summary": "Calculates roof and paved-area storm loads from local 15-minute rainfall data in SB-1, and sets drain spacing, scupper, and structural rules for flow-control drains and high parapets.",
+    "details": "Stormwater load in litres equals the local maximum 15-minute rainfall from MMAH Supplementary Standard SB-1 multiplied by the horizontal projected area in m² plus half the area of the largest adjoining vertical wall. Flow-control roof drains are allowed only if drain-down takes 24 hours or less, the roof structure can carry the stored water, there is at least one drain per 900 m² (about 9,688 sq ft) located within 15 m (about 49.2 ft) of roof edges and 30 m (about 98.4 ft) of adjacent drains, and perimeter scuppers spaced at most 30 m (about 98.4 ft) apart handle 200% of the 15-minute rainfall while capping water depth at 150 mm (about 6 in). Where a parapet exceeds 150 mm (about 6 in) or rises above adjacent wall flashing, Sentence (4) requires emergency overflows or scuppers and at least 2 roof drains. For example, an Ontario flat-roof addition with a 250 mm (10 in) parapet needs at least two roof drains and emergency scuppers.",
+    "commonScenarios": [
+      "Designing roof drainage for a flat-roofed home addition or commercial building with parapet walls.",
+      "Calculating storm loads for a roof beside a taller wall that sheds wind-driven rain onto it."
+    ],
+    "tips": [
+      "Look up your exact Ontario municipality's 15-minute rainfall value in MMAH Supplementary Standard SB-1.",
+      "Always provide at least two roof drains and scuppers whenever parapets exceed 150 mm (6 in)."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.5": {
+    "summary": "Converts sanitary fixture units into litres—2,360 L (about 623 US gal) for up to 260 fixture units, or 9.1 L (about 2.4 US gal) per unit above 260—and points to Table 7.4.10.5 for gal/min.",
+    "details": "When sanitary drainage ties into a combined sewer sized in litres (excluding continuous-flow equipment under Sentence 7.4.10.3.(2)), Sentence (1) converts fixture units to litres as follows: any total of 260 fixture units or fewer equals 2,360 L (about 519 imp gal or 623 US gal), while totals exceeding 260 fixture units convert at 9.1 L (about 2.0 imp gal or 2.4 US gal) per fixture unit. When you need the probable peak flow rate in gal/min instead, Sentence (2) directs you to Table 7.4.10.5 (which scales fixture units in columns of Col. 1, Col. 1 × 10, and Col. 1 × 100). For example, an older Ontario home with 35 fixture units draining to a municipal combined sewer uses the base 2,360 L (about 623 US gal) load, while a 300-fixture-unit building converts to 2,730 L (300 × 9.1 L, or about 721 US gal).",
+    "commonScenarios": [
+      "Converting household sanitary fixture units to litres when connecting to a combined municipal sewer.",
+      "Determining maximum probable drainage flow rate in gal/min from total building fixture units."
+    ],
+    "tips": [
+      "Remember that any sanitary total from 1 to 260 fixture units converts to 2,360 L (623 US gal).",
+      "Consult the full official OBC Table 7.4.10.5 when converting fixture units into gal/min."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.6": {
+    "summary": "Limits vertical sanitary pipes to 29% of full capacity and requires stacks to meet Table 7.4.10.6.-A, or the less restrictive of Tables 7.4.10.6.-B or -C when offset horizontally by 1.5 m (about 5 ft) or more.",
+    "details": "Because vertical stacks flow with an open air core, Sentence (3) restricts vertical sanitary drainage pipes to carry no more than 29% of their full capacity. Under Sentence (1), the total fixture-unit load and per-storey load drained to each stack must conform to Table 7.4.10.6.-A (which covers stacks starting at NPS 1¼ and NPS 1½—about 32 mm and 38 mm—and scales up to 50,000 fixture units for larger pipes). However, if a stack has a nominally horizontal offset of 1.5 m (about 4.9 ft or 5 ft) or more, Sentence (2) requires it to conform to Table 7.4.10.6.-B or Table 7.4.10.6.-C, whichever is less restrictive. For example, an Ontario builder jogging a multi-storey soil stack 2 m (about 6.6 ft) horizontally across floor joists must check both branch and building-drain tables rather than relying solely on vertical stack capacity.",
+    "commonScenarios": [
+      "Routing a multi-storey soil stack around a beam with a 2 m (6.6 ft) horizontal offset.",
+      "Checking maximum fixture units permitted from any one storey tying into a vertical stack."
+    ],
+    "tips": [
+      "Watch for stack offsets of 1.5 m (5 ft) or longer—they trigger horizontal capacity limits.",
+      "Consult the full printed OBC Tables 7.4.10.6.-A, -B, and -C for exact NPS capacities."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.7": {
+    "summary": "Requires the total hydraulic load drained to any horizontal sanitary drainage branch to conform to Table 7.4.10.6.-B.",
+    "details": "A branch connects one or more fixture drains horizontally to a stack or building drain. Under Article 7.4.10.7, you add up the fixture units from every upstream fixture (and future rough-in) connected to that branch and ensure the nominal pipe size meets Table 7.4.10.6.-B (which covers sizes starting at NPS 1¼ and NPS 1½—about 32 mm and 38 mm—up through large commercial branches rated to 1,600, 2,500, and 3,900 fixture units). Keep in mind that fixture-specific minimum rules still apply—for instance, Article 7.4.9.2 requires at least NPS 3 (3 in / about 75 mm) for any branch serving a toilet, and NPS 4 (4 in / about 100 mm) downstream of the third toilet. For example, an Ontario homeowner tying a laundry tray, basement shower, and vanity onto one branch confirms the pipe size against Table 7.4.10.6.-B.",
+    "commonScenarios": [
+      "Sizing a horizontal basement branch line serving a laundry tub, floor drain, and shower.",
+      "Checking whether an existing kitchen branch can safely accept an added bar sink."
+    ],
+    "tips": [
+      "Sum all upstream fixture units first, then verify both Table 7.4.10.6.-B and toilet minimums.",
+      "Consult the complete official OBC Table 7.4.10.6.-B to verify fixture-unit limits per pipe size."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.8": {
+    "summary": "Requires sanitary building drains and sewers to conform to Table 7.4.10.6.-C based on pipe size and slope, while limiting horizontal sanitary pipes to 65% of full capacity.",
+    "details": "Horizontal sanitary building drains and building sewers rely on gravity and must maintain air space above the flow, so Sentence (2) caps horizontal sanitary drainage pipes at no more than 65% of their full capacity. Under Sentence (1), except as permitted for branches by Article 7.4.10.7, the hydraulic load must conform to Table 7.4.10.6.-C across slopes ranging from 1 in 400 (0.25%) up to 1 in 25 (4%, or nearly ½ in per foot)—where steeper slopes allow significantly higher fixture-unit totals (for example, 1,400 fixture units at 1 in 200 rising to 3,370 at 1 in 25 on one pipe tier, and up to 22,500 on the largest tier). Article 7.4.9.4 also mandates at least NPS 4 (4 in / about 100 mm) downstream of the main cleanout. For example, an Ontario builder laying a building drain at a 1 in 50 (¼ in per foot) slope checks Table 7.4.10.6.-C for that exact grade.",
+    "commonScenarios": [
+      "Sizing the underground main sanitary drain under a new home slab at a 1 in 50 slope.",
+      "Verifying if an existing building sewer can handle an added garden suite or basement unit."
+    ],
+    "tips": [
+      "Steeper slope increases fixture-unit capacity—measure the exact grade before checking Table 7.4.10.6.-C.",
+      "Remember horizontal sanitary pipes are designed for at most 65% full flow, not 100%."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.9": {
+    "summary": "Requires storm building drains, storm building sewers, and combined building sewers to conform to Table 7.4.10.9 based on hydraulic load in litres and pipe slope.",
+    "details": "Once you total the stormwater load in litres from roofs and paved areas under Article 7.4.10.4 (plus any converted sanitary fixture units in litres under Article 7.4.10.5 for a combined sewer, and any continuous flows under Sentence 7.4.10.3.(2)), Article 7.4.10.9 requires sizing the horizontal drain or sewer to Table 7.4.10.9. Table 7.4.10.9 lists maximum loads in litres across slopes from 1 in 400 (0.25%) up to 1 in 25 (4%, or nearly ½ in per foot), starting at 2,770 L (about 609 imp gal / 732 US gal) at 1 in 50 and 3,910 L (about 860 imp gal / 1,033 US gal) at 1 in 25 on the first tier, and scaling up to 287,000 L (about 63,131 imp gal / 75,817 US gal) at 1 in 25 on the largest tier. Under Article 7.4.9.4, storm building drains and sewers must still be at least NPS 4 (4 in / about 100 mm). For example, an Ontario builder sizing a storm sewer at a 1 in 50 (¼ in per foot) grade checks its litre load against Table 7.4.10.9.",
+    "commonScenarios": [
+      "Sizing a horizontal storm sewer carrying roof leaders and weeping tile to the municipal storm main.",
+      "Checking pipe capacity when tying both sanitary and roof drainage into an older combined sewer."
+    ],
+    "tips": [
+      "Convert all roof, paved-area, and combined sanitary loads into litres before reading Table 7.4.10.9.",
+      "Consult the printed OBC Table 7.4.10.9 to match each litre capacity row to its exact NPS size."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.10": {
+    "summary": "Roof gutters must be sized to handle the roof's storm drainage hydraulic load based on the gutter's cross-sectional area and slope, as listed in Table 7.4.10.10.",
+    "details": "In practice, steeper and larger roof gutters carry significantly more rainwater. Table 7.4.10.10 sets maximum hydraulic loads across seven gutter cross-sectional areas from 22.8 cm² (about 3.5 sq in) up to 253.4 cm² (about 39.3 sq in) and four slopes: 1 in 200 (0.5%, about 1/16 in per ft), 1 in 100 (1%, about 1/8 in per ft), 1 in 50 (2%, about 1/4 in per ft), and 1 in 25 (4%, about 1/2 in per ft). At the smallest 22.8 cm² (3.5 sq in) size, the maximum permitted load is 1,140 L (about 251 imp gal / 301 US gal) at a 1 in 200 slope. A 40.5 cm² (about 6.3 sq in) gutter handles 1,190 L at 1 in 200, 1,700 L at 1 in 100, and 2,410 L at 1 in 50, while a 63.3 cm² (about 9.8 sq in) gutter handles 1,470 L to 4,170 L across the four slopes. Mid-range sizes of 91.2 cm² (14.1 sq in), 124.1 cm² (19.2 sq in), and 162.1 cm² (25.1 sq in) carry up to 6,530 L, 9,190 L, and 13,200 L respectively at 1 in 25, and the largest 253.4 cm² (39.3 sq in) gutter handles 8,480 L at 1 in 200, 12,000 L at 1 in 100, 17,000 L at 1 in 50, and 23,600 L (about 5,191 imp gal / 6,234 US gal) at 1 in 25. For example, an Ontario builder sizing a custom home's eavestrough or a garage trough draining into a storm sewer must match both the gutter's area and installed slope to the calculated roof load.",
+    "commonScenarios": [
+      "Sizing eavestroughs on a new Ontario home with a large roof area draining to a single downspout.",
+      "Installing a gently sloped commercial or garage roof gutter at 1 in 200 or 1 in 100.",
+      "Replacing undersized gutters that overflow onto walkways or foundations during heavy Ontario rainstorms."
+    ],
+    "tips": [
+      "Increase gutter slope from 1 in 200 to 1 in 100 or 1 in 50 to boost capacity without enlarging the gutter.",
+      "Verify the gutter's actual internal cross-sectional area in cm² (sq in) against Table 7.4.10.10 before ordering.",
+      "Add extra downspouts to split the roof hydraulic load if gutter size or slope is constrained by fascia height."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.11": {
+    "summary": "Vertical roof leaders (downspouts) must be sized to carry the roof's storm hydraulic load according to Table 7.4.10.11 for either circular or non-circular profiles.",
+    "details": "Table 7.4.10.11 limits how much roof drainage a vertical leader can carry based on whether it is round or rectangular/non-circular. For circular leaders, maximum permitted hydraulic loads across the seven table tiers are 1,700 L (about 374 imp gal / 449 US gal), 3,070 L (about 675 imp gal / 811 US gal) for NPS 2½ (2½ in), 5,000 L, 10,800 L, 19,500 L, 31,800 L, and 68,300 L (about 15,024 imp gal / 18,043 US gal). Non-circular leaders carry slightly less for a comparable tier: 20.3 cm² (about 3.1 sq in) handles 1,520 L (about 334 imp gal / 402 US gal); 31.6 cm² (4.9 sq in) handles 2,770 L; 45.6 cm² (7.1 sq in) handles 4,500 L; 81.1 cm² (12.6 sq in) handles 9,700 L; 126.6 cm² (19.6 sq in) handles 17,600 L; 182.4 cm² (28.3 sq in) handles 28,700 L; and 324.3 cm² (50.3 sq in) handles 61,500 L (about 13,528 imp gal / 16,247 US gal). For example, an Ontario builder installing square aluminum downspouts or interior circular storm leaders for a flat roof must calculate the tributary roof hydraulic load and pick a leader tier from Table 7.4.10.11 that meets or exceeds it.",
+    "commonScenarios": [
+      "Choosing between circular interior storm leaders and rectangular exterior downspouts on an Ontario infill home.",
+      "Sizing downspouts for a flat-roofed addition connected to a municipal storm lateral.",
+      "Checking whether a single NPS 2½ (2½ in) round leader can drain a garage roof."
+    ],
+    "tips": [
+      "Remember that non-circular leaders have roughly 10% lower capacity than circular leaders in the same tier.",
+      "Calculate each leader's tributary roof area accurately before selecting pipe or downspout dimensions.",
+      "Consult the full OBC Table 7.4.10.11 if you need the NPS pipe sizes for tiers other than NPS 2½."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.4.10.12": {
+    "summary": "Fixtures or equipment that discharge water in a semi-continuous flow must have their hydraulic load determined in accordance with Table 7.4.10.12.",
+    "details": "Unlike standard household fixtures such as toilets or sinks that discharge in brief bursts, certain mechanical equipment and specialty fixtures release water steadily over longer periods. Article 7.4.10.12 requires builders and plumbers to determine the hydraulic load of any fixture or piece of equipment producing a semi-continuous flow directly from OBC Table 7.4.10.12 rather than treating it as an ordinary intermittent fixture. Because semi-continuous discharges occupy pipe capacity for extended durations, using the table prevents undersizing building drains, storm sewers, or sump systems. For example, an Ontario homeowner or small commercial builder installing equipment with steady bleed or condensate-type discharge—such as water-cooled mechanical units or continuous-flow commercial appliances—must check the equipment's flow rate against Table 7.4.10.12 before tying it into the drainage system.",
+    "commonScenarios": [
+      "Connecting commercial kitchen or mechanical equipment with steady water discharge to a building drain.",
+      "Sizing drainage piping for cooling or process equipment that runs continuously for long cycles.",
+      "Adding specialty equipment during a tenant fit-out where standard fixture-unit tables do not apply."
+    ],
+    "tips": [
+      "Check equipment spec sheets for actual flow rate before consulting OBC Table 7.4.10.12.",
+      "Do not guess fixture units for semi-continuous equipment; always verify the value in Table 7.4.10.12.",
+      "Confirm whether the discharge belongs in the sanitary or storm system before calculating combined loads."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

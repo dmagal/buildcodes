@@ -1,0 +1,186 @@
+{
+  "7.1.0.1": {
+    "summary": "This article sets the legal boundaries of Part 7 (Plumbing) by pointing directly to Subsection 1.3.3 of Division A of the Ontario Building Code.",
+    "details": "In practice, you cannot read Part 7 plumbing rules in isolation—Subsection 1.3.3 of Division A defines which buildings, renovations, and systems must follow Part 7 versus other Code divisions. For example, an Ontario homeowner adding a basement bathroom or a small builder constructing a custom single-detached home in Ottawa uses Subsection 1.3.3 of Division A to confirm that Part 7 governs all indoor plumbing piping, fixtures, and drainage connections on the project.",
+    "commonScenarios": [
+      "Checking whether Part 7 applies to a new custom home or secondary suite renovation in Ontario.",
+      "Confirming whether plumbing work during a commercial tenant fit-out falls under Part 7 scope."
+    ],
+    "tips": [
+      "Read Division A Subsection 1.3.3 alongside Part 7 before starting permit drawings.",
+      "Confirm with your local Ontario building department when a project involves unusual non-building structures."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.1.1": {
+    "summary": "Part 7 governs designing and building plumbing systems, except industrial process piping—unless that process connects to the plumbing system, which must be protected from contamination or malfunction.",
+    "details": "Every residential, commercial, and institutional plumbing installation in Ontario must follow Part 7, while standalone industrial manufacturing lines do not. However, whenever an industrial process system ties into the building's plumbing—for instance, a craft brewery or machine shop in Hamilton drawing municipal water for cooling equipment or discharging process water—the interconnection must be designed and installed (such as with proper backflow protection or isolation) so the building's plumbing cannot be contaminated or disrupted.",
+    "commonScenarios": [
+      "Connecting municipal potable water to commercial food-processing, brewing, or manufacturing equipment.",
+      "Routing wash-down or cooling water from industrial machinery near building drainage piping."
+    ],
+    "tips": [
+      "Clearly separate industrial process piping from domestic plumbing on permit drawings.",
+      "Protect every interconnection between process equipment and domestic water or drains against contamination and malfunction."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.2.1": {
+    "summary": "Sanitary drainage systems must connect to a public sanitary sewer, public combined sewer, or private sewage system (except under Section 7.7), and combined building drains or sewers are prohibited.",
+    "details": "Every building's sanitary piping—unless part of an approved non-potable water reuse system under Section 7.7—must discharge to a public sanitary sewer, a public combined sewer, or an approved private sewage disposal system (such as a septic tank and leaching bed). Even in older Ontario neighbourhoods like central Toronto where the street still has a combined municipal sewer, Sentence (2) strictly forbids installing a combined building drain or combined building sewer; sanitary and storm drainage must remain completely separate inside the building and across the property.",
+    "commonScenarios": [
+      "Connecting a new infill house in an older Ontario city with a combined street sewer.",
+      "Hooking up a rural cottage or house to a permitted private septic system."
+    ],
+    "tips": [
+      "Keep sanitary and storm building drains separate all the way to the property line or municipal connection.",
+      "Confirm local municipal sewer connection rules before tying foundation drains or rainwater leaders."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.2.2": {
+    "summary": "Except as allowed under Section 7.7, storm drainage systems and private storm sewers must discharge to a public storm sewer, public combined sewer, or a designated stormwater disposal location.",
+    "details": "Roof drains, weeping tile systems, and private site storm sewers cannot be routed into a sanitary sewer; unless used under Section 7.7 non-potable water rules, they must connect to a public storm sewer, a public combined sewer, or a designated stormwater disposal location approved for the site. For example, a builder constructing a suburban Ontario house where no municipal storm sewer exists at the lot line routes foundation and storm drainage to an approved municipal swale, ditch, or engineered soakaway location.",
+    "commonScenarios": [
+      "Connecting a new home's storm drain to a municipal storm sewer at the street.",
+      "Discharging stormwater to an approved lot-grading swale or ditch where no storm sewer exists."
+    ],
+    "tips": [
+      "Verify the approved stormwater outlet on your site grading plan before trenching exterior piping.",
+      "Never connect storm drainage or weeping tiles into the building's sanitary drain."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.2.3": {
+    "summary": "Water distribution systems must connect to a potable water supply, though treated solids-free storm sewage, greywater, or rainwater meeting Article 7.7.4.1 may supply specific non-potable fixtures under Section 7.7.",
+    "details": "Normally, all building water piping must connect to a public water main, drinking water system, or potable private supply such as a drilled well. However, solids-free storm sewage or greywater treated to Article 7.7.4.1 may supply (a) water closets, (b) urinals, (c) sub-surface irrigation, or (d) trap priming, while solids-free treated rainwater may also supply clothes washers, laundry trays, mop sinks, bedpan washers, and hose bibbs. All piping carrying that non-potable water must follow Section 7.7—for instance, an Ontario eco-home using harvested rainwater to flush toilets and run laundry.",
+    "commonScenarios": [
+      "Designing a rainwater harvesting system to supply toilets, urinals, and clothes washers in an Ontario building.",
+      "Reusing treated greywater exclusively for toilet flushing, sub-surface irrigation, or trap primers."
+    ],
+    "tips": [
+      "Keep non-potable rainwater or greywater piping strictly compliant with Section 7.7 identification and backflow rules.",
+      "Remember that greywater and storm sewage cannot supply clothes washers or hose bibbs—only rainwater can."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.2.4": {
+    "summary": "Buildings must connect separately to public water and sewer services (except ancillary buildings on the same lot), and one dwelling unit's plumbing cannot run in or under another unit unless accessible or serving an upper unit.",
+    "details": "Each building connecting to municipal water or sewer services needs its own separate connection, except an ancillary building (like a detached garage or workshop) on the same property may share the service, or multiple buildings on the same property may connect to a private water supply or private sewer meeting Article 7.1.2.5. Inside multi-unit buildings, one dwelling unit's plumbing cannot run in or under another unit unless placed in an accessible tunnel, pipe corridor, common basement, or parking garage—though plumbing serving an upper unit may run in or under a lower unit, such as in an Ontario stacked townhouse or duplex.",
+    "commonScenarios": [
+      "Sharing a home's water service and sanitary drain with a detached backyard garden suite or garage on the same lot.",
+      "Routing second-floor apartment drain pipes through the ceiling space of the ground-floor unit below.",
+      "Running side-by-side townhouse plumbing inside a shared parking garage instead of under a neighbour's living room."
+    ],
+    "tips": [
+      "Avoid routing horizontal plumbing for one unit through an adjacent side-by-side unit's floor or walls.",
+      "Use a common basement, pipe corridor, or parking garage whenever serving multiple dwelling units from shared runs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.2.5": {
+    "summary": "Private water supply pipes must follow MOE PIBS 6881e, and private sewers must follow MOE PIBS 6879.",
+    "details": "When a property uses private site servicing—such as private water mains or private sanitary/storm sewers serving multiple buildings on a single parcel before reaching municipal services—Part 7 requires following Ontario Ministry of the Environment (MOE) design standards rather than just indoor plumbing sizing rules. Specifically, private water supply pipes must meet MOE PIBS 6881e ('Design Guidelines for Drinking-Water Systems'), and private sewers must meet MOE PIBS 6879 ('Design Guidelines for Sewage Works'), common on Ontario townhouse developments and commercial plazas.",
+    "commonScenarios": [
+      "Designing private water mains and sewers for a multi-building condominium townhouse complex.",
+      "Servicing several commercial or industrial buildings on one large private lot."
+    ],
+    "tips": [
+      "Engage a civil or mechanical engineer familiar with MOE PIBS 6881e and PIBS 6879 for private site mains.",
+      "Check municipal site-plan standards alongside MOE guidelines before submitting permit applications."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.3.1": {
+    "summary": "Plumbing fixtures cannot be installed in any room that fails to meet the lighting and ventilation requirements of Parts 3, 6, and 9.",
+    "details": "Before placing a toilet, sink, shower, or laundry tub in a room, that space must comply with the applicable lighting and mechanical or natural ventilation rules in Parts 3, 6, and 9 of the Ontario Building Code. For example, an Ontario homeowner building a windowless basement powder room must install a code-compliant exhaust fan and adequate lighting under Part 9 rather than simply roughing in pipes in an unventilated storage closet.",
+    "commonScenarios": [
+      "Adding a windowless basement bathroom or powder room during a home renovation.",
+      "Installing a utility sink or washroom inside an interior commercial storage room."
+    ],
+    "tips": [
+      "Include exhaust fan ducting and lighting circuits in your plans whenever adding a new washroom.",
+      "Verify Part 3, 6, or 9 ventilation rates before framing interior fixture rooms."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.3.2": {
+    "summary": "Every plumbing fixture, appliance, interceptor, cleanout, valve, and device must be located so it is readily accessible for use, cleaning, and maintenance.",
+    "details": "Plumbers and occupants must be able to reach shut-off valves, cleanouts, grease or sediment interceptors, backwater valves, trap primers, and fixtures without breaking open finished drywall, tile, or concrete slabs. For example, an Ontario homeowner finishing a basement must install a removable access panel or floor access box over the main building drain cleanout and backwater valve rather than burying them behind permanent drywall or new flooring.",
+    "commonScenarios": [
+      "Finishing a basement around main shut-off valves, backwater valves, and stack cleanouts.",
+      "Installing a commercial grease interceptor under a kitchen sink or in a floor recess."
+    ],
+    "tips": [
+      "Install properly sized access panels wherever cleanouts, valves, or mechanical devices sit inside walls or ceilings.",
+      "Leave clear working space around grease interceptors and backwater valves for routine cleaning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.4.1": {
+    "summary": "Plumbing systems in Part 3 buildings must be designed and installed to withstand the seismic forces specified in Subsection 4.1.8.",
+    "details": "For larger, taller, or public buildings governed by Part 3 of the Ontario Building Code, plumbing pipes, heavy equipment, and supports cannot just hang from gravity rods—they must be seismically restrained and designed for the earthquake forces calculated under Subsection 4.1.8. For example, a mechanical contractor installing domestic water mains and roof drain piping in a Part 3 school or mid-rise condo in Ottawa or Kingston must add engineered sway bracing and seismic restraints.",
+    "commonScenarios": [
+      "Hanging large-diameter domestic water or storm mains in a Part 3 mid-rise condo or commercial building.",
+      "Anchoring hot water tanks, booster pumps, and expansion tanks in Part 3 mechanical rooms."
+    ],
+    "tips": [
+      "Confirm whether your building falls under Part 3 and requires engineered seismic restraint drawings.",
+      "Coordinate seismic sway bracing for plumbing pipes early with structural and sprinkler trades."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.1A.1": {
+    "summary": "Italicized words in Part 7 use definitions from Division A Article 1.4.1.2 and the Building Code Act, 1992, except 'storey' includes mezzanines with plumbing fixtures.",
+    "details": "To read Part 7 accurately, any italicized term (such as dwelling unit, sanitary drainage system, or potable) takes its legal definition from Article 1.4.1.2 of Division A or the Building Code Act, 1992. Part 7 adds one specific rule for 'storey': it means the space between two successive floor levels—including any mezzanine floor that contains plumbing fixtures—or between a floor level and the roof. For example, a two-storey Ontario commercial unit with a mezzanine washroom counts that mezzanine as a storey when sizing stacks and vents.",
+    "commonScenarios": [
+      "Counting building storeys when a warehouse mezzanine includes a washroom or utility sink.",
+      "Checking exact definitions of italicized terms like 'fixture', 'drain', or 'dwelling unit' during design."
+    ],
+    "tips": [
+      "Include any mezzanine containing plumbing fixtures in your Part 7 storey count.",
+      "Look up italicized plumbing terms in Division A Article 1.4.1.2 before interpreting Code tables."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.1B.1": {
+    "summary": "Required numbers and types of plumbing fixtures must follow Subsection 3.7.4 and Section 9.31 rather than Part 7 itself.",
+    "details": "Part 7 tells you how to pipe, vent, and drain plumbing fixtures, while Subsection 3.7.4 (for Part 3 buildings) and Section 9.31 (for Part 9 houses and small buildings) tell you which fixtures are mandatory. For instance, an Ontario homeowner finishing a basement apartment or a small builder planning a retail unit must check Section 9.31 or Subsection 3.7.4 to confirm required sinks, toilets, bathtubs or showers, and laundry connections before laying out Part 7 piping.",
+    "commonScenarios": [
+      "Determining minimum washroom fixtures for a new Part 3 office or retail build-out.",
+      "Checking required kitchen, bathroom, and laundry fixtures for a Part 9 single-family home or secondary suite."
+    ],
+    "tips": [
+      "Verify fixture counts in Subsection 3.7.4 or Section 9.31 before designing DWV and water sizing.",
+      "Confirm whether your building is governed by Part 3 or Part 9 early in permit planning."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.3A.1": {
+    "summary": "Plumbing must be designed and installed to accommodate the maximum relative structural movement anticipated in the building's construction.",
+    "details": "Buildings settle, shrink, expand, and deflect over time, and plumbing pipes cannot be installed rigidly in ways that allow structural movement to shear joints or crack piping. For example, in a multi-storey wood-frame Ontario apartment building where lumber shrinkage compresses floor framing, vertical risers and branch connections need expansion offsets, flexible couplings, or proper clearances through framing so pipes are not crushed as the structure settles.",
+    "commonScenarios": [
+      "Running vertical water and DWV risers through multi-storey wood-frame buildings subject to lumber shrinkage.",
+      "Crossing building expansion joints or foundation-to-frame transitions with rigid piping."
+    ],
+    "tips": [
+      "Use expansion loops, swing joints, or flexible connectors across structural expansion joints.",
+      "Avoid clamping risers rigidly to framing that is expected to shrink or deflect."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.1.1B.2": {
+    "summary": "Dwelling unit basements need a gravity sanitary floor drain where possible; otherwise they may use storm drainage, dry wells, or ditches for clear water only, and non-dwelling service rooms also need floor drains.",
+    "details": "In a house or apartment unit with a basement, a floor drain connected by gravity to the sanitary drainage system is mandatory whenever the sanitary sewer or septic line is low enough for gravity flow. Where gravity sanitary drainage is not possible (for example, a rural Ontario home whose septic pipe exits through the basement wall above the slab), that floor drain may connect to a storm drainage system, dry well, or drainage ditch—provided it is placed where it only receives clear water waste or storm sewage. Outside dwelling units, floor drains are also required in public laundry rooms, garbage rooms, incinerator rooms, and boiler or heating rooms.",
+    "commonScenarios": [
+      "Installing a basement floor drain in a new Ontario home with a municipal sanitary sewer below slab level.",
+      "Connecting a rural basement floor drain to a dry well or storm system when sanitary gravity flow is impossible.",
+      "Adding floor drains in a condo building's shared laundry, garbage, or boiler room."
+    ],
+    "tips": [
+      "Never drain soapy laundry water or sewage into a storm-connected floor drain.",
+      "Verify invert elevations of the sanitary sewer or septic outlet before pouring the basement slab."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

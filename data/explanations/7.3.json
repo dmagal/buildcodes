@@ -1,0 +1,617 @@
+{
+  "7.3.1.1": {
+    "summary": "Section 7.3 sets the rules for how plumbing joints and connections are made and how piping is arranged, protected, supported, and tested.",
+    "details": "Article 7.3.1.1 defines the scope for Section 7.3 of the Ontario Building Code's plumbing requirements. Every rule in Section 7.3 governs how installers construct pipe joints and transitions (such as soldered, threaded, mechanical, caulked, or welded connections), lay out piping runs, shield pipes from physical damage or corrosion, support lines with approved hangers, and pressure-test systems before covering them up. For example, whether an Ontario homeowner is roughing in a basement bathroom or a builder is plumbing a new custom house, every pipe joint, hanger spacing, sleeve, and rough-in leak test on the project must follow Section 7.3.",
+    "commonScenarios": [
+      "Roughing in domestic water, sanitary drainage, and vent piping for a new house or basement suite.",
+      "Extending or repairing existing residential plumbing lines during a kitchen or bathroom remodel."
+    ],
+    "tips": [
+      "Review Section 7.3 requirements for your specific pipe material before starting rough-in plumbing.",
+      "Keep all newly made pipe joints exposed until drainage and water pressure tests pass inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.1": {
+    "summary": "Caulked lead joints are allowed only on cast-iron drainage or vent pipe (and specified transitions), require oakum plus 25 mm (about 1 in) of lead, and stay uncoated until tested.",
+    "details": "Traditional poured-and-caulked lead joints are restricted under Article 7.3.2.1 to cast-iron pipe in a drainage or venting system, or connections between cast-iron pipe and other ferrous pipe, brass or copper pipe, a caulking ferrule, or a trap standard. Every joint must be firmly packed with oakum and tightly caulked with lead to a depth of at least 25 mm (about 1 in), and hub-and-spigot drainage pipe or fittings must always be installed with the hub facing upstream. No paint, varnish, or coating may be applied over the lead until after the joint has been tested. For example, an Ontario plumber restoring heritage cast-iron stacks in an older Toronto home must orient hubs upstream, caulk at least 25 mm (about 1 in) of lead over oakum, and leave the raw lead bare until inspection passes.",
+    "commonScenarios": [
+      "Repairing or tying into an existing cast-iron bell-and-spigot drainage stack in an older Ontario house.",
+      "Joining a cast-iron drain hub to a brass caulking ferrule or trap standard during restoration work."
+    ],
+    "tips": [
+      "Always install hub-and-spigot drainage pipe and fittings with the hub at the upstream end.",
+      "Leave caulked lead joints completely unpainted and uncoated until after testing and inspection."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.2": {
+    "summary": "Wiped solder joints may only be used on lead pipe or sheet lead (including transitions to copper or ferrules) and must meet minimum width and thickness rules.",
+    "details": "Wiped joints—made by pouring molten solder over prepared lead and shaping it with a wiping cloth—are limited under Article 7.3.2.2 to sheet lead or lead pipe, or joints between lead pipe and copper pipe or a ferrule. Every wiped joint on straight pipe must be made of solder, show an exposed surface at least 19 mm (3/4 in) wide on each side of the joint, and measure at least 10 mm (about 3/8 in) thick at its thickest part. Any wiped flanged joint must also be reinforced with a lead flange at least 19 mm (3/4 in) wide. For example, an Ontario plumber transitioning from an existing lead closet bend to a new copper drain or brass ferrule in a century home must ensure the wiped solder extends at least 19 mm (3/4 in) on both sides and is at least 10 mm (about 3/8 in) thick.",
+    "commonScenarios": [
+      "Connecting copper drainage piping or a brass ferrule to an existing lead pipe in a century home.",
+      "Forming or repairing a wiped flange on sheet lead flashing or a lead plumbing stub."
+    ],
+    "tips": [
+      "Verify at least 19 mm (3/4 in) of wiped solder on each side and at least 10 mm (about 3/8 in) thickness at the thickest part.",
+      "Do not use wiped joints on piping combinations outside lead, copper, or ferrules."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.3": {
+    "summary": "Threaded pipe ends must be reamed smooth to full bore with all shavings removed, and pipe-joint cement or paint must never be applied to internal threads.",
+    "details": "Cutting and threading metal pipe leaves an inward burr that restricts flow and catches debris, while metal shavings left inside can damage valves or clog fixture aerators. Article 7.3.2.3 requires reaming or filing cut pipe ends out to the full bore size and removing all chips and cuttings before assembly. Sentence (2) also prohibits applying pipe-joint cement or paint to internal (female) threads, because screwing the male pipe in forces excess compound directly into the water or drain stream. For example, an Ontario plumber threading galvanized steel or brass nipples in a basement mechanical room must ream each cut end, clean out all cuttings, and apply thread sealant strictly to the external male threads.",
+    "commonScenarios": [
+      "Cutting and threading steel or brass pipe for a boiler room, water header, or commercial drain.",
+      "Assembling threaded brass or iron adapters onto water heaters, pumps, or pressure tanks."
+    ],
+    "tips": [
+      "Ream every field-cut threaded pipe end to full inside diameter and clear out all metal shavings.",
+      "Apply pipe-joint cement only to external male threads, keeping internal fitting threads clean."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.4": {
+    "summary": "All soldered capillary joints on copper and copper-alloy tube and fittings must be made in accordance with ASTM B828.",
+    "details": "Leak-free soldered copper plumbing relies on proper preparation rather than just melting solder. Article 7.3.2.4 requires every soldered joint to follow ASTM B828 (\"Standard Specification for Making Capillary Joints by Soldering of Copper and Copper Alloy Tube and Fittings\"), which sets step-by-step requirements for square cutting, reaming and deburring, cleaning both tube exterior and fitting socket to bright metal, applying flux, uniform heating, feeding solder into the capillary space, and wiping away leftover flux. For example, an Ontario homeowner or plumber sweating copper water lines during a bathroom remodel must deburr cut pipe ends, sand both mating surfaces clean before fluxing, and wipe off exterior flux afterward so corrosive residue does not cause green staining or pinhole leaks.",
+    "commonScenarios": [
+      "Sweating Type L or Type M copper water distribution lines during a bathroom or kitchen renovation.",
+      "Soldering copper manifold headers, shut-off valves, and piping around a residential water heater."
+    ],
+    "tips": [
+      "Cut copper square, ream interior burrs, and clean both tube and fitting socket bright before fluxing.",
+      "Wipe away excess external flux once cool to prevent long-term copper corrosion."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.5": {
+    "summary": "Flared joints must be expanded using a proper flaring tool and are strictly prohibited on hard (drawn) copper tube.",
+    "details": "Flared joints seal mechanically by expanding the end of soft tubing into a smooth cone that clamps tightly against a flare fitting without solder or open flame. Article 7.3.2.5 requires shaping the flare with a proper flaring tool so the wall thickness stretches evenly without splitting or scoring. Sentence (2) bans flared joints on hard (drawn) copper tube because rigid drawn copper lacks ductility and can crack when expanded or fail later under pressure. For example, an Ontario plumber connecting an underground Type K soft copper water service line to a basement main shut-off valve may use a flaring tool and brass flare fitting, whereas rigid hard-drawn copper piping inside the house must use soldered or approved mechanical joints instead.",
+    "commonScenarios": [
+      "Connecting soft annealed Type K copper water service tubing to a basement main shut-off valve.",
+      "Making solder-free flare connections on soft copper tubing in confined spaces."
+    ],
+    "tips": [
+      "Use a properly sized flaring tool and inspect every cone for splits or uneven edges before tightening.",
+      "Never flare rigid hard-drawn copper pipe; use flared joints only on soft annealed tubing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.6": {
+    "summary": "Mechanical pipe joints must use compounded elastomeric couplings or rings compressed by stainless steel or cast-iron clamps, compression connections, or groove-and-shoulder couplings.",
+    "details": "Mechanical joints join pipes without heat, solvent cement, or poured lead by holding a flexible rubber-like (compounded elastomeric) seal tightly under compression. Under Article 7.3.2.6, the elastomeric coupling or ring must be secured either by stainless steel or cast-iron clamps (such as shielded no-hub couplings) or inside a compression connection or groove-and-shoulder mechanical coupling. For example, an Ontario builder assembling quiet hubless cast-iron sanitary stacks in a multi-unit home—or tying a new PVC branch into an existing cast-iron basement stack—must use a compliant elastomeric coupling with proper stainless steel or cast-iron clamps rather than an unapproved sleeve.",
+    "commonScenarios": [
+      "Assembling hubless cast-iron drainage stacks in a custom home or multi-unit building.",
+      "Connecting dissimilar drain pipes (such as cast iron to ABS or PVC) during a basement renovation.",
+      "Installing grooved-pipe mechanical couplings on commercial water or fire-protection piping."
+    ],
+    "tips": [
+      "Tighten stainless steel or cast-iron coupling clamps evenly to the manufacturer's torque specification.",
+      "Verify that the elastomeric coupling matches the pipe materials and outer diameters being joined."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.7": {
+    "summary": "Cold-caulked joints are allowed only on bell-and-spigot pipe in water, drainage, or vent systems, and drainage joints require oakum plus at least 25 mm (about 1 in) of compound.",
+    "details": "Cold-caulked joints provide a flameless alternative to molten lead on traditional bell-and-spigot piping. Article 7.3.2.7 restricts cold-caulked joints to bell-and-spigot pipe in water, drainage, or venting systems and requires applying the caulking compound strictly according to the manufacturer's directions. In any drainage system, the joint must be firmly packed with oakum and tightly caulked with cold caulking compound to a minimum depth of 25 mm (about 1 in). For example, an Ontario contractor repairing a bell-and-spigot cast-iron drain in a tight wooden floor joist bay where pouring hot lead is a fire hazard can pack oakum and tamp at least 25 mm (about 1 in) of approved cold caulking compound into the hub, respecting cure times before testing.",
+    "commonScenarios": [
+      "Repairing a bell-and-spigot cast-iron drain line in a tight ceiling or crawlspace where hot lead is unsafe.",
+      "Sealing a bell-and-spigot vent or water pipe joint using an approved cold-applied caulking compound."
+    ],
+    "tips": [
+      "Pack oakum firmly first and confirm at least 25 mm (about 1 in) of cold caulking compound on drainage joints.",
+      "Follow the compound manufacturer's tamping instructions and cure time before water testing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.2.8": {
+    "summary": "Stainless steel welded joints must conform to ASME B31.9, and butt-weld fittings must be at least as thick as the wall of the connected pipe.",
+    "details": "Stainless steel piping is commonly used in commercial kitchens, mechanical rooms, and specialty water or drainage systems requiring high corrosion resistance. Article 7.3.2.8 requires all welded stainless steel joints to conform to ASME B31.9 (\"Building Services Piping\"), which governs welding procedures, welder qualifications, and weld quality. In addition, butt-weld pipe fittings must have a wall thickness at least equal to the wall thickness of the pipe being welded so fittings do not become weak points under operating pressure. For example, an Ontario contractor welding stainless steel domestic hot-water headers or process drains in a commercial building must follow ASME B31.9 weld procedures and match or exceed the pipe schedule on every butt-weld elbow and tee.",
+    "commonScenarios": [
+      "Welding stainless steel water or process lines in an Ontario commercial kitchen, brewery, or mechanical room.",
+      "Fabricating welded stainless steel domestic hot-water headers in a multi-unit residential building."
+    ],
+    "tips": [
+      "Check that every butt-weld stainless steel fitting matches or exceeds the pipe's wall thickness.",
+      "Keep ASME B31.9 weld procedures and welder qualification records on-site for the inspector."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.1": {
+    "summary": "Sanitary drain and vent pipes may only be drilled and tapped for specific permitted connections where designed for it, NPS 1 (25 mm / 1 in) or larger copper may be swaged, and internal-shoulder bushings are banned.",
+    "details": "Drilling into a drain or vent pipe can weaken the wall, leak sewer gas, or catch solids if done improperly. Article 7.3.3.1 forbids drilled and tapped joints in sanitary drainage or vent piping unless suitable provision is made—permitted only to connect a trap seal primer line, connect a chemical/odour-control dispenser or trap-seal water line downstream of a vacuum breaker or flush valve, drill a clean, properly oriented hole for an approved saddle hub under Article 7.2.10.5, or tap metal or rigid plastic pipe thick enough or bossed for threads. Sentence (2) also allows mechanically swaging copper water distribution pipe of NPS 1 (nominal 25 mm or 1 in) or larger to join equal-size copper pipe, while Sentence (4) bans any bushing that leaves a square edge or shoulder inside the pipe. For example, an Ontario plumber adding a floor-drain trap seal primer in a basement must tap a factory-bossed fitting rather than drilling thin pipe wall or installing a reducer bushing with an interior ledge.",
+    "commonScenarios": [
+      "Tapping a bossed drainage fitting to connect a trap seal primer line for a basement floor drain.",
+      "Drilling a clean hole for a permitted saddle hub branch connection on an existing drain line.",
+      "Mechanically swaging NPS 1 (25 mm / 1 in) or larger copper water mains to join equal-size pipe."
+    ],
+    "tips": [
+      "Tap only into factory-bossed fittings or pipe walls thick enough to hold full threads securely.",
+      "Never use adapter bushings that leave an interior square edge or shoulder where solids can snag."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.2": {
+    "summary": "Tees may be extracted from Types K and L copper water distribution tube only with a specialized tool, an insertion-stopped smaller branch, and brazing at 540°C (1,004°F) or higher.",
+    "details": "Instead of cutting a main copper water line to insert a conventional tee fitting, plumbers can extract a branch collar directly from the pipe wall under strict conditions. Article 7.3.3.2 allows extracted tees only on thicker-walled Types K and L copper water distribution tube—never thinner Type M—and requires all four safeguards: (1) a tool specifically designed for tee extraction must form the collar; (2) the branch pipe must be at least one nominal pipe size (NPS) smaller than the main run (such as an NPS 1/2 [15 mm or 1/2 in] branch on an NPS 3/4 [20 mm or 3/4 in] run); (3) the branch end must incorporate a stop so it cannot protrude into the run and block flow; and (4) the joint must be brazed with filler metal melting at 540°C (1,004°F) or higher. For example, an Ontario plumber pulling NPS 1/2 (15 mm or 1/2 in) Type L branches from an NPS 3/4 (20 mm or 3/4 in) Type L copper header must use an extraction tool, form a depth stop on each branch, and braze at 540°C (1,004°F) or hotter rather than soft-soldering.",
+    "commonScenarios": [
+      "Pulling multiple smaller branch lines off a larger Type L copper domestic water header in a custom home.",
+      "Adding a branch outlet to an existing Type K or Type L copper water main without cutting the run."
+    ],
+    "tips": [
+      "Never extract tees from Type M copper tube; only Types K and L have sufficient wall thickness.",
+      "Braze extracted tee joints with filler metal melting at 540°C (1,004°F) or above—soft solder is prohibited."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.3": {
+    "summary": "Cast-iron soil pipes, galvanized steel pipes, and their fittings cannot be welded anywhere in a plumbing system.",
+    "details": "Under this rule, plumbers and contractors are strictly prohibited from welding cast-iron soil pipe and fittings or galvanized steel pipe and fittings. Welding cast iron risks cracking and brittle joints, while welding galvanized steel burns off the protective zinc coating, creates toxic fumes, and leaves corrosion-prone seams. In an Ontario home renovation or commercial build, an installer replacing a damaged section of cast-iron drain stack or galvanized water line must use approved mechanical couplings, threaded joints, or hub-and-spigot connections rather than welding a joint or patch.",
+    "commonScenarios": [
+      "Repairing a cracked cast-iron main drain stack in an older Toronto basement using mechanical couplings instead of welding.",
+      "Modifying existing galvanized steel water distribution piping during a home remodel without welding new tees or fittings."
+    ],
+    "tips": [
+      "Always use listed mechanical couplings or threaded fittings when connecting or repairing cast-iron or galvanized steel piping.",
+      "Keep welding equipment away from galvanized plumbing lines; transition to approved modern piping with proper adapters instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.4": {
+    "summary": "Gasketed unions, running threads, packing nuts, and slip joints are banned in venting systems and most drainage piping, except slip joints connecting accessible fixture traps.",
+    "details": "This article restricts mechanical joints that rely on sliding parts or exposed gaskets where sewer gases could leak if disturbed. Running thread and packing nut connections and unions with a gasket seal cannot be used in any venting system or downstream of a trap weir in a drainage system, except as permitted under Sentence 7.4.6.3.(6). Slip joints are also prohibited in venting systems and anywhere in drainage systems except to connect a fixture trap to a fixture drain in an accessible location. For example, an Ontario homeowner installing a bathroom vanity may use an accessible slip-joint P-trap inside the cabinet, but cannot conceal a slip joint inside a drywalled wall cavity or use a gasketed union on a vent stack.",
+    "commonScenarios": [
+      "Installing a removable slip-joint P-trap under a kitchen or bathroom sink inside an accessible cabinet.",
+      "Running concealed drain or vent piping inside framed walls where slip joints and gasketed unions are prohibited."
+    ],
+    "tips": [
+      "Only install slip joints on trap-to-fixture-drain connections where a cabinet door or access panel keeps them reachable.",
+      "Use solvent-welded, soldered, or approved shielded couplings instead of gasketed unions on drain and vent lines downstream of traps."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.5": {
+    "summary": "Connecting two pipes of different nominal sizes requires a proper increaser or reducer fitting installed so the piping can drain completely.",
+    "details": "Whenever a plumbing line changes diameter—connecting two pipes of different nominal pipe sizes—you must use an increaser or reducer fitting oriented so that water does not pocket or become trapped inside the pipe. Proper orientation prevents standing water from stagnating, freezing in unheated areas, or obstructing drainage flow. For example, an Ontario builder tying a smaller branch drain into a larger horizontal building drain or stepping down a cottage supply line must install the reducer or increaser so the bottom drainage path slopes continuously and lets the system drain completely.",
+    "commonScenarios": [
+      "Transitioning from a smaller fixture drain to a larger branch drain under a basement floor or in a ceiling joist space.",
+      "Reducing water supply piping diameters while maintaining complete drain-down capability for winterizing an Ontario cottage."
+    ],
+    "tips": [
+      "Orient horizontal drain reducers so the bottom invert stays continuous or sloped to avoid creating a water-trapping belly.",
+      "Check that seasonal water lines slope toward a low-point drain across every reducer fitting."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.6": {
+    "summary": "Any adapter, connector, or mechanical joint joining two different piping materials must be specifically designed for that transition.",
+    "details": "Joining dissimilar pipe materials—such as copper to PEX, cast iron to ABS, or galvanized steel to copper—requires purpose-made adapters, connectors, or mechanical joints engineered to handle differences in wall thickness, outside diameter, thermal movement, and corrosion risk. Improvised joints or mismatched couplings can leak, pull apart, or corrode prematurely. For instance, an Ontario homeowner tying a new ABS bathroom rough-in into an existing cast-iron stack must use a properly sized transition coupling designed specifically for cast-iron-to-plastic connections rather than forcing a standard plastic fitting over the pipe.",
+    "commonScenarios": [
+      "Connecting new ABS or PVC drain piping into an older home's cast-iron or copper drainage stack.",
+      "Transitioning from existing copper water supply lines to new PEX tubing during a kitchen or bathroom renovation."
+    ],
+    "tips": [
+      "Verify the manufacturer's listing on transition couplings to confirm both pipe materials and exact outside diameters are approved.",
+      "Use dielectric unions or brass transition fittings between copper and galvanized steel to prevent accelerated corrosion."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.7": {
+    "summary": "Roof drains must be securely connected to the vertical leader pipe while making provision for thermal expansion.",
+    "details": "On flat or low-slope roofs, roof drains collect rainwater and route it into interior vertical storm leaders. Because roof assemblies and exterior-exposed drains experience wide Ontario temperature swings from summer heat to sub-zero winter cold, the connection between the roof drain and the leader must be mechanically secure while allowing for expansion and contraction so movement does not crack the drain body or pull joints apart. On a flat-roofed Ontario custom home or commercial building, a plumber typically connects the roof drain outlet to the leader using an approved expansion joint or flexible mechanical coupling below the roof deck.",
+    "commonScenarios": [
+      "Installing interior roof drains and storm leaders on a flat-roofed custom home or urban townhouse.",
+      "Replacing a leaking roof drain assembly on an existing commercial or multi-unit residential building."
+    ],
+    "tips": [
+      "Include an approved expansion joint or flexible coupling below the roof drain sump where thermal movement is expected.",
+      "Anchor the leader pipe securely below the expansion assembly so movement occurs at the intended joint without stressing the roof membrane."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.8": {
+    "summary": "Floor- and wall-outlet toilets and urinals must mount securely on a firm base using approved flanges and watertight, gas-tight resilient seals.",
+    "details": "Pedestal urinals, floor-mounted water closets, and S-trap standards must connect to a fixture drain with a floor flange or other approved connection, though a cast-iron trap standard may be caulked to cast-iron pipe. Floor flanges must be brass unless cast-iron or plastic pipe is used, in which case a flange of the same material is allowed. Flanges and fixtures must sit on a firm base, be fastened to the floor or wall carrier, and use a resilient, watertight, gas-tight seal. If a lead water-closet stub is used, it must extend at least 75 mm (about 3 in) below the floor flange. For example, an Ontario homeowner tiling a bathroom floor must screw the ABS closet flange directly through the tile into the structural subfloor so the toilet sits solidly without breaking its wax seal.",
+    "commonScenarios": [
+      "Setting a new toilet over an ABS or PVC closet flange after installing ceramic tile in a bathroom renovation.",
+      "Mounting a commercial wall-hung toilet onto a concealed in-wall carrier frame."
+    ],
+    "tips": [
+      "Screw floor flanges securely into the structural subfloor—not just into tile or mortar—so the toilet cannot rock and break the seal.",
+      "When replacing an older toilet on a lead closet bend, verify the lead stub extends at least 75 mm (3 in) below the flange."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.9": {
+    "summary": "Every piping system must be designed and installed to accommodate thermal expansion, contraction, and building shrinkage where necessary.",
+    "details": "Plumbing pipes expand and contract with water temperature changes and seasonal shifts, and wood-framed buildings also settle and shrink slightly after construction. Where movement could stress joints, buckle straight runs, or crack fittings, the piping design and installation must include means to absorb that movement—such as expansion loops, offsets, expansion joints, or proper clearances. In a multi-storey Ontario wood-frame apartment or large custom home, long straight runs of CPVC, PEX, or copper hot-water piping and tall vertical DWV stacks need expansion offsets and non-binding hangers so pipe growth and lumber shrinkage do not shear fittings.",
+    "commonScenarios": [
+      "Running long straight horizontal hot-water distribution lines through basement floor joists.",
+      "Installing vertical drainage stacks in multi-storey wood-frame residential buildings subject to lumber shrinkage."
+    ],
+    "tips": [
+      "Leave clearance around piping passing through framing and avoid pinning rigid plastic pipes tightly at both ends of long runs.",
+      "Follow pipe manufacturers' expansion loop or offset guidelines for hot-water lines like CPVC, PP-R, and copper."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.10": {
+    "summary": "Rigid Types M and DWV copper tubing cannot be bent, and soft-temper copper tubing may only be bent with properly sized tube-bending tools.",
+    "details": "Thin-walled Types M and DWV copper tubing are drawn to a rigid temper intended strictly for straight runs joined by fittings; attempting to bend them can kink, flatten, or split the pipe wall. Where bends are made in soft-temper or bending-temper copper tubing—such as annealed Type L or K—installers must use bending tools manufactured and sized for that exact tube diameter rather than bending pipe by hand. For example, an Ontario plumber sweeping soft copper water service tubing from a basement floor sleeve up to a water meter must use a matched tube bender to keep the waterway round and unrestricted.",
+    "commonScenarios": [
+      "Installing straight Type M copper water lines in a home where changes in direction must use elbow fittings.",
+      "Forming smooth sweeps in soft-temper Type K or L copper water service tubing entering a basement mechanical room."
+    ],
+    "tips": [
+      "Always use elbow fittings for turns in Type M or DWV copper—never try to force or bend rigid copper pipe.",
+      "Keep the exact size spring or lever bender on hand for soft copper to avoid kinking the tube and restricting flow."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.11": {
+    "summary": "Indirect drain connections must terminate at least 25 mm (1 in) above the flood level rim of a directly connected fixture to form an air break.",
+    "details": "Indirect connections prevent sewage backups from contaminating appliances or food equipment by keeping a physical air gap between the drain outlet and the building drainage system. An indirectly connected fixture drain must terminate above the flood level rim of a directly connected, properly trapped fixture—such as a floor sink, laundry tub, or hub drain—leaving an air break of not less than 25 mm (about 1 in). For example, an Ontario cafe installing a commercial ice machine or a homeowner routing a furnace humidifier drain over a basement laundry sink must secure the discharge pipe so its end stays at least 25 mm (1 in) above the sink's top spill rim.",
+    "commonScenarios": [
+      "Terminating a commercial kitchen prep sink or ice machine drain above a floor sink in an Ontario restaurant.",
+      "Discharging residential condensate or water-treatment lines into a laundry tub or trapped floor drain funnel."
+    ],
+    "tips": [
+      "Secure the discharge line with a rigid bracket or air-gap fitting so a flexible hose cannot slip below the 25 mm (1 in) air break.",
+      "Measure the 25 mm (1 in) clearance from the top flood level rim of the receiving fixture or drain hub, not from the grate below."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.3.12": {
+    "summary": "Underground copper tube joints must be flared, brazed with AWS-BCuP alloy, or made with compression fittings—except compression fittings are banned under a building.",
+    "details": "Underground copper tubing faces soil settlement, moisture, and difficult repair access, so standard soft-soldered joints are not permitted below grade. Outside a building footprint, joints in underground copper tubes must be made with flared fittings, compression fittings, or brazing using an alloy in the American Welding Society's AWS-BCuP range. However, compression fittings are strictly prohibited underground beneath a building, leaving only flared joints or AWS-BCuP brazed joints under a slab. For example, an Ontario contractor splicing a Type K copper water service in a front lawn trench may use a brass compression coupling, whereas any buried joint under a concrete basement floor must be flared or brazed.",
+    "commonScenarios": [
+      "Splicing a buried copper main water service line in an exterior trench between the municipal curb stop and foundation.",
+      "Running underground copper water lines beneath a poured concrete basement floor slab or garage slab."
+    ],
+    "tips": [
+      "Pull continuous soft copper tubing under a concrete slab whenever possible to eliminate buried joints altogether.",
+      "Never bury a standard soldered or compression copper fitting beneath a basement slab; use flared or AWS-BCuP brazed joints instead."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.1": {
+    "summary": "Pipe supports must hold piping aligned and carry its full weight plus contents, while wall fixtures and toilets must be securely mounted without straining pipes.",
+    "details": "Every plumbing pipe must have supports strong enough to maintain proper alignment—preserving required drainage grades—and carry the combined weight of the pipe and the water or waste inside it. Wall-mounted sinks, urinals, and toilets must be supported independently by wall framing or structural carriers so no weight or strain is transferred to the piping. In addition, every floor- or wall-mounted toilet bowl must be securely bolted to a flange and remain completely stable. In an Ontario bathroom remodel, adding solid wood blocking between studs for a wall-hung vanity and fastening the toilet firmly to its flange prevents sagging pipes and broken seals.",
+    "commonScenarios": [
+      "Installing solid framing blocking behind drywall before hanging a wall-mounted bathroom sink or urinal.",
+      "Supporting a water-filled horizontal cast-iron or ABS main drain line under basement floor joists."
+    ],
+    "tips": [
+      "Add solid wood or structural blocking inside walls before closing drywall wherever wall-mounted fixtures will be installed.",
+      "Check horizontal drain lines for rigid support and proper slope before backfilling trenches or closing ceilings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.2": {
+    "summary": "Piping, plumbing fixtures, tanks, and devices must each be supported independently of one another.",
+    "details": "Every pipe, fixture, tank, or plumbing device must have its own dedicated support rather than hanging from or leaning on another component. Strapping water supply lines to drainage pipes, or letting a heavy expansion tank, filtration housing, or pressure-reducing valve hang unsupported from copper or PEX tubing, puts unintended stress on joints and leads to leaks or failure. For example, an Ontario homeowner installing a thermal expansion tank above a water heater or adding a whole-home water filter in a basement utility room must anchor the tank and piping independently to framing or masonry.",
+    "commonScenarios": [
+      "Mounting a thermal expansion tank above a domestic water heater in a basement mechanical room.",
+      "Routing new PEX water supply lines below existing ABS drain piping in an unfinished basement ceiling."
+    ],
+    "tips": [
+      "Never hang or strap new water supply pipes onto existing drainage pipes, gas lines, or electrical conduit.",
+      "Always install a dedicated wall bracket or ceiling strap for expansion tanks, filter housings, and heavy valves."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.3": {
+    "summary": "Hangers made of dissimilar metals must be electrically insulated from copper, brass, or stainless steel piping to prevent galvanic corrosion.",
+    "details": "When copper tube, copper or brass pipe, or stainless steel pipe or tube touches a hanger or strap made from a different metal—such as plain galvanized steel or bare iron—moisture can trigger galvanic corrosion that pits and weakens the pipe wall. To prevent this, any hanger or support for copper or brass piping that is not itself made of copper or brass must be suitably separated and electrically insulated from the pipe, and the same separation and electrical insulation rule applies when non-stainless supports hold stainless steel piping. An Ontario builder hanging Type L copper lines beneath steel basement beams must use copper-plated insulated clamps or plastic J-hooks rather than bare galvanized strapping.",
+    "commonScenarios": [
+      "Hanging copper hot- and cold-water lines beneath steel I-beams or metal joists in an Ontario basement.",
+      "Supporting stainless steel water or process piping with standard steel clevis hangers in a commercial building."
+    ],
+    "tips": [
+      "Use copper-plated, plastic-coated, or plastic J-hook hangers on copper piping—never wrap bare galvanized steel strapping directly around copper.",
+      "Keep heavy vinyl pipe-wrap tape or elastomeric isolator pads on hand wherever dissimilar metal contact could occur."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.4": {
+    "summary": "Vertical pipes must be supported at their base and at every second floor level by rests, with supports spaced no more than 7.5 m (about 24.6 ft) apart.",
+    "details": "Vertical drain stacks, vents, and water risers accumulate substantial weight and must be supported at their base and at the floor level of alternate storeys using rests capable of bearing the weight of the pipe between each rest and the one above it. Regardless of storey height, the vertical spacing between supports cannot exceed 7.5 m (about 24.6 ft). In a two-storey Ontario home with a basement, an ABS or cast-iron soil stack is supported at the bottom turn and restrained with riser clamps at floor penetrations so tall ceiling heights never exceed the 7.5 m (24.6 ft) maximum.",
+    "commonScenarios": [
+      "Installing a vertical ABS or cast-iron soil stack running from a basement up through two storeys to the attic roof vent.",
+      "Securing vertical water risers in a multi-storey commercial or apartment shaft with tall floor-to-floor heights."
+    ],
+    "tips": [
+      "Install a proper riser clamp at the base and at every second floor level—or closer if tall ceilings approach 7.5 m (about 24.6 ft).",
+      "Verify riser rests bear directly on structural framing or concrete slabs rated to hold the water-filled pipe weight."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.5": {
+    "summary": "Indoor horizontal piping must be braced against sway and thrust and supported at Table 7.3.4.5 intervals—ranging from 0.8 m (about 2.6 ft) for PEX to 3.75 m (about 12.3 ft) for large steel pipe.",
+    "details": "Indoor horizontal piping must be braced against swaying, buckling, and thrust, and supported per Table 7.3.4.5: 0.8 m (about 2.6 ft) for PEX and PE-RT; 1.0 m (about 3.3 ft) for CPVC, PE/AL/PE, PEX/AL/PEX, PP-R (plus branch ends and direction/elevation changes), and cast-iron sections 300 mm (12 in) or less between mechanical joints; 1.2 m (about 4 ft) for ABS or PVC (plus branch/fixture drain ends, direction/elevation changes, and close to traps on trap arms or fixture drains over 1 m / 3.3 ft); 2.5 m (about 8.2 ft) for soft copper, hard copper NPS 1 or less, steel under NPS 6, and stainless under NPS 1; 3.0 m (about 9.8 ft) for cast iron (at or adjacent to each hub/joint), hard copper over NPS 1, and stainless NPS 1 or greater; 3.75 m (about 12.3 ft) for steel NPS 6 or greater; and continuous support for lead pipe. Plastic piping must be aligned without strain, never bent after joining, and never pinched or abraded by hangers. Metal hanger rods must be at least 6 mm (1/4 in) for up to NPS 2, 8 mm (5/16 in) up to NPS 4, and 13 mm (1/2 in) over NPS 4, anchored to concrete or masonry with metal or expansion plugs. In an Ontario basement, PEX lines need clips every 0.8 m (about 32 in) and ABS drains every 1.2 m (about 4 ft).",
+    "commonScenarios": [
+      "Clipping horizontal PEX water lines at 0.8 m (about 2.6 ft) intervals along basement floor joists during a home rough-in.",
+      "Hanging 3-inch ABS horizontal building drains at 1.2 m (about 4 ft) spacing and at every elbow or branch takeoff.",
+      "Fastening steel threaded hanger rods into poured concrete foundation walls using metal expansion anchors."
+    ],
+    "tips": [
+      "Place a hanger at every ABS/PVC direction change, elevation drop, branch end, and close to traps on drain arms over 1 m (3.3 ft).",
+      "Do not pinch or overtighten clamps on plastic piping; use smooth plastic J-hooks or padded hangers that allow thermal movement."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.6": {
+    "summary": "Underground horizontal pipes must rest on a firm, continuous base along their full length—or hang from a structural slab or foundation strong enough to carry pipe, contents, and fill.",
+    "details": "Buried horizontal pipes cannot be propped up on isolated bricks or loose soil clumps, which create sagging bellies, reverse slopes, and broken joints as earth settles. Instead, underground horizontal piping must sit on a firm, continuous base underneath the entire pipe. Where unstable ground or structural design prevents trench bedding, piping may be suspended using hangers fixed to a foundation or structural slab, provided those hangers keep the pipe aligned and can carry the combined weight of the pipe, its contents, and the fill over the pipe. For example, an Ontario plumber roughing in under-slab ABS drains for a basement bathroom must bed the pipe continuously in compacted granular fill or undisturbed soil before pouring concrete.",
+    "commonScenarios": [
+      "Bedding under-slab ABS sanitary and storm drains in compacted stone or undisturbed trench bottom before pouring a basement floor.",
+      "Suspending under-slab building drains from a structural concrete slab in poor or fill soils using heavy-duty hangers."
+    ],
+    "tips": [
+      "Never prop buried drain lines on bricks or wood scraps before backfilling; continuously tamp sand or pea gravel under the entire pipe.",
+      "If hanging underground piping from a structural slab, verify anchors and rods are sized for the weight of wet backfill above the pipe."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.7": {
+    "summary": "Any plumbing vent pipe extending above a roof that could shift out of alignment must be properly supported or braced.",
+    "details": "Vent pipes extending through an Ontario roof are exposed to heavy winter snow loads, sliding ice, and high winds. Whenever a vent pipe terminating above a roof surface may be subject to misalignment, it must be supported or braced so it remains upright and does not tear the roof flashing seal. While a short residential vent stub tightly secured at the roof deck may stay rigid on its own, taller vent extensions—such as vents raised to meet clearance rules from windows or air intakes under Article 7.5.6.5—require rigid braces, roof-mounted supports, or guy wires.",
+    "commonScenarios": [
+      "Extending a 3-inch plumbing vent pipe higher above a flat commercial roof or residential roof near an openable window.",
+      "Protecting tall roof vents on sloped roofs from heavy sliding snowpack during Ontario spring thaws."
+    ],
+    "tips": [
+      "Add rigid bracing or roof-deck pipe supports whenever a vent rises high above its roof flashing or sits in a snow-slide path.",
+      "Check Article 7.5.6.5 to confirm required roof vent terminal heights and clearances from windows and mechanical air intakes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.8": {
+    "summary": "Compression fittings on plain-end pipe or tubing cannot be used unless the piping and fittings are securely anchored to prevent separation under surge pressures.",
+    "details": "Compression fittings connecting to plain-end pipe or tubing rely on mechanical grip rather than threads, brazing, or solvent welding, meaning water hammer and normal system surge pressures can push pipes out of the fitting if left unrestrained. Under this rule, plain-end compression fittings are prohibited unless the pipe or tube and fittings are sufficiently stayed, clamped, anchored, or buttressed to prevent separation during normal service, accounting for surge pressures. For example, an Ontario plumber installing a mechanical compression coupling on a basement copper or PEX water line must clamp both sides of the pipe solidly to framing or concrete so pressure surges cannot blow the joint apart.",
+    "commonScenarios": [
+      "Installing brass compression couplings or shutoff valves onto plain-end copper or PEX water lines during a repair.",
+      "Using mechanical compression couplings on larger plain-end domestic water piping inside a mechanical room."
+    ],
+    "tips": [
+      "Always anchor plain-end piping on both sides of any compression fitting with rigid clamps attached to solid framing or masonry.",
+      "Ensure pipe ends are cut square, deburred, and seated to full insertion depth before tightening and pressurizing."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.4.9": {
+    "summary": "Large water service pipes (NPS 4 or larger) must be secured with thrust restraints at every bend, tee, plug, cap, or direction change so water pressure cannot blow joints apart.",
+    "details": "Water pressure pushing against changes in pipe direction or dead ends can separate underground joints on pipes NPS 4 (4-inch nominal size, about 100 mm) and larger, so builders must install pipe clamps and tie-rods, thrust blocks, locked mechanical or push-on joints, mechanical joints with set screw retainer glands, or another suitable restraint. Underground backing must sit between undisturbed earth and the fitting with enough bearing area to resist the force, while keeping joints accessible for inspection and repair. Concrete thrust blocks must reach at least 10 MPa (about 1,450 psi) compressive strength after 28 days, and thrust blocks cannot be used on vertical pipes. For example, a builder installing an NPS 4 (4-inch) water main to an Ontario commercial or multi-unit building pours a 10 MPa (1,450 psi) concrete thrust block behind a horizontal 90-degree elbow against undisturbed trench wall while leaving the joint exposed.",
+    "commonScenarios": [
+      "Installing an NPS 4 (4-inch) underground water service with horizontal bends, tees, or capped future connections for a multi-unit building.",
+      "Pouring concrete thrust blocks behind buried fittings without covering the mechanical joint bolts."
+    ],
+    "tips": [
+      "Keep thrust block concrete clear of the joint itself so inspectors can check bolts and gaskets before backfilling.",
+      "Use mechanical restraints or tie-rods on vertical risers rather than concrete thrust blocks, which are prohibited for vertical piping."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.1": {
+    "summary": "Underground plumbing pipes must be covered with at least 300 mm (about 12 in.) of carefully placed, tamped backfill free of stones, boulders, cinders, and frozen earth.",
+    "details": "Sharp rocks, heavy boulders, corrosive cinders, or frozen chunks of soil can puncture, dent, or shift buried pipes when a trench is backfilled or when the ground later thaws and settles. To prevent damage, the first 300 mm (about 12 in.) of backfill directly above the top of any underground piping must be free of stones, boulders, cinders, and frozen earth, and it must be placed carefully and tamped down around and over the pipe. For example, an Ontario homeowner trenching a new buried water line or building sewer should screen out native rocky soil or order clean sand or stone-free bedding to cover and tamp the first 300 mm (about 12 in.) above the pipe before pushing excavated stony earth back into the trench.",
+    "commonScenarios": [
+      "Backfilling an exterior trench for a new water service pipe or building sewer in rocky Ontario soil.",
+      "Replacing a buried drain pipe under a basement slab or driveway during winter construction."
+    ],
+    "tips": [
+      "Keep excavated rocks and frozen clumps aside and place at least 300 mm (12 in.) of clean, stone-free fill over the pipe first.",
+      "Tamp the initial backfill gently in layers so you support the pipe without knocking joints out of alignment or slope."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.2": {
+    "summary": "Piping running through or beneath a wall must be installed so that the weight of the wall never rests on the pipe.",
+    "details": "Building walls and foundations settle slightly over time and carry heavy structural loads that can crush, shear, or crack plumbing pipes if the wall bears directly on them. Whenever water, drain, or vent piping passes through or under a wall, builders must sleeve, bridge, or relieve the opening so the wall transfers its weight around the pipe rather than onto it. For example, when running a building drain under a concrete footing or through a foundation wall in an Ontario home, a builder installs a larger protective sleeve or leaves clearance around the pipe and supports the wall above so foundation settling will not snap the pipe.",
+    "commonScenarios": [
+      "Routing a building drain or water service pipe through a poured concrete foundation wall or under a footing.",
+      "Passing interior supply or drain lines through load-bearing masonry or framed partition walls."
+    ],
+    "tips": [
+      "Use an oversized pipe sleeve or relieving lintel where pipes cross concrete or masonry walls to prevent structural loads from contacting the pipe.",
+      "Avoid pouring concrete footings directly onto bare plumbing lines without proper clearance or bridging."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.3": {
+    "summary": "Any plumbing piping that could be exposed to freezing temperatures must be protected against freezing damage.",
+    "details": "Water trapped inside supply pipes, traps, or drains expands when it freezes, splitting copper, plastic, or cast-iron pipes and causing major leaks when temperatures rise. Any piping routed in unheated spaces, exterior walls, crawlspaces, garages, or shallow outdoor ground where freezing conditions can occur must be protected from the effects of freezing, such as by keeping pipes on the warm side of building insulation, burying outdoor lines deep enough, or using approved insulation or heat-tracing methods. For example, an Ontario homeowner finishing a basement or adding a garage sink should avoid running water lines inside exterior wall cavities and instead keep them inside heated interior walls or properly insulated and heated spaces.",
+    "commonScenarios": [
+      "Installing water lines or drain traps in an attached garage, unheated crawlspace, or exterior wall.",
+      "Running outdoor hose bibb supply lines or buried yard piping in Ontario's cold winter climate."
+    ],
+    "tips": [
+      "Keep plumbing inside the heated building envelope on the warm side of wall insulation whenever possible.",
+      "For unheated areas, check local frost-depth requirements and use freeze-proof hydrants, heat cable, or proper drainage shut-offs."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.4": {
+    "summary": "Plumbing, piping, and equipment located where they could be bumped, crushed, nailed, or otherwise physically damaged must be protected.",
+    "details": "Exposed plumbing lines, valves, water heaters, and fixtures in garages, utility rooms, workshops, or shallow stud cavities face everyday risks from vehicles, stored items, tools, or drywall screws. The Code requires builders to physically guard any plumbing, piping, or equipment exposed to mechanical damage using measures such as steel nail plates on framing studs, protective bollards, pipe guards, or enclosures. For example, an Ontario homeowner running PEX or copper pipes through wood wall studs puts steel striker plates over stud notches or holes, and a builder placing a water heater or tank in a garage protects it from vehicle impact with a sturdy curb or bollard.",
+    "commonScenarios": [
+      "Running water or drain pipes through wall studs or floor joists close to the drywall or subfloor surface.",
+      "Locating plumbing pipes, backwater valves, or water heaters inside a residential garage or loading area."
+    ],
+    "tips": [
+      "Install steel nail plates on framing studs and joists wherever piping passes near the nailing face.",
+      "Add bollards, curbs, or protective framing around exposed garage plumbing and equipment where cars or equipment move."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.5": {
+    "summary": "Internal rainwater leader pipes that could sweat with condensation must be installed in a way that prevents moisture damage to the building.",
+    "details": "Internal leaders carry cold rain and snowmelt water from roof drains down through warm, humid interior spaces, which causes condensation droplets to form on the outside of the pipe and soak surrounding drywall, insulation, or wood framing. Builders must install internal leaders that may condense in a way that limits building damage—typically by wrapping the horizontal and vertical roof-drain piping with continuous vapour-sealed insulation. For example, an Ontario builder installing an internal storm leader from a flat roof through a finished ceiling insulates the pipe and seals the vapour barrier jacket so summer humidity or winter snowmelt does not drip onto ceiling finishes and rot framing.",
+    "commonScenarios": [
+      "Routing an internal storm drain leader from a flat roof through finished ceilings or framed walls.",
+      "Connecting roof drains to interior storm piping in heated Ontario garages or commercial spaces."
+    ],
+    "tips": [
+      "Insulate internal roof-drain leaders with closed-cell or vapour-barrier-jacketed pipe insulation and tape all seams tightly.",
+      "Pay special attention to horizontal offsets and elbows where cold water slows down and condensation drips onto finishes."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.6": {
+    "summary": "Buried water service pipes normally need at least 2,440 mm (8 ft) of horizontal earth separation from drains, sewers, and septic systems, with strict shelf, elevation, jointless, or pressure-test options when closer.",
+    "details": "Separating drinking water lines from sanitary drains prevents sewage contamination if a pipe leaks. Normally, a buried water service pipe must sit at least 2,440 mm (8 ft) horizontally from any building drain, building sewer, or private sewage system in undisturbed or compacted earth. It may be placed closer or in a common trench with a building drain or sewer only if: (a) the bottom of the water pipe is at least 500 mm (about 20 in.) above the top of the drain/sewer and placed on a side shelf when sharing a trench; (b) the water service is a single jointless run from the street line or property supply source to the building's inside face; or (c) the drain/sewer is pressure tested to 345 kPa (about 50 psi) per Subsection 7.3.7. A water pipe can cross under a drain or sewer if there is at least 500 mm (about 20 in.) vertically between the drain's invert (inside bottom) and the water pipe's crown (top), the drain is structurally supported against settling, and no water-pipe joints sit within 2,440 mm (8 ft) horizontally of the crossing. Finally, if a buried water line is within 15 m (about 49 ft) of a private sewage system or other pollution source, it must be a single continuous run with no joints or fittings from the street line or property source to inside the building. For example, an Ontario rural homeowner running a well line within 15 m (49 ft) of a septic bed must pull one continuous jointless pipe straight into the basement.",
+    "commonScenarios": [
+      "Bringing municipal water and sewer pipes into a narrow city lot using one stepped common trench.",
+      "Installing a well water line across a rural property near a septic tank or leaching bed.",
+      "Crossing a new water service line underneath an existing building sewer."
+    ],
+    "tips": [
+      "When sharing a trench on narrow lots, cut an undisturbed side shelf at least 500 mm (20 in.) above the sewer or use continuous jointless pipe.",
+      "Check the distance to septic systems or fuel tanks—anything under 15 m (49 ft) requires one continuous pipe with zero underground couplings."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.5.1A": {
+    "summary": "Vitrified clay pipe buried less than 600 mm (about 24 in.) below a basement floor needs a 75 mm (about 3 in.) protective concrete layer above it if the floor lacks at least 75 mm (3 in.) of concrete.",
+    "details": "Vitrified clay drainage pipes are brittle and can crack under floor loads if they sit close to the surface without an adequate concrete slab above them. When vitrified clay pipe is less than 600 mm (about 24 in. or 2 ft) below a basement floor and the floor itself is not made of at least 75 mm (about 3 in.) of concrete, builders must install a 75 mm (about 3 in.) layer of concrete directly above the pipe for protection. For example, if an Ontario homeowner renovates an older home with a dirt, gravel, or thin-topping basement floor over a shallow clay drain 400 mm (about 16 in.) deep, they must pour a 75 mm (about 3 in.) concrete cover above that pipe.",
+    "commonScenarios": [
+      "Renovating an older Ontario basement with an existing shallow vitrified clay drain and no full-thickness concrete slab.",
+      "Installing a new floor finish over gravel or a thin concrete skim coat above clay piping."
+    ],
+    "tips": [
+      "Measure the depth from the finished floor surface to the top of any clay pipe before pouring or covering a basement floor.",
+      "If keeping a non-concrete basement floor over shallow clay pipe, pour a 75 mm (3 in.) concrete cap above the pipe trench."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.1": {
+    "summary": "Roughed-in drainage and venting systems (except external leaders) must pass a water or air test before being covered, buried drains/sewers need a ball test, and a final test may be required after fixtures are installed.",
+    "details": "Testing plumbing before walls are closed or trenches are buried catches bad glue joints, cracked fittings, and blocked pipes before costly repairs are needed. Once drainage or venting piping (other than an external leader) is roughed in—and before fixtures go in or piping is concealed—a water or air pressure test must be performed. Underground sanitary and storm building drains and building sewers also require a ball test to confirm there are no obstructions or flat spots, though a sewer lateral extension already built, tested, and inspected with the public sewer is exempt. Where a prefabricated plumbing module cannot be tested on site, off-site testing and inspections are required, and all remaining site plumbing plus a requested final test on the whole system must still be done. After all fixtures are set and before use, a final test is required whenever the chief building official asks for one. For example, an Ontario homeowner finishing a basement bathroom schedules an inspector to witness the rough-in water or air test on the new drain and vent lines before hanging drywall, plus a ball test on any buried under-slab drain.",
+    "commonScenarios": [
+      "Booking a municipal rough-in plumbing inspection for a new basement bathroom or home addition before closing walls.",
+      "Installing a buried building drain under a garage or basement slab, or hooking up a modular bathroom pod."
+    ],
+    "tips": [
+      "Never cover trenches, framing, or under-slab drains until the rough-in pressure test and any required ball test are complete and signed off.",
+      "If using prefabricated plumbing walls or pods, keep off-site inspection and test documentation ready for your local building official."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.2": {
+    "summary": "Pipes in a drainage system—other than external leaders and fixture outlet pipes—must be able to pass a water pressure test, an air pressure test, and a final test without leaking.",
+    "details": "Every drain pipe inside or beneath a building must form a tight, leak-free seal so sewer gases and wastewater cannot escape into living spaces or surrounding soil. Under this rule, all drainage system piping—except outdoor external rainwater leaders and short fixture outlet pipes—must be capable of withstanding a water pressure test, an air pressure test, and a final test with zero leakage. For example, when an Ontario plumber roughs in ABS or PVC waste lines for a kitchen and two bathrooms, every glued or gasketed joint on the stacks, branches, and building drain must hold tight during rough-in pressure testing and still hold tight if the building official requests a final smoke or low-pressure air test after fixtures are installed.",
+    "commonScenarios": [
+      "Roughing in ABS, PVC, or cast-iron sanitary and storm drains inside a house.",
+      "Connecting exterior downspouts (external leaders) or sink tailpieces (fixture outlet pipes), which are excluded from these pressure tests."
+    ],
+    "tips": [
+      "Use proper primer and solvent cement rated for the pipe material so every joint holds pressure without weeping.",
+      "Check all cleanout plugs and test caps carefully before testing, as loose plugs are the most common source of test leaks."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.3": {
+    "summary": "All plumbing venting systems must be capable of passing a water pressure test, an air test, and a final test without any leakage.",
+    "details": "Even though vent pipes normally carry air rather than wastewater, any pinhole, unglued fitting, or cracked joint inside a wall or attic lets hazardous, foul-smelling sewer gases leak directly into the home. Consequently, venting systems are held to the exact same tightness standard as drainage pipes and must be able to hold a water pressure test, an air test, and a final test without leaking. For example, when an Ontario renovator ties a new bathroom sink vent into an existing dry vent stack in the attic, every fitting on that vent run must be glued or sealed tightly enough to hold the rough-in water column or air gauge test as well as a final test if requested.",
+    "commonScenarios": [
+      "Installing dry vent pipes through wall framing and attic spaces up to a roof vent flashing.",
+      "Modifying existing vent lines during a kitchen or bathroom remodel."
+    ],
+    "tips": [
+      "Do not skip gluing or tightening vent joints just because they do not carry water—sewer gas leaks fail inspection and create odour hazards.",
+      "Plug roof vent terminals or isolate the tested section properly before filling the system with water or air."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.4": {
+    "summary": "A drainage or venting water pressure test applies at least a 3 m (about 10 ft) column of water to every joint for 15 minutes with all lower openings plugged.",
+    "details": "Filling drainage or venting pipes with water creates static head pressure that reveals even tiny leaks at joints. To perform a code-compliant water pressure test, every opening except the highest point must be tightly sealed with a testing plug or screw cap, and water must fill the system so that every joint is subjected to at least a 3 m (about 10 ft) vertical water column for a full 15 minutes without leaking. For example, when testing a basement rough-in in an Ontario bungalow where the ceiling height is under 3 m (10 ft), a plumber extends a temporary vertical standpipe above the highest fitting to reach the full 3 m (about 10 ft) of water head, fills it up, and monitors the water level for 15 minutes.",
+    "commonScenarios": [
+      "Testing a rough-in basement bathroom drain stack using a temporary vertical standpipe to achieve 3 m (10 ft) of head.",
+      "Sectional water testing of multi-storey drainage stacks in a new house before drywall is installed."
+    ],
+    "tips": [
+      "Add a temporary 3 m (10 ft) vertical riser pipe when testing single-storey or basement layouts so the highest joints still get full test pressure.",
+      "Wait the full 15 minutes and wipe joints dry first so slow drips are easy to spot."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.5": {
+    "summary": "An air pressure test on drainage or venting piping must follow the pipe manufacturer's instructions and hold a 35 kPa (about 5 psi) gauge pressure for at least 15 minutes with no pressure drop.",
+    "details": "Air testing is often used instead of water testing during cold Ontario winters when standing water in unheated new builds could freeze and burst pipes, or when pipe manufacturers approve pneumatic testing. The test must follow the piping manufacturer's instructions—which is especially important for plastic pipes like ABS or PVC—and pump air into the sealed system until the pressure gauge reads 35 kPa (about 5 psi), holding that pressure for at least 15 minutes without any drop. For example, a builder framing a custom home in January checks that the ABS manufacturer permits air testing, caps all openings, pressurizes the drainage and vent lines to 35 kPa (about 5 psi), and verifies the gauge needle stays steady for 15 minutes.",
+    "commonScenarios": [
+      "Testing plumbing rough-ins during winter construction in Ontario to avoid freezing water inside pipes.",
+      "Testing multi-floor systems with an air compressor and calibrated low-pressure gauge."
+    ],
+    "tips": [
+      "Always check the pipe manufacturer's safety instructions before air-testing plastic pipe, as compressed air failure can shatter brittle plastics.",
+      "Use a calibrated low-range gauge (such as 0–100 kPa / 0–15 psi) so 35 kPa (5 psi) and small pressure drops are clearly readable."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.6": {
+    "summary": "A final test fills all fixture traps with water, seals the system bottom and roof terminals, and holds smoke or air at a 25 mm (1 in.) water-column pressure for 15 minutes.",
+    "details": "Because fixtures like toilets, sinks, and showers are installed after the rough-in pressure test, a final test verifies that wax rings, trap seals, and fixture connections are airtight before the plumbing goes into service. Every trap must first be filled with water and the bottom of the system sealed at the building trap, test plug, or cap. Smoke from a smoke-generating machine is pumped in until smoke exits every roof terminal, which are then closed, and a pressure equal to a 25 mm (1 in.) water column is held for 15 minutes without adding more smoke; alternatively, smoke may be omitted if the roof terminals are closed and the system holds air at a 25 mm (1 in.) water-column pressure for 15 minutes without adding air. For example, when an Ontario building official requests a final test on a newly completed duplex, the plumber fills every P-trap and toilet bowl, caps the roof vents, and confirms the system holds 25 mm (1 in.) of water-column pressure for 15 minutes without blowing out the trap water seals.",
+    "commonScenarios": [
+      "Conducting a chief-building-official-requested final inspection after toilets, tubs, and sinks are installed.",
+      "Using a smoke machine or low-pressure manometer test to pinpoint a sewer-odour leak in a finished building."
+    ],
+    "tips": [
+      "Do not over-pressurize during a final test—keep pressure at 25 mm (1 in.) of water column so you do not blow water out of fixture traps.",
+      "Confirm every floor drain, tub, and sink trap is primed with water beforehand so test air or smoke does not escape."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.6.7": {
+    "summary": "A ball test checks buried drains and sewers for obstructions or sags by rolling a dense, non-floating hard ball at least 50 mm (about 2 in.) or 25 mm (about 1 in.) wide through the pipe.",
+    "details": "Buried sanitary and storm building drains and sewers can suffer from crushed pipe walls, protruding gasket edges, hardened mortar, or low bellies that hold water and catch solids. To perform the ball test, a hard ball dense enough that it will not float must roll freely from end to end through the pipe; the ball must be at least 50 mm (about 2 in.) in diameter for pipes sized NPS 3 (3 in.) or larger, or at least 25 mm (about 1 in.) in diameter for pipes smaller than NPS 3 (3 in.). For example, before pouring a basement slab over a new NPS 4 (4-inch) sanitary building drain in an Ontario house, the builder drops a dense 50 mm (about 2 in.) hard ball into the upper cleanout and confirms it rolls all the way out to the main cleanout without getting stuck or floating in standing water.",
+    "commonScenarios": [
+      "Testing an under-slab NPS 4 (4-inch) sanitary building drain or exterior building sewer before backfilling.",
+      "Checking smaller NPS 2 (2-inch) underground floor-drain branches with a 25 mm (1 in.) non-floating ball."
+    ],
+    "tips": [
+      "Use a solid, sinking ball (like a billiard or dense hard-rubber ball)—a floating ball can hide water bellies and low spots.",
+      "Run the ball test after bedding and partial tamping if possible so you catch any pipe deflection caused during installation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.7.1": {
+    "summary": "Every completed section of a potable water piping system must pass a water or air pressure test before being put into service, either section by section or as a whole system.",
+    "details": "Pressurized hot and cold drinking water lines can cause severe flooding inside walls and ceilings if even a single crimp ring, solder joint, or threaded fitting fails. After any section of a potable water system is finished and before it goes into operation, it must undergo a water or air pressure test, which can be run on individual sections or the entire system at once. If prefabricated plumbing modules are built off-site so they cannot be inspected and tested on site, off-site inspections and pressure tests are required; on site, all remaining plumbing work must still be tested and inspected, plus a full-system pressure test if requested. For example, an Ontario homeowner renovating a second-floor bathroom tests the newly run PEX supply manifold with water or air pressure before drywalling and before turning on the main shut-off valve for daily use.",
+    "commonScenarios": [
+      "Pressure-testing new PEX, copper, or CPVC water supply lines during a basement finish or home build before closing walls.",
+      "Installing modular bathroom or kitchen plumbing assemblies fabricated off-site."
+    ],
+    "tips": [
+      "Isolate or cap sensitive appliances, water heaters, and pressure-reducing valves if their maximum working pressure is below the required test pressure.",
+      "Test water piping in logical sections as construction progresses if drywalling happens in phases."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.7.2": {
+    "summary": "Potable water piping must hold either at least 1,000 kPa (about 145 psi) of water pressure for 1 hour without leaking, or at least 700 kPa (about 101.5 psi) of air pressure for 2 hours with no drop.",
+    "details": "Because domestic water systems run under constant pressure and experience pressure spikes from closing valves, test pressures are set well above normal household operating pressure. Every potable water system must be capable of holding at least 1,000 kPa (about 145 psi) of water pressure for at least 1 hour with zero leaks, or holding at least 700 kPa (about 101.5 psi) of air pressure for at least 2 hours with no pressure drop on the gauge. For example, an Ontario plumber pressurizes a new house's water distribution system with a hydrostatic hand pump to 1,000 kPa (about 145 psi) and verifies there is no weeping at any PEX crimp or copper solder joint over a full 1-hour period before inspection.",
+    "commonScenarios": [
+      "Hydrostatically testing a new home's potable water supply lines at 1,000 kPa (145 psi) for 1 hour.",
+      "Running a 700 kPa (101.5 psi) 2-hour air pressure test during unheated winter construction when water could freeze."
+    ],
+    "tips": [
+      "Remove or valve off fixtures, angle stops, and equipment not rated for 1,000 kPa (145 psi) before applying test pressure.",
+      "Remember that air pressure fluctuates with temperature swings, so keep indoor temperatures steady during a 2-hour air test."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "7.3.7.3": {
+    "summary": "When water-testing potable water pipes, only clean potable water may be used, and all trapped air must be bled out before closing control valves or faucets.",
+    "details": "Two things matter when using water to pressure-test drinking water pipes: hygiene and accurate test readings. First, only potable (safe drinking) water may be used to test a potable water system so non-potable water, rainwater, or dirty hose water never contaminates the home's plumbing. Second, all air must be expelled from the lines before closing fixture control valves or faucets, because trapped air pockets compress like springs—masking slow leaks or creating dangerous stored energy if a cap blows off. For example, when an Ontario homeowner fills a newly installed water distribution system with municipal drinking water for a pressure test, they open the highest faucet or bleed valve until a steady, bubble-free stream flows out, shut the bleed valve, and then pump up to test pressure.",
+    "commonScenarios": [
+      "Filling new residential hot and cold water supply piping from a municipal hookup or potable trucked water source before testing.",
+      "Bleeding air out of high-point fixtures on an upper floor before pressurizing the system."
+    ],
+    "tips": [
+      "Never use pond, creek, or non-potable well water to pressure-test a drinking water system.",
+      "Open the highest hot and cold outlets while filling so all air escapes completely before pressurizing."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

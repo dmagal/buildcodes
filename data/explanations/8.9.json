@@ -1,0 +1,158 @@
+{
+  "8.9.1.1": {
+    "summary": "Section 8.9 governs the ongoing operation and maintenance of every on-site sewage system in Ontario, regardless of its class or age.",
+    "details": "Your legal responsibilities under Part 8 do not end once a sewage system passes final inspection. Section 8.9 applies to the ongoing operation and maintenance of all sewage systems—including Class 1 privies, Class 2 greywater systems, Class 3 cesspools, Class 4 septic and advanced treatment systems, and Class 5 holding tanks. In practice, an Ontario property owner must keep the system operating safely and maintained in good working order throughout its entire service life, not just during initial construction.",
+    "commonScenarios": [
+      "Taking ownership of a rural Ontario home with an existing Class 4 septic system.",
+      "Managing ongoing upkeep for a cottage privy, greywater pit, or permitted holding tank."
+    ],
+    "tips": [
+      "Keep a dedicated folder with your sewage permit, as-built drawings, and all pump-out or service records.",
+      "Treat Section 8.9 duties as ongoing obligations that apply long after construction is finished."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.1.2": {
+    "summary": "Every sewage system must be operated and maintained so sewage or effluent never surfaces on the ground, leaks from unintended spots, or contaminates wells, watercourses, groundwater, or surface water.",
+    "details": "This core health and environmental rule prohibits any sewage system from discharging sanitary sewage or effluent onto the ground surface, leaking from unintended places (such as cracked tanks or broken pipes), or escaping into a piped water supply, well water supply, watercourse, groundwater, or surface water. Sentence (2) clarifies that this water-contamination clause does not forbid a properly designed and operated system from discharging treated effluent into soil (such as a functioning Class 4 leaching bed). For example, if an Ontario homeowner notices foul-smelling liquid ponding over their septic bed or seeping around a tank lid, the system violates Article 8.9.1.2 and needs immediate repair.",
+    "commonScenarios": [
+      "Noticing soggy, odorous grass or ponding liquid over a septic leaching bed after rainfall.",
+      "Discovering a cracked septic tank wall or leaking pipe near a drilled drinking-water well."
+    ],
+    "tips": [
+      "Watch for warning signs such as slow indoor drains, sewage odours, or lush wet patches over the bed.",
+      "Repair leaking tank lids, risers, or broken pipes promptly to protect wells and nearby waterways."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.2.1": {
+    "summary": "The specific operation rules in Subsection 8.9.2 apply on top of the general environmental and non-leakage rules in Subsection 8.9.1.",
+    "details": "Subsection 8.9.2 sets out specific day-to-day operational obligations for different sewage systems, and Article 8.9.2.1 makes clear that these requirements are in addition to—not a replacement for—the baseline non-discharge and anti-contamination rules in Subsection 8.9.1. For an Ontario homeowner, following a manufacturer's manual or holding a service contract does not excuse a system that is surfacing effluent on the lawn; both Subsection 8.9.1 and Subsection 8.9.2 must be satisfied continuously.",
+    "commonScenarios": [
+      "Reviewing which operating rules apply to a newly commissioned advanced treatment unit or holding tank.",
+      "Checking whether having an active service contract satisfies all Code operating obligations."
+    ],
+    "tips": [
+      "Read Subsection 8.9.1 and Subsection 8.9.2 together when reviewing your ongoing operating duties.",
+      "Report surfacing effluent or system alarms right away, even if your scheduled service visit is months off."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.2.2": {
+    "summary": "Every sewage system must be operated in line with its original permit approval conditions and the manufacturer's operating requirements.",
+    "details": "You must operate your sewage system according to both the basis on which its construction and use were approved under the Building Code Act (or earlier legislation) and the manufacturer's requirements. In practice, this means respecting the approved daily sewage flow, building use, and any manufacturer limits on what enters the system. For example, an Ontario homeowner whose septic system was approved for a three-bedroom home cannot add a basement apartment or run prohibited discharges like heavy chemical cleaners or high-volume water-softener backwash against manufacturer instructions without obtaining proper approval.",
+    "commonScenarios": [
+      "Converting a seasonal cottage to year-round use or adding bedrooms without checking approved flow.",
+      "Discharging water-softener backwash or harsh chemicals into a system contrary to manufacturer instructions."
+    ],
+    "tips": [
+      "Keep copies of your sewage permit and the manufacturer's operating manual on hand for reference.",
+      "Check your system's approved daily design flow before adding bedrooms, plumbing fixtures, or a secondary suite."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.2.3": {
+    "summary": "Class 4 systems must follow required manufacturer literature; advanced treatment units also require an active service agreement with a manufacturer-authorized technician who must report cancellations or denied access.",
+    "details": "Every Class 4 sewage system must be operated in accordance with the literature required under Sentence 8.6.2.2.(6). If your Class 4 system uses a treatment unit other than a standard septic tank, you cannot legally operate it without an active servicing and maintenance agreement with a person who holds a copy of that literature and is authorized by the manufacturer to service that type of unit. In addition, that authorized service provider must notify the chief building official if the agreement is terminated or if you deny them access to service the unit. For example, an Ontario homeowner buying a house with an aerobic treatment unit must keep an active contract with an authorized technician at all times.",
+    "commonScenarios": [
+      "Buying a rural home with an aerobic or tertiary treatment unit and needing an ongoing service contract.",
+      "Letting an annual treatment-unit maintenance agreement lapse after taking possession of a property."
+    ],
+    "tips": [
+      "Confirm your service technician is authorized by the manufacturer for your specific treatment unit model.",
+      "Provide clear, unlocked access to tank lids and control panels so technicians can complete scheduled visits."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.2.4": {
+    "summary": "Treatment units paired with shallow buried trenches or Type A/B dispersal beds require annual effluent grab sampling for CBOD₅ and suspended solids (20 mg/L limit), with results sent promptly to the chief building official.",
+    "details": "If you operate a treatment unit connected to a shallow buried trench, Type A dispersal bed, or Type B dispersal bed, you must collect an effluent grab sample to test CBOD₅ and suspended solids using APHA/AWWA/WEF \"Standard Methods for the Examination of Water and Wastewater\" and promptly submit the results to the chief building official. Sampling must occur once during the first 12 months of use, and then once every 12-month period—at least 10 months and no more than 18 months after the previous sample. Results comply with Table 8.6.2.2 when neither CBOD₅ nor suspended solids exceeds 20 mg/L (about 20 parts per million). If a sample exceeds 20 mg/L, you must resample within 6 months and promptly submit the new results. For example, an Ontario homeowner with a Type A dispersal bed typically has their authorized service contractor pull the yearly lab sample and file the report with the municipality.",
+    "commonScenarios": [
+      "Owning a small lot with a treatment unit and Type A dispersal bed requiring yearly effluent lab tests.",
+      "Receiving a lab report showing CBOD₅ or suspended solids above 20 mg/L and needing a 6-month retest."
+    ],
+    "tips": [
+      "Schedule each annual grab sample between 10 and 18 months after the previous sample to stay on track.",
+      "Check whether your maintenance agreement includes lab sampling and chief building official reporting."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.2.5": {
+    "summary": "Class 5 holding tanks must be operated under their written hauling agreement and must not be used once full until the sewage is pumped out.",
+    "details": "Every Class 5 holding tank must be operated in accordance with the written hauled-sewage disposal agreement required under Sentence 8.8.1.2.(2). Furthermore, Sentence (2) strictly prohibits operating a Class 5 holding tank once it is filled with sanitary sewage until the sewage has been removed. In practice, if a cottage or home holding tank fills up before the pump truck arrives, the occupants must stop running water, flushing toilets, or draining sinks into the tank until it is emptied so sewage never overflows or backs up.",
+    "commonScenarios": [
+      "The high-level alarm activates on a holding tank over a busy holiday weekend before pump-out arrives.",
+      "Switching hauled sewage contractors and needing to keep a current written disposal agreement in place."
+    ],
+    "tips": [
+      "Call your hauled sewage operator as soon as the warning alarm sounds—never wait until the tank is full.",
+      "Post your hauler's emergency contact number right beside the indoor holding tank alarm panel."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.3.1": {
+    "summary": "The specific maintenance rules in Subsection 8.9.3 apply alongside the general non-leakage and environmental protection rules in Subsection 8.9.1.",
+    "details": "Subsection 8.9.3 outlines hands-on physical maintenance requirements—including keeping components working, maintaining grease interceptors, pumping septic tanks, and checking pressurized distribution pipes—and Article 8.9.3.1 confirms these requirements are in addition to Subsection 8.9.1. For an Ontario homeowner, completing routine pump-outs or pipe checks does not excuse allowing sewage to surface or leak; both the baseline environmental protections in 8.9.1 and the specific maintenance duties in 8.9.3 must be met.",
+    "commonScenarios": [
+      "Planning ongoing upkeep for a rural property that has both a septic tank and a dosing pump.",
+      "Checking whether routine tank pumping alone fulfills all Ontario Building Code maintenance duties."
+    ],
+    "tips": [
+      "Include both the general protections of 8.9.1 and the specific tasks in 8.9.3 in your upkeep plan.",
+      "Fix any sign of surface seepage right away, even if your next scheduled pump-out isn't due yet."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.3.2": {
+    "summary": "Every sewage system must be maintained to match its original permit approval and manufacturer specs, keep all parts working properly, and protect the surrounding ground from damage.",
+    "details": "You must maintain your sewage system so its construction remains consistent with its Building Code Act approval (or earlier legislation) and the manufacturer's requirements, and so every component functions as intended. Sentence (2) also requires maintaining the land around the sewage system so it does not damage or impair how the system works. For example, an Ontario homeowner must keep cars, trucks, sheds, patios, pools, and deep-rooted trees off the leaching bed, maintain grass cover, and keep roof downspouts and yard drainage directed away so waterlogging or soil compaction does not crush pipes or flood the bed.",
+    "commonScenarios": [
+      "Parking vehicles, boats, or trailers over a grassy septic leaching bed during family events or winter.",
+      "Building a deck, shed, or above-ground pool on top of or immediately beside a septic bed."
+    ],
+    "tips": [
+      "Keep vehicles, heavy equipment, structures, and deep-rooted trees completely off the tank and leaching bed.",
+      "Slope yard grading and roof downspouts away from the leaching bed to prevent soil saturation."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.3.3": {
+    "summary": "Any grease interceptor required under Article 8.1.3.1 must be maintained according to the CSA B481.4 standard for grease interceptor maintenance.",
+    "details": "When a building served by an on-site sewage system requires a grease interceptor under Article 8.1.3.1—common in commercial kitchens, restaurants, and food-preparation businesses—that interceptor must be inspected, cleaned, and maintained in accordance with CSA B481.4, \"Maintenance of grease interceptors.\" Neglecting grease trap maintenance lets fats, oils, and grease pass into the septic tank and clog the leaching bed soils. For example, a rural Ontario café or banquet hall operating on a septic system must follow CSA B481.4 cleaning practices and keep grease from overwhelming its downstream sewage system.",
+    "commonScenarios": [
+      "Operating a rural restaurant, bakery, or catering kitchen connected to an on-site septic system.",
+      "Scheduling regular grease trap cleanouts so fats and oils do not foul the septic leaching bed."
+    ],
+    "tips": [
+      "Follow CSA B481.4 maintenance procedures and pump the grease interceptor before grease buildup becomes excessive.",
+      "Keep grease interceptor maintenance and pump-out logs on site for inspections."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.3.4": {
+    "summary": "Septic tanks and treatment units must be pumped out whenever accumulated sludge and scum reach one-third of the tank's working capacity.",
+    "details": "Rather than waiting for household drains to back up, septic tanks and other Class 4 treatment units must be cleaned whenever settled sludge at the bottom and floating scum at the top together occupy one-third (about 33%) of the tank's working capacity. If solids build up past one-third, wastewater flows through too quickly for solids to settle, sending solids out to clog the leaching bed. For example, if an Ontario home's septic tank has a 3,600 L (about 792 imperial gal or 951 US gal) working capacity, it must be pumped out once combined sludge and scum reach 1,200 L (about 264 imperial gal or 317 US gal), verified by inspecting the tank.",
+    "commonScenarios": [
+      "Having a licensed septic hauler measure sludge and scum levels during a routine tank check.",
+      "Preventing solid waste from spilling out of an overfull septic tank and ruining a leaching bed."
+    ],
+    "tips": [
+      "Have a qualified professional measure sludge and scum depth periodically rather than guessing when to pump.",
+      "Do not rely on chemical or biological tank additives as a substitute for pumping out solids."
+    ],
+    "lastReviewed": "2026-12-05"
+  },
+  "8.9.3.5": {
+    "summary": "Pressurized distribution systems must have the pressure head at the furthest end of every distribution pipe checked at least once every 36 months.",
+    "details": "If your sewage system uses a pump to deliver effluent through pressurized distribution pipes—common in raised beds, shallow buried trenches, and Type A or Type B dispersal beds—the pressure head at the furthest point from the pump in all distribution pipes must be checked at least every 36 months (3 years) for compliance with Articles 8.7.6.1 and 8.7.8.2 and the system's design specification. This periodic check catches clogged pipe holes, worn pumps, or line leaks before effluent stops distributing evenly. For example, an Ontario homeowner with a pressurized shallow buried trench should have a qualified technician measure distal pressure head in each lateral every three years.",
+    "commonScenarios": [
+      "Maintaining a raised leaching bed or shallow buried trench that uses a pressurized dosing pump.",
+      "Checking for clogged pipe orifices or pump wear in a pressurized distribution network."
+    ],
+    "tips": [
+      "Set a recurring 36-month calendar reminder to test pressure head at the far end of every lateral.",
+      "Flush distribution pipes if measured pressure head falls outside the original design specification."
+    ],
+    "lastReviewed": "2026-12-05"
+  }
+}

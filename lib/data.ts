@@ -3,7 +3,7 @@
 
 import fs from 'fs';
 import path from 'path';
-import { Part, Section, Article, ArticleSearchResult } from './types';
+import { Part, Section, Article, ArticleSearchResult, AppendixNote } from './types';
 import { Explanation, Subsection } from './types';
 import { sectionSlug, articleSlug } from './slugs';
 export { sectionSlug, articleSlug, slugToSectionId, partNumFromSectionSlug } from './slugs';
@@ -45,18 +45,40 @@ function loadExplanations(): Map<string, Explanation> {
   return out;
 }
 
+function loadAppendixNotes(): Map<string, AppendixNote[]> {
+  const out = new Map<string, AppendixNote[]>();
+  const filePath = path.join(process.cwd(), 'data/appendix-a-notes.json');
+  try {
+    if (!fs.existsSync(filePath)) return out;
+    const raw = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as {
+      articles?: Record<string, AppendixNote[]>;
+    };
+    if (raw?.articles && typeof raw.articles === 'object') {
+      for (const [id, notes] of Object.entries(raw.articles)) {
+        if (Array.isArray(notes) && notes.length > 0) out.set(id, notes);
+      }
+    }
+  } catch (err) {
+    console.warn(`[appendix-a] skipping appendix-a-notes.json: ${(err as Error).message}`);
+  }
+  return out;
+}
+
 function loadParts(): Part[] {
   const filePath = path.join(process.cwd(), 'data/volume1-parsed.json');
   const raw = fs.readFileSync(filePath, 'utf-8');
   const data = JSON.parse(raw);
   const parts = data.parts as Part[];
   const explanations = loadExplanations();
+  const appendixNotes = loadAppendixNotes();
   for (const part of parts)
     for (const sec of part.sections)
       for (const sub of sec.subsections)
         for (const art of sub.articles ?? []) {
           const e = explanations.get(art.id);
           if (e) art.explanation = e;
+          const notes = appendixNotes.get(art.id);
+          if (notes) art.appendixNotes = notes;
         }
   return parts;
 }

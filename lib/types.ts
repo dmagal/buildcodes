@@ -31,6 +31,13 @@ export interface Article {
   tags: string[];
   relatedArticles: string[];
   explanation?: Explanation;
+  appendixNotes?: AppendixNote[];
+}
+
+export interface AppendixNote {
+  id: string;           // "A-3.8.3.12.(1)(d)"
+  title: string;        // "Transfer Space"
+  paragraphs: string[];
 }
 
 export interface Sentence {

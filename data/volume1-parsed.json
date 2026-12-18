@@ -28489,7 +28489,7 @@
                   "tables": [
                     {
                       "id": "Table 3.7.4.3.-A",
-                      "title": "Water Closets for Assembly Occupancies",
+                      "title": "Water Closets for Assembly Occupancies — Forming Part of Sentence 3.7.4.3.(1)",
                       "headers": [
                         "Number of Persons of Each Sex",
                         "Minimum Number of Water Closets for Males",
@@ -28499,62 +28499,62 @@
                         [
                           "1 - 25",
                           "1",
-                          "2"
+                          "1"
                         ],
                         [
                           "26 - 50",
+                          "1",
+                          "2"
+                        ],
+                        [
+                          "51 - 75",
                           "2",
                           "3"
                         ],
                         [
-                          "51 - 75",
-                          "3",
+                          "76 - 100",
+                          "2",
                           "4"
                         ],
                         [
-                          "76 - 100",
-                          "4",
+                          "101 - 125",
+                          "3",
                           "5"
                         ],
                         [
-                          "101 - 125",
-                          "5",
+                          "126 - 150",
+                          "3",
                           "6"
                         ],
                         [
-                          "126 - 150",
-                          "6",
+                          "151 - 175",
+                          "4",
                           "7"
                         ],
                         [
-                          "151 - 175",
-                          "7",
+                          "176 - 200",
+                          "4",
                           "8"
                         ],
                         [
-                          "176 - 200",
-                          "8",
+                          "201 - 250",
+                          "5",
                           "9"
                         ],
                         [
-                          "201 - 250",
-                          "9",
+                          "251 - 300",
+                          "5",
                           "10"
                         ],
                         [
-                          "251 - 300",
-                          "10",
+                          "301 - 350",
+                          "6",
                           "11"
                         ],
                         [
-                          "301 - 350",
-                          "11",
-                          "12"
-                        ],
-                        [
                           "351 - 400",
-                          "12",
-                          "13"
+                          "6",
+                          "12"
                         ],
                         [
                           "Over 400",
@@ -62605,7 +62605,7 @@
                   "tables": [
                     {
                       "id": "Table 8.7.3.4",
-                      "title": "Gradation of Septic Stone",
+                      "title": "Gradation of Septic Stone — Forming Part of Sentences 8.7.3.4.(5) and 8.7.8.2.(6)",
                       "headers": [
                         "Particle Size",
                         "Percent Passing"
@@ -62613,7 +62613,7 @@
                       "rows": [
                         [
                           "53 mm",
-                          ""
+                          "100"
                         ],
                         [
                           "19 mm",
@@ -73499,25 +73499,349 @@
                   "tables": [
                     {
                       "id": "Table 9.10.14.4",
-                      "title": "Maximum Aggregate Area of Unprotected Openings in Exterior Walls",
+                      "title": "Maximum Aggregate Area of Unprotected Openings in Exterior Walls (% of Exposing Building Face Area) — Forming Part of Sentence 9.10.14.4.(1)",
                       "headers": [
                         "Occupancy Classification of Building",
-                        "Maximum Total Area of Exposing Building Face, m²",
-                        "Maximum Aggregate Area of Unprotected Openings, % of Exposing Building Face Area",
-                        "Limiting Distance, m"
+                        "Max Total Area of Exposing Building Face (m²)",
+                        "Less than 1.2 m",
+                        "1.2 m",
+                        "1.5 m",
+                        "2 m",
+                        "2.5 m",
+                        "3 m",
+                        "4 m",
+                        "6 m",
+                        "8 m",
+                        "10 m",
+                        "12 m",
+                        "16 m",
+                        "20 m",
+                        "25 m"
                       ],
                       "rows": [
                         [
                           "Residential, business and personal services, and low-hazard industrial",
+                          "10",
+                          "0",
+                          "8",
+                          "12",
+                          "21",
+                          "33",
+                          "55",
+                          "96",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "15",
+                          "0",
+                          "8",
+                          "10",
+                          "17",
+                          "25",
+                          "37",
+                          "67",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "20",
+                          "0",
+                          "8",
+                          "10",
+                          "15",
+                          "21",
+                          "30",
+                          "53",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "25",
+                          "0",
+                          "8",
+                          "9",
+                          "13",
+                          "19",
+                          "26",
+                          "45",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "30",
+                          "0",
+                          "7",
+                          "9",
+                          "12",
+                          "17",
+                          "23",
+                          "39",
+                          "88",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "40",
+                          "0",
+                          "7",
+                          "8",
+                          "11",
+                          "15",
+                          "20",
+                          "32",
+                          "69",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "50",
+                          "0",
+                          "7",
+                          "8",
+                          "10",
+                          "14",
+                          "18",
+                          "28",
+                          "57",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
+                          "100",
+                          "0",
+                          "7",
+                          "8",
+                          "9",
+                          "11",
+                          "13",
+                          "18",
+                          "34",
+                          "56",
+                          "84",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Residential, business and personal services, and low-hazard industrial",
                           "Over 100",
-                          "",
-                          "Less than 1.2"
+                          "0",
+                          "7",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "12",
+                          "19",
+                          "28",
+                          "40",
+                          "55",
+                          "92",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "10",
+                          "0",
+                          "4",
+                          "6",
+                          "10",
+                          "17",
+                          "25",
+                          "48",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "15",
+                          "0",
+                          "4",
+                          "5",
+                          "8",
+                          "13",
+                          "18",
+                          "34",
+                          "82",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "20",
+                          "0",
+                          "4",
+                          "5",
+                          "7",
+                          "11",
+                          "15",
+                          "27",
+                          "63",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "25",
+                          "0",
+                          "4",
+                          "5",
+                          "7",
+                          "9",
+                          "13",
+                          "22",
+                          "51",
+                          "94",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "30",
+                          "0",
+                          "4",
+                          "4",
+                          "6",
+                          "9",
+                          "12",
+                          "20",
+                          "44",
+                          "80",
+                          "100",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "40",
+                          "0",
+                          "4",
+                          "4",
+                          "6",
+                          "8",
+                          "10",
+                          "16",
+                          "34",
+                          "61",
+                          "97",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "50",
+                          "0",
+                          "4",
+                          "4",
+                          "5",
+                          "7",
+                          "9",
+                          "14",
+                          "29",
+                          "50",
+                          "79",
+                          "100",
+                          "100",
+                          "100",
+                          "100"
+                        ],
+                        [
+                          "Mercantile and medium-hazard industrial",
+                          "100",
+                          "0",
+                          "4",
+                          "4",
+                          "4",
+                          "5",
+                          "6",
+                          "9",
+                          "17",
+                          "28",
+                          "42",
+                          "60",
+                          "100",
+                          "100",
+                          "100"
                         ],
                         [
                           "Mercantile and medium-hazard industrial",
                           "Over 100",
-                          "",
-                          "1.2 1.5 2.5"
+                          "0",
+                          "4",
+                          "4",
+                          "4",
+                          "4",
+                          "5",
+                          "6",
+                          "10",
+                          "14",
+                          "20",
+                          "27",
+                          "46",
+                          "70",
+                          "100"
                         ]
                       ]
                     }
@@ -73555,7 +73879,7 @@
                   "tables": [
                     {
                       "id": "Table 9.10.14.5",
-                      "title": "Minimum Construction Requirements for Exposing Building Faces",
+                      "title": "Minimum Construction Requirements for Exposing Building Faces — Forming Part of Sentence 9.10.14.5.(1)",
                       "headers": [
                         "Occupancy Classification of Building",
                         "Maximum Area of Unprotected Openings Permitted, % of Exposing Building Face Area",
@@ -73572,14 +73896,14 @@
                           "Noncombustible"
                         ],
                         [
-                          "",
+                          "Residential, business and personal services, and low-hazard industrial",
                           ">10 but ≤25",
                           "1 h",
                           "Combustible or noncombustible",
                           "Noncombustible"
                         ],
                         [
-                          "",
+                          "Residential, business and personal services, and low-hazard industrial",
                           ">25 but <100",
                           "45 min",
                           "Combustible or noncombustible",
@@ -73593,14 +73917,14 @@
                           "Noncombustible"
                         ],
                         [
-                          "",
+                          "Mercantile and medium-hazard industrial",
                           ">10 but ≤25",
                           "2 h",
                           "Combustible or noncombustible",
                           "Noncombustible"
                         ],
                         [
-                          "",
+                          "Mercantile and medium-hazard industrial",
                           ">25 but <100",
                           "1 h",
                           "Combustible or noncombustible",
@@ -84169,7 +84493,7 @@
                   "tables": [
                     {
                       "id": "Table 9.23.3.4",
-                      "title": "Nailing for Framing",
+                      "title": "Nailing for Framing — Forming Part of Sentences 9.23.3.4.(1), (2) and 9.23.14.4.(2)",
                       "headers": [
                         "Construction Detail",
                         "Minimum Length of Nails, mm",
@@ -84178,37 +84502,37 @@
                       "rows": [
                         [
                           "Floor joist or blocking perpendicular to sill plate or top wall plate below – toe nail",
-                          "89",
+                          "82",
                           "2 per floor joist or blocking"
                         ],
                         [
                           "Rim joist, trimmer joist or blocking – supporting walls with required braced wall panels – to sill plate or top wall plate – toe nail",
-                          "89",
+                          "82",
                           "150 mm o.c."
                         ],
                         [
                           "Wood or metal strapping to underside of floor joists",
-                          "63",
-                          "450 mm o.c."
+                          "57",
+                          "2"
                         ],
                         [
                           "Cross-bridging to joists",
-                          "51",
+                          "57",
                           "2 at each end"
                         ],
                         [
                           "Double header or trimmer joists",
-                          "89",
+                          "76",
                           "300 mm o.c."
                         ],
                         [
                           "Floor joist to stud (balloon construction)",
-                          "89",
+                          "76",
                           "2"
                         ],
                         [
                           "Ledger strip to wood beam",
-                          "89",
+                          "82",
                           "2 per joist"
                         ],
                         [
@@ -84218,148 +84542,163 @@
                         ],
                         [
                           "Header joist end nailed to joists along perimeter",
-                          "89",
-                          "1"
-                        ],
-                        [
-                          "Tail joist to adjacent header joist (end nailed) around openings",
-                          "89",
-                          "2"
-                        ],
-                        [
-                          "Each header joist to adjacent trimmer joist (end nailed) around openings",
-                          "89",
+                          "101",
                           "3"
                         ],
                         [
-                          "Stud to wall plate (each end) toe nail or end nail",
-                          "89",
-                          "3 or 2"
+                          "Tail joist to adjacent header joist (end nailed) around openings",
+                          "82",
+                          "5"
+                        ],
+                        [
+                          "Tail joist to adjacent header joist (end nailed) around openings",
+                          "101",
+                          "3"
+                        ],
+                        [
+                          "Each header joist to adjacent trimmer joist (end nailed) around openings",
+                          "82",
+                          "5"
+                        ],
+                        [
+                          "Each header joist to adjacent trimmer joist (end nailed) around openings",
+                          "101",
+                          "3"
+                        ],
+                        [
+                          "Stud to wall plate (each end) toe nail",
+                          "63",
+                          "4"
+                        ],
+                        [
+                          "Stud to wall plate (each end) or end nail",
+                          "82",
+                          "2"
                         ],
                         [
                           "Doubled studs at openings, or studs at walls or wall intersections and corners",
-                          "89",
+                          "76",
                           "750 mm o.c."
                         ],
                         [
-                          "Doubled top wall plates",
-                          "89",
+                          "Doubled top wall plates(1)",
+                          "76",
                           "600 mm o.c."
                         ],
                         [
-                          "Bottom wall plate or sole plate to floor joists, rim joists or blocking (exterior walls)",
-                          "89",
+                          "Bottom wall plate or sole plate to floor joists, rim joists or blocking (exterior walls)(2)",
+                          "82",
                           "400 mm o.c."
                         ],
                         [
-                          "Bottom wall plate or sole plate – in required braced wall panels – to floor joists, rim joists or blocking (exterior walls)",
-                          "89",
+                          "Bottom wall plate or sole plate – in required braced wall panels – to floor joists, rim joists or blocking (exterior walls)(2)",
+                          "82",
                           "150 mm o.c."
                         ],
                         [
                           "Interior walls to framing or subflooring",
-                          "89",
+                          "82",
                           "600 mm o.c."
                         ],
                         [
                           "Required braced wall panels – in interior walls – to framing above and below",
-                          "89",
+                          "82",
                           "150 mm o.c."
                         ],
                         [
                           "Horizontal member over openings in non-loadbearing walls – each end",
-                          "89",
+                          "82",
                           "2"
                         ],
                         [
                           "Lintels to studs",
-                          "89",
+                          "82",
                           "2 at each end"
                         ],
                         [
                           "Ceiling joist to plate – toe nail each end",
-                          "89",
+                          "82",
                           "2"
                         ],
                         [
-                          "Roof rafter, roof truss or roof joist to plate – toe nail",
-                          "89",
-                          "2"
+                          "Roof rafter, roof truss or roof joist to plate – toe nail(3)",
+                          "82",
+                          "3"
                         ],
                         [
                           "Rafter plate to each ceiling joist",
-                          "89",
+                          "101",
                           "2"
                         ],
                         [
                           "Rafter to joist (with ridge supported)",
-                          "89",
+                          "76",
                           "3"
                         ],
                         [
                           "Rafter to joist (with ridge unsupported)",
-                          "89",
+                          "76",
                           "See Table 9.23.14.8."
                         ],
                         [
                           "Gusset plate to each rafter at peak",
-                          "38",
+                          "57",
                           "4"
                         ],
                         [
                           "Rafter to ridge board – toe nail – end nail",
-                          "89",
-                          "3 – 2"
+                          "82",
+                          "3"
                         ],
                         [
                           "Collar tie to rafter – each end",
-                          "89",
+                          "76",
                           "3"
                         ],
                         [
                           "Collar tie lateral support to each collar tie",
-                          "63",
+                          "57",
                           "2"
                         ],
                         [
                           "Jack rafter to hip or valley rafter",
-                          "89",
+                          "82",
                           "2"
                         ],
                         [
                           "Roof strut to rafter",
-                          "89",
-                          "2"
+                          "76",
+                          "3"
                         ],
                         [
                           "Roof strut to loadbearing wall – toe nail",
-                          "89",
+                          "82",
                           "2"
                         ],
                         [
                           "38 mm × 140 mm or less plank decking to support",
-                          "89",
+                          "82",
                           "2"
                         ],
                         [
                           "Plank decking wider than 38 mm × 140 mm to support",
-                          "89",
+                          "82",
                           "3"
                         ],
                         [
                           "38 mm edge laid plank decking to support (toe nail)",
-                          "89",
+                          "76",
                           "1"
                         ],
                         [
                           "38 mm edge laid plank to each other",
-                          "89",
+                          "76",
                           "450 mm o.c."
                         ],
                         [
-                          "End-joist or end-rafter to built-up wall stud",
-                          "89",
-                          "5 or 8"
+                          "End-joist or end-rafter to built-up wall stud(4)",
+                          "76",
+                          "5 or 8(5)"
                         ]
                       ]
                     }
@@ -94689,13 +95028,13 @@
                   "tables": [
                     {
                       "id": "Table 9.29.5.3",
-                      "title": "Spacing of Supports for Gypsum Board",
+                      "title": "Spacing of Supports for Gypsum Board (mm o.c.) — Forming Part of Sentence 9.29.5.3.(1)",
                       "headers": [
                         "Thickness, mm",
                         "Orientation of Board to Framing",
-                        "Maximum Spacing of Supports, mm o.c. Walls",
-                        "Maximum Spacing of Supports, mm o.c. Ceilings Painted Finish",
-                        "Maximum Spacing of Supports, mm o.c. Ceilings Water-Based Texture Finish"
+                        "Walls (mm o.c.)",
+                        "Ceilings: Painted Finish (mm o.c.)",
+                        "Ceilings: Water-Based Texture Finish (mm o.c.)"
                       ],
                       "rows": [
                         [
@@ -94713,39 +95052,39 @@
                           "—"
                         ],
                         [
-                          "",
+                          "9.5",
                           "perpendicular",
-                          "—",
-                          "—",
+                          "400",
+                          "400",
                           "—"
                         ],
                         [
                           "12.7",
                           "parallel",
-                          "—",
-                          "—",
+                          "600",
+                          "400",
                           "—"
                         ],
                         [
-                          "",
+                          "12.7",
                           "perpendicular",
-                          "—",
-                          "—",
-                          "—"
+                          "600",
+                          "600",
+                          "400"
                         ],
                         [
                           "15.9",
                           "parallel",
-                          "—",
-                          "—",
+                          "600",
+                          "400",
                           "—"
                         ],
                         [
-                          "",
+                          "15.9",
                           "perpendicular",
-                          "—",
-                          "—",
-                          "—"
+                          "600",
+                          "600",
+                          "600"
                         ],
                         [
                           "Gypsum board conforming to Clause 9.29.5.2.(1)(b) (only Section 12 of ASTM C1396 / C1396M)",
@@ -94757,16 +95096,16 @@
                         [
                           "12.7",
                           "parallel",
-                          "—",
-                          "—",
+                          "600",
+                          "400",
                           "—"
                         ],
                         [
-                          "",
+                          "12.7",
                           "perpendicular",
-                          "—",
-                          "—",
-                          "—"
+                          "600",
+                          "600",
+                          "600"
                         ]
                       ]
                     }
@@ -94811,42 +95150,42 @@
                   "tables": [
                     {
                       "id": "Table 9.29.5.5",
-                      "title": "Fastener Penetration into Wood Supports",
+                      "title": "Fastener Penetration into Wood Supports (Minimum Penetration, mm) — Forming Part of Sentence 9.29.5.5.(1)",
                       "headers": [
                         "Required Fire-Resistance Rating of Assembly",
-                        "Minimum Penetration, mm Walls Nails",
-                        "Minimum Penetration, mm Walls Screws",
-                        "Minimum Penetration, mm Ceilings Nails",
-                        "Minimum Penetration, mm Ceilings Screws"
+                        "Walls: Nails (mm)",
+                        "Walls: Screws (mm)",
+                        "Ceilings: Nails (mm)",
+                        "Ceilings: Screws (mm)"
                       ],
                       "rows": [
                         [
                           "Not required",
-                          "—",
-                          "—",
-                          "—",
-                          "—"
+                          "20",
+                          "15",
+                          "20",
+                          "15"
                         ],
                         [
                           "45 min",
-                          "—",
-                          "—",
-                          "—",
-                          "—"
+                          "20",
+                          "20",
+                          "30",
+                          "30"
                         ],
                         [
                           "1 h",
-                          "—",
-                          "—",
-                          "—",
-                          "—"
+                          "20",
+                          "20",
+                          "45",
+                          "45"
                         ],
                         [
                           "1.5 h",
-                          "—",
-                          "—",
-                          "—",
-                          "—"
+                          "20",
+                          "20",
+                          "60",
+                          "60"
                         ]
                       ]
                     }
